@@ -37,47 +37,64 @@ Units Ontology & Units Ontology, 25 May 2023 \\
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:products} distinguishes the biological products from their graph metadata.
+Table~\ref{tab:products} distinguishes the biological products from their graph metadata. KG v3.0.1 contains the specimens, DNA extracts, amplicon libraries and runs, taxon observations, controls and environmental measurements. The shotgun libraries, assemblies, genomes, annotations and abundances are tables and sequence files that carry the specimen identifiers of the graph. A supplementary RDF module (genome bridge v1.0.0, 210,071 triples), generated from these tables and distributed in the data repository, links the 551 shotgun libraries, 554 runs, 549 primary assemblies and 5,438 representative genomes to the specimens and DNA extracts of KG v3.0.1; 536 libraries take an existing DNA extract as input and 15 the specimen, for which the graph has no extract. Each genome carries its source assembly, quality estimates, chimerism status, GTDB R232 lineage and accession, and an optional file adds 470,825 detections of genomes in libraries from the relative-abundance product. The module is separate from the archived KG v3.0.1 and from the public endpoint.
 The sample catalogue links collection visits, specimens, extractions, libraries and runs;
 these entities retain separate identifiers because a specimen can yield several assays or runs.
 The data dictionary specifies types, units and missing-value conventions; the climate inventory
 records acquisition windows and variables; and the file inventory records sizes, checksums,
-licensing and retrieval information. Archived-soil pH measurements and their Trip~4 replicate-2
-specimen reconciliation are distributed under version identifier \texttt{EQ-PH-SHARED-v1.0.1}.
-A machine-readable cohort and product manifest assigns manuscript and reproducibility snapshot
-identifiers to distinguish the canonical released resource from companion analytical products
-and historical pilots until formal repository deposition. These snapshot identifiers link the
-canonical 5,438-representative genome catalogue, the separate Bakta
-(\texttt{EQ-PROT-BAKTA-v1.0.0}) and Pyrodigal (\texttt{EQ-PROT-PYRODIGAL-REP-v1.0.0})
-gene-calling products, and the four CoverM read-mapping products
-(\texttt{EQ-COVERM-REFINED-v1.0.0}, \texttt{EQ-COVERM-REL-ABUND-v1.0.0},
-\texttt{EQ-COVERM-ARCHAEA-COMP-v1.0.0} and \texttt{EQ-COVERM-LEGACY-991-v0}) to the exact
-specimen and library cohorts reused by the companion studies
-\cite{ecology_companion,proteome_companion}. The paired PMA profiles and the historical
-Trips~1--3 991-genome pilot analysis (150 CoverM profiles, a 990-genome KO matrix and
-six source tables for the initial MAG-derived versus PICRUSt2 comparison) retain their own
-reference definitions and analysis provenance.
-The microTrait trait profile (\texttt{EQ-MICROTRAIT-\allowbreak REP-\allowbreak v1.0.0}) provides genome-resolved trait matrices and continuous predictions as a separate annotation product, with compact tables and provenance in the reproducibility package and larger intermediates retained on institutional storage. This annotation product is separate from the archived KG v3.0.1; its bulk deposit is included in the pending archive described in Data Availability.
+licensing and retrieval information. The archived-soil pH table (v1.0.1) gives, for each measurement, the confirmed physical specimen and the identifier recorded in the laboratory workbook.
+A machine-readable cohort and product manifest lists every product with its version, files, checksums and the
+libraries of each cohort, and names the companion study that uses it; Supplementary Table~S3 gives the
+identifier of each product in this manifest. Earlier analytical products that companion analyses used
+before the present release are kept for reproducibility and described in Supplementary Section~S5.
+The microTrait trait profile provides genome-resolved trait matrices and continuous predictions as a separate annotation product, with compact tables and provenance in the reproducibility package and larger intermediates retained on institutional storage. This annotation product is separate from the archived KG v3.0.1; its bulk deposit is included in the pending archive described in Data Availability.
 
-\begin{table}[h]\centering\small
-\caption{Principal products and their representation. Assigned product identifiers denote manuscript and reproducibility snapshot versions distinguishing the canonical resource from companion analytical products and historical pilots. Counts refer to the indicated entity for each product. Archive locations and access conditions are given
+\begin{table}[!htbp]\centering\small
+\caption{Principal products and their representation. Counts refer to the indicated entity for each product. Archive locations and access conditions are given
 in Data Availability.}\label{tab:products}
 \begin{tabular}{p{.23\textwidth}p{.25\textwidth}p{.40\textwidth}}\toprule
 Product & Entity count & Format and graph coverage \tabularnewline\midrule
 Specimen catalogue & 2,516 non-control entries & Tables and RDF specimen/process links \tabularnewline
 Amplicon profiles & 1,271 profiles (1,186 deduplicated primary-transect specimens) & Count tables; taxonomic observations and provenance in RDF \tabularnewline
-Shotgun reads & 551 libraries; 554 runs & ENA reads and accession tables; sequence metadata in RDF \tabularnewline
-Primary assemblies & 549 assemblies & ENA sequences and provenance tables \tabularnewline
-Representative genomes & 5,438 genomes (126 HQ, 5,311 strict MQ, 1 at 10.0\% contamination) & FASTA and quality/taxonomy tables; separate from the 16 RDF modules \tabularnewline
-Bakta/eggNOG annotations & 19,186,792 proteins (16,119,759 annotated; 8,516,493 KO across 11,386 KOs, 9,703 Pfam, 141 CAZy) & Gene and genome feature tables, tool versions and checksums (\texttt{EQ-PROT-BAKTA-v1.0.0}) \tabularnewline
-Companion Pyrodigal proteins & 20,451,986 representative proteins (20,379,930 bin-mapped) & Protein sequences and reconciliation summaries (\texttt{EQ-PROT-PYRODIGAL-REP-v1.0.0}) \tabularnewline
-microTrait genome traits & 5,438 genomes; 37, 100, 189 categories & Compressed model, rule, trait and continuous-prediction tables (\texttt{EQ-MICROTRAIT-\allowbreak REP-\allowbreak v1.0.0}); separate from KG v3.0.1 \tabularnewline
-Coverage and cohort matrices & 551 depth/breadth; 550, 546, 545, 442 and 441 cohorts; 193 archaeal; 150 pilot & Snapshot CoverM products (\texttt{EQ-COVERM-REFINED-v1.0.0}, \texttt{REL-ABUND-v1.0.0}, \texttt{ARCHAEA-COMP-v1.0.0}, \texttt{LEGACY-991-v0}) \tabularnewline
-Soil pH & 712 admitted measurements & Tables and RDF, with excluded-row dispositions and Trip~4 specimen links (\texttt{EQ-PH-SHARED-v1.0.1}) \tabularnewline
+Shotgun reads & 551 libraries; 554 runs & ENA reads and accession tables; not in KG v3.0.1 \tabularnewline
+Primary assemblies & 549 assemblies & ENA sequences and provenance tables; not in KG v3.0.1 \tabularnewline
+Representative genomes & 5,438 genomes (126 HQ, 5,311 strict MQ, 1 at 10.0\% contamination) & FASTA and quality, chimerism and taxonomy tables; separate from the 16 RDF modules \tabularnewline
+Bakta/eggNOG annotations & 19,186,792 proteins (16,119,759 annotated; 8,516,493 KO across 11,386 KOs, 9,703 Pfam, 141 CAZy) & Gene and genome feature tables, tool versions and checksums \tabularnewline
+Pyrodigal protein set & 20,451,986 representative proteins (single-genome mode) & Protein sequences and reconciliation summaries \tabularnewline
+Gene crosswalk & 20,451,986 Pyrodigal genes; 18,187,942 matched to a Bakta coding sequence & Per-gene table of match class and transferred annotation \tabularnewline
+microTrait genome traits & 5,438 genomes; 37, 100, 189 categories & Compressed model, rule, trait and continuous-prediction tables; separate from KG v3.0.1 \tabularnewline
+Genome abundance & 551 libraries in the depth and breadth product; 550, 546, 545, 442 and 441 libraries in the cohorts of the relative-abundance product & Per-library coverage tables and one relative-abundance matrix; not in KG v3.0.1 \tabularnewline
+Soil pH & 712 admitted measurements & Tables and RDF, with excluded-row dispositions and confirmed specimen links \tabularnewline
 XRF & 725 laboratory records; 71 field sessions & Tables and RDF; acquisition workflows kept separate \tabularnewline
 Cohort/product manifest & 5,438 genomes; 551 shotgun and 1,186 amplicon cohort flags & Machine-readable provenance manifest, per-library accounting and MIMAG boundary table \tabularnewline
 Asserted knowledge graph & 16 modules (45,707,660 triples) & RDF/XML, Turtle and combined compressed N-Quads \tabularnewline
+Genome bridge module & 551 libraries, 554 runs, 549 assemblies, 5,438 genomes (210,071 triples) & Turtle; loaded next to the 16 modules; not in KG v3.0.1 \tabularnewline
 \bottomrule\end{tabular}\end{table}
+
+The 5,438 representative genomes comprise 4,847 bacterial and 591 archaeal
+genomes from 51 phyla, 43 bacterial and eight archaeal. Actinomycetota (1,633
+genomes) and Pseudomonadota (1,216) are the largest bacterial phyla, and
+Halobacteriota (269) and Thermoplasmatota (237) the largest archaeal phyla.
+In the GTDB release 232 classification, 5,251 representatives (96.6\%) are
+classified only to genus rank or above and 1,496 (27.5\%) only to family
+rank or above. Among the 591 archaeal representatives, 576 are classified
+only above species rank. The taxonomy table of the genome catalogue lists the
+classification of every representative (Figure~\ref{fig:novelty}a,b).
+
+The catalogue covers the species detected in the libraries from which it
+was assembled: 5,428 of the 5,438 representatives are detected in at least
+one of the 546 core-transect libraries, the last 50 libraries of a random
+order add 20 species on average (Figure~\ref{fig:novelty}c), and 2,990
+representatives are detected in all five campaigns. The ten representatives
+without a detection in the core-transect libraries were assembled from
+Trip~1 libraries outside that set.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/descriptor/F4_novelty_accumulation.pdf}
+  \caption{Taxonomic novelty and coverage of the catalogue. (a, b) Share of the bacterial and archaeal representatives with a Latin name, a GTDB placeholder name or no name at each rank of the GTDB R232 classification; numbers above the bars count the representatives without a name. (c) Species clusters detected as the 546 core-transect libraries are added in 100 random orders (mean and 95\% band) and campaign by campaign.}
+  \label{fig:novelty}
+\end{figure}
 
 Tabular data use delimited text formats while larger collections are compressed.
 
@@ -85,6 +102,8 @@ Tabular data use delimited text formats while larger collections are compressed.
 
 \subsection{FAIR identifiers and reuse metadata}
 The version-specific Zenodo DOI, ENA accessions and project-domain IRIs support discovery and identification of the resource~\cite{fair}. The archived modules provide fixed inputs for local access, while the public endpoint provides query access to the deployed asserted graph. The release manifest identifies files by checksum and the data dictionary defines fields, units and missing-value conventions. Data Availability records the access conditions for sequences and associated products.
+
+The contextual metadata map to the MIxS v7.0.1 checklist for metagenomes with the soil extension (MIMS--soil) \cite{mixs}; Supplementary Information Section~S3 lists each required and recommended term, the released field that fills it and the number of the 2,232 primary-site soil specimens for which a value exists. Seven of the 12 required terms have a value for every specimen: sample name, project name, latitude and longitude, collection date, elevation, and the broad-scale context and environmental medium, which follow from site and compartment. Latitude, longitude and elevation are those of the site, and depth is the nominal depth of the compartment because tube depths were not recorded. The sequencing method is recorded for the 1,295 specimens with a sequenced library (58\%), and geographic location and sample taxonomy identifier are held in the 1,297 BioSamples registered under the ENA soil checklist ERC000022. Of the 26 recommended terms, the extraction method is recorded for 1,760 specimens (79\%), the library terms for the sequenced specimens and the assembly terms for the 545 assembled libraries; sample size is not recorded, four terms describe sample handling that was uniform and is given in the Methods, and four do not apply to soil metagenomes. Of the soil-specific terms, pH is available for 712 specimens; organic carbon, water content and texture were not measured.
 
 Interoperability is supported by RDF and shared SIO, ENVO, ChEBI, PATO, UO and validated taxonomic identifiers. Original labels and classifier lineages remain linked to their mapped identifiers, preserving the evidence used to interpret mappings. Specimen, process and measurement provenance, term definitions, validation evidence and scoped licences support reuse. Imported vocabularies retain their own licences; project-authored metadata and software have the licences stated in Data Availability.
 \end{revision}

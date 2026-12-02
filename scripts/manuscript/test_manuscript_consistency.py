@@ -131,6 +131,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         cite_re = re.compile(r"\\cite[tp]?\*?(?:\[[^\]]*\])*\{([^}]*)\}")
         for name in (
             "sn-article.tex",
+            "sn-supplement.tex",
             "01_introduction.tex",
             "02_methods.tex",
             "02_methods_taxonomy.tex",
@@ -242,8 +243,13 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         # test; the manuscript describes the current field/laboratory cohorts.
         self.assertNotRegex(source, r"incomplete 705-record")
         self.assertNotRegex(source, r"20 omitted")
-        self.assertIn("undocumented concentration units", self.prose("06_usage.tex"))
-        self.assertIn("within-workflow descriptive comparisons", self.prose("06_usage.tex"))
+        usage = self.prose("06_usage.tex")
+        # XRF values are instrument signals without a documented unit and
+        # support comparisons within one acquisition workflow only.
+        self.assertRegex(usage, r"undocumented (?:concentration )?units|without a documented unit")
+        self.assertRegex(usage, r"within-workflow descriptive comparisons|"
+                                r"comparisons of one analyte among samples of the same workflow")
+        self.assertRegex(usage, r"Cross-workflow calibration requires documented units")
 
         audit = json.loads(
             (
@@ -611,7 +617,13 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         self.assertIn("ten biological profiles with fewer than 1,000 reads", self.prose("02_methods.tex"))
         self.assertIn(r"\texttt{T1Dr1} run with 934 reads", methods)
         self.assertIn("351,472", methods)
-        self.assertIn("1,247 biological samples and 24 control samples", self.prose("02_methods.tex"))
+        methods_prose = self.prose("02_methods.tex")
+        self.assertIn("in 1,271 profiles", methods_prose)
+        self.assertIn("Twenty-four profiles are laboratory controls", methods_prose)
+        self.assertIn("Of the 1,247 biological profiles", methods_prose)
+        canonical = json.loads((STAGE / "metadata/cohorts/cohort_product_manifest.json").read_text(
+            encoding="utf-8"))["cohorts"]["EQ-AMP-CANONICAL-1271"]["count"]
+        self.assertEqual(canonical, 1247 + 24)
         self.assertNotIn("without an explicit QC reason", records)
         self.assertNotIn("requires explicit QC dispositions", readme)
         self.assertIn("listing validator checks printed Turtle", self.prose("05_validation.tex"))
@@ -712,17 +724,26 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         self.assertIn("data dictionary", records)
 
     def test_field_xrf_does_not_claim_a_specimen_link(self) -> None:
-        # The XRF pattern is included in Methods; the knowledge
-        # representation was folded into Methods for the venue's section set.
-        representation = self.text("03_knowledge_representation.tex") + self.text(
-            "knowledge_examples.tex"
+        # The modelling patterns, including XRF, are in the Supplementary
+        # Information (section "Modelling patterns and their implementation");
+        # the article keeps the overview in 03_knowledge_representation.tex.
+        representation = (
+            self.text("03_knowledge_representation.tex")
+            + self.text("knowledge_examples.tex")
+            + self.text("sn-supplement.tex")
         )
         validation = self.text("05_validation.tex") + "\n" + self.text("06_usage.tex")
         # Only the field-XRF listing is in scope: later listings legitimately
         # consume a sample (DNA extraction has the specimen as its input).
         start = validation.index("label={lst:sparql_xrf}")
         xrf_listing = validation[start:validation.index(r"\end{lstlisting}", start)]
-        self.assertIn(r"\text{hasTarget}.\text{SamplingSite}", representation)
+        self.assertRegex(
+            representation,
+            r"FieldXRFProcess\}[^\\]*?\\sqsubseteq\s*\\text\{XRFProcess\}\s*\\sqcap\s*\\exists\s*"
+            r"\\text\{hasTarget\}\.\\text\{SamplingSite\}",
+        )
+        self.assertRegex(" ".join(representation.split()),
+                         r"field measurements target a sampling site")
         self.assertIn("sio:000291 ?site", xrf_listing)
         self.assertNotIn("sio:000230 ?sample", xrf_listing)
         self.assertNotIn("?sample", xrf_listing)
@@ -910,21 +931,25 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         methods = self.text("02_methods.tex")
         records = self.text("04_data_records.tex")
         usage = self.text("06_usage.tex")
+        supplement = self.prose("sn-supplement.tex")
         readme = (
             STAGE / "README.md"
         ).read_text(encoding="utf-8")
 
-        # Scientific Data recommends an abstract of up to 170 words, so the companion-input
-        # scope is stated in Data Records and Data Availability rather than in
-        # the abstract. The requirement is that it is stated, not where.
-        scope_text = records + usage + methods
+        # The earlier Trips 1-3 pilot products are described in the
+        # Supplementary Information (section "Earlier analytical products");
+        # the paired PMA design is described in Methods and Usage Notes.
+        self.assertIn(r"\label{supp:legacy}", supplement)
+        legacy = supplement[supplement.index(r"\label{supp:legacy}"):]
         for phrase in (
-            "nine treated/untreated pairs",
             "150 CoverM profiles",
-            "990-genome",
-            "MAG-derived versus PICRUSt2",
+            "earlier draft catalogue of 991 genomes",
+            "KO copy-number matrix of 990 genomes",
+            "six source tables",
+            "PICRUSt2",
         ):
-            self.assertIn(phrase, " ".join(scope_text.split()))
+            self.assertIn(phrase, legacy)
+        self.assertIn("nine treated/untreated pairs", " ".join(methods.split()))
         self.assertNotIn("metagenome-assembled-genome catalogue,", abstract)
 
         expected_paths = (
@@ -937,43 +962,39 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             # Exact download paths belong to the versioned repository inventory.
             self.assertIn(f"`{path}`", readme)
 
+        scope_text = methods + records + usage + supplement
         for source in (scope_text, readme):
             self.assertRegex(source, r"\b150\b")
             self.assertRegex(source, r"\b990\b|990-genome")
             self.assertRegex(source, r"\bnine\b|\b9\b")
             self.assertRegex(source, r"\b18\b")
 
-        self.assertIn("six source tables", scope_text)
         for source in (methods, records, usage, readme):
             self.assertNotIn("5,438-genome catalogue", source)
         self.assertRegex(readme, r"(?is)raw.{0,80}shotgun|underlying shotgun")
-        # Methods now describe the shotgun pipeline from reads to the refined catalogue.
+        # Methods describe the shotgun pipeline from reads to the refined catalogue.
+        methods_prose = self.prose("02_methods.tex")
         for step in ("assembly", "binning", "dereplicated", "annotated"):
-            self.assertIn(step, self.prose("02_methods.tex"))
-        # Data Records places the PMA table among fixed downstream inputs;
-        # Data Availability covers raw-read access for the broader dataset.
+            self.assertIn(step, methods_prose)
         # The README names the underlying shotgun and PMA reads explicitly.
         self.assertRegex(readme, r"underlying shotgun and PMA sequence reads")
-        self.assertIn("paired PMA profiles", self.prose("04_data_records.tex"))
-        self.assertIn("mapped the reads of all 551 libraries", self.prose("02_methods.tex"))
-        self.assertRegex(self.prose("06_usage.tex"),
-                         r"Raw reads and other separately licensed materials retain their own access and licensing conditions")
+        self.assertIn("The PMA table contains three site-compartment groups at two campsites",
+                      self.prose("06_usage.tex"))
+        self.assertIn("mapped the reads of all 551 libraries", methods_prose)
+        # Data availability: reads at ENA; imported content keeps its licence.
+        usage_prose = self.prose("06_usage.tex")
+        self.assertIn("Sequence data are deposited at the European Nucleotide Archive (ENA)", usage_prose)
+        self.assertRegex(usage_prose, r"Imported vocabularies retain their respective licences")
 
-        pma_path = (
-            ROOT
-            / "zenodo"
-            / "metadata"
-            / "relic-dna"
-            / "PMA_ASV_table.tsv"
-        )
-        if pma_path.exists():
-            with pma_path.open(encoding="utf-8") as handle:
-                header = handle.readline().rstrip("\n").split("\t")
-            paired = [
-                column for column in header
-                if column not in {"ASV_ID", "NEGATIVER", "Positive"}
-            ]
-            self.assertEqual(18, len(paired))
+        # Nine treated/untreated pairs: 18 paired analytical columns.
+        pma_path = PROJECT_ROOT / "metadata/relic-dna/PMA_ASV_table.tsv"
+        with pma_path.open(encoding="utf-8") as handle:
+            header = handle.readline().rstrip("\n").split("\t")
+        paired = [
+            column for column in header
+            if column not in {"ASV_ID", "NEGATIVER", "Positive"}
+        ]
+        self.assertEqual(18, len(paired))
 
     def test_zenodo_staging_manifest_is_current_and_unambiguous(self) -> None:
         stage = STAGE
@@ -1067,17 +1088,33 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             r"value-to-quality link",
         )
 
+    # The genome archive carries no placeholder label in the text: while its DOI
+    # is not minted, the article says so in words and the BibTeX entry says so.
+    PENDING_DOI_WORDING = re.compile(r"(?:has no DOI yet|DOI (?:is )?not yet assigned)", re.I)
+    PLACEHOLDER_PATTERN = re.compile(
+        r"\b[A-Z]+(?:-[A-Z]+)*-DOI\b|DOI[-_ ]?PLACEHOLDER|10\.5281/zenodo\.(?:X+|0+)\b|\bTODO\b|\bTBD\b"
+    )
+
+    @staticmethod
+    def _mags_bib_body(bib_text: str) -> str:
+        match = re.search(r"@misc\{rubalkhali_mags_v1,(.*?)\n\}", bib_text, flags=re.DOTALL)
+        if not match:
+            raise ValueError("Missing @misc{rubalkhali_mags_v1} in sn-bibliography.bib")
+        return match.group(1)
+
     @staticmethod
     def verify_bulk_archive_release_status(
         usage_prose: str, bib_text: str, cohort_manifest: dict
     ) -> None:
         """Scientific consistency check: manuscript claims must match manifest & BibTeX state.
 
-        Rejects any 'archived at Zenodo' assertion for rubalkhali_mags_v1 when the
-        shared manifest marks bulk Zenodo DOI minting as PENDING and the BibTeX
-        entry lacks a DOI/URL; requires the visible DATA-BULK-ARCHIVE-DOI
-        placeholder instead.
+        While the manifest marks bulk Zenodo DOI minting as PENDING or the BibTeX
+        entry rubalkhali_mags_v1 lacks a DOI, the article must not claim the genome
+        archive is archived at Zenodo, must state in words that it has no DOI yet,
+        and the BibTeX entry must state that the DOI is not yet assigned. Once a
+        DOI is minted, the "no DOI yet" wording must be gone.
         """
+        cls = ManuscriptConsistencyTest
         pending_ids = {
             item["id"]: item["status"]
             for item in cohort_manifest.get("unresolved_and_pending_items", [])
@@ -1086,55 +1123,32 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             pending_ids.get("PENDING-BULK-ZENODO-DOI-MINTING")
             == "PENDING_PUBLIC_RELEASE"
         )
-        mags_bib_match = re.search(
-            r"@misc\{rubalkhali_mags_v1,(.*?)\n\}", bib_text, flags=re.DOTALL
-        )
-        if not mags_bib_match:
-            raise ValueError("Missing @misc{rubalkhali_mags_v1} in sn-bibliography.bib")
-        mags_bib_body = mags_bib_match.group(1)
+        mags_bib_body = cls._mags_bib_body(bib_text)
         has_minted_doi = bool(
             re.search(r"\bdoi\s*=\s*\{10\.5281/zenodo\.\d+\}", mags_bib_body)
         )
-        has_minted_url = bool(
-            re.search(
-                r"\burl\s*=\s*\{https://doi\.org/10\.5281/zenodo\.\d+\}", mags_bib_body
-            )
-        )
-
         false_archived_claim = bool(
             re.search(
-                r"complete refined MAG sequence archive[^.]*are archived at\s+Zenodo",
+                r"genome archive[^.]*(?:is|are) archived at\s+Zenodo",
                 usage_prose,
             )
         )
-        if bulk_pending or not (has_minted_doi and has_minted_url):
+        if bulk_pending or not has_minted_doi:
             if false_archived_claim:
                 raise ValueError(
                     "06_usage.tex falsely asserts that the MAG bulk archive is "
-                    "already 'archived at Zenodo' while cohort_product_manifest.json "
-                    "declares PENDING-BULK-ZENODO-DOI-MINTING and rubalkhali_mags_v1 "
-                    "has no minted DOI or URL"
+                    "already 'archived at Zenodo' while the genome archive has no minted DOI"
                 )
-            if "DATA-BULK-ARCHIVE-DOI" not in usage_prose:
+            if not cls.PENDING_DOI_WORDING.search(usage_prose):
                 raise ValueError(
-                    "06_usage.tex must include visible placeholder DATA-BULK-ARCHIVE-DOI "
-                    "while bulk Zenodo DOI is pending"
+                    "06_usage.tex must state that the genome archive has no DOI yet"
                 )
-            if "pending verification" not in usage_prose:
+            if not cls.PENDING_DOI_WORDING.search(" ".join(mags_bib_body.split())):
                 raise ValueError(
-                    "06_usage.tex must state that bulk archive deposition/DOI is "
-                    "pending verification while PENDING-BULK-ZENODO-DOI-MINTING is active"
+                    "rubalkhali_mags_v1 BibTeX entry must state that the DOI is not yet assigned"
                 )
-            if "DATA-BULK-ARCHIVE-DOI" not in mags_bib_body:
-                raise ValueError(
-                    "rubalkhali_mags_v1 BibTeX entry must carry DATA-BULK-ARCHIVE-DOI "
-                    "and pending status while DOI is unminted"
-                )
-        else:
-            if "DATA-BULK-ARCHIVE-DOI" in usage_prose or "DATA-BULK-ARCHIVE-DOI" in mags_bib_body:
-                raise ValueError(
-                    "DATA-BULK-ARCHIVE-DOI placeholder must be removed once DOI is minted"
-                )
+        elif cls.PENDING_DOI_WORDING.search(usage_prose):
+            raise ValueError("'no DOI yet' wording must be removed once the DOI is minted")
 
     @staticmethod
     def check_final_submission_readiness(
@@ -1142,18 +1156,17 @@ class ManuscriptConsistencyTest(unittest.TestCase):
     ) -> list[str]:
         """Separate submission-readiness gate: returns unresolved release blockers.
 
-        Unlike verify_bulk_archive_release_status (which passes when pending
-        deposits are truthfully disclosed with DATA-BULK-ARCHIVE-DOI), this gate
-        remains non-empty (failing final submission readiness) until all DOIs
-        are minted and ENA public release requirements are satisfied.
+        Unlike verify_bulk_archive_release_status (which passes when the pending
+        deposit is truthfully disclosed), this gate remains non-empty until all
+        DOIs are minted and ENA public release requirements are satisfied.
         """
         blockers: list[str] = []
-        if "DATA-BULK-ARCHIVE-DOI" in usage_prose:
-            blockers.append("DATA-BULK-ARCHIVE-DOI placeholder present in 06_usage.tex")
-        mags_bib_match = re.search(
+        if ManuscriptConsistencyTest.PENDING_DOI_WORDING.search(usage_prose):
+            blockers.append("06_usage.tex states that the genome archive has no DOI yet")
+        mags_bib_body = re.search(
             r"@misc\{rubalkhali_mags_v1,(.*?)\n\}", bib_text, flags=re.DOTALL
         )
-        mags_bib_body = mags_bib_match.group(1) if mags_bib_match else ""
+        mags_bib_body = mags_bib_body.group(1) if mags_bib_body else ""
         if not re.search(r"\bdoi\s*=\s*\{10\.5281/zenodo\.\d+\}", mags_bib_body):
             blockers.append("rubalkhali_mags_v1 BibTeX entry lacks minted Zenodo DOI")
         for item in cohort_manifest.get("unresolved_and_pending_items", []):
@@ -1199,11 +1212,12 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         )
         self.verify_bulk_archive_release_status(usage_prose, bib_text, cohort_manifest)
 
-        # Adversarial check: a false 'archived at Zenodo' assertion while
-        # PENDING-BULK-ZENODO-DOI-MINTING is active and DOI is absent must fail.
+        # Adversarial check: a false 'archived at Zenodo' assertion while the
+        # DOI is absent must fail, and so must dropping the "no DOI yet" statement.
+        sentence = re.search(r"The archive is prepared for deposition at Zenodo[^.]*\.", usage_prose)
+        self.assertIsNotNone(sentence, "genome-archive deposition sentence not found in 06_usage.tex")
         falsely_archived_usage = usage_prose.replace(
-            "are prepared and checksum-verified in the release candidate; Zenodo deposition and DOI assignment (\\texttt{DATA-BULK-ARCHIVE-DOI}) are pending verification",
-            "are archived at Zenodo",
+            sentence.group(0), "The genome archive is archived at Zenodo."
         )
         with self.assertRaisesRegex(
             ValueError, "falsely asserts that the MAG bulk archive is already 'archived at Zenodo'"
@@ -1211,15 +1225,18 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             self.verify_bulk_archive_release_status(
                 falsely_archived_usage, bib_text, cohort_manifest
             )
+        with self.assertRaisesRegex(ValueError, "has no DOI yet"):
+            self.verify_bulk_archive_release_status(
+                usage_prose.replace(sentence.group(0), "The archive is prepared for deposition at Zenodo."),
+                bib_text, cohort_manifest,
+            )
 
         # Submission-readiness gate is tracked separately and must explicitly
         # flag the pending bulk DOI and ENA hold until resolved.
         blockers = self.check_final_submission_readiness(
             usage_prose, bib_text, cohort_manifest
         )
-        self.assertIn(
-            "DATA-BULK-ARCHIVE-DOI placeholder present in 06_usage.tex", blockers
-        )
+        self.assertIn("06_usage.tex states that the genome archive has no DOI yet", blockers)
         self.assertIn(
             "rubalkhali_mags_v1 BibTeX entry lacks minted Zenodo DOI", blockers
         )
@@ -1228,16 +1245,25 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             blockers,
         )
 
-        abstract = self.text("sn-article.tex")
-        records = self.text("04_data_records.tex")
-        introduction = self.text("01_introduction.tex")
-        # The abstract carries the headline denominators within the 170-word
-        # recommendation; the full accounting is in the Introduction and Data Records.
-        self.assertIn("2,550", abstract + introduction)
-        self.assertIn("2,516 non-control specimen entries", abstract)
-        self.assertIn("1,271 profiles", abstract)
-        self.assertIn("1,237", abstract)
-        self.assertIn("1,227 profiles from sites~1--60", self.prose("02_methods.tex"))
+        # No placeholder label and no internal product label (EQ-...) in the
+        # article body; product identifiers live in the repository manifests.
+        for path in sorted(ROOT.glob("0*.tex")):
+            body = re.sub(r"(?m)(?<!\\)%.*$", "", path.read_text(encoding="utf-8"))
+            self.assertIsNone(self.PLACEHOLDER_PATTERN.search(body), f"placeholder string in {path.name}")
+            self.assertIsNone(re.search(r"\bEQ-[A-Z]", body), f"internal EQ- product label in {path.name}")
+
+        abstract = " ".join(self.text("sn-article.tex").split())
+        methods = self.prose("02_methods.tex")
+        # The abstract carries the headline products within the 170-word
+        # recommendation; the denominators of the specimen and profile
+        # accounting are stated in Methods (and Table tab:reconciliation).
+        for phrase in ("551 shotgun metagenomes", "5,438 species-representative",
+                       "amplicon profiles of 1,186 specimens", "126 meet the high-quality",
+                       "passes 4,319, flags 837 and leaves 282 unscored"):
+            self.assertIn(phrase, abstract)
+        for phrase in ("2,550 source records", "The 2,516 non-control entries",
+                       "in 1,271 profiles", "This leaves 1,237 profiles: 1,227 from sites~1--60"):
+            self.assertIn(phrase, methods)
 
     def test_availability_matches_candidate_contents(self) -> None:
         usage = self.prose("06_usage.tex")
@@ -1248,9 +1274,14 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             usage,
         )
         for content in ("manuscript sources", "RDF generators", "metadata", "Nextflow workflow",
-                        "execution profiles", "workflow tests", "hash-locked Python environment"):
+                        "execution profiles", "the tests", "hash-locked Python environment",
+                        "scripts that produce the tables, figures and numbers of this article"):
             self.assertIn(content, usage)
-        self.assertIn("undocumented concentration units", usage)
+        # The repository does contain what the Code availability statement lists.
+        for path in ("Makefile", "workflow/main.nf", "environment/requirements.lock.txt",
+                     "scripts/manuscript/check_manuscript_numbers.py", "tests", "workflow/tests"):
+            self.assertTrue((PROJECT_ROOT / path).exists(), path)
+        self.assertRegex(usage, r"undocumented (?:concentration )?units|without a documented unit")
 
     def test_historical_asserted_release_evidence_is_preserved(self) -> None:
         evidence = STAGE / "evidence/kg-v3.0.0"
@@ -1309,12 +1340,29 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         methods = self.prose("02_methods.tex")
         self.assertIn("All 156 admitted Trip~4 pH measurements used archived field replicate~2", methods)
         self.assertIn("linked to its physical specimen", methods)
-        self.assertIn("ecology analysis uses the same measurement values", methods)
+        self.assertIn("retains the identifier recorded in the laboratory workbook", methods)
         self.assertRegex(methods, r"712 measurements with a \w+ electrode slope?\b")
-        for filename in ("04_data_records.tex",):
-            self.assertIn(version, self.prose(filename))
-            if filename != "02_methods.tex":
-                self.assertNotIn("EQ-PH-SHARED-v1.0.0", self.prose(filename))
+        self.assertIn("In Trip~5, pH was measured on the 220 specimens that yielded an amplicon profile", methods)
+        records = self.prose("04_data_records.tex")
+        self.assertIn("archived-soil pH table (v1.0.1)", records)
+        self.assertIn("confirmed physical specimen and the identifier recorded in the laboratory workbook",
+                      records)
+        self.assertNotRegex(records, r"pH[^.]{0,60}v1\.0\.0")
+
+        # The released table agrees with those statements.
+        with (STAGE / "metadata/ph/ph_accepted_measurements.tsv").open(newline="", encoding="utf-8") as handle:
+            ph = list(csv.DictReader(handle, delimiter="\t"))
+        self.assertEqual(712, len(ph))
+        trip4 = [row for row in ph if row["trip"] == "4"]
+        self.assertEqual(156, len(trip4))
+        self.assertEqual({"2"}, {row["replicate"] for row in trip4})
+        self.assertTrue(all(row["sample_id"].endswith("r2") for row in trip4))
+        self.assertEqual({"confirmed_replicate_2_laboratory_record"},
+                         {row["specimen_link_status"] for row in trip4})
+        self.assertEqual(155, sum(row["workbook_sample_id"] != row["sample_id"] for row in trip4))
+        self.assertTrue(all(row["workbook_sample_id"] == row["sample_id"]
+                            for row in ph if row["trip"] != "4"))
+        self.assertEqual(220, sum(row["trip"] == "5" for row in ph))
         self.assertEqual(manifest["source"]["content_identical_to"], "EQ-PH-SHARED-v1.0.0")
         old = directory.parent / "EQ-PH-SHARED-v1.0.0/ph_measurements.xlsx"
         new = directory / "ph_measurements.xlsx"

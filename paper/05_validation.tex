@@ -11,11 +11,53 @@ reconciliation summaries for specimens, extracts, libraries, runs and
 community profiles. The 2,516 eligible source rows reconcile exactly
 to 2,516 generated sample individuals; the 1,647 extraction-eligible
 rows reconcile to 1,647 DNA extracts; and 1,242 resolved sequence rows
-reconcile to 1,242 amplicon libraries and 1,242 FASTQ datasets. A
+reconcile to 1,242 amplicon libraries and 1,242 FASTQ datasets; the
+1,271 profiles of the canonical table carry 1,242 distinct sample
+identifiers, because 29 specimens have two profiles. A
 site-identity check independently matches each Trip~1 numeric identifier
 61--64 to a named catalogue individual by exact coordinates and
 rejects coordinate or IRI disagreement, accounting for all 36 corresponding
 source specimens.
+
+Table~\ref{tab:reconciliation} follows the records from source rows to the cohorts used in analyses, so that each count quoted in this article and in the companion studies can be placed. Every shotgun library derives from a different catalogued specimen: the 551 libraries correspond to 551 specimens, and the 546 core-transect libraries to 546 specimens in 410 combinations of site, campaign and compartment. Three libraries were sequenced on two instruments, which gives 554 runs.
+
+\begin{table}[h]
+\centering
+\caption{Reconciliation of specimens, profiles and libraries. Each row is derived from the row named in the last column.}
+\label{tab:reconciliation}
+\small
+\begin{tabular}{p{0.50\textwidth} r p{0.34\textwidth}}
+\toprule
+Entity & Count & Derived from \\
+\midrule
+\multicolumn{3}{l}{\emph{Specimens}} \\
+Source records & 2,550 & sample sheets \\
+Non-control specimen entries & 2,516 & minus 34 control rows \\
+\quad soil specimens & 2,268 & \\
+\quad plant specimens & 248 & \\
+Soil specimens at the 60 primary sites & 2,232 & minus 36 at four Trip~1-only locations \\
+Specimens with a DNA extract in the catalogue & 1,647 & 1,615 at primary sites; 1,850 in the laboratory records (Table~\ref{tab:missingness}) \\
+\addlinespace
+\multicolumn{3}{l}{\emph{16S rRNA gene amplicon profiles}} \\
+Profiles in the canonical table & 1,271 & \\
+Biological profiles & 1,247 & minus 24 control profiles \\
+\quad of catalogued specimens & 1,230 & 1,201 specimens, 29 with two profiles \\
+\quad of reprocessed Trip~5 aliquots & 17 & 13 specimens \\
+Profiles with at least 1,000 reads & 1,237 & minus 10 low-depth profiles \\
+Profiles from primary sites & 1,227 & minus 10 from Trip~1-only locations \\
+Specimens in the deduplicated cohort & 1,186 & one profile per specimen \\
+\addlinespace
+\multicolumn{3}{l}{\emph{Shotgun metagenomes}} \\
+Sequencing runs & 554 & \\
+Libraries (one specimen each) & 551 & three libraries with two runs \\
+Libraries with a primary assembly & 549 & minus \texttt{51Sr1} and \texttt{F5Dr1} \\
+Libraries with mapped reads & 550 & minus \texttt{F5Dr1} \\
+Core-transect libraries & 546 & minus four from sites 62 and 64 \\
+Core-transect libraries with read-depth metadata & 545 & minus \texttt{F45PRr3} \\
+Specimens with amplicon profile and shotgun library & 442 & 546 joined to 1,186 by specimen \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 Environmental validation accounts for 274 field observations and checks
 site identity, temperature, pressure and relative humidity. Values enter
@@ -29,14 +71,69 @@ chemical-identifier validation evaluated all 93 instrument channels against
 the pinned ChEBI release 247 and the checksummed PubChem snapshot of
 23 July 2026 (Section~\ref{methods:xrf}); all
 rows passed the declared rules, with explicit nulls for the aggregate
-LE channel and unsupported oxides. The pH validation accounts for 1,168 specimen-assay entries and
-reproduces the recorded admission and exclusion dispositions.
+LE channel and unsupported oxides. The pH validation accounts for 1,168 specimen-assay entries: 767 were
+measured, 356 were listed and not measured, and 45 had no soil left. Of
+the 767 measurements, 36 were excluded for date provenance and 19 for
+quality control, which leaves the 712 admitted measurements.
 It checks specimen identity for every admitted measurement, including
-field replicate~2 for all 156 Trip~4 measurements.
+field replicate~2 for all 156 Trip~4 measurements, and the released pH
+table names the same specimens as the graph.
 
 
 \subsection{Laboratory controls and measurement agreement}
 
+Table~\ref{tab:control_outcomes} lists what each sequenced control
+contained. For 16S profiles, a positive standard recovered an expected genus
+when the genus received at least one read; for shotgun libraries, we aligned
+two million read pairs with Bowtie2 to the ten genomes of the D6300 standard
+and, separately, to the 5,438 catalogue genomes, and counted reads aligned
+with at least 95\% identity with CoverM. Two of the three Trip~3 whole-cell
+standards recovered all eight bacterial genera with more than 99.9\% of their
+reads in these genera, and one Trip~2 DNA standard recovered all seven. The
+other standards recovered few or none of the expected genera. The Trip~5
+shotgun standard contained a single member of the community, \emph{Escherichia
+coli}, which received 60\% of its reads; these reads covered 87.8\% of the
+\emph{E.~coli} genome. The catalogue contains one \emph{E.~coli} representative, assembled
+from the Trip~5 root-adjacent library \texttt{V42PRr2}, and the reads of this
+standard covered 94\% of it. We therefore flag this genome as a
+probable laboratory contaminant in the genome flag table of the archive; it remains in the catalogue so that the
+archive matches the ENA records, and analyses of the soil community should
+exclude it. The 16S extraction blanks of Trip~5 had a median
+of 279,546 reads and 1,182 ASVs, against a median of 629,595 reads in the
+biological profiles of the same campaign, and no ASV exceeded 13\% of the
+reads of a blank. These blanks therefore carry a diverse community at a
+depth comparable to the samples, which is why we release their candidate
+contaminant calls as a sensitivity analysis and keep the canonical feature
+table unfiltered (Usage Notes).
+
+\begin{table}[!htbp]
+\centering
+\caption{Outcomes of the sequenced laboratory controls. Expected genera are the bacterial members of the ZymoBIOMICS standards (seven in D6322, eight in D6300); yeasts are not targeted by the 16S primers. Shotgun counts refer to two million read pairs (all pairs for the no-template control) aligned with at least 95\% identity. Trip~1 standards are assigned to D6322 from their labels and the campaign protocol.}
+\label{tab:control_outcomes}
+\small
+\begin{tabular}{p{0.22\textwidth} p{0.16\textwidth} p{0.14\textwidth} p{0.38\textwidth}}
+\toprule
+Control & Campaign, assay & Reads & Outcome \\
+\midrule
+\multicolumn{4}{l}{\emph{Positive standards}} \\
+\texttt{Ctrl\_2}, \texttt{Ctrl\_3} (D6322) & Trip~1, 16S & 294,992; 184,826 & 3 and 2 of 7 genera; 5.9\% and 12.3\% of reads in expected genera \\
+\texttt{TMC1} (D6322) & Trip~2, 16S & 57,214 & 7 of 7 genera; 31.1\% of reads \\
+\texttt{Positive} (D6322) & Trip~2, 16S & 113,753 & 0 of 7 genera; 3 ASVs \\
+\texttt{FPosCtrl1} (D6300) & Trip~3, 16S & 151,408 & 1 of 8 genera; 0.05\% of reads \\
+\texttt{FPosCtrl2}, \texttt{FPosCtrl3} (D6300) & Trip~3, 16S & 187,278; 375,077 & 8 of 8 genera; more than 99.9\% of reads \\
+Trip~5 standard (D6300) & Trip~5, shotgun & 4.0 million & \emph{E.~coli} 59.9\% of reads; other bacteria at most 0.06\%; yeasts below 0.001\% of their genomes covered \\
+\texttt{SPositive} (product not recorded) & Trip~4 run, shotgun & 4.0 million & 0.7\% of reads on standard genomes (\emph{E.~coli}, \emph{Salmonella}); 0.8\% on catalogue genomes \\
+\texttt{P34} (product not recorded) & NovaSeq~X run 10, shotgun & 4.0 million & Below 0.02\% of reads on standard bacteria; 11.3\% on catalogue genomes, 9.6\% on one \emph{Prauserella muralis} genome \\
+\addlinespace
+\multicolumn{4}{l}{\emph{Negative controls}} \\
+PowerSoil Pro blank & Trips~1--3, 16S & & 1,165 ASVs; 84\% of reads in ASVs shared with biological profiles \\
+Six extraction blanks & Trip~4, 16S & 23,303--245,525 pairs & Raw reads; not part of the canonical feature table \\
+\texttt{EB1}--\texttt{EB18} & Trip~5, 16S & 11,130--722,664 (median 279,546) & 122--2,317 ASVs (median 1,182); most abundant ASV at most 13\% \\
+Six no-template controls & Trip~5, 16S & 5,657--156,754 (median 44,041) & 44--581 ASVs; most abundant ASV \emph{Aeromonas} in three \\
+\texttt{SNTC} & Trip~4 run, shotgun & 335,190 & 6.4\% of reads on standard genomes (\emph{E.~coli} 5.5\%); 11.5\% on catalogue genomes \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 The PowerSoil Pro extraction-control profile contained 1,165 ASVs,
 with 84\% of reads assigned to ASVs shared with biological profiles.
@@ -53,9 +150,80 @@ repeated field sessions were reduced to site medians and paired
 with the Trip~5 subsurface laboratory observation at 58 sites.
 Among 12 analytes with positive values in both workflows at more
 than 10 paired sites, the median Spearman correlation was 0.21
-(range $-0.40$ to 0.48).
-This diagnostic describes site-level rank agreement among the
-retained positive pairs.
+(range $-0.40$ to 0.48; Table~\ref{tab:xrf_agreement}). The major
+elements Al, K and Fe were uncorrelated between the two workflows, and
+Si, Mg, S and Ca agreed best. The correlations describe site-level rank
+agreement among the positive pairs.
+
+\begin{table}[h]
+\centering
+\caption{Agreement of field and laboratory X-ray fluorescence signals at the 58 sites measured with both workflows in Trip~5. Spearman correlation between the site median of the field sessions and the laboratory value of the shallow subsurface specimen, over the sites with a positive value in both workflows.}
+\label{tab:xrf_agreement}
+\small
+\begin{tabular}{lrrlrr}
+\toprule
+Analyte & Sites & Spearman $\rho$ & Analyte & Sites & Spearman $\rho$ \\
+\midrule
+Si & 58 & 0.48 & Fe & 58 & 0.16 \\
+Mg & 17 & 0.45 & Cr & 13 & 0.07 \\
+S & 43 & 0.39 & Sr & 33 & $-0.05$ \\
+Ca & 58 & 0.33 & K & 58 & $-0.08$ \\
+Zr & 32 & 0.31 & Al & 51 & $-0.09$ \\
+Ti & 37 & 0.26 & Ba & 18 & $-0.40$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Technical and biological variation of the amplicon profiles}\label{valid:technical}
+
+Campaign, library preparation and sequencing run coincide in part
+(Section~\ref{methods:shotgun}), so a difference between campaigns can
+contain a difference between preparations. The 29 specimens with two
+profiles measure the size of this technical component, because their two
+profiles come from separate library preparations sequenced on separate flow
+cells two years apart. We compared the two profiles of a specimen at genus
+level with the Bray--Curtis dissimilarity after rarefying both to 10,000
+reads (mean of 100 rarefactions), and computed the same dissimilarity
+between field replicates, compartments, campaigns and sites
+(Figure~\ref{fig:technical_variation}). For the 25 Trip~3 specimens with
+both profiles at this depth, the median dissimilarity between the two
+preparations was 0.07 (95\% bootstrap interval 0.04--0.07), against 0.25
+between field replicates of the same site, campaign and compartment, 0.56
+between compartments of a site, 0.60 between campaigns and 0.67 between
+sites. In each of the 19 specimens with a field replicate in the same
+preparation, the two preparations were closer to each other than to the
+replicate (Wilcoxon signed-rank test, $p=4\times10^{-6}$); 99.5\% of the
+reads belonged to genera detected in both preparations, and for all 25
+specimens the most similar profile of the other preparation was the profile
+of the same specimen. The 2025 preparation detected a median of 30 more
+sequence variants per specimen, at a median richness of 1,223. Library
+preparation and sequencing run therefore contribute about a quarter of the
+dissimilarity between field replicates and about a tenth of the
+dissimilarity between campaigns. The 17 profiles of reprocessed aliquots
+of Trip~5 specimens measure a different component, because each derives
+from a new aliquot and extraction of the tube: their median dissimilarity
+to the other profiles of the specimen was 0.27, the level of field
+replicates of that campaign (0.28).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/descriptor/technical_variation_genus_rarefied.pdf}
+  \caption{Technical and biological variation of the 16S rRNA gene amplicon profiles. Bray--Curtis dissimilarity at genus level after rarefaction to 10,000 reads. Left: the two library preparations of 25 Trip~3 specimens (points; line, median) and reference pairs of Trip~3 profiles. Right: reprocessed aliquots of Trip~5 specimens and reference pairs of Trip~5 profiles. Boxes show quartiles and whiskers the range.}
+  \label{fig:technical_variation}
+\end{figure}
+
+The extraction blanks give a second estimate of technical signal. The 351
+candidate contaminant variants of the Trip~5 screen account for a median of
+0.40\% of the reads of the 217 biological profiles linked to a blank
+(interquartile range 0.16--0.99\%); 54 profiles exceed 1\%, 22 exceed 5\% and
+13 exceed 10\%, and no surface profile exceeds 5\%. The two preparations of a
+specimen carry nearly the same share of these variants (Spearman
+correlation 0.98), so part of the candidate list is DNA of the specimens
+that also reached the blanks. The blanks and no-template controls remain far
+from every biological profile (Bray--Curtis dissimilarity to the nearest
+profile 0.78--0.93). The repository provides the share of reads in the
+candidate variants for every profile, with its extraction batch and blank,
+as a benchmark for contamination screens in low-biomass soil.
 
 \subsection{Competency questions and SPARQL queries}
 
@@ -92,16 +260,45 @@ versions. Structural tests evaluate the scientific modules separately.
 \toprule
 \textbf{ID} & \textbf{Competency question} \\
 \midrule
-CQ1 & What are the XRF analyte concentrations measured at a given sampling site? \\
+CQ1 & What are the XRF analyte values measured at a given sampling site? \\
 CQ2 & Which sampling sites are recorded, and what are their GPS coordinates? \\
 CQ3 & Which biome and environmental features are assigned to each sampling site? \\
 CQ4 & What are the instrument-reported Light Elements values across the XRF measurements? \\
 CQ5 & Which DNA extraction records (extract, concentration, protocol) exist for a given sample? \\
 CQ6 & What is the full provenance chain from a soil sample to its sequencing run? \\
 CQ7 & What are the complete genus-level read counts and relative read abundance for run \texttt{ERR16061083}? \\
+CQ8 & Which amplicon run, shotgun run, assembly and most abundant genome belong to a given specimen? \\
+CQ9 & How many genomes that pass the chimerism screen with at least 90\% completeness and less than 5\% contamination were assembled from root-adjacent specimens of each campaign? \\
+CQ10 & Which genomes are detected in the libraries of specimens that have an amplicon profile and a soil pH above a threshold? \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+CQ8--CQ10 cross the amplicon, shotgun and measurement records and use the
+genome bridge module together with KG v3.0.1. Each returned the answer
+computed independently from the tables. For specimen \texttt{10Dr2}, CQ8
+returns amplicon run \texttt{ERR16062320}, shotgun run
+\texttt{ERR17796560}, assembly \texttt{ERZ30552869} and genome
+\texttt{10Dr2\_\_single\_SemiBin\_6}, the row of the worked example
+(Table~\ref{tab:worked_example}). CQ9 returns 530, 56, 288, 149 and 285
+genomes for Trips~1--5. For CQ10 at pH above 8.0, 78 specimens qualify and
+4,883 genomes are detected in their libraries; only three admitted pH
+values exceed 8.5, and none of those tubes has a shotgun library. The
+module conforms to its ShEx schema, and none of its 31,029 new identifiers
+occurs in KG v3.0.1.
+
+The association of amplicon profiles with runs in KG v3.0.1 was compared
+with an explicit crosswalk from raw files to runs and profiles. The graph
+agrees with the crosswalk for 1,177 of the 1,242 amplicon runs, including
+all profiles of specimens with one library, and six runs have no profile.
+The 59 other runs belong to specimens with two libraries, for which the
+graph pairs the two profiles with the two runs by name order: for 29
+specimens the crosswalk, which follows the order in which the libraries were
+submitted, assigns the two profiles to the opposite runs, and for specimen
+\texttt{T2Dr2} the graph attaches one profile to both runs. The crosswalk
+table of the data repository gives the run of every profile and the basis
+of each assignment; for these 30 specimens the file names of the ENA run
+records decide between the two pairings.
 
 Regression fixtures execute the taxonomic and environmental queries in Usage Notes on deliberately confusable
 inputs. The taxonomy fixture assigns the same genus different
@@ -125,6 +322,29 @@ upstream checksum checks and contained exactly the same 5,438 genome
 identifiers. Library metadata reconciled all 551 read-bearing libraries
 between the paired-read inventory and the sample-context table.
 
+GUNC passed 9,597 of the 12,434 bins, flagged 2,300 as chimeric and left
+537 unscored. Among the 5,438 representatives, 4,319 passed, 837 were
+flagged and 282 were unscored. The chimerism table of the catalogue lists the GUNC scores and status of every bin.
+Flagged and unscored representatives are therefore 20.6\% of the catalogue. They
+are not confined to incomplete genomes: of the 2,675 representatives with
+at least 90\% completeness, 196 are flagged and 129 unscored (Figure~\ref{fig:genome_quality}).
+Flagged representatives are more fragmented than passing ones (median 637
+against 283 contigs). In the 546
+core-transect libraries, flagged representatives account for a median of
+15\% of the genome relative abundance, unscored representatives for 2\% and
+passing representatives for 82\%. A flag indicates that the genes of a genome
+map to more than one reference clade; in lineages with few reference genomes
+this can also arise without chimerism, and an unscored genome has too few
+mapped genes for a decision. We therefore keep all representatives in the
+catalogue and provide the status for filtering (Usage Notes).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/descriptor/F2_genome_quality.pdf}
+  \caption{Quality of the 5,438 representative genomes by chimerism status (GUNC: 4,319 pass, 837 flagged, 282 unscored). (a) CheckM2 completeness against contamination; dashed lines mark the MIMAG bounds of 50\% and 90\% completeness and 5\% and 10\% contamination. (b--e) Contig count, genome size, completeness and contamination by status; boxes show quartiles and whiskers 1.5 interquartile ranges.}
+  \label{fig:genome_quality}
+\end{figure}
+
 The gene annotations were checked against the same sequences. Before
 annotating a genome, we verified its FASTA against the catalogue checksum.
 We accepted an annotation only when every eggNOG query was a protein that
@@ -139,28 +359,112 @@ distinct KOs, 9,703 Pfam domains and 141 CAZy families.
 Each of the 551 coverage tables lists exactly the 5,438 catalogue genomes.
 All values are finite and non-negative, covered fractions are at most one,
 read counts are integers, and the reported length of each genome equals its
-total sequence length in the catalogue. The median library aligned 45.9\%
-of its reads to the catalogue (range 3.9--83.8\%). Seven libraries reached
-the limit of 200 million read pairs. Library F5Dr1, which yielded no
-assembly, contributed 616 read pairs and had zero mapped reads in the
-relative-abundance cohort matrix (\texttt{EQ-COVERM-REL-ABUND-v1.0.0}).
-Cohort reconciliation verified exact specimen, site, campaign, compartment
-and dune-zone joins across the 550 non-zero mapped libraries, the 546
-core-transect libraries across 59 primary sites, the 545 read-depth-modeled
-core libraries, the 442 amplicon-matched libraries across 58 primary sites
-and the 441 matched read-depth-modeled libraries, together with the strict
-MIMAG contamination boundary separating the 5,437 ENA MAGs (126 high-quality
-and 5,311 strict medium-quality representatives) from
-\texttt{48Dr2\_\_self\_SemiBin\_25} (10.0\% contamination) and the separate
-product provenance of the 20,451,986 Pyrodigal representative proteins
-(\texttt{EQ-PROT-PYRODIGAL-REP-v1.0.0}), the frozen analytical KO matrix
-(\texttt{EQ-KO-LEGACY-ANALYTICAL-v0}), and the frozen analytical taxonomy
-snapshot (\texttt{EQ-TAX-LEGACY-ANALYTICAL-v0}, reconciled 1:1 against
-canonical GTDB R232 strings across all 5,438 representatives with 1,898
-differing strings) associated with the same 5,438
-representative genome identifiers.
+total sequence length in the catalogue. Bowtie2 aligned a median of 45.9\%
+of the reads of a library to the catalogue (range 3.9--83.8\%), and 37.0\%
+of the reads aligned with at least 95\% identity (range 2.4--78.7\%). Seven
+libraries reached the limit of 200 million read pairs. Library F5Dr1, which
+yielded no assembly, contributed 616 read pairs and had zero mapped reads in
+the relative-abundance product.
+
+Cohort reconciliation verified the specimen, site, campaign and compartment
+of every library in each cohort of Table~\ref{tab:shotgun_cohorts}, and that
+the protein sets, annotation tables and taxonomy tables carry the same 5,438
+genome identifiers.
 
 All 5,438 genomes completed gene calling, profile searches, rule evaluation and continuous-trait prediction. The aggregate tables contain each canonical genome identifier exactly once and retain its GTDB release 232 taxonomy and CheckM2 metrics. The three trait matrices contain 37, 100 and 189 trait categories, respectively, in addition to genome length and continuous predictions. A six-genome smoke test reproduced the official microTrait extraction outputs exactly before the complete cohort was processed. Separate coverage tests verify the missing phosphatase models and prevent unassayed alternatives from being interpreted as absent genes. These checks establish execution and identifier consistency; the biological accuracy of individual trait predictions remains dependent on the underlying models and recovered genome sequence.
+
+\subsection{Position of the catalogue among other genome collections}\label{valid:novelty}
+
+To place the catalogue among existing collections, we compared the 5,438
+representatives with 68,391 genomes of ten collections using skani
+\cite{shaw2023skani}: the genomes of a global desert survey
+\cite{leung2025aridity}, of the Tengger Desert, of Negev biological soil
+crusts, of the Qaidam Basin \cite{liu2025qaidam} and of the deserts of
+Northwest China \cite{li2026rhizosphere}, the soil genomes of SPIRE from
+hot deserts, cold and polar soils and other soils \cite{schmidt2024spire},
+the SMAG soil catalogue \cite{ma2023smag} and the genomes of Microflora
+Danica \cite{sereika2025}. A representative has a counterpart in a
+collection when a genome of that collection has at least 95\% average
+nucleotide identity to it over at least 30\% of the shorter genome. Under
+this rule 5,311 representatives (97.7\%) have no counterpart in any
+collection, and 5,292 (97.3\%) have none when the aligned fraction is
+lowered to the 10\% used for the species clusters of the catalogue
+(Table~\ref{tab:novelty}). The share is the same among the 4,319
+representatives that pass the chimerism screen (97.8\%) and among those
+with at least 90\% completeness and less than 5\% contamination (97.7\%),
+and it is 98.0\% for bacteria and 94.9\% for archaea. Of the 5,438
+representatives, 5,158 (94.9\%) have neither a counterpart in these
+collections nor a species name in GTDB R232.
+
+\begin{table}[h]
+\centering
+\caption{Representatives of the catalogue with a counterpart in other genome collections (at least 95\% average nucleotide identity over at least 30\% of the shorter genome).}
+\label{tab:novelty}
+\small
+\begin{tabular}{lrr}
+\toprule
+Collection & Genomes compared & Representatives with a counterpart \\
+\midrule
+Global desert survey \cite{leung2025aridity} & 911 & 12 \\
+Tengger Desert & 1,440 & 35 \\
+Negev biological soil crusts & 102 & 0 \\
+Qaidam Basin \cite{liu2025qaidam} & 1,773 & 12 \\
+Deserts of Northwest China \cite{li2026rhizosphere} & 1,871 & 48 \\
+SPIRE, hot-desert soil \cite{schmidt2024spire} & 232 & 1 \\
+SPIRE, cold and polar soil & 663 & 0 \\
+SPIRE, other soil & 1,796 & 1 \\
+SMAG soil catalogue \cite{ma2023smag} & 40,350 & 43 \\
+Microflora Danica \cite{sereika2025} & 19,253 & 4 \\
+\midrule
+Any collection & 68,391 & 127 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Agreement of the two genome-abundance products}\label{methods:coverm_comparison}
+
+The depth and breadth product and the
+relative-abundance product were
+computed from the same 551 libraries and the same 5,438 genomes with
+different settings. For the first, Bowtie2 v2.5.1 aligned the first 200
+million read pairs end to end in \texttt{--very-sensitive} mode, and CoverM
+v0.6.1 counted reads aligned with at least 95\% identity and reported every
+genome regardless of coverage. For the second, CoverM v0.7.0 aligned all
+read pairs with minimap2 in short-read mode (\texttt{-p minimap2-sr}) and
+used its defaults otherwise: no minimum identity or aligned fraction, and a
+minimum covered fraction of 10\%, below which a genome is reported as absent
+and its reads are counted as unmapped. Compared on the same libraries, the
+relative-abundance product assigned a median of 48.5\% of reads to the
+catalogue, 3.6 percentage points more than the Bowtie2 alignment rate of the
+same library (interquartile range 0.1 to 6.2 points; higher in 414 of 551
+libraries), and the two recruitment values were rank-correlated at 0.93
+across libraries. The difference was larger for libraries sequenced on the
+NovaSeq~X (median 4.4 points, 330 libraries) than on the NovaSeq~6000 (1.6
+points, 218 libraries). On the 546 core-transect libraries the relative-abundance product
+assigned a median of 48.7\% of reads to the catalogue. The Bowtie2
+alignment rate of the same libraries has a median of 46.0\%; the difference
+between the two values therefore comes from the mapping product, and the
+choice of cohort changes either median by less than 0.2 points. At the level of genomes, the
+relative-abundance product reported a median of 844 genomes per library and
+the depth and breadth product 499 genomes with at least 10\% covered. Among
+genomes detected by both, the logarithms of the two abundance estimates were
+correlated at a median of 0.92 per library, the Bray--Curtis dissimilarity of
+the mapped-read composition had a median of 0.21, and the most abundant
+genome was the same in 324 of 550 libraries. The two products therefore
+rank libraries consistently and agree on the abundance of the genomes that
+both detect, and they differ in the number of genomes detected at low
+coverage, which depends on the identity and coverage thresholds. Read
+recruitment varied with compartment and campaign
+(Figure~\ref{fig:read_recruitment}): the compartment medians of the
+relative-abundance product ranged from 45.7\% to 52.9\%.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/descriptor/F3_read_recruitment.pdf}
+  \caption{Share of reads assigned to the catalogue in each of the 546 core-transect libraries, by compartment and campaign, in the relative-abundance product (median 48.7\%) and as Bowtie2 alignment rate. Bars mark campaign medians.}
+  \label{fig:read_recruitment}
+\end{figure}
+
 
 \subsection{ShEx schema validation}
 

@@ -57,7 +57,12 @@ def test_paper_describes_nominal_depth_and_confirmed_funding():
     methods = ' '.join((ROOT/'paper/02_methods.tex').read_text().split())
     assert 'nominal 5--10 cm' in methods
     assert 'individual bulk subsurface depths' in methods
-    assert 'No specific funding was received for this project.' in (ROOT/'paper/sn-article.tex').read_text()
+    main = ' '.join((ROOT/'paper/sn-article.tex').read_text().split())
+    funding = main[main.index(r'\section*{Funding}'):]
+    # One named grant (FNR, Luxembourg) and no other specific funding.
+    assert 'Fonds National de la Recherche (FNR), Luxembourg' in funding
+    assert 'No other specific funding was received for this project.' in funding
+    assert 'No specific funding was received' not in main
 
 def test_batch_claims_match_corrected_coordinate_replay():
     result = json.loads((ROOT/'evidence/batch-adjacency-20261004/outputs/batch_adjacency_results.json').read_text())
@@ -79,7 +84,9 @@ def test_submission_prose_describes_final_data_and_confines_paths_to_data_record
     for name in names:
         text = (ROOT/'paper'/name).read_text()
         text = re.sub(r'(?<!\\)%[^\n]*', '', text)
-        assert not re.search(r'workbook|worksheet|spreadsheet|correction ledger|Site[~ ]+52', text, re.I), name
+        # Laboratory workbooks are named as source records (pH identifiers, extraction
+        # records); file-level curation artefacts stay in the repository documentation.
+        assert not re.search(r'worksheet|spreadsheet|correction ledger|Site[~ ]+52', text, re.I), name
         assert r'\path{' not in text, name
         assert not re.search(r'\\texttt\{[^}]*\.(?:tsv|csv|json|owl|ttl|nf|rq|md)\}', text), name
     records = (ROOT/'paper/04_data_records.tex').read_text()

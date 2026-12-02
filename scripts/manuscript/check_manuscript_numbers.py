@@ -15,7 +15,11 @@ Three steps, all from repository files (no bulk download needed):
 3. Manuscript text. scripts/metadata/ph_profile_overlap.py is run, then every
    number that one of the patterns in CHECKS below locates in the manuscript
    (*.tex of the paper folder and its updated_tables/) is compared with the
-   package value.
+   package value. Sources: the descriptor recount, the cohort/product manifest,
+   the pH table, analysis/amplicon_technical_variation/results/technical_variation.json,
+   release/genome-bridge/generation_report.json and, when present,
+   analysis/catalogue_novelty/results/ (its checks are reported as "skipped"
+   while those result files are absent).
 
 Output: a table "check | manuscript value | package value | file:line | status"
 on stdout, and optionally --tsv / --json reports. Exit status 1 if any number
@@ -46,7 +50,7 @@ NUMBER_WORDS = {
     "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
     "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12,
 }
-NUM = r"(?:\d[\d,]*(?:\.\d+)?|" + "|".join(NUMBER_WORDS) + r")"
+NUM = r"(?:\d[\d,]*(?:\.\d+)?|(?i:" + "|".join(NUMBER_WORDS) + r"))"
 
 
 # --------------------------------------------------------------------------- helpers
@@ -64,7 +68,8 @@ def decimals(text: str) -> int:
 def same(manuscript: str, package: float) -> bool:
     """Equal after rounding the package value to the precision printed in the text."""
     digits = decimals(manuscript)
-    return round(float(package), digits) == round(parse_number(manuscript), digits)
+    # Accept every package value that rounds (half up) to the printed number.
+    return abs(float(package) - parse_number(manuscript)) <= 0.5 * 10 ** -digits + 1e-9
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
@@ -110,7 +115,21 @@ def package_values(root: Path, descriptor: dict, overlap: dict) -> dict:
     ph = read_tsv(root / "metadata/ph/ph_accepted_measurements.tsv")
     comp = {"S": "Surface", "D": "Subsurface", "PR": "Root-adjacent"}
     ph_cells = Counter((r["trip"], comp[r["compartment_code"]]) for r in ph)
+    tv_path = root / "analysis/amplicon_technical_variation/results/technical_variation.json"
+    novelty_dir = root / "analysis/catalogue_novelty/results"
+    novelty = None
+    if (novelty_dir / "summary.json").is_file() and (novelty_dir / "summary_by_collection.tsv").is_file():
+        novelty = {
+            "summary": json.loads((novelty_dir / "summary.json").read_text()),
+            "collections": {r["collection"]: r for r in read_tsv(novelty_dir / "summary_by_collection.tsv")},
+            "domains": ({r["domain"]: r for r in read_tsv(novelty_dir / "summary_by_domain.tsv")}
+                        if (novelty_dir / "summary_by_domain.tsv").is_file() else {}),
+        }
+    bridge_path = root / "release/genome-bridge/generation_report.json"
     return {
+        "tv": json.loads(tv_path.read_text()) if tv_path.is_file() else None,
+        "novelty": novelty,
+        "bridge": json.loads(bridge_path.read_text()) if bridge_path.is_file() else None,
         "n": entries,
         "cohorts": manifest["cohorts"],
         "products": manifest["products"],
@@ -123,6 +142,61 @@ def package_values(root: Path, descriptor: dict, overlap: dict) -> dict:
 
 
 Value = Callable[[dict, re.Match], float]
+
+
+class Skip(Exception):
+    """The package result this number is checked against is not (yet) in the repository."""
+
+
+def tv(path: str, scale: float = 1.0) -> Value:
+    """Value from analysis/amplicon_technical_variation/results/technical_variation.json."""
+    def value(v: dict, m: re.Match) -> float:
+        if v["tv"] is None:
+            raise Skip("technical_variation.json absent")
+        value = get(v["tv"], path)
+        return value * scale if scale != 1.0 else value
+    return value
+
+
+def novelty(fn: Callable[[dict, re.Match], float]) -> Value:
+    """Value from analysis/catalogue_novelty/results (skipped while the results are absent)."""
+    def value(v: dict, m: re.Match) -> float:
+        if v["novelty"] is None:
+            raise Skip("analysis/catalogue_novelty/results/summary.json absent")
+        return fn(v["novelty"], m)
+    return value
+
+
+def _overall(nov: dict, subset: str) -> dict:
+    return next(row for row in nov["summary"]["overall"] if row["subset"] == subset)
+
+
+def bridge(key: str) -> Value:
+    def value(v: dict, m: re.Match) -> float:
+        if v["bridge"] is None:
+            raise Skip("release/genome-bridge/generation_report.json absent")
+        return v["bridge"][key]
+    return value
+
+
+NOVELTY_LABELS = {
+    "Global desert survey": "leung_survey", "Tengger Desert": "tengger",
+    "Negev biological soil crusts": "negev_crust", "Qaidam Basin": "qaidam",
+    "Deserts of Northwest China": "li2026", "SPIRE, hot-desert soil": "spire_hot_desert_soil",
+    "SPIRE, cold and polar soil": "spire_cold_soil_polar", "SPIRE, other soil": "spire_other_soil",
+    "SMAG soil catalogue": "smag", "Microflora Danica": "mfd",
+}
+
+
+def novelty_row(column: str) -> Value:
+    def fn(nov: dict, m: re.Match) -> float:
+        label = m.group("label").strip()
+        if label == "Any collection":
+            if column == "genomes_in_collection":
+                return sum(nov["summary"]["collections"].values())
+            return nov["summary"]["n_catalogue"] - _overall(nov, "all")["unmatched_af30"]
+        return float(nov["collections"][NOVELTY_LABELS[label]][column])
+    return novelty(fn)
 
 
 def n(item: str, path: str) -> Value:
@@ -223,9 +297,20 @@ CHECKS: list[tuple[str, str, dict[str, Value]]] = [
      rf"On the (?P<libs>{NUM}) core-transect libraries the relative-abundance product assigned a median of (?P<pct>{NUM})\\%",
      {"libs": n("n02_read_recruitment", "recruitment_core_546|relative_abundance_product_mapped_pct|n"),
       "pct": n("n02_read_recruitment", "recruitment_core_546|relative_abundance_product_mapped_pct|median")}),
-    ("Bowtie2 alignment rate (sentence on the 546 core libraries)",
-     rf"Bowtie2 alignment rate of (?P<pct>{NUM})\\%",
+    ("Bowtie2 alignment rate, 546 core libraries",
+     rf"The Bowtie2 alignment rate of the same libraries has a median of (?P<pct>{NUM})\\%",
      {"pct": n("n02_read_recruitment", "recruitment_core_546|bowtie2_overall_alignment_pct|median")}),
+    ("Bowtie2 alignment, all libraries",
+     rf"Bowtie2 aligned a median of (?P<pct>{NUM})\\% of the reads of a library to the catalogue \(range "
+     rf"(?P<lo>{NUM})--(?P<hi>{NUM})\\%\), and (?P<id>{NUM})\\% of the reads aligned with at least 95\\% "
+     rf"identity \(range (?P<idlo>{NUM})--(?P<idhi>{NUM})\\%\)\. (?P<cap>{NUM}) libraries reached the limit",
+     {"pct": n("n02_read_recruitment", "recruitment_all_551|bowtie2_overall_alignment_pct|median"),
+      "lo": n("n02_read_recruitment", "recruitment_all_551|bowtie2_overall_alignment_pct|min"),
+      "hi": n("n02_read_recruitment", "recruitment_all_551|bowtie2_overall_alignment_pct|max"),
+      "id": n("n02_read_recruitment", "recruitment_all_551|bowtie2_reads_ge95id_pct|median"),
+      "idlo": n("n02_read_recruitment", "recruitment_all_551|bowtie2_reads_ge95id_pct|min"),
+      "idhi": n("n02_read_recruitment", "recruitment_all_551|bowtie2_reads_ge95id_pct|max"),
+      "cap": n("n02_read_recruitment", "product_difference_551|capped_200M_pairs")}),
     ("Genomes detected per library",
      rf"median of (?P<rel>{NUM}) genomes per library and the depth and breadth product (?P<cf>{NUM}) genomes",
      {"rel": n("n02_read_recruitment", "genome_agreement_550|detected_relabund_median"),
@@ -302,8 +387,102 @@ CHECKS: list[tuple[str, str, dict[str, Value]]] = [
      {"n": lambda v, m: v["overlap"]["totals"]["ph_on_profiled_specimen_after"],
       "tot": lambda v, m: v["overlap"]["ph_values"]}),
 ]
-# Checks restricted to one file (the pH table pattern would match other tables).
-CHECK_FILES = {"pH table (campaign by compartment)": r"tab:ph_coverage"}
+CHECKS += [
+    ("Technical variation: specimens with both preparations",
+     rf"For the (?P<n>{NUM}) Trip~3 specimens with both profiles",
+     {"n": tv("A_technical_variation|prep_run|specimens_both_at_depth")}),
+    ("Technical variation: genus-level Bray-Curtis medians",
+     rf"median dissimilarity between the two preparations was (?P<tech>{NUM}) \(95\\% bootstrap interval "
+     rf"(?P<lo>{NUM})--(?P<hi>{NUM})\), against (?P<rep>{NUM}) between field replicates.{{0,80}}?, (?P<comp>{NUM}) "
+     rf"between compartments of a site, (?P<camp>{NUM}) between campaigns and (?P<site>{NUM}) between sites",
+     {"tech": tv("A_technical_variation|prep_run|technical|bc_genus_rarefied|median"),
+      "lo": lambda v, m: tv("A_technical_variation|prep_run|technical|bc_genus_rarefied|ci95")(v, m)[0],
+      "hi": lambda v, m: tv("A_technical_variation|prep_run|technical|bc_genus_rarefied|ci95")(v, m)[1],
+      "rep": tv("A_technical_variation|prep_run|reference|i_field_replicate|bc_genus_rarefied|median"),
+      "comp": tv("A_technical_variation|prep_run|reference|ii_same_site_other_compartment|bc_genus_rarefied|median"),
+      "camp": tv("A_technical_variation|prep_run|reference|iii_same_site_compartment_other_campaign|bc_genus_rarefied|median"),
+      "site": tv("A_technical_variation|prep_run|reference|iv_other_site_same_compartment|bc_genus_rarefied|median")}),
+    ("Technical variation: paired test against field replicates",
+     rf"In each of the (?P<n>{NUM}) specimens with a field replicate in the same preparation",
+     {"n": tv("A_technical_variation|prep_run|paired_technical_vs_field_replicate|bc_genus_rarefied|"
+              "technical_below_field_replicate")}),
+    ("Technical variation: specimens with a field replicate",
+     rf"In each of the (?P<n>{NUM}) specimens with a field replicate",
+     {"n": tv("A_technical_variation|prep_run|paired_technical_vs_field_replicate|specimens_with_field_replicates")}),
+    ("Technical variation: reads in shared genera",
+     rf"(?P<share>{NUM})\\% of the reads belonged to genera detected in both preparations",
+     {"share": tv("A_technical_variation|prep_run|technical|genus_shared_read_share_rarefied|median", 100)}),
+    ("Technical variation: nearest profile is the same specimen",
+     rf"for all (?P<n>{NUM}) specimens the most similar profile of the other preparation was the profile of the same specimen",
+     {"n": tv("A_technical_variation|prep_run|nearest_neighbour|classes|own_duplicate")}),
+    ("Technical variation: richness difference",
+     rf"detected a median of (?P<d>{NUM}) more sequence variants per specimen, at a median richness of (?P<r>{NUM})",
+     {"d": tv("A_technical_variation|prep_run|alpha_differences|d_richness|median_signed"),
+      "r": tv("A_technical_variation|prep_run|alpha_differences|median_richness_reference_profiles")}),
+    ("Technical variation: Trip 5 reprocessed aliquots",
+     rf"median dissimilarity to the other profiles of the specimen was (?P<t>{NUM}), the level of field replicates "
+     rf"of that campaign \((?P<r>{NUM})\)",
+     {"t": tv("A_technical_variation|trip5_aliquot|technical|bc_genus_rarefied|median"),
+      "r": tv("A_technical_variation|trip5_aliquot|reference|i_field_replicate|bc_genus_rarefied|median")}),
+    ("Blank benchmark: contaminant read share",
+     rf"The (?P<cand>{NUM}) candidate contaminant variants of the Trip~5 screen account for a median of "
+     rf"(?P<med>{NUM})\\% of the reads of the (?P<n>{NUM}) biological profiles linked to a blank \(interquartile "
+     rf"range (?P<q1>{NUM})--(?P<q3>{NUM})\\%\); (?P<a1>{NUM}) profiles exceed 1\\%, (?P<a5>{NUM}) exceed 5\\% "
+     rf"and (?P<a10>{NUM}) exceed 10\\%",
+     {"cand": tv("B_blank_benchmark|candidate_variants"),
+      "med": tv("B_blank_benchmark|summary_trip5_linked_all|median", 100),
+      "n": tv("B_blank_benchmark|trip5_linked_profiles"),
+      "q1": tv("B_blank_benchmark|summary_trip5_linked_all|q1", 100),
+      "q3": tv("B_blank_benchmark|summary_trip5_linked_all|q3", 100),
+      "a1": tv("B_blank_benchmark|summary_trip5_linked_all|above_1pct"),
+      "a5": tv("B_blank_benchmark|summary_trip5_linked_all|above_5pct"),
+      "a10": tv("B_blank_benchmark|summary_trip5_linked_all|above_10pct")}),
+    ("Blank benchmark: share concordance of the two preparations",
+     rf"carry nearly the same share of these variants \(Spearman correlation (?P<rho>{NUM})\)",
+     {"rho": tv("B_blank_benchmark|share_concordance_between_technical_pairs|prep_run|spearman_rho")}),
+    ("Novelty: genomes and collections compared",
+     rf"compared the (?P<n>{NUM}) representatives with (?P<g>{NUM}) genomes of (?P<c>{NUM}) collections",
+     {"n": novelty(lambda nov, m: nov["summary"]["n_catalogue"]),
+      "g": novelty(lambda nov, m: sum(nov["summary"]["collections"].values())),
+      "c": novelty(lambda nov, m: len(nov["summary"]["collections"]))}),
+    ("Novelty: representatives without a counterpart",
+     rf"this rule (?P<n>{NUM}) representatives \((?P<p>{NUM})\\%\) have no counterpart in any collection, and "
+     rf"(?P<n10>{NUM}) \((?P<p10>{NUM})\\%\) have none",
+     {"n": novelty(lambda nov, m: _overall(nov, "all")["unmatched_af30"]),
+      "p": novelty(lambda nov, m: 100 * _overall(nov, "all")["unmatched_af30"] / _overall(nov, "all")["genomes"]),
+      "n10": novelty(lambda nov, m: _overall(nov, "all")["unmatched_af10"]),
+      "p10": novelty(lambda nov, m: 100 * _overall(nov, "all")["unmatched_af10"] / _overall(nov, "all")["genomes"])}),
+    ("Novelty: share among chimerism-screen passes",
+     rf"among the (?P<n>{NUM}) representatives that pass the chimerism screen \((?P<p>{NUM})\\%\)",
+     {"n": novelty(lambda nov, m: _overall(nov, "gunc_pass")["genomes"]),
+      "p": novelty(lambda nov, m: 100 * _overall(nov, "gunc_pass")["unmatched_af30"] / _overall(nov, "gunc_pass")["genomes"])}),
+    ("Novelty: share among >=90% complete, <5% contaminated",
+     rf"at least 90\\% completeness and less than 5\\% contamination \((?P<p>{NUM})\\%\)",
+     {"p": novelty(lambda nov, m: 100 * _overall(nov, "hq_c90_x5")["unmatched_af30"] / _overall(nov, "hq_c90_x5")["genomes"])}),
+    ("Novelty: share by domain",
+     rf"it is (?P<b>{NUM})\\% for bacteria and (?P<a>{NUM})\\% for archaea",
+     {"b": novelty(lambda nov, m: 100 * int(nov["domains"]["Bacteria"]["unmatched_af30"]) / int(nov["domains"]["Bacteria"]["genomes"])),
+      "a": novelty(lambda nov, m: 100 * int(nov["domains"]["Archaea"]["unmatched_af30"]) / int(nov["domains"]["Archaea"]["genomes"]))}),
+    ("Novelty: neither counterpart nor species name",
+     rf"Of the (?P<n>{NUM}) representatives, (?P<m>{NUM}) \((?P<p>{NUM})\\%\) have neither a counterpart",
+     {"n": novelty(lambda nov, m: _overall(nov, "all")["genomes"]),
+      "m": novelty(lambda nov, m: _overall(nov, "all")["unmatched_af30_and_no_gtdb_species"]),
+      "p": novelty(lambda nov, m: 100 * _overall(nov, "all")["unmatched_af30_and_no_gtdb_species"] / _overall(nov, "all")["genomes"])}),
+    ("Novelty table (collection rows)",
+     rf"(?:^| )(?P<label>[A-Z][A-Za-z ,-]+?) (?:\\cite\{{[^}}]*\}} )?& (?P<g>{NUM}) & (?P<m>{NUM}) \\\\",
+     {"g": novelty_row("genomes_in_collection"), "m": novelty_row("matched_af30")}),
+    ("Genome bridge module",
+     rf"(?P<l>{NUM}) libraries, (?P<r>{NUM}) runs, (?P<a>{NUM}) assemblies, (?P<g>{NUM}) genomes \((?P<t>{NUM}) triples\)",
+     {"l": bridge("libraries"), "r": bridge("runs"), "a": bridge("assemblies"), "g": bridge("genomes"),
+      "t": bridge("module_triples")}),
+    ("Genome bridge: library inputs",
+     rf"(?P<d>{NUM}) libraries (?:take|have|use) (?:a|their) DNA extract[^.]*?(?P<s>{NUM}) (?:libraries )?(?:take|have|use) (?:the|a) specimen",
+     {"d": bridge("libraries_input_dna_extract"), "s": bridge("libraries_input_specimen")}),
+]
+
+# Checks restricted to one labelled table (their patterns would match other tables).
+CHECK_FILES = {"pH table (campaign by compartment)": r"tab:ph_coverage",
+               "Novelty table (collection rows)": r"tab:novelty"}
 
 
 def locate(prose: list[Prose], values: dict) -> list[dict]:
@@ -329,6 +508,10 @@ def locate(prose: list[Prose], values: dict) -> list[dict]:
                     where = f"{doc.label}:{doc.line_of(match.start(group))}"
                     try:
                         package = value_fn(values, match)
+                    except Skip as exc:
+                        rows.append({"check": f"{check} [{group}]", "manuscript": shown, "package": "",
+                                     "where": where, "status": f"skipped ({exc})"})
+                        continue
                     except (KeyError, TypeError) as exc:
                         rows.append({"check": f"{check} [{group}]", "manuscript": shown, "package": "",
                                      "where": where, "status": f"NO PACKAGE VALUE ({exc})"})

@@ -23,6 +23,7 @@ from pathlib import Path
 
 AUTHORITATIVE = (
     "sn-article.tex",
+    "sn-supplement.tex",
     "01_introduction.tex",
     "02_methods.tex",
     "02_methods_taxonomy.tex",

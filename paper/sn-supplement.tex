@@ -1,0 +1,497 @@
+%Version 3.1 December 2024
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+
+\usepackage{gensymb}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage[title]{appendix}
+\usepackage{xcolor}
+\usepackage[textsize=small]{todonotes}
+\newif\ifshowedits
+\showeditsfalse
+\newenvironment{revision}{\ifshowedits\color{blue!65!black}\fi}{}
+\setlength{\emergencystretch}{2em}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xurl}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows.meta,positioning,fit}
+\lstset{breaklines=true,breakatwhitespace=false,columns=fullflexible}
+
+\hypersetup{hypertexnames=false,linktoc=none}
+\AtBeginDocument{\let\linkedref\ref\renewcommand{\ref}[1]{\linkedref*{#1}}}
+\raggedbottom
+
+\setcitestyle{super,open={},close={}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\title[Supplementary Information]{Supplementary Information: A linked resource of microbial genomes, community profiles and environmental data from the Rub' al-Khali}
+\maketitle
+This document gives the formal modelling patterns of the knowledge graph and worked RDF examples. The article describes the data model, its implementation and its validation.
+
+\section{Modelling patterns and their implementation}
+
+
+
+The following description-logic expressions summarize the intended entity relationships~\cite{dlhandbook}. The published project TBox declares class hierarchies and property axioms, including four property chains, but contains no explicit restriction nodes. The expressions below therefore describe modelling patterns; the released ShEx shapes specify which corresponding links are required in stored data. Each shape has the scope and limitations documented in the Methods of the article. In the notation below, $\sqsubseteq$
+means ``is a subclass of'', $\sqcap$ means ``and'', $\exists R.C$ means
+``has at least one relation $R$ to a member of class $C$'', and
+$\forall R.C$ means ``all relations $R$ point to members of class $C$''.
+Section~\ref{methods:graph_examples} of this document gives the corresponding RDF examples.
+
+A sampling process targets a site and produces a collection of samples, and each sample is also linked directly to its site.
+
+\begin{small}
+\begin{align}
+	\label{eq:sampling}
+	\text{SamplingProcess} & \sqsubseteq \text{Process} \\
+	\text{Sample} & \sqsubseteq \text{MaterialEntity} \\
+    \text{SampleCollection} & \sqsubseteq \text{Collection} \sqcap
+        \forall \text{hasMember}.\text{Sample} \\
+	\text{SamplingProcess} & \sqsubseteq \exists
+                                 \text{hasTarget}.\text{Site} \sqcap
+                                 \exists
+                                 \text{hasOutput}.\text{SampleCollection} \\
+	\text{Sample} & \sqsubseteq \exists \text{isDerivedFrom}.\text{Site}
+\end{align}
+\end{small}
+
+Each field or laboratory step is recorded as the execution of a
+protocol, with the material or data it used and produced.
+
+\begin{small}
+\begin{align}
+	\label{eq:protocol}
+	\text{ProtocolExecution} & \sqsubseteq \text{Process} \\
+	\text{Protocol} & \sqsubseteq \text{InformationContentEntity} \\
+	\text{ProtocolExecution} & \sqsubseteq \exists
+	    \text{isSpecifiedBy}.\text{Protocol} \\
+	\text{ProtocolExecution} & \sqsubseteq \exists
+	    \text{hasInput}.\text{Entity} \sqcap \exists
+	    \text{hasOutput}.\text{Entity}
+\end{align}
+\end{small}
+
+A value quantifies the abundance of a taxon and belongs to a dataset
+produced by a bioinformatic workflow from a sequence dataset.
+
+\begin{small}
+\begin{align}
+	\label{eq:taxabundance}
+	\text{BioinformaticWorkflow} & \sqsubseteq \text{Process} \\
+	\text{TaxonomicDataset} & \sqsubseteq \text{Collection} \\
+	\text{BioinformaticWorkflow} & \sqsubseteq \exists
+	    \text{hasInput}.\text{SequenceDataset} \sqcap \exists
+	    \text{hasOutput}.\text{TaxonomicDataset} \\
+	\text{TaxonomicDataset} & \sqsubseteq \forall
+	    \text{hasMember}.\text{AbundanceObservation} \\
+	\text{AbundanceObservation} & \sqsubseteq \text{Quantity} \sqcap
+	    \exists \text{isMeasurementValueOf}.\text{AbundanceQuality} \\
+	\text{AbundanceQuality} & \sqsubseteq \exists
+	    \text{isAttributeOf}.\text{Taxon} \\
+	\text{AbundanceQuality} & \sqsubseteq \exists
+	    \text{hasMeasurementValue}.\text{AbundanceObservation}
+\end{align}
+\end{small}
+
+Laboratory XRF measurements take a soil sample as input, whereas field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is an instrument signal without a documented unit.
+
+\begin{small}
+\begin{align}
+\label{eq:xrf}
+\text{XRFProcess} & \sqsubseteq \text{MeasurementProcess}
+  \sqcap \exists \text{hasOutput}.\text{Concentration} \\
+\text{LabXRFProcess} & \sqsubseteq
+  \text{XRFProcess} \sqcap \exists
+  \text{hasInput}.\text{SoilSample} \\
+\text{FieldXRFProcess} & \sqsubseteq
+  \text{XRFProcess} \sqcap \exists
+  \text{hasTarget}.\text{SamplingSite} \\
+\text{Concentration} & \sqsubseteq \text{Quantity} \sqcap
+  \exists \text{isMeasurementValueOf}.\text{AnalyteQuality}
+\end{align}
+\end{small}
+
+DNA extraction, library preparation and sequencing are linked through their shared inputs and outputs, so that each sequence dataset can be traced back to its soil sample.
+
+\begin{small}
+\begin{align}
+	\label{eq:sequencing}
+	\text{DNAExtractionProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{DNAExtractionProcess} & \sqsubseteq \exists
+	    \text{hasInput}.\text{SoilSample} \sqcap \exists
+	    \text{hasOutput}.\text{DNAExtract} \\
+	\text{LibraryPreparationProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{LibraryPreparationProcess} & \sqsubseteq \exists
+	    \text{hasInput}.\text{DNAExtract} \sqcap \exists
+	    \text{hasOutput}.\text{AmpliconLibrary} \\
+	\text{SequencingProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{SequencingProcess} & \sqsubseteq \exists
+	    \text{hasInput}.\text{AmpliconLibrary} \sqcap \exists
+	    \text{hasOutput}.\text{FASTQDataset} \\
+	\text{FASTQDataset} & \sqsubseteq \text{Dataset} \\
+	\text{FASTQDataset} & \sqsubseteq \forall
+	    \text{hasMember}.\text{SequenceRead}
+\end{align}
+\end{small}
+
+Quality metrics are attached to the FASTQ dataset they describe.
+
+\begin{small}
+\begin{align}
+	\label{eq:qc}
+	\text{SequencingQCProcess} & \sqsubseteq \text{Process} \\
+	\text{SequencingQCProcess} & \sqsubseteq \exists
+	    \text{hasInput}.\text{FASTQDataset} \sqcap \exists
+	    \text{hasOutput}.\text{QCMeasurementValue} \\
+	\text{QCMeasurementValue} & \sqsubseteq \text{Quantity} \sqcap
+	    \exists \text{isMeasurementValueOf}.\text{QCQuality} \\
+	\text{QCQuality} & \sqsubseteq
+	    \begin{aligned}[t]
+	    &\exists \text{isAttributeOf}.{}\\[-0.25ex]
+	    &\text{FASTQDataset}
+	    \end{aligned}
+\end{align}
+\end{small}
+
+
+
+
+\begin{revision}
+\section{RDF examples and identifier conventions}\label{methods:graph_examples}
+
+The examples instantiate the formal patterns with observations
+from the resource. Table~\ref{tab:prefixes} defines the namespaces used
+in the Turtle examples and SPARQL queries. These declarations must be prepended when parsing an example. The listing validator compares each example
+with the corresponding modules and pinned reference terms.
+
+\begin{table}[h]
+\centering
+\caption{Prefix declarations used in all Turtle and SPARQL listings.}
+\label{tab:prefixes}
+\small
+\begin{tabular}{ll}
+\toprule
+\textbf{Prefix} & \textbf{Namespace} \\
+\midrule
+\texttt{rak:}      & \texttt{https://rubalkhali.science/kb/RAK\_} \\
+\texttt{rak\_kb:}  & \texttt{https://rubalkhali.science/kb/} \\
+\texttt{sio:}      & \texttt{http://semanticscience.org/resource/SIO\_} \\
+\texttt{owl:}      & \texttt{http://www.w3.org/2002/07/owl\#} \\
+\texttt{pato:}     & \texttt{http://purl.obolibrary.org/obo/PATO\_} \\
+\texttt{uo:}       & \texttt{http://purl.obolibrary.org/obo/UO\_} \\
+\texttt{envo:}     & \texttt{http://purl.obolibrary.org/obo/ENVO\_} \\
+\texttt{ncbitaxon:}& \texttt{http://purl.obolibrary.org/obo/NCBITaxon\_} \\
+\texttt{obo:}      & \texttt{http://purl.obolibrary.org/obo/} \\
+\texttt{rdf:}      & \texttt{http://www.w3.org/1999/02/22-rdf-syntax-ns\#} \\
+\texttt{rdfs:}     & \texttt{http://www.w3.org/2000/01/rdf-schema\#} \\
+\texttt{xsd:}      & \texttt{http://www.w3.org/2001/XMLSchema\#} \\
+\texttt{geo:}      & \texttt{http://www.opengis.net/ont/geosparql\#} \\
+\texttt{dcterms:}  & \texttt{http://purl.org/dc/terms/} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Listing~\ref{lst:ttl_sampling} represents the Trip~1, Site~1
+shallow-subsurface sample. The sampling process targets a site and
+outputs a collection containing the samples. The sample also links
+directly to its source site, allowing queries to recover provenance without traversing the sampling event.
+
+\begin{lstlisting}[caption={Turtle representation of a sampling process.}, label={lst:ttl_sampling}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P100001 a rak:0000024 ; # Sampling Process
+  sio:000291 rak:1000001 ; # hasTarget
+  sio:000229 rak:7000001 . # hasOutput (Collection)
+
+rak:7000001 a sio:001419 ; # Material sample collection
+  sio:000059 rak:6000001 . # hasMember
+
+rak:6000001 a rak:0000021 ; # Deep Soil Sample
+  sio:000244 rak:1000001 . # isDerivedFrom
+\end{lstlisting}
+
+The same sample is the input of the extraction process in
+Listing~\ref{lst:ttl_protocol}. A protocol specification identifies the
+procedure, and the output DNA extract carries a concentration quality.
+A separate measurement value quantifies that quality through the
+reciprocal SIO measurement relations.
+
+\begin{lstlisting}[caption={Turtle representation of a DNA extraction protocol.}, label={lst:ttl_protocol}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P200001 a sio:000994 ; # Scientific Protocol Execution
+  sio:000339 rak_kb:DNA_ext_powersoil ; # isSpecifiedBy
+  sio:000230 rak:6000001 ; # hasInput (Soil Sample)
+  sio:000229 rak:6800001 . # hasOutput (DNA Extract)
+
+rak:6800001 a rak:0000040 ; # DNA Extract
+  sio:000008 rak:5900001 . # hasAttribute (Concentration Quality)
+\end{lstlisting}
+
+Taxonomic observations bind a count to both a taxon and its source
+sequence dataset (Listing~\ref{lst:ttl_tax}). Here, sequencing run
+\texttt{ERR16783308} from sample \texttt{V10Dr1} has 853,814 reads
+assigned to Bacteria. Each taxonomic dataset contains one rank and
+one abundance basis. Count and relative abundance datasets retain the
+same classifier lineage and source sample context.
+
+\begin{lstlisting}[caption={Turtle representation of taxonomic abundance formalized from a feature table.}, label={lst:ttl_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P290001 a rak:0000071 ; # Bioinformatic Workflow
+  sio:000339 rak:L000012 ; # 16S amplicon processing protocol
+  sio:000230 rak:7791009 ; # hasInput (FASTQ Dataset, ERR16783308)
+  sio:000229 rak:7740001 . # hasOutput (Taxonomic Dataset)
+
+rak:7740001 a rak:0000074 ; # taxon absolute abundance dataset
+  sio:000059 rak:V00000001 . # hasMember (Observation Value)
+
+rak:V00000001 a rak:0000076 ; # Absolute abundance value
+  sio:000215 rak:Q00000001 ; # isMeasurementValueOf
+  rak:2000025 "Domain: Bacteria" ; # classifier lineage
+  rak:2000026 "853814.0"^^xsd:double . # absolute read count
+
+rak:Q00000001 a rak:0000078, pato:0000070 ; # Absolute Abundance Quality
+  sio:000011 ncbitaxon:2, rak:7791009 ; # taxon and FASTQ bearers
+  sio:000216 rak:V00000001 . # hasMeasurementValue
+\end{lstlisting}
+
+Laboratory XRF specializes the measurement pattern by linking the
+process to the archived sample from which it was measured. Listing~\ref{lst:ttl_xrf} shows the
+aluminium observation for \texttt{V1Sr1}. Its numerical value and
+quality have reciprocal links. The value retains the instrument-reported
+magnitude, which has no documented unit. Field sessions instead
+identify a target site through \texttt{sio:000291}.
+
+\begin{lstlisting}[caption={Turtle representation of an XRF geochemistry measurement.}, label={lst:ttl_xrf}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P300072 a rak:0000025 ; # XRF Measuring Process
+  sio:000230 rak:6001732 ; # hasInput (sample V1Sr1)
+  sio:000339 rak:L_Surface_Lab ; # laboratory protocol
+  sio:000229 rak:4302121 . # hasOutput
+
+rak:4302121 a rak:0000507 ; # Al value (instrument signal)
+  sio:000215 rak:5302121 ; # isMeasurementValueOf
+  rak:2000012 "0.78"^^xsd:double . # instrument-reported value
+
+rak:5302121 a rak:0000107 ; # Al analyte quality
+  sio:000011 rak:6001732 ; # isAttributeOf
+  sio:000216 rak:4302121 . # hasMeasurementValue
+\end{lstlisting}
+
+Shared inputs and outputs connect extraction, library preparation and
+sequencing (Listing~\ref{lst:ttl_sequencing}). The final sequencing
+dataset links to its ENA accession. A SPARQL traversal can therefore
+recover the recorded provenance from sample to sequencing run.
+
+\begin{lstlisting}[caption={Turtle representation of the sequencing workflow from soil sample T1Dr1 to ENA run ERR16061083.}, label={lst:ttl_sequencing}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P200923 a sio:000994 ; # DNA Extraction Process
+  sio:000339 rak_kb:DNA_ext_powersoil ; # isSpecifiedBy
+  sio:000230 rak:6000577 ; # hasInput (T1Dr1 Soil Sample)
+  sio:000229 rak:6800540 . # hasOutput (DNA Extract)
+
+rak:P250001 a rak:0000065 ; # Library Preparation Process
+  sio:000339 rak:L000010 ; # Illumina 16S Prep Guide
+  sio:000230 rak:6800540 ; # hasInput (DNA Extract)
+  sio:000229 rak:6690001 . # hasOutput (Amplicon Library)
+
+rak:P280001 a rak:0000066 ; # Sequencing Process
+  sio:000230 rak:6690001 ; # hasInput (Amplicon Library)
+  sio:000229 rak:7790001 . # hasOutput (FASTQ Dataset)
+
+rak:7790001 a rak:0000063 ; # FASTQ Dataset
+  rdfs:seeAlso <https://identifiers.org/insdc.run/ERR16061083> .
+\end{lstlisting}
+
+Quality control observations retain the read direction through separate
+forward and reverse metric classes. Listing~\ref{lst:ttl_qc} gives the
+forward-read GC content for run \texttt{ERR16062319}: 58.0\%.
+The quality belongs to the same FASTQ dataset consumed by the
+quality control process.
+
+\begin{lstlisting}[caption={Turtle representation of forward-read GC content for ENA run ERR16062319.}, label={lst:ttl_qc}, basicstyle=\ttfamily\scriptsize, frame=single]
+rak:P350001 a rak:0000200 ; # Sequencing QC Process
+  sio:000230 rak:7790263 ; # hasInput (FASTQ Dataset)
+  sio:000229 rak:4450001 . # hasOutput (QC Value)
+
+rak:4450001 a rak:0000217 ; # Forward GC Content Value
+  sio:000215 rak:5550001 ; # isMeasurementValueOf
+  sio:000221 uo:0000187 ; # Percent
+  rak:2000074 "58.0"^^xsd:double . # has GC content
+
+rak:5550001 a rak:0000205 ; # Forward GC Content Quality
+  sio:000011 rak:7790263 ; # isAttributeOf (FASTQ Dataset)
+  sio:000216 rak:4450001 . # hasMeasurementValue
+\end{lstlisting}
+\end{revision}
+
+\section{Metadata crosswalk to MIxS}\label{supp:mixs}
+
+Table~\ref{tab:mixs} maps the released specimen metadata to the terms of the MIxS v7.0.1 checklist for metagenomes with the soil extension (class \texttt{MimsSoil} of the MIxS schema). Counts refer to the 2,232 soil specimens of the 60 primary sites. A value at site level is shared by the nine specimens of a site visit; BioSamples were registered under the ENA checklist ERC000022 (GSC MIxS soil), which requires geographic location, environmental context, medium, depth and elevation. Soil-extension terms that are optional and have no corresponding observation are not listed.
+
+\begin{longtable}{p{0.27\textwidth} p{0.50\textwidth} p{0.15\textwidth}}
+\caption{MIxS terms, the released field that fills them, and the number of primary-site soil specimens with a value.}\label{tab:mixs}\\
+\toprule
+MIxS term & Released field or value & Specimens \\
+\midrule
+\endfirsthead
+\toprule
+MIxS term & Released field or value & Specimens \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{l}{\emph{Required}} \\
+\texttt{samp\_name} & Specimen identifier (\texttt{sample\_id}) & 2,232 \\
+\texttt{project\_name} & Resource name, constant & 2,232 \\
+\texttt{lat\_lon} & Site latitude and longitude (site level) & 2,232 \\
+\texttt{geo\_loc\_name} & Country and region, constant; in BioSamples & 1,297 \\
+\texttt{collection\_date} & Date of the site visit & 2,232 \\
+\texttt{env\_broad\_scale} & Desert biome (ENVO:01000179), from site & 2,232 \\
+\texttt{env\_local\_scale} & Site feature mapped to ENVO (e.g.\ sand dune, saline pan) & site level \\
+\texttt{env\_medium} & Compartment: surface, subsurface or root-adjacent soil & 2,232 \\
+\texttt{depth} & Nominal depth of the compartment (surface; 5--10~cm) & nominal only \\
+\texttt{elev} & Site altitude in metres & 2,232 \\
+\texttt{samp\_taxon\_id} & Soil metagenome (NCBI:txid410658); in BioSamples & 1,297 \\
+\texttt{seq\_meth} & Instrument model of each library & 1,295 \\
+\addlinespace
+\multicolumn{3}{l}{\emph{Recommended}} \\
+\texttt{temp} & Air temperature at the site visit & 2,232 \\
+\texttt{nucl\_acid\_ext} & Extraction kit of the specimen & 1,760 \\
+\texttt{nucl\_acid\_amp} & 16S V3--V4 PCR protocol (Methods) & 1,193 \\
+\texttt{lib\_layout} & Paired-end & 1,295 \\
+\texttt{lib\_reads\_seqd} & Reads per library & 1,295 \\
+\texttt{mid} & Index of each library & 1,295 \\
+\texttt{lib\_size} & Insert size of shotgun libraries (ENA run records) & 546 \\
+\texttt{assembly\_name} & ENA assembly accession & 545 \\
+\texttt{assembly\_software} & MEGAHIT v1.2.9 & 545 \\
+\texttt{assembly\_qual} & Assembly statistics & 545 \\
+\texttt{number\_contig} & Contigs per assembly & 545 \\
+\texttt{neg\_cont\_type} & Sequenced extraction blank of the extraction batch & 630 \\
+\texttt{pos\_cont\_type} & Positive standard of the campaign (Trips 1--3 and 5) & campaign level \\
+\texttt{source\_mat\_id} & Graph identifier of the specimen & 2,232 \\
+\texttt{experimental\_factor} & Compartment, campaign, site & 2,232 \\
+\texttt{associated\_resource} & Portal and graph IRIs & 2,232 \\
+\texttt{sop} & Protocols in the repository & 2,232 \\
+\texttt{samp\_collect\_device} & Sterile tube and spoon (Methods) & uniform \\
+\texttt{samp\_collect\_method} & Methods & uniform \\
+\texttt{samp\_mat\_process} & Frozen at $-20$\degree C, then $-80$\degree C (Methods) & uniform \\
+\texttt{adapters} & Kit adapters (Methods) & uniform \\
+\texttt{samp\_size} & Not recorded & 0 \\
+\texttt{lib\_screen} & Not applicable & -- \\
+\texttt{lib\_vector} & Not applicable & -- \\
+\texttt{alt} & Not applicable (terrestrial) & -- \\
+\texttt{annot} & Not applicable to a metagenome; genome annotation in the genome deposit & -- \\
+\addlinespace
+\multicolumn{3}{l}{\emph{Soil extension, optional}} \\
+\texttt{ph} & Soil pH in CaCl$_2$ & 712 \\
+\texttt{cur\_vegetation} & Plant specimen collected at each site visit; species not identified & site level \\
+\texttt{samp\_store\_temp} & $-80$\degree C & 2,232 \\
+\texttt{link\_climate\_info} & Annual and monthly climate tables per site and campaign & 2,232 \\
+\texttt{tot\_org\_carb, water\_content, texture, soil\_type} & Not measured & 0 \\
+\texttt{(extension)} & XRF instrument signals of laboratory samples & 725 records \\
+\end{longtable}
+
+\section{Graph implementation and validation}\label{supp:kgimpl}
+
+\subsection{Derived statements}
+Some facts follow from the asserted statements without being stated
+explicitly; for example, a sample of a subclass of soil sample is also a
+soil sample. A separate workflow derives such facts with a rule program v1.5.0 of positive RDF rules and stores them in a separate graph, so that recorded statements can be distinguished from those that are derived. The rules cover equivalent classes and properties, subclass and subproperty hierarchies, instance types, property domains and resource-valued ranges, and inverse, symmetric, and transitive properties. For property chains, one rule is generated for each non-empty finite chain in the loaded schema, including chains with inverse properties. Further rules handle value restrictions, existential restrictions (classified from
+existing links and typed targets), universal restrictions (applied to
+existing targets), intersections, union membership and enumerated classes.
+The rules do not create new RDF terms. The schema audit lists the imported
+ontologies and the OWL constructs not covered by the rules.
+
+The implementation computes the least fixed point of these rules, with a complete pass adding no triples as the stopping criterion. Its run metadata and clash diagnostics define the scope of the inferred output. The Usage Notes of the article describe execution and completion checks separately from the asserted release.
+
+
+\subsection{Shape and consistency checks}
+ShEx \cite{shex} is a schema language that checks whether selected
+entities have the required types and properties, how many values each
+property has and whether the values have the correct datatype. The resource defines
+shapes for all main entity types: sampling sites, soil samples, DNA
+extracts, sequencing datasets, measurements, quality-control records,
+laboratory control materials, control roles, laboratory batches, sequences
+detected in controls, soil pH measurements, values and sessions, and
+taxonomy mappings. For example, the sample shape requires a replicate
+type, a label, a source identifier and a link to the site from which the
+sample was derived, and the DNA concentration shape checks the numerical
+value, the unit (ng/\textmu L) and the links to the measured quality and
+process.
+
+The shapes have known limits. The site shape checks that a geometry is
+present, but not that it is valid WKT with correct coordinate syntax. The
+XRF-process shape requires an input or target, but checking that it
+belongs to the correct class requires an additional check. The shapes are
+open, so entities may have properties beyond those declared, and
+additional types are accepted regardless of how they were asserted. Test
+data that deliberately violate the shapes confirm that the failures
+reported in Technical Validation are detected.
+
+A Shape Map assigns each set of entities (e.g.\ all sampling sites) to its
+shape. During deployment, each newly generated data module is checked, and
+deployment stops if a required property is missing (e.g.\ the coordinates
+of a site) or a value has the wrong datatype. Validation used the Apache
+Jena ShEx library v4.10.0, called from Groovy scripts. The multi-gigabyte
+taxonomy data are too large for this in-memory check; instead, the file is
+parsed in full with an independent Turtle parser and checked with a
+streaming validator that covers every link between classification
+process, dataset, quality and value.
+
+Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}
+through OWL API v4.5.26, after merging the modules that ELK can process
+into a single ontology. ELK supports only part of the OWL language, and
+the modules also contain universal restrictions, inverse properties and
+other constructs that ELK does not handle. The ELK run is therefore a
+diagnostic of the axioms that ELK supports, and the validation of the
+release rests on the structural checks described above. The taxonomy data and large reference modules were excluded.
+
+
+\section{Earlier analytical products and gene-prediction modes}\label{supp:legacy}
+
+\subsection{Earlier analytical products}
+Four products that companion analyses used before the present release are kept in the reproducibility package so that those analyses can be repeated. They share the 5,438 genome identifiers of the catalogue unless stated otherwise, and Table~\ref{tab:product_ids} gives their identifiers in the cohort and product manifest.
+
+The earlier analytical taxonomy has the same 5,438 genome identifiers and CheckM2 quality values as the release taxonomy and differs from the GTDB R232 classification in the lineage of 1,898 genomes: none at domain, 247 at phylum, 34 at class, 220 at order, 511 at family, 1,124 at genus and 46 at species rank. Both taxonomies contain the same 237 Thermoplasmatota genomes; among these, 42 lineages differ, and GTDB R232 assigns four named orders and 19 named genera, with two genomes without an order and 135 without a genus, against four named orders, 14 named genera and 139 genomes without a genus in the earlier taxonomy. A reconciliation table links the two taxonomies genome by genome.
+
+The earlier analytical KO matrix contains 11,395 distinct KOs across the 5,438 representatives, of which 8,860 also occur in the PICRUSt2 predictions; it is separate from the release annotation, which contains 11,386 KOs.
+
+An archaeal competitive mapping covers 193 shotgun libraries from 68 site visits at 36 sites, mapped against the 5,438 representatives combined with 301 external Thermoplasmatota reference genomes, with genome-breadth thresholds of 0\%, 10\%, 20\% and 50\% and a mapping-quality filter of at least 20 as a separate sensitivity analysis.
+
+A pilot data set of Trips~1--3 contains 150 CoverM profiles (58, 15 and 77 libraries from Trips~1, 2 and~3) mapped against an earlier draft catalogue of 991 genomes, a KO copy-number matrix of 990 genomes annotated with eggNOG-mapper v2.1.12 \cite{eggnog}, and six source tables of a first comparison of genome-derived and PICRUSt2-predicted functions. The 5,438-representative products supersede it for analyses of the full transect.
+
+\subsection{Single-genome and metagenomic gene prediction}
+The Pyrodigal protein set (single-genome mode, 20,451,986 genes) and the trait product (Prodigal v2.6.3 in metagenomic mode, 20,379,930 genes) were predicted on the same genomes. We repeated both predictions on the 5,438 genomes. Metagenomic-mode prediction gave 20,379,858 genes, 72 fewer than the trait product, all in 33 refined genomes whose contigs without genes are absent from the protein files. The 72,056 additional genes of the Pyrodigal protein set are therefore the net difference between the two prediction modes on the same sequences. Of the Pyrodigal genes, 18,831,745 have the same coordinates in both modes and 1,287,130 the same stop codon with a different start; 333,111 genes are predicted only in single-genome mode and 260,983 only in metagenomic mode. Single-genome mode predicted more genes in 3,335 genomes and fewer in 1,999. The difference grew with fragmentation (median 3 additional genes in genomes with fewer than 100 contigs, 24 in genomes with 1,000 contigs or more) and was larger in archaea (median 12) than in bacteria (median 5). The Pyrodigal genes were also compared with the 753,305,533 proteins predicted on the whole assemblies: 18,831,742 have the same coordinates and sequence on the source contig.
+
+\begin{table}[h]
+\centering
+\caption{Products named in the article and their identifiers in the cohort and product manifest of the data repository.}
+\label{tab:product_ids}
+\small
+\begin{tabular}{p{0.46\textwidth} p{0.44\textwidth}}
+\toprule
+Product & Identifier in the manifest \\
+\midrule
+Release annotation (Bakta and eggNOG-mapper) & \texttt{EQ-PROT-BAKTA-v1.0.0} \\
+Pyrodigal protein set & \texttt{EQ-PROT-PYRODIGAL-REP-v1.0.0} \\
+Gene crosswalk & \texttt{EQ-PROT-CROSSWALK-v1.0.0} \\
+Trait product (microTrait) & \texttt{EQ-MICROTRAIT-REP-v1.0.0} \\
+Depth and breadth product & \texttt{EQ-COVERM-REFINED-v1.0.0} \\
+Relative-abundance product & \texttt{EQ-COVERM-REL-ABUND-v1.0.0} \\
+Archived-soil pH table & \texttt{EQ-PH-SHARED-v1.0.1} \\
+Earlier analytical taxonomy & \texttt{EQ-TAX-LEGACY-ANALYTICAL-v0} \\
+Earlier analytical KO matrix & \texttt{EQ-KO-LEGACY-ANALYTICAL-v0} \\
+Archaeal competitive mapping & \texttt{EQ-COVERM-ARCHAEA-COMP-v1.0.0} \\
+Trips~1--3 pilot data set & \texttt{EQ-COVERM-LEGACY-991-v0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bibliography{sn-bibliography}
+
+\end{document}

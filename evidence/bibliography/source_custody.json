@@ -1,14 +1,16 @@
 {
   "bibliography": "paper/sn-bibliography.bib",
-  "bibliography_entries": 112,
-  "bibliography_sha256": "b4121509df72ef41a3be8a175b774d3e328d37bea20e56da3d3c809227591096",
-  "cited_keys": 58,
+  "bibliography_entries": 136,
+  "bibliography_sha256": "e94096c325d55ed66d7e835cd27b13154c147513fc6c439838d78d7ed1f8adf8",
+  "cited_keys": 81,
   "keys_missing_from_bibliography": [],
   "keys_without_local_copy": [
+    "albastaki2026dubai",
     "ampliseq",
     "aslam2016rainfall",
     "bakta",
     "balvovciute2017silva",
+    "blumberg2023planetmicrobe",
     "bowtie2",
     "carini2016relic",
     "chebi",
@@ -25,21 +27,35 @@
     "eggnog",
     "eida2018plants",
     "elk",
+    "eloefadrosh2022nmdc",
     "envo",
     "fair",
+    "fastp",
     "fierer2025controls",
+    "gautam2026unimag",
     "gtdb",
+    "gunc",
+    "hyatt2010prodigal",
     "illumina16S",
     "karaoz2022microtrait",
+    "kazarina2025soilmags",
     "kgmicrobe2026",
     "khan2020saudi",
     "klindworth2013primers",
+    "larralde2022pyrodigal",
+    "leung2025aridity",
+    "li2018minimap2",
+    "li2023culturomics",
+    "li2026rhizosphere",
+    "liu2025qaidam",
+    "ma2023smag",
     "makhalanyane2015",
     "mandaville_1986",
     "megahit",
     "metagenomickg2026",
     "mimag",
     "mixs",
+    "nayfach2021gem",
     "ncbitaxon",
     "nelli2024wind",
     "nfcore",
@@ -49,24 +65,42 @@
     "owl2profiles",
     "owlapi",
     "picrust2",
+    "progenomes3",
     "proteome_companion",
     "pubchem",
     "rubalkhali_kg301",
     "rubalkhali_mags_v1",
     "samtools",
+    "schmidt2024spire",
     "semibin2",
+    "sereika2025",
+    "shaw2023skani",
     "shex",
     "silva",
+    "singleton2026microflora",
     "sio",
     "taraoceans2015",
     "trnascan",
+    "twin_companion",
     "uo",
+    "virome_companion",
     "virtuoso",
     "yasir2015saudi"
   ],
   "libraries_searched": [],
   "note": "Matching is by DOI plus title context or strong title-token overlap against PDF filenames and the first 4,000 characters of text files; bibliography mentions deep in unrelated files are not matches. A key reported as covered is not a guarantee that the local copy is the exact cited version; where a preprint and a final version differ, the archived copy should be checked against the bibliography entry before submission.",
   "records": [
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1111/1758-2229.70403",
+      "in_bibliography": true,
+      "key": "albastaki2026dubai",
+      "local_copies": [],
+      "title": "Soil Microbiomes Across Depth and Ecosystems in {Dubai}, {UAE} : Potential Environmental Signatures for Forensic Geolocation"
+    },
     {
       "cited_in": [
         "02_methods.tex"
@@ -111,6 +145,17 @@
       "key": "balvovciute2017silva",
       "local_copies": [],
       "title": "SILVA, RDP, Greengenes, NCBI and OTT\u2014how do these taxonomies compare?"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1093/gigascience/giad088",
+      "in_bibliography": true,
+      "key": "blumberg2023planetmicrobe",
+      "local_copies": [],
+      "title": "Ontology-driven analysis of marine metagenomics: what more can we learn from our data?"
     },
     {
       "cited_in": [
@@ -215,7 +260,7 @@
     },
     {
       "cited_in": [
-        "03_knowledge_representation.tex"
+        "sn-supplement.tex"
       ],
       "custody": "no_local_copy",
       "doi": "10.1017/CBO9780511711787",
@@ -238,9 +283,7 @@
     {
       "cited_in": [
         "01_introduction.tex",
-        "02_methods.tex",
-        "04_data_records.tex",
-        "06_usage.tex"
+        "02_methods.tex"
       ],
       "custody": "no_local_copy",
       "doi": "",
@@ -262,7 +305,8 @@
     },
     {
       "cited_in": [
-        "02_methods.tex"
+        "02_methods.tex",
+        "sn-supplement.tex"
       ],
       "custody": "no_local_copy",
       "doi": "10.1093/molbev/msab293",
@@ -284,9 +328,9 @@
     },
     {
       "cited_in": [
-        "01_introduction.tex",
         "02_methods.tex",
-        "03_knowledge_representation.tex"
+        "03_knowledge_representation.tex",
+        "sn-supplement.tex"
       ],
       "custody": "no_local_copy",
       "doi": "10.1007/s10817-013-9296-3",
@@ -294,6 +338,17 @@
       "key": "elk",
       "local_copies": [],
       "title": "The Incredible {ELK}: From Polynomial Procedures to Efficient Reasoning with $\\mathcal{EL}$ Ontologies"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1093/nar/gkab990",
+      "in_bibliography": true,
+      "key": "eloefadrosh2022nmdc",
+      "local_copies": [],
+      "title": "The National Microbiome Data Collaborative Data Portal: an integrated multi-omics microbiome data resource"
     },
     {
       "cited_in": [
@@ -324,11 +379,33 @@
         "02_methods.tex"
       ],
       "custody": "no_local_copy",
+      "doi": "10.1093/bioinformatics/bty560",
+      "in_bibliography": true,
+      "key": "fastp",
+      "local_copies": [],
+      "title": "fastp: an ultra-fast all-in-one {FASTQ} preprocessor"
+    },
+    {
+      "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
       "doi": "10.1038/s41564-025-02035-2",
       "in_bibliography": true,
       "key": "fierer2025controls",
       "local_copies": [],
       "title": "Guidelines for preventing and reporting contamination in low-biomass microbiome studies"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41597-026-08818-4",
+      "in_bibliography": true,
+      "key": "gautam2026unimag",
+      "local_copies": [],
+      "title": "{UniMAG} v1.0: A unified catalogue of metagenome-assembled genomes from human, animal, and environmental sources"
     },
     {
       "cited_in": [
@@ -340,6 +417,28 @@
       "key": "gtdb",
       "local_copies": [],
       "title": "{GTDB}: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy"
+    },
+    {
+      "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1186/s13059-021-02393-0",
+      "in_bibliography": true,
+      "key": "gunc",
+      "local_copies": [],
+      "title": "{GUNC}: detection of chimerism and contamination in prokaryotic genomes"
+    },
+    {
+      "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1186/1471-2105-11-119",
+      "in_bibliography": true,
+      "key": "hyatt2010prodigal",
+      "local_copies": [],
+      "title": "Prodigal: prokaryotic gene recognition and translation initiation site identification"
     },
     {
       "cited_in": [
@@ -362,6 +461,17 @@
       "key": "karaoz2022microtrait",
       "local_copies": [],
       "title": "{microTrait}: A Toolset for a Trait-Based Representation of Microbial Genomes"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41597-025-04884-2",
+      "in_bibliography": true,
+      "key": "kazarina2025soilmags",
+      "local_copies": [],
+      "title": "Recovery of 679 metagenome-assembled genomes from different soil depths along a precipitation gradient"
     },
     {
       "cited_in": [
@@ -395,6 +505,87 @@
       "key": "klindworth2013primers",
       "local_copies": [],
       "title": "Evaluation of general 16S ribosomal {RNA} gene {PCR} primers for classical and next-generation sequencing-based diversity studies"
+    },
+    {
+      "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.21105/joss.04296",
+      "in_bibliography": true,
+      "key": "larralde2022pyrodigal",
+      "local_copies": [],
+      "title": "Pyrodigal: Python bindings and interface to Prodigal, an efficient method for gene prediction in prokaryotes"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1101/2025.11.29.691269",
+      "in_bibliography": true,
+      "key": "leung2025aridity",
+      "local_copies": [],
+      "title": "Aridity drives global convergence of desert microbiomes and biogeochemical activities"
+    },
+    {
+      "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1093/bioinformatics/bty191",
+      "in_bibliography": true,
+      "key": "li2018minimap2",
+      "local_copies": [],
+      "title": "Minimap2: pairwise alignment for nucleotide sequences"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41522-023-00439-8",
+      "in_bibliography": true,
+      "key": "li2023culturomics",
+      "local_copies": [],
+      "title": "Capturing the microbial dark matter in desert soils using culturomics-based metagenomics and high-resolution analysis"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41597-026-08631-z",
+      "in_bibliography": true,
+      "key": "li2026rhizosphere",
+      "local_copies": [],
+      "title": "A holistic genome dataset of bacterial and archaeal communities in the rhizosphere and bulk soils in the deserts of Northwest China"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41597-025-06085-3",
+      "in_bibliography": true,
+      "key": "liu2025qaidam",
+      "local_copies": [],
+      "title": "Recovery of 1,773 microbial genomes and 2,060 viral genomes from the Mars-analog {Qaidam} Basin desert"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41467-023-43000-z",
+      "in_bibliography": true,
+      "key": "ma2023smag",
+      "local_copies": [],
+      "title": "{A genomic catalogue of soil microbiomes boosts mining of biodiversity and genetic resources}"
     },
     {
       "cited_in": [
@@ -453,7 +644,8 @@
     },
     {
       "cited_in": [
-        "01_introduction.tex"
+        "01_introduction.tex",
+        "04_data_records.tex"
       ],
       "custody": "no_local_copy",
       "doi": "10.1038/nbt.1823",
@@ -461,6 +653,17 @@
       "key": "mixs",
       "local_copies": [],
       "title": "Minimum information about a marker gene sequence ({MIMARKS}) and minimum information about any ({x}) sequence ({MIxS}) specifications"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41587-020-0718-6",
+      "in_bibliography": true,
+      "key": "nayfach2021gem",
+      "local_copies": [],
+      "title": "A genomic catalog of {E}arth's microbiomes"
     },
     {
       "cited_in": [
@@ -565,9 +768,19 @@
     },
     {
       "cited_in": [
+        "02_methods.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1093/nar/gkac1078",
+      "in_bibliography": true,
+      "key": "progenomes3",
+      "local_copies": [],
+      "title": "{proGenomes3}: approaching one million accurately and consistently annotated high-quality prokaryotic genomes"
+    },
+    {
+      "cited_in": [
         "01_introduction.tex",
         "02_methods.tex",
-        "04_data_records.tex",
         "06_usage.tex"
       ],
       "custody": "no_local_copy",
@@ -575,7 +788,7 @@
       "in_bibliography": true,
       "key": "proteome_companion",
       "local_copies": [],
-      "title": "Widespread desert archaea harbour an export-enriched unknown protein repertoire"
+      "title": "Habitat sorts species and their protein families in the {Rub' al-Khali}"
     },
     {
       "cited_in": [
@@ -625,6 +838,18 @@
     },
     {
       "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1093/nar/gkad943",
+      "in_bibliography": true,
+      "key": "schmidt2024spire",
+      "local_copies": [],
+      "title": "{SPIRE}: a Searchable, Planetary-scale mIcrobiome {REsource}"
+    },
+    {
+      "cited_in": [
         "02_methods.tex"
       ],
       "custody": "no_local_copy",
@@ -636,8 +861,32 @@
     },
     {
       "cited_in": [
+        "01_introduction.tex",
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "",
+      "in_bibliography": true,
+      "key": "sereika2025",
+      "local_copies": [],
+      "title": "Genome-resolved long-read sequencing expands known microbial diversity across terrestrial habitats}, volume={10}, ISSN={2058-5276}, url={http://dx.doi.org/10.1038/s41564-025-02062-z}, DOI={10.1038/s41564-025-02062-z}, number={8}, journal={Nature Microbiology}, publisher={Springer Science and Business Media LLC}, author={Sereika, Mantas and Mussig, Aaron James and Jiang, Chenjing and Knudsen, Kalinka Sand and Jensen, Thomas Bygh Nymann and Petriglieri, Francesca and Yang, Yu and J\u00f8rgensen, Vibeke Rudkj\u00f8bing and Delogu, Francesco and S\u00f8rensen, Emil Aarre and Nielsen, Per Halkj\u00e6r and Singleton, Caitlin Margaret and Hugenholtz, Philip and Albertsen, Mads}, year={2025}, month=July, pages={2018\u20132030}"
+    },
+    {
+      "cited_in": [
+        "05_validation.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41592-023-02018-3",
+      "in_bibliography": true,
+      "key": "shaw2023skani",
+      "local_copies": [],
+      "title": "Fast and robust metagenomic sequence comparison through sparse chaining with skani"
+    },
+    {
+      "cited_in": [
         "02_methods.tex",
-        "03_knowledge_representation.tex"
+        "03_knowledge_representation.tex",
+        "sn-supplement.tex"
       ],
       "custody": "no_local_copy",
       "doi": "10.1145/2660517.2660523",
@@ -656,6 +905,17 @@
       "key": "silva",
       "local_copies": [],
       "title": "The {SILVA} ribosomal {RNA} gene database project: improved data processing and web-based tools"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "10.1038/s41586-025-09794-2",
+      "in_bibliography": true,
+      "key": "singleton2026microflora",
+      "local_copies": [],
+      "title": "The {Microflora Danica} atlas of {Danish} environmental microbiomes"
     },
     {
       "cited_in": [
@@ -693,6 +953,17 @@
     },
     {
       "cited_in": [
+        "01_introduction.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "",
+      "in_bibliography": true,
+      "key": "twin_companion",
+      "local_copies": [],
+      "title": "A causal-ontological digital twin of desert soil: genome-constrained scenarios of atmospheric hydrogen uptake"
+    },
+    {
+      "cited_in": [
         "03_knowledge_representation.tex"
       ],
       "custody": "no_local_copy",
@@ -701,6 +972,18 @@
       "key": "uo",
       "local_copies": [],
       "title": "The {Units} {Ontology}: a tool for integrating units of measurement in science"
+    },
+    {
+      "cited_in": [
+        "01_introduction.tex",
+        "06_usage.tex"
+      ],
+      "custody": "no_local_copy",
+      "doi": "",
+      "in_bibliography": true,
+      "key": "virome_companion",
+      "local_copies": [],
+      "title": "Host identity and viral {DNA} detection loss in {Empty Quarter} soils"
     },
     {
       "cited_in": [
