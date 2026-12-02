@@ -320,11 +320,16 @@
       "per_profile_bam_verification_status": "UNVERIFIED_REMOTE",
       "primary_quantifier": "Competitive read mapping (>=95% identity, >=75% aligned length) evaluated across primary covered-fraction breadth gates (0%, 10%, 20%, and 50%)",
       "product_family": "coverm_mapping",
+      "public_location": "this repository (summary table only)",
       "reference_composition": "5,438 Rub' al-Khali representatives + 301 external Thermoplasmatota reference genomes",
       "reference_genomes": 5739,
       "sites": 36,
       "summary_table_path": "metadata/cohorts/source/archaeal_competitive_mapping_summary.tsv",
       "summary_table_sha256": "dcdb60f4f6d11343917cbcc0b97021589fcb12b3817ef22ad1e612986cbc6689",
+      "used_by": {
+        "data": "02_methods.tex:388"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "proteome"
       ],
@@ -342,7 +347,12 @@
       "measured_function_inputs_sha256": "08d8b84ab7331e8bcc62fa6cf0539e4008e6399a39c4bb4f9da5fde3b29bd46a",
       "product_family": "coverm_mapping",
       "provenance_note": "Historical Trips 1-3 subset against the superseded 991-genome pre-release catalogue; never combine with the 5,438-representative catalogue.",
+      "public_location": "genome archive deposit (DOI pending)",
       "reference_genomes": 991,
+      "used_by": {
+        "data": "02_methods.tex:395"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data"
       ],
@@ -363,9 +373,14 @@
         "Length"
       ],
       "product_family": "coverm_mapping",
+      "public_location": "genome archive deposit (DOI pending)",
       "quantifier": "CoverM v0.6.1 (--min-read-percent-identity 95, --min-covered-fraction 0)",
       "reference_contigs": 2485945,
       "reference_genomes": 5438,
+      "used_by": {
+        "data": "02_methods.tex:20"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data"
       ],
@@ -377,19 +392,28 @@
       "core_read_depth_model_profiles": 545,
       "core_transect_profiles": 546,
       "full_matrix_verification_status": "UNVERIFIED_REMOTE",
+      "internal_location": {
+        "matrix_logical_uri": "shaheen://k10018/eq-ecology-mag-20261105/rebuild_20260729/picrust2_current_20260803/mag_ko/sample_by_mag_coverm_relative_abundance.npz"
+      },
       "matched_amplicon_profiles": 442,
       "matched_read_depth_model_profiles": 441,
       "matrix_bytes": 4097175,
-      "matrix_logical_uri": "shaheen://k10018/eq-ecology-mag-20261105/rebuild_20260729/picrust2_current_20260803/mag_ko/sample_by_mag_coverm_relative_abundance.npz",
       "matrix_profiles": 573,
       "matrix_sha256": "7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110",
       "nonzero_study_libraries": 550,
       "product_family": "coverm_mapping",
+      "public_location": "genome archive deposit (DOI pending)",
       "quantifier": "CoverM v0.7.0 genome relative abundance with unmapped fraction",
       "reference_genomes": 5438,
       "sample_index_sha256": "7d8e6e3e29dca5640f345f1fd8e8770d3536694551062e6089a27b6286265f60",
       "staged_qc_table_path": "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
       "staged_qc_table_sha256": "4a67ec42aafe7f1e9a05ff3264bf11c436abebc6c9f2c62402c1e0739c55d523",
+      "used_by": {
+        "data": "02_methods.tex:380",
+        "ecology": "main_oup.tex:342",
+        "proteome": "sorting_draft.tex:145"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology",
@@ -402,8 +426,14 @@
       "asserted_triples": 45707660,
       "modules": 16,
       "product_family": "knowledge_graph",
+      "public_location": "Zenodo, doi:10.5281/zenodo.23134168",
       "source_path": "evidence/kg-v3.0.1/manifest.json",
       "source_sha256": "bcffcf9991b6a505153bcd46e1858046f39f707492a3954858b75ab19e79b606",
+      "used_by": {
+        "data": "01_introduction.tex:13",
+        "ecology": "main_oup.tex:372"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data"
       ],
@@ -414,14 +444,21 @@
     "EQ-KO-LEGACY-ANALYTICAL-v0": {
       "counts_source": "metadata/metagenome/canonical/functional_feature_counts.json",
       "distinct_kos": 11395,
+      "internal_location": {
+        "sparse_matrix_logical_uri": "shaheen://k10018/eq-ecology-mag-20261105/rebuild_20260729/picrust2_current_20260803/mag_ko/mag_by_ko_presence_or_copy.npz",
+        "upstream_logical_uri": "ibex://c2014/rob/metagenomics/04_functional/repko_clean/results/rep_ko_v2.tsv"
+      },
       "product_family": "functional_ko_matrix",
       "provenance_note": "Frozen analytical KO matrix (rep_ko_v2.tsv) used for genome-resolved KO richness/Shannon and PICRUSt2 concordance projections in the companion ecology and proteome studies. Upstream caller and database versions are not asserted equivalent to the canonical 19,186,792-protein Bakta v1.12.0 / eggNOG-mapper v2.1.13 release product (EQ-PROT-BAKTA-v1.0.0) without byte- and locus-level reconciliation.",
+      "public_location": "genome archive deposit (DOI pending)",
       "rep_ko_v2_sha256": "af1b7761527691d587a49d005816d8c5eba44df2f28d154b10d3bcb130e721f8",
       "sequence_equivalence_with_bakta": "UNVERIFIED_SEPARATE_PRODUCTS",
       "shared_kos_with_picrust2": 8860,
       "source_genomes": 5438,
-      "sparse_matrix_logical_uri": "shaheen://k10018/eq-ecology-mag-20261105/rebuild_20260729/picrust2_current_20260803/mag_ko/mag_by_ko_presence_or_copy.npz",
-      "upstream_logical_uri": "ibex://c2014/rob/metagenomics/04_functional/repko_clean/results/rep_ko_v2.tsv",
+      "used_by": {
+        "data": "02_methods.tex:362"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology",
@@ -437,9 +474,18 @@
       "manifest_path": "metadata/metagenome/canonical/genome_manifest.tsv",
       "manifest_sha256": "835ded5ac9aee7e50be1405ebf5e9794a4382157b07d30a157d593e94b004bb5",
       "product_family": "genome_catalogue",
+      "public_location": "genome archive deposit (DOI pending)",
       "representatives": 5438,
       "total_bases": 20490828267,
       "total_contigs": 2485945,
+      "used_by": {
+        "data": "01_introduction.tex:5",
+        "ecology": "main_oup.tex:85",
+        "proteome": "sorting_draft.tex:30",
+        "twin": "main.tex:195",
+        "virome": "isme-main.tex:229"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology",
@@ -487,12 +533,17 @@
       "product_family": "trait_matrices_and_predictors",
       "protein_count": 20379930,
       "provenance_note": "Full-catalogue microTrait v1.0.0 trait/rule/HMM matrices and gRodon/optimalT continuous predictors across all 5,438 canonical representatives, computed on Shaheen III using dbCAN-HMMdb-V14. Upstream microtrait::extract.traits invokes fresh Prodigal v2.6.3 (-p meta) yielding 20,379,930 predicted ORFs, which is distinct from both the 19,186,792 Bakta v1.12.0 CDS product (EQ-PROT-BAKTA-v1.0.0) and the 20,451,986 Pyrodigal representative protein product (EQ-PROT-PYRODIGAL-REP-v1.0.0). Because aphA and phoN HMMs are absent from the upstream Zenodo microTrait HMM archive, 2,986 MAGs with phoA/phoD/phoX hits are recorded as confirmed phosphatase-positive (1) and 2,452 MAGs without phoA/phoD/phoX hits are recorded as safe NA (never coerced to 0).",
+      "public_location": "genome archive deposit (DOI pending)",
       "rule_matrix_path": "analysis/microtrait_20261110/results/rule_matrix.tsv.gz",
       "rule_matrix_sha256": "ac4992a8d937950ea3a43afdb02154b6f7f53cd5f53ce7728fbd6586a631d0b8",
       "sequence_equivalence_with_bakta": "UNVERIFIED_SEPARATE_PRODUCTS",
       "sequence_equivalence_with_pyrodigal": "UNVERIFIED_SEPARATE_PRODUCTS",
       "source_genomes": 5438,
       "total_bases": 20490828267,
+      "used_by": {
+        "data": "02_methods.tex:469"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology",
@@ -504,12 +555,18 @@
     "EQ-PH-SHARED-v1.0.1": {
       "admitted_measurements": 712,
       "product_family": "soil_chemistry",
+      "public_location": "this repository, metadata/ph/ and metadata/samples/ph/",
       "quarantined_date_provenance": 36,
       "quarantined_qc": 19,
       "recorded_measurements": 767,
       "source_path": "metadata/samples/ph/versions/EQ-PH-SHARED-v1.0.1/manifest.json",
       "source_sha256": "0902bfbd58b3a65469bebbe535f31fa9487ae0ccb4b9330c8b2d001bb9353602",
       "trip4_replicate2_reconciled": 156,
+      "used_by": {
+        "data": "02_methods.tex:198",
+        "ecology": "main_oup.tex:333"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology"
@@ -529,12 +586,20 @@
       "eggnog_annotated_proteins": 16119759,
       "functional_annotator": "eggNOG-mapper v2.1.13 (eggNOG v5.0.2, DIAMOND v2.0.15)",
       "gene_caller": "Bakta v1.12.0 (database v6.0, 2025-02-24)",
+      "gene_level_crosswalk": "EQ-PROT-CROSSWALK-v1.0.0",
       "product_family": "protein_annotations",
       "protein_count": 19186792,
       "proteins_with_ko": 8516493,
       "provenance_note": "Predicted by Bakta v1.12.0 on the 5,438 refined representative FASTAs (refined_mags.tar.gz). Distinct from the 20,451,986 Pyrodigal representative protein set associated with the same 5,438 representative genome identifiers; matching genome identifiers do not establish identical underlying FASTA sequence contents or retained contig coordinates, and sequence equivalence must not be asserted without per-locus reconciliation.",
+      "public_location": "genome archive deposit (DOI pending)",
       "sequence_equivalence_with_pyrodigal": "UNVERIFIED_SEPARATE_PRODUCTS",
       "source_genomes": 5438,
+      "used_by": {
+        "data": "02_methods.tex:19",
+        "ecology": "sup_oup.tex:111",
+        "proteome": "sorting_draft.tex:297"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology"
@@ -542,14 +607,59 @@
       "verification_status": "VERIFIED_LOCAL",
       "version_id": "EQ-PROT-BAKTA-v1.0.0"
     },
+    "EQ-PROT-CROSSWALK-v1.0.0": {
+      "bakta_cds": 19185632,
+      "bakta_cds_matched_to_pyrodigal_gene": 18187942,
+      "eggnog_records": 16119759,
+      "executed_on": "2026-11-23",
+      "genes_by_match_class": {
+        "exact": 16655771,
+        "none": 1898890,
+        "overlap": 365154,
+        "same_stop": 1532171
+      },
+      "internal_location": {
+        "full_per_gene_table": "shaheen:///project/k10018/empty-quarter/data/catalog/gene-crosswalk-20261123/"
+      },
+      "match_class_definitions": "exact: same contig, strand, start and end; same_stop: same contig, strand and stop position, different start; overlap: no shared stop, at least half of the gene overlaps a Bakta CDS; none: no counterpart",
+      "per_genome_table_path": "metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv",
+      "per_genome_table_sha256": "9dce8f70a32930e630b51d44219f9aff564284f9a15a41b63700342f6b9c2369",
+      "product_family": "protein_crosswalk",
+      "public_location": "genome archive deposit (DOI pending)",
+      "pyrodigal_genes": 20451986,
+      "relates": [
+        "EQ-PROT-PYRODIGAL-REP-v1.0.0",
+        "EQ-PROT-BAKTA-v1.0.0"
+      ],
+      "script_path": "metadata/cohorts/source/protein_crosswalk/xwalk.py",
+      "script_sha256": "5b17fb273e909acba3ed023503c7e82cb8af50101ab555995b71646e5076c28c",
+      "source_genomes": 5438,
+      "summary_path": "metadata/cohorts/source/protein_crosswalk/crosswalk_summary.txt",
+      "summary_sha256": "c48314f1582bbd1514089a10d95f268ba123b0f703c7de2572d9b34e65579432",
+      "used_by": {
+        "data": "02_methods.tex:360",
+        "proteome": "sorting_draft.tex:105"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
+      "used_by_papers": [
+        "data",
+        "proteome"
+      ],
+      "verification_status": "EXECUTED_SUMMARY_LOCAL_FULL_TABLE_REMOTE",
+      "version_id": "EQ-PROT-CROSSWALK-v1.0.0"
+    },
     "EQ-PROT-PYRODIGAL-REP-v1.0.0": {
       "concatenated_faa_bytes": 9269718729,
-      "concatenated_faa_logical_uri": "ibex://c2014/rob/metagenomics/06_darkmatter/orthogroups/all_rep_proteins.faa",
       "concatenated_faa_sha256": "32f776acca82e1e4c48a0f3f8f2d950cbd2d75e48518d754655baba3520e6cf2",
       "gene_caller": "Pyrodigal (single-genome mode with meta fallback on fragmented bins)",
+      "gene_level_crosswalk": "EQ-PROT-CROSSWALK-v1.0.0",
+      "internal_location": {
+        "concatenated_faa_logical_uri": "ibex://c2014/rob/metagenomics/06_darkmatter/orthogroups/all_rep_proteins.faa"
+      },
       "product_family": "protein_sequences",
       "protein_count": 20451986,
       "provenance_note": "Per-representative Pyrodigal protein calls associated with the same 5,438 representative genome identifiers, used for MMseqs2 50/80 orthogroups, the 106-profile microTrait HMM functional screen, and protein-family discovery screens. Matching genome identifiers do not establish identical underlying FASTA sequence contents or retained contig coordinates, and this product is maintained separately from EQ-PROT-BAKTA-v1.0.0.",
+      "public_location": "genome archive deposit (DOI pending)",
       "reconciliation_with_assembly_catalogue": {
         "assembly_catalogue_bin_mapped_proteins": 20379930,
         "assembly_catalogue_total_proteins": 753305533,
@@ -562,6 +672,12 @@
       },
       "sequence_equivalence_with_bakta": "UNVERIFIED_SEPARATE_PRODUCTS",
       "source_genomes": 5438,
+      "used_by": {
+        "data": "02_methods.tex:360",
+        "ecology": "main_oup.tex:342",
+        "proteome": "sorting_draft.tex:147"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "ecology",
         "proteome"
@@ -573,6 +689,7 @@
       "equivalence_with_canonical_gtdb_r232": "FROZEN_HISTORICAL_SNAPSHOT_NOT_IDENTICAL",
       "product_family": "genome_taxonomy_snapshot",
       "provenance_note": "Frozen analytical taxonomy snapshot used in the historical genome-resolved genus/order turnover and proteome scripts across the same 5,438 representative genome identifiers and identical CheckM2 quality metrics. Differs from canonical GTDB-Tk v2.7.2 / GTDB R232 strings on 1,898 of 5,438 genomes (0 domain, 247 phylum, 34 class, 220 order, 511 family, 1,124 genus, 46 species); maintained strictly as an analytical provenance record and never substituted for canonical gtdb_r232_classification.",
+      "public_location": "this repository, metadata/cohorts/",
       "reconciliation_table_path": "metadata/cohorts/taxonomy_snapshot_reconciliation.tsv",
       "reconciliation_table_sha256": "ec8674787123185fe3288a7ca1bd9854ef18cd1059eafd386c0727807a5fa66d",
       "reconciliation_with_canonical_gtdb_r232": {
@@ -610,6 +727,10 @@
       "source_genomes": 5438,
       "staged_source_path": "metadata/cohorts/source/legacy_analytical_genome_quality.tsv",
       "staged_source_sha256": "eaa687d9fed4e4062ea6655bf24194edd0514926b42cafe04c3ad4bfe034a7f5",
+      "used_by": {
+        "data": "02_methods.tex:290"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology",
@@ -627,9 +748,15 @@
       "lab_canonical_records": 725,
       "product_family": "soil_geochemistry",
       "pubchem_mapped_channels": 91,
+      "public_location": "this repository, metadata/geochemistry/ and metadata/xrf/",
       "reporting_channels": 93,
       "source_path": "analysis/xrf_audit/xrf_audit_summary.json",
       "source_sha256": "0d2338973f52914a6ff7ca5f0145b7d08268896adbb723102d97844b1001fb99",
+      "used_by": {
+        "data": "02_methods.tex:191",
+        "ecology": "main_oup.tex:121"
+      },
+      "used_by_note": "paper: manuscript file and line of the first sentence that uses the product; papers not listed do not cite this product in the manuscript files checked",
       "used_by_papers": [
         "data",
         "ecology"
@@ -695,9 +822,9 @@
   },
   "unresolved_and_pending_items": [
     {
-      "description": "Direct locus-by-locus sequence reconciliation between the 19,186,792 Bakta v1.12.0 proteins (EQ-PROT-BAKTA-v1.0.0) and the 20,451,986 Pyrodigal per-representative proteins (EQ-PROT-PYRODIGAL-REP-v1.0.0) associated with the same 5,438 representative genome identifiers has not been executed; matching genome identifiers do not establish identical underlying FASTA sequence contents or retained contig coordinates, and both products remain strictly separate.",
+      "description": "Gene-level crosswalk EQ-PROT-CROSSWALK-v1.0.0 executed on 23 Nov 2026 between the 20,451,986 Pyrodigal genes (EQ-PROT-PYRODIGAL-REP-v1.0.0) and the 19,185,632 Bakta coding sequences of EQ-PROT-BAKTA-v1.0.0 on the 5,438 representatives: exact 16,655,771, same stop 1,532,171, overlap 365,154, no counterpart 1,898,890. The two products are not sequence-equivalent and remain separate; the crosswalk transfers Bakta/eggNOG annotation to matched Pyrodigal genes.",
       "id": "UNRESOLVED-PROT-CALLER-RECONCILIATION",
-      "status": "UNVERIFIED_SEPARATE_PRODUCTS"
+      "status": "RESOLVED_CROSSWALK_EXECUTED"
     },
     {
       "description": "Canonical GTDB-Tk v2.7.2 / GTDB R232 taxonomy (refined_representatives.tsv) and the frozen analytical taxonomy snapshot (EQ-TAX-LEGACY-ANALYTICAL-v0) share the same 5,438 genome identifiers, identical CheckM2 quality metrics, and the exact same 237 Thermoplasmatota genomes, but differ on 1,898 whole strings (1,124 genus, 220 order). Re-running genus/order turnover decompositions and lineage summaries under canonical gtdb_r232_classification is tracked as a pending sensitivity audit.",

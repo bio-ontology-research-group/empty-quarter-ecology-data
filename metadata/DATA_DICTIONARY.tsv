@@ -191,12 +191,12 @@ evidence/controls/control_ground_truth.tsv	material_or_product	string	not applic
 evidence/controls/control_ground_truth.tsv	record_id	string	not applicable	never blank	Stable identifier for one author-confirmed control-design record.
 evidence/controls/control_ground_truth.tsv	status	string	not applicable	never blank	Evidence or curation status of the record.
 evidence/controls/control_ground_truth.tsv	workflow_stage	string	not applicable	never blank	Processing stage or stages in which the control participates.
-evidence/release/sample_ledger.tsv	amplicon_flag	Boolean	not applicable	never blank	Whether amplicon sequencing is recorded.
+evidence/release/sample_ledger.tsv	amplicon_flag	Boolean	not applicable	never blank	Historical master-sheet flag that 16S sequencing was planned or recorded during the laboratory work (1,009 of the 2,232 primary-site soil specimens); not the final outcome. Final outcomes: metadata/samples/specimen_assay_outcomes.tsv.
 evidence/release/sample_ledger.tsv	amplicon_sequencer	string	not applicable	blank when amplicon sequencing is absent or unspecified	Recorded amplicon sequencing platform category.
 evidence/release/sample_ledger.tsv	campaign_role	string	not applicable	never blank	Repeated-transect, Trip-1-only, or control role used in release accounting.
 evidence/release/sample_ledger.tsv	canonical_site_iri	IRI	not applicable	blank for unresolved controls	Canonical knowledge-graph IRI of the linked site.
 evidence/release/sample_ledger.tsv	canonical_site_label	string	not applicable	blank for unresolved controls	Preferred label of the linked site individual.
-evidence/release/sample_ledger.tsv	compartment	string	not applicable	blank for laboratory controls	Source compartment: Surface, Shallow, Deep, Rhizosphere, or plant, as applicable.
+evidence/release/sample_ledger.tsv	compartment	string	not applicable	blank for laboratory controls	Compartment as written in the master sheet (Surface, Deep, Rhizosphere, plant); see metadata/samples/compartment_vocabulary.tsv.
 evidence/release/sample_ledger.tsv	dna_concentration	number	ng/µL	blank when not measured	Recorded DNA concentration.
 evidence/release/sample_ledger.tsv	dna_expected_by_generator	Boolean	not applicable	never blank	Whether the DNA generator should create an extraction from this row.
 evidence/release/sample_ledger.tsv	dna_kit	string	not applicable	blank when undocumented	Recorded DNA extraction kit.
@@ -220,7 +220,7 @@ evidence/release/sample_ledger.tsv	source_row	integer	one-based row number	never
 evidence/release/sample_ledger.tsv	source_sheet	string	not applicable	blank only when the source has no sheet	Worksheet or source partition.
 evidence/release/sample_ledger.tsv	sra_run_count	integer	run accessions	never blank	Number of reconciled run accessions for the row.
 evidence/release/sample_ledger.tsv	trip	string	not applicable	never blank	Project campaign identifier, Trip1 through Trip5.
-evidence/release/sample_ledger.tsv	wgs_flag	Boolean	not applicable	never blank	Whether whole-genome shotgun sequencing is recorded.
+evidence/release/sample_ledger.tsv	wgs_flag	Boolean	not applicable	never blank	Historical master-sheet flag that shotgun sequencing was planned or recorded (143 of the 2,232 primary-site soil specimens); not the final outcome (547 shotgun libraries). Final outcomes: metadata/samples/specimen_assay_outcomes.tsv.
 evidence/release/sample_ledger.tsv	wgs_library_kit	string	not applicable	blank when WGS is absent or the kit is undocumented	Recorded WGS library-preparation kit.
 metadata/amplicon/combined_samplesheet_accessions.tsv	bioproject	string	not applicable	blank when no project mapping is available	Submitted amplicon BioProject identifier.
 metadata/amplicon/combined_samplesheet_accessions.tsv	biosample_accession	string	not applicable	blank when no public mapping is available	Submitted BioSample accession.
@@ -281,6 +281,11 @@ metadata/cohorts/shotgun_cohort_accounting.tsv	in_550_nonzero_mapped	integer	0 o
 metadata/cohorts/shotgun_cohort_accounting.tsv	sample	string	not applicable	never blank	Canonical shotgun library sample identifier.
 metadata/cohorts/shotgun_cohort_accounting.tsv	site	integer	1-64	never blank	Source site code (1-60 primary sites; 62 and 64 Trip 1 named sites).
 metadata/cohorts/shotgun_cohort_accounting.tsv	trip	integer	1-5	never blank	Sampling campaign number (Trip 1 through Trip 5).
+metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv	bakta_cds	integer	genes	never blank	Bakta coding sequences of the genome (EQ-PROT-BAKTA-v1.0.0).
+metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv	bakta_cds_matched	integer	genes	never blank	Bakta coding sequences matched to a Pyrodigal gene.
+metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv	eggnog_records	integer	records	never blank	eggNOG-mapper records of the genome.
+metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv	genome	string	not applicable	never blank	Representative genome identifier.
+metadata/cohorts/source/protein_crosswalk/crosswalk_by_genome.tsv	pyrodigal_genes	integer	genes	never blank	Pyrodigal genes of the genome (EQ-PROT-PYRODIGAL-REP-v1.0.0).
 metadata/controls/control_aliases.tsv	alias	string	not applicable	never blank	Alias as defined by the file-specific audit method.
 metadata/controls/control_aliases.tsv	alias_type	string	not applicable	never blank	Alias type as defined by the file-specific audit method.
 metadata/controls/control_aliases.tsv	entity_id	string	not applicable	never blank	Deterministic project identifier for the normalized entity.
@@ -435,7 +440,9 @@ metadata/geodata/trip5_geodata.tsv	Longitude	number	not applicable	never blank	L
 metadata/geodata/trip5_geodata.tsv	Site	string	not applicable	never blank	Site as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	calibration_pass	boolean	not applicable	never blank	Calibration pass as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	calibration_recorded	string	not applicable	never blank	Calibration recorded as defined by the file-specific audit method.
-metadata/ph/ph_accepted_measurements.tsv	compartment	string	not applicable	never blank	Compartment as defined by the file-specific audit method.
+metadata/ph/ph_accepted_measurements.tsv	compartment	string	not applicable	never blank	Compartment term of the pH generator (Surface, Deep, Rhizosphere); see compartment_label and metadata/samples/compartment_vocabulary.tsv.
+metadata/ph/ph_accepted_measurements.tsv	compartment_code	string	not applicable	never blank	Compartment code S, D or PR (metadata/samples/compartment_vocabulary.tsv).
+metadata/ph/ph_accepted_measurements.tsv	compartment_label	string	not applicable	never blank	Controlled compartment label: surface, shallow subsurface or root-adjacent (metadata/samples/compartment_vocabulary.tsv).
 metadata/ph/ph_accepted_measurements.tsv	date_status	string	not applicable	never blank	Date status as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	disposition	string	not applicable	never blank	Controlled outcome for an uncertain or inapplicable metadata claim.
 metadata/ph/ph_accepted_measurements.tsv	ecology_eligible	boolean	not applicable	never blank	Whether the audited row is admitted to the ecology analysis.
@@ -449,16 +456,21 @@ metadata/ph/ph_accepted_measurements.tsv	ph10_check_pass	boolean	not applicable	
 metadata/ph/ph_accepted_measurements.tsv	ph_value	number	pH (UO:0000196 where represented in RDF)	never blank	Admitted or audited archived-soil pH reading under the declared CaCl2 protocol.
 metadata/ph/ph_accepted_measurements.tsv	ph_value_raw	number	pH (UO:0000196 where represented in RDF)	never blank	Verbatim content of the workbook pH-reading cell.
 metadata/ph/ph_accepted_measurements.tsv	reason_codes	string	not applicable	blank means unknown or not applicable as bounded by row status	Semicolon-delimited machine-readable reasons for the row disposition.
-metadata/ph/ph_accepted_measurements.tsv	replicate	integer	not applicable	never blank	Replicate as defined by the file-specific audit method.
-metadata/ph/ph_accepted_measurements.tsv	sample_id	string	not applicable	never blank	Sample id as defined by the file-specific audit method.
+metadata/ph/ph_accepted_measurements.tsv	replicate	integer	not applicable	never blank	Field replicate of the measured specimen (Trip 4: 2).
+metadata/ph/ph_accepted_measurements.tsv	sample_id	string	not applicable	never blank	Identifier of the physical specimen (tube) that was measured. Trip 4: field replicate 2, as confirmed by the laboratory on 2026-09-10; other campaigns: as in the workbook.
 metadata/ph/ph_accepted_measurements.tsv	site	integer	not applicable	never blank	Site as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	slope_pass	boolean	not applicable	never blank	Slope pass as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	slope_percent	number	percent	never blank	Workbook-reported electrode slope percentage.
 metadata/ph/ph_accepted_measurements.tsv	source_row	integer	not applicable	never blank	Source row as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	source_sheet	string	not applicable	never blank	Source sheet as defined by the file-specific audit method.
-metadata/ph/ph_accepted_measurements.tsv	specimen_iri	string	not applicable	never blank	Specimen iri as defined by the file-specific audit method.
+metadata/ph/ph_accepted_measurements.tsv	specimen_iri	string	not applicable	never blank	Graph IRI of the physical specimen that was measured (see sample_id).
+metadata/ph/ph_accepted_measurements.tsv	specimen_link_evidence	string	not applicable	blank: link as recorded in the workbook	Identifier of the laboratory confirmation used for the specimen link.
+metadata/ph/ph_accepted_measurements.tsv	specimen_link_status	string	not applicable	never blank	confirmed_replicate_2_laboratory_record (Trip 4, measured), not_assayed_workbook_link_kept (two unmeasured Trip 4 rows) or as_recorded_in_workbook.
 metadata/ph/ph_accepted_measurements.tsv	trip	integer	not applicable	never blank	Trip as defined by the file-specific audit method.
 metadata/ph/ph_accepted_measurements.tsv	value_range_pass	boolean	not applicable	never blank	Value range pass as defined by the file-specific audit method.
+metadata/ph/ph_accepted_measurements.tsv	workbook_replicate	integer	not applicable	never blank	Field replicate as recorded in the pH workbook.
+metadata/ph/ph_accepted_measurements.tsv	workbook_sample_id	string	not applicable	never blank	Specimen identifier exactly as recorded in the pH workbook (Trip 4: replicate 1).
+metadata/ph/ph_accepted_measurements.tsv	workbook_specimen_iri	string	not applicable	never blank	Graph IRI of the specimen named in the workbook; differs from specimen_iri for 155 admitted Trip 4 values.
 metadata/ph/ph_entity_registry.tsv	canonical_key	string	not applicable	never blank	Canonical typed key used to mint the deterministic entity IRI.
 metadata/ph/ph_entity_registry.tsv	entity_iri	string	not applicable	never blank	Entity iri as defined by the file-specific audit method.
 metadata/ph/ph_entity_registry.tsv	entity_role	string	not applicable	never blank	Entity role as defined by the file-specific audit method.
@@ -475,7 +487,9 @@ metadata/ph/ph_measurement_sessions.tsv	slope_percent	number	percent	never blank
 metadata/ph/ph_measurement_sessions.tsv	trip	integer	not applicable	never blank	Trip as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	calibration_pass	boolean	not applicable	never blank	Calibration pass as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	calibration_recorded	string	not applicable	blank means unknown or not applicable as bounded by row status	Calibration recorded as defined by the file-specific audit method.
-metadata/ph/ph_observation_audit.tsv	compartment	string	not applicable	never blank	Compartment as defined by the file-specific audit method.
+metadata/ph/ph_observation_audit.tsv	compartment	string	not applicable	never blank	Compartment term of the pH generator (Surface, Deep, Rhizosphere); see compartment_label and metadata/samples/compartment_vocabulary.tsv.
+metadata/ph/ph_observation_audit.tsv	compartment_code	string	not applicable	never blank	Compartment code S, D or PR (metadata/samples/compartment_vocabulary.tsv).
+metadata/ph/ph_observation_audit.tsv	compartment_label	string	not applicable	never blank	Controlled compartment label: surface, shallow subsurface or root-adjacent (metadata/samples/compartment_vocabulary.tsv).
 metadata/ph/ph_observation_audit.tsv	date_status	string	not applicable	never blank	Date status as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	disposition	string	not applicable	never blank	Controlled outcome for an uncertain or inapplicable metadata claim.
 metadata/ph/ph_observation_audit.tsv	ecology_eligible	boolean	not applicable	never blank	Whether the audited row is admitted to the ecology analysis.
@@ -489,18 +503,31 @@ metadata/ph/ph_observation_audit.tsv	ph10_check_pass	boolean	not applicable	neve
 metadata/ph/ph_observation_audit.tsv	ph_value	number	pH (UO:0000196 where represented in RDF)	blank means unknown or not applicable as bounded by row status	Admitted or audited archived-soil pH reading under the declared CaCl2 protocol.
 metadata/ph/ph_observation_audit.tsv	ph_value_raw	string	pH (UO:0000196 where represented in RDF)	blank means unknown or not applicable as bounded by row status	Verbatim content of the workbook pH-reading cell.
 metadata/ph/ph_observation_audit.tsv	reason_codes	string	not applicable	blank means unknown or not applicable as bounded by row status	Semicolon-delimited machine-readable reasons for the row disposition.
-metadata/ph/ph_observation_audit.tsv	replicate	integer	not applicable	never blank	Replicate as defined by the file-specific audit method.
-metadata/ph/ph_observation_audit.tsv	sample_id	string	not applicable	never blank	Sample id as defined by the file-specific audit method.
+metadata/ph/ph_observation_audit.tsv	replicate	integer	not applicable	never blank	Field replicate of the measured specimen (Trip 4: 2).
+metadata/ph/ph_observation_audit.tsv	sample_id	string	not applicable	never blank	Identifier of the physical specimen (tube) that was measured. Trip 4: field replicate 2, as confirmed by the laboratory on 2026-09-10; other campaigns: as in the workbook.
 metadata/ph/ph_observation_audit.tsv	site	integer	not applicable	never blank	Site as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	slope_pass	boolean	not applicable	never blank	Slope pass as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	slope_percent	number	percent	blank means unknown or not applicable as bounded by row status	Workbook-reported electrode slope percentage.
 metadata/ph/ph_observation_audit.tsv	source_row	integer	not applicable	never blank	Source row as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	source_sheet	string	not applicable	never blank	Source sheet as defined by the file-specific audit method.
-metadata/ph/ph_observation_audit.tsv	specimen_iri	string	not applicable	never blank	Specimen iri as defined by the file-specific audit method.
+metadata/ph/ph_observation_audit.tsv	specimen_iri	string	not applicable	never blank	Graph IRI of the physical specimen that was measured (see sample_id).
+metadata/ph/ph_observation_audit.tsv	specimen_link_evidence	string	not applicable	blank: link as recorded in the workbook	Identifier of the laboratory confirmation used for the specimen link.
+metadata/ph/ph_observation_audit.tsv	specimen_link_status	string	not applicable	never blank	confirmed_replicate_2_laboratory_record (Trip 4, measured), not_assayed_workbook_link_kept (two unmeasured Trip 4 rows) or as_recorded_in_workbook.
 metadata/ph/ph_observation_audit.tsv	trip	integer	not applicable	never blank	Trip as defined by the file-specific audit method.
 metadata/ph/ph_observation_audit.tsv	value_range_pass	boolean	not applicable	never blank	Value range pass as defined by the file-specific audit method.
+metadata/ph/ph_observation_audit.tsv	workbook_replicate	integer	not applicable	never blank	Field replicate as recorded in the pH workbook.
+metadata/ph/ph_observation_audit.tsv	workbook_sample_id	string	not applicable	never blank	Specimen identifier exactly as recorded in the pH workbook (Trip 4: replicate 1).
+metadata/ph/ph_observation_audit.tsv	workbook_specimen_iri	string	not applicable	never blank	Graph IRI of the specimen named in the workbook; differs from specimen_iri for 155 admitted Trip 4 values.
 metadata/relic-dna/PMA_ASV_table.tsv	<sample column>	non-negative integer	read counts	blank is not expected	ASV count for a treated, untreated, or control aliquot.
 metadata/relic-dna/PMA_ASV_table.tsv	ASV_ID	string	not applicable	never blank	ASV identifier in the paired PMA experiment.
+metadata/samples/compartment_vocabulary.tsv	code	string	not applicable	never blank	Compartment code used in specimen identifiers: S, D, PR.
+metadata/samples/compartment_vocabulary.tsv	files_and_columns	string	not applicable	never blank	Semicolon-separated path:column list where the synonym occurs.
+metadata/samples/compartment_vocabulary.tsv	graph_class_iri	string	not applicable	never blank	Class of the knowledge graph for specimens of the compartment.
+metadata/samples/compartment_vocabulary.tsv	graph_class_label	string	not applicable	never blank	rdfs:label of that class.
+metadata/samples/compartment_vocabulary.tsv	identifier_letter	string	not applicable	never blank	Letters that encode the compartment in specimen identifiers.
+metadata/samples/compartment_vocabulary.tsv	occurrences	integer	not applicable	never blank	Number of file-column pairs in which the synonym occurs.
+metadata/samples/compartment_vocabulary.tsv	recommended_label	string	not applicable	never blank	Label to use in new tables and text: surface, shallow subsurface, root-adjacent.
+metadata/samples/compartment_vocabulary.tsv	synonym	string	not applicable	never blank	A compartment term found in a released table.
 metadata/samples/environmental_measurement_corrections.tsv	corrected_field	string	not applicable	never blank	Corrected field as defined by the file-specific audit method.
 metadata/samples/environmental_measurement_corrections.tsv	corrected_value	string	not applicable	blank means unknown or not applicable as bounded by row status	Corrected value as defined by the file-specific audit method.
 metadata/samples/environmental_measurement_corrections.tsv	original_field	string	not applicable	never blank	Original field as defined by the file-specific audit method.
@@ -510,6 +537,15 @@ metadata/samples/environmental_measurement_corrections.tsv	site	string	not appli
 metadata/samples/environmental_measurement_corrections.tsv	source_file	string	not applicable	never blank	Source file as defined by the file-specific audit method.
 metadata/samples/environmental_measurement_corrections.tsv	source_row	integer	not applicable	never blank	Source row as defined by the file-specific audit method.
 metadata/samples/environmental_measurement_corrections.tsv	status	string	not applicable	never blank	Evidence or curation status of the record.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	amplicon_status_column	string	not applicable	never blank	Workbook column of amplicon_status_raw.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	amplicon_status_raw	string	not applicable	blank: empty cell	16S PCR or library status cell as written.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	dna_status_raw	string	not applicable	blank: empty cell	DNA-extraction status cell as written.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	record_order	integer	not applicable	never blank	Order in which the records were read.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	source_row	integer	not applicable	never blank	Spreadsheet row number.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	source_sheet	string	not applicable	never blank	Sheet of the workbook.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	source_workbook	string	not applicable	never blank	Laboratory workbook file name.
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	specimen_id	string	not applicable	never blank	Specimen identifier (Trip 4 rows: S prefix added to the workbook name).
+metadata/samples/laboratory_records/amplicon_laboratory_status.tsv	trip	integer	not applicable	never blank	Sampling campaign, 1 to 5.
 metadata/samples/plants.tsv	Compartment	string	not applicable	never blank	Record type; plant for this table.
 metadata/samples/plants.tsv	Identifier	string	not applicable	never blank	Plant-record identifier.
 metadata/samples/plants.tsv	Site	string	not applicable	never blank	Source site identifier.
@@ -532,6 +568,30 @@ metadata/samples/site_iri_registry.tsv	note	string	not applicable	never blank	Re
 metadata/samples/site_iri_registry.tsv	site_iri	IRI	not applicable	never blank	Stable site IRI assigned to the label.
 metadata/samples/site_iri_registry.tsv	site_label	string	not applicable	never blank	Exact named-site label consumed by the site generator.
 metadata/samples/site_iri_registry.tsv	status	string	not applicable	never blank	Registry disposition.
+metadata/samples/specimen_assay_outcomes.tsv	amplicon_profile_count	integer	not applicable	never blank	Number of canonical profiles of the specimen, aliquots included.
+metadata/samples/specimen_assay_outcomes.tsv	amplicon_profile_reads_max	integer	reads	blank: no profile	Reads of the specimen's largest canonical profile.
+metadata/samples/specimen_assay_outcomes.tsv	amplicon_workflow_exit	string	not applicable	blank: not a primary-site soil specimen	Step at which the specimen left the 16S workflow: not_extracted, no_material, no_record, extracted_no_PCR_band, PCR_band_no_profile, extracted_not_processed, profile_below_1000_reads, retained_profile.
+metadata/samples/specimen_assay_outcomes.tsv	amplicon_workflow_exit_table_column	string	not applicable	blank: not a primary-site soil specimen	Column of the manuscript 16S workflow-outcome table: No extract, No PCR product, No profile, Below 1,000 reads, Retained profile.
+metadata/samples/specimen_assay_outcomes.tsv	campaign_role	string	not applicable	never blank	core_sites_1_60, trip1_only_nonrevisited or laboratory_control.
+metadata/samples/specimen_assay_outcomes.tsv	compartment_code	string	not applicable	blank: plant or control	S, D or PR (metadata/samples/compartment_vocabulary.tsv).
+metadata/samples/specimen_assay_outcomes.tsv	compartment_label	string	not applicable	blank: plant or control	surface, shallow subsurface or root-adjacent.
+metadata/samples/specimen_assay_outcomes.tsv	has_accepted_ph	boolean	not applicable	never blank	Admitted pH value on this physical tube (metadata/ph/, EQ-PH-SHARED-v1.0.1).
+metadata/samples/specimen_assay_outcomes.tsv	has_any_amplicon_profile	boolean	not applicable	never blank	At least one biological profile of this specimen (or of a reprocessed aliquot) in the canonical feature table of 1,271 profiles.
+metadata/samples/specimen_assay_outcomes.tsv	has_lab_xrf	boolean	not applicable	never blank	Laboratory XRF record for this tube (metadata/geochemistry/xrf_lab_table_trips1-4.tsv or xrf_lab_table_filtered.tsv).
+metadata/samples/specimen_assay_outcomes.tsv	has_retained_amplicon_profile	boolean	not applicable	never blank	Specimen in the 1,186-specimen amplicon cohort (metadata/cohorts/source/included_samples_1186.tsv).
+metadata/samples/specimen_assay_outcomes.tsv	has_shotgun_library	boolean	not applicable	never blank	Specimen in the 551-library shotgun accounting (metadata/cohorts/shotgun_cohort_accounting.tsv).
+metadata/samples/specimen_assay_outcomes.tsv	in_546_core_transect	boolean	not applicable	never blank	Shotgun library in the 546 core-transect set.
+metadata/samples/specimen_assay_outcomes.tsv	is_control	boolean	not applicable	never blank	Laboratory control row of the catalogue.
+metadata/samples/specimen_assay_outcomes.tsv	lab_16S_library_sequenced	boolean	not applicable	blank: Trips 4-5 or not a primary-site soil specimen	Trips 1-3 laboratory book records the 16S library as Sequenced.
+metadata/samples/specimen_assay_outcomes.tsv	lab_16S_pcr_status	string	not applicable	blank: no PCR record or not a primary-site soil specimen	16S PCR in the laboratory records: band, no_band, not_sequenced.
+metadata/samples/specimen_assay_outcomes.tsv	lab_extract_status	string	not applicable	blank: not a primary-site soil specimen	DNA extract in the laboratory records: yes; yes (inferred from 16S library); yes (inferred from 16S profile); not_extracted; depleted_or_not_found; not_recorded.
+metadata/samples/specimen_assay_outcomes.tsv	legacy_mastersheet_amplicon_flag	boolean	not applicable	never blank	Historical master-sheet flag that 16S sequencing was planned or recorded (catalogue column amplicon_flag); not the final outcome.
+metadata/samples/specimen_assay_outcomes.tsv	legacy_mastersheet_wgs_flag	boolean	not applicable	never blank	Historical master-sheet flag that shotgun sequencing was planned or recorded (catalogue column wgs_flag); not the final outcome.
+metadata/samples/specimen_assay_outcomes.tsv	primary_site_soil	boolean	not applicable	never blank	Soil specimen of one of the 60 primary sites (the 2,232 specimens of the manuscript coverage tables).
+metadata/samples/specimen_assay_outcomes.tsv	record_type	string	not applicable	never blank	soil, plant or laboratory_control.
+metadata/samples/specimen_assay_outcomes.tsv	sample_id	string	not applicable	never blank	Specimen identifier of the specimen catalogue (evidence/release/sample_ledger.tsv).
+metadata/samples/specimen_assay_outcomes.tsv	site	string	not applicable	never blank	Source site code of the catalogue (Control for laboratory controls).
+metadata/samples/specimen_assay_outcomes.tsv	trip	integer	not applicable	never blank	Sampling campaign, 1 to 5.
 metadata/samplesheets/additional_fastqs_v2.tsv	FASTQ Paths	string	not applicable	never blank	Fastq paths as defined by the file-specific audit method.
 metadata/samplesheets/additional_fastqs_v2.tsv	Sample Name	string	not applicable	never blank	Sample name as defined by the file-specific audit method.
 metadata/samplesheets/trip1-2023.tsv	biome	string	not applicable	never blank	Biome as defined by the file-specific audit method.
@@ -621,6 +681,21 @@ ontology/mapped_taxonomy_corrected.tsv	Name	string	not applicable	never blank	Ta
 ontology/mapped_taxonomy_corrected.tsv	Rank	string	not applicable	never blank	One of the seven represented taxonomic ranks.
 ontology/mapped_taxonomy_corrected.tsv	Taxon String	string	not applicable	never blank	Source semicolon-delimited lineage to which this rank-level mapping belongs.
 ontology/rubalkhali_measurements.owl	RAK_2000004	number	pascals (UO:0000110)	absent when source pressure is unrecorded	Field atmospheric pressure converted from the source pressure_mbar value by multiplying by 100.
+paper/updated_tables/assay_coverage_table.tsv	collected	integer	specimens	never blank	Primary-site soil specimens collected.
+paper/updated_tables/assay_coverage_table.tsv	compartment	string	not applicable	never blank	Surface, Shallow subsurface, Root-adjacent or All.
+paper/updated_tables/assay_coverage_table.tsv	profile_pct	integer	percent	never blank	profile_specimens as percent of collected, rounded.
+paper/updated_tables/assay_coverage_table.tsv	profile_specimens	integer	specimens	never blank	Specimens with a retained 16S profile.
+paper/updated_tables/assay_coverage_table.tsv	shotgun_pct	integer	percent	never blank	shotgun_specimens as percent of collected, rounded.
+paper/updated_tables/assay_coverage_table.tsv	shotgun_specimens	integer	specimens	never blank	Specimens with a shotgun library.
+paper/updated_tables/assay_coverage_table.tsv	trip	string	not applicable	never blank	Campaign 1-5 or All.
+paper/updated_tables/missingness_table.tsv	Below 1,000 reads	integer	specimens	never blank	Canonical profile below 1,000 reads.
+paper/updated_tables/missingness_table.tsv	Collected	integer	specimens	never blank	Primary-site soil specimens collected.
+paper/updated_tables/missingness_table.tsv	No PCR product	integer	specimens	never blank	Extract without a band after the first PCR.
+paper/updated_tables/missingness_table.tsv	No extract	integer	specimens	never blank	Not extracted, no soil left or no extraction record.
+paper/updated_tables/missingness_table.tsv	No profile	integer	specimens	never blank	Extract without a recorded PCR failure and without a canonical profile.
+paper/updated_tables/missingness_table.tsv	Retained profile	integer	specimens	never blank	Specimen in the 1,186 cohort.
+paper/updated_tables/missingness_table.tsv	no_profile_with_sequenced_library_record	integer	specimens	never blank	Of No profile: Trips 1-3 laboratory book records a sequenced 16S library.
+paper/updated_tables/missingness_table.tsv	trip	string	not applicable	never blank	Campaign 1-5 or All.
 metadata/metagenome/canonical/ena_genome_accessions.tsv	genome	string	not applicable	never blank	Refined bin identifier; representatives match mag in refined_representatives.tsv.
 metadata/metagenome/canonical/ena_genome_accessions.tsv	sample	string	not applicable	never blank	Source library/sample code; retained verbatim.
 metadata/metagenome/canonical/ena_genome_accessions.tsv	is_representative	integer	not applicable	never blank	1 for one of the 5,438 dRep species representatives; 0 otherwise.
@@ -637,6 +712,11 @@ metadata/metagenome/canonical/genome_manifest.tsv	bytes	integer	bytes	never blan
 metadata/metagenome/canonical/genome_manifest.tsv	sha256	hexadecimal string	not applicable	never blank	SHA-256 of the exact uncompressed FASTA bytes.
 metadata/metagenome/canonical/genome_manifest.tsv	contigs	integer	contigs	never blank	FASTA sequence count, checked against refined-bin CheckM2.
 metadata/metagenome/canonical/genome_manifest.tsv	bases	integer	bp	never blank	FASTA sequence length sum, checked against refined-bin CheckM2.
+metadata/metagenome/canonical/genome_quality_flags.tsv	mag	string	not applicable	never blank	Identifier of a representative in the actual refined dRep output.
+metadata/metagenome/canonical/genome_quality_flags.tsv	gunc_status	string	not applicable	never blank	unscored when reference_representation_score is below 0.3; otherwise pass or flagged following pass.GUNC.
+metadata/metagenome/canonical/genome_quality_flags.tsv	probable_laboratory_contaminant	integer	not applicable	never blank	1 for a genome judged to derive from a laboratory standard and not from soil; 0 otherwise.
+metadata/metagenome/canonical/genome_quality_flags.tsv	mimag_boundary_case	integer	not applicable	never blank	1 for the representative with CheckM2 contamination of exactly 10%; 0 otherwise.
+metadata/metagenome/canonical/genome_quality_flags.tsv	note	string	not applicable	blank: no remark	Evidence for a flag; blank when there is no remark.
 metadata/metagenome/canonical/gunc_progenomes3.tsv	genome	string	not applicable	never blank	Refined bin identifier; representatives match mag in refined_representatives.tsv.
 metadata/metagenome/canonical/gunc_progenomes3.tsv	sample	string	not applicable	never blank	Source library/sample code; retained verbatim.
 metadata/metagenome/canonical/gunc_progenomes3.tsv	is_representative	integer	not applicable	never blank	1 for one of the 5,438 dRep species representatives; 0 otherwise.
@@ -667,7 +747,7 @@ metadata/metagenome/canonical/library_metadata.tsv	experiment_accession	string	n
 metadata/metagenome/canonical/library_metadata.tsv	assembly_accession	string	not applicable	blank: library yielded no contigs (51Sr1, F5Dr1)	ENA analysis accession of the primary metagenome assembly.
 metadata/metagenome/canonical/refined_representatives.tsv	mag	string	not applicable	never blank	Identifier of a representative in the actual refined dRep output.
 metadata/metagenome/canonical/refined_representatives.tsv	sample	string	not applicable	never blank	Source library/sample code; retained verbatim.
-metadata/metagenome/canonical/refined_representatives.tsv	strategy	string	not applicable	never blank	Source binning strategy: single_sample or self_supervised.
+metadata/metagenome/canonical/refined_representatives.tsv	strategy	string	not applicable	blank: not recorded for the 44 representatives of library 48PRr1, whose bins are named <sample>__SemiBin_<n> without a strategy label and have no source path in the membership table	Source binning strategy: single_sample or self_supervised.
 metadata/metagenome/canonical/refined_representatives.tsv	bin	string	not applicable	never blank	Parent bin label retained from the pickup catalogue membership table.
 metadata/metagenome/canonical/refined_representatives.tsv	refined_sub	integer	not applicable	never blank	1 identifies a refined _sub representative; 0 identifies other representatives.
 metadata/metagenome/canonical/refined_representatives.tsv	trip	integer	not applicable	never blank	Sampling campaign number, 1 through 5.

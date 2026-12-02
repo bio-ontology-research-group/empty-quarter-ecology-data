@@ -68,6 +68,9 @@ FIELDS = {
     "reference_representation_score": ("decimal", "score from 0 to 1", "GUNC reference representation score."),
     "pass.GUNC": ("boolean string", "not applicable", "GUNC v1.1.1 default verdict (clade separation score at most 0.45): True or False."),
     "gunc_status": ("string", "not applicable", "unscored when reference_representation_score is below 0.3; otherwise pass or flagged following pass.GUNC."),
+    "probable_laboratory_contaminant": ("integer", "not applicable", "1 for a genome judged to derive from a laboratory standard and not from soil; 0 otherwise."),
+    "mimag_boundary_case": ("integer", "not applicable", "1 for the representative with CheckM2 contamination of exactly 10%; 0 otherwise."),
+    "note": ("string", "not applicable", "Evidence for a flag; blank when there is no remark."),
 }
 
 GUNC_SOURCE = SOURCE + "/gunc/GUNC.progenomes_3.maxCSS_level.tsv"
@@ -160,6 +163,9 @@ MISSING = {
     "assembly_accession": "blank: library yielded no contigs (51Sr1, F5Dr1)",
     **{field: "blank: not deposited as a MAG (non-representative bin, or 48Dr2__self_SemiBin_25 at 10% contamination)"
        for field in ("mag_sample_accession", "mag_assembly_accession", "gca_accession", "sequence_accessions")},
+    "note": "blank: no remark",
+    "strategy": ("blank: not recorded for the 44 representatives of library 48PRr1, whose bins are named "
+                 "<sample>__SemiBin_<n> without a strategy label and have no source path in the membership table"),
 }
 
 

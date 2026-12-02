@@ -1,0 +1,1885 @@
+specimen_id	trip	record_order	source_workbook	source_sheet	source_row	dna_status_raw	amplicon_status_raw	amplicon_status_column
+1Dr1	1	1	EmptyQuarterSamples_All.xlsx	Trip1	2	Measured	Gel done	16S library
+1Dr2	1	2	EmptyQuarterSamples_All.xlsx	Trip1	3	Measured	Gel done	16S library
+1Dr3	1	3	EmptyQuarterSamples_All.xlsx	Trip1	4	Measured	Sequenced	16S library
+1Sr1	1	4	EmptyQuarterSamples_All.xlsx	Trip1	5	Measured	Gel done	16S library
+1Sr2	1	5	EmptyQuarterSamples_All.xlsx	Trip1	6	Measured	Sequenced	16S library
+1Sr3	1	6	EmptyQuarterSamples_All.xlsx	Trip1	7	Measured	Gel done	16S library
+1PRr1	1	7	EmptyQuarterSamples_All.xlsx	Trip1	8	Measured	No band	16S library
+1PRr2	1	8	EmptyQuarterSamples_All.xlsx	Trip1	9	Measured	Gel done	16S library
+1PRr3	1	9	EmptyQuarterSamples_All.xlsx	Trip1	10	Measured	Gel done	16S library
+2Dr1	1	10	EmptyQuarterSamples_All.xlsx	Trip1	11	Measured	Gel done	16S library
+2Dr2	1	11	EmptyQuarterSamples_All.xlsx	Trip1	12	Measured	Sequenced	16S library
+2Dr3	1	12	EmptyQuarterSamples_All.xlsx	Trip1	13	Measured	Gel done	16S library
+2Sr1	1	13	EmptyQuarterSamples_All.xlsx	Trip1	14	Measured	Sequenced	16S library
+2Sr2	1	14	EmptyQuarterSamples_All.xlsx	Trip1	15	Not started	Sequenced	16S library
+2Sr3	1	15	EmptyQuarterSamples_All.xlsx	Trip1	16	Measured	Gel done	16S library
+2PRr1	1	16	EmptyQuarterSamples_All.xlsx	Trip1	17	Measured	Sequenced	16S library
+2PRr2	1	17	EmptyQuarterSamples_All.xlsx	Trip1	18	Measured	Gel done	16S library
+2PRr3	1	18	EmptyQuarterSamples_All.xlsx	Trip1	19	Not started	Sequenced	16S library
+3Dr1	1	19	EmptyQuarterSamples_All.xlsx	Trip1	20	NOT FOUND	Gel done	16S library
+3Dr2	1	20	EmptyQuarterSamples_All.xlsx	Trip1	21	Measured	Gel done	16S library
+3Dr3	1	21	EmptyQuarterSamples_All.xlsx	Trip1	22	Measured	Sequenced	16S library
+3Sr1	1	22	EmptyQuarterSamples_All.xlsx	Trip1	23	Measured	Sequenced	16S library
+3Sr2	1	23	EmptyQuarterSamples_All.xlsx	Trip1	24	Measured	No band	16S library
+3Sr3	1	24	EmptyQuarterSamples_All.xlsx	Trip1	25	Measured	Gel done	16S library
+3PRr1	1	25	EmptyQuarterSamples_All.xlsx	Trip1	26	Measured	Gel done	16S library
+3PRr2	1	26	EmptyQuarterSamples_All.xlsx	Trip1	27	Measured	Sequenced	16S library
+3PRr3	1	27	EmptyQuarterSamples_All.xlsx	Trip1	28	Measured	Gel done	16S library
+4Dr1	1	28	EmptyQuarterSamples_All.xlsx	Trip1	29	Measured	Sequenced	16S library
+4Dr2	1	29	EmptyQuarterSamples_All.xlsx	Trip1	30	Measured	Gel done	16S library
+4Dr3	1	30	EmptyQuarterSamples_All.xlsx	Trip1	31	Measured	Gel done	16S library
+4Sr1	1	31	EmptyQuarterSamples_All.xlsx	Trip1	32	Measured	Gel done	16S library
+4Sr2	1	32	EmptyQuarterSamples_All.xlsx	Trip1	33	Not started	Sequenced	16S library
+4Sr3	1	33	EmptyQuarterSamples_All.xlsx	Trip1	34	Measured	No band	16S library
+4PRr1	1	34	EmptyQuarterSamples_All.xlsx	Trip1	35	Measured	Gel done	16S library
+4PRr2	1	35	EmptyQuarterSamples_All.xlsx	Trip1	36	Measured	Gel done	16S library
+4PRr3	1	36	EmptyQuarterSamples_All.xlsx	Trip1	37	Depleted	Gel done	16S library
+5Dr1	1	37	EmptyQuarterSamples_All.xlsx	Trip1	38	Done	Gel done	16S library
+5Dr2	1	38	EmptyQuarterSamples_All.xlsx	Trip1	39	Measured	Sequenced	16S library
+5Dr3	1	39	EmptyQuarterSamples_All.xlsx	Trip1	40	Not started	Sequenced	16S library
+5Sr1	1	40	EmptyQuarterSamples_All.xlsx	Trip1	41	Measured	Gel done	16S library
+5Sr2	1	41	EmptyQuarterSamples_All.xlsx	Trip1	42	Measured	Sequenced	16S library
+5Sr3	1	42	EmptyQuarterSamples_All.xlsx	Trip1	43	Measured	Gel done	16S library
+5PRr1	1	43	EmptyQuarterSamples_All.xlsx	Trip1	44	NOT FOUND	Sequenced	16S library
+5PRr2	1	44	EmptyQuarterSamples_All.xlsx	Trip1	45	NOT FOUND	Sequenced	16S library
+5PRr3	1	45	EmptyQuarterSamples_All.xlsx	Trip1	46	NOT FOUND	Sequenced	16S library
+6Dr1	1	46	EmptyQuarterSamples_All.xlsx	Trip1	47	Measured	Gel done	16S library
+6Dr2	1	47	EmptyQuarterSamples_All.xlsx	Trip1	48	Not started	Sequenced	16S library
+6Dr3	1	48	EmptyQuarterSamples_All.xlsx	Trip1	49	Measured	Sequenced	16S library
+6Sr1	1	49	EmptyQuarterSamples_All.xlsx	Trip1	50	Measured	Sequenced	16S library
+6Sr2	1	50	EmptyQuarterSamples_All.xlsx	Trip1	51	Measured	Gel done	16S library
+6Sr3	1	51	EmptyQuarterSamples_All.xlsx	Trip1	52	Not started	Sequenced	16S library
+6PRr1	1	52	EmptyQuarterSamples_All.xlsx	Trip1	53	Measured	Sequenced	16S library
+6PRr2	1	53	EmptyQuarterSamples_All.xlsx	Trip1	54	Measured	Gel done	16S library
+6PRr3	1	54	EmptyQuarterSamples_All.xlsx	Trip1	55	Not started	Sequenced	16S library
+7Dr1	1	55	EmptyQuarterSamples_All.xlsx	Trip1	56		Sequenced	16S library
+7Dr2	1	56	EmptyQuarterSamples_All.xlsx	Trip1	57	Measured	Gel done	16S library
+7Dr3	1	57	EmptyQuarterSamples_All.xlsx	Trip1	58	Not started	Sequenced	16S library
+7Sr1	1	58	EmptyQuarterSamples_All.xlsx	Trip1	59	Measured	Gel done	16S library
+7Sr2	1	59	EmptyQuarterSamples_All.xlsx	Trip1	60	Measured	Gel done	16S library
+7Sr3	1	60	EmptyQuarterSamples_All.xlsx	Trip1	61	Measured	Sequenced	16S library
+7PRr1	1	61	EmptyQuarterSamples_All.xlsx	Trip1	62	Done	Sequenced	16S library
+7PRr2	1	62	EmptyQuarterSamples_All.xlsx	Trip1	63	Measured	Sequenced	16S library
+7PRr3	1	63	EmptyQuarterSamples_All.xlsx	Trip1	64	Not started	Sequenced	16S library
+8Dr1	1	64	EmptyQuarterSamples_All.xlsx	Trip1	65	Measured	Sequenced	16S library
+8Dr2	1	65	EmptyQuarterSamples_All.xlsx	Trip1	66	Measured	Gel done	16S library
+8Dr3	1	66	EmptyQuarterSamples_All.xlsx	Trip1	67	Not started	Sequenced	16S library
+8Sr1	1	67	EmptyQuarterSamples_All.xlsx	Trip1	68	Not started	Sequenced	16S library
+8Sr2	1	68	EmptyQuarterSamples_All.xlsx	Trip1	69	Measured	Sequenced	16S library
+8Sr3	1	69	EmptyQuarterSamples_All.xlsx	Trip1	70	Measured	Gel done	16S library
+8PRr1	1	70	EmptyQuarterSamples_All.xlsx	Trip1	71	Measured	Sequenced	16S library
+8PRr2	1	71	EmptyQuarterSamples_All.xlsx	Trip1	72	Measured	Sequenced	16S library
+8PRr3	1	72	EmptyQuarterSamples_All.xlsx	Trip1	73	Measured	Gel done	16S library
+9Dr1	1	73	EmptyQuarterSamples_All.xlsx	Trip1	74	Measured	Gel done	16S library
+9Dr2	1	74	EmptyQuarterSamples_All.xlsx	Trip1	75	Not started	Sequenced	16S library
+9Dr3	1	75	EmptyQuarterSamples_All.xlsx	Trip1	76	Done	Gel done	16S library
+9Sr1	1	76	EmptyQuarterSamples_All.xlsx	Trip1	77	Measured	Gel done	16S library
+9Sr2	1	77	EmptyQuarterSamples_All.xlsx	Trip1	78	Done	Gel done	16S library
+9Sr3	1	78	EmptyQuarterSamples_All.xlsx	Trip1	79	Done	Gel done	16S library
+9PRr1	1	79	EmptyQuarterSamples_All.xlsx	Trip1	80	Not started	Sequenced	16S library
+9PRr2	1	80	EmptyQuarterSamples_All.xlsx	Trip1	81	Measured	Gel done	16S library
+9PRr3	1	81	EmptyQuarterSamples_All.xlsx	Trip1	82	Measured	Gel done	16S library
+10Dr1	1	82	EmptyQuarterSamples_All.xlsx	Trip1	83	Measured	Gel done	16S library
+10Dr2	1	83	EmptyQuarterSamples_All.xlsx	Trip1	84	Measured	Gel done	16S library
+10Dr3	1	84	EmptyQuarterSamples_All.xlsx	Trip1	85	Not started	Sequenced	16S library
+10Sr1	1	85	EmptyQuarterSamples_All.xlsx	Trip1	86	Not started	Sequenced	16S library
+10Sr2	1	86	EmptyQuarterSamples_All.xlsx	Trip1	87	Measured	Gel done	16S library
+10Sr3	1	87	EmptyQuarterSamples_All.xlsx	Trip1	88	Measured	Gel done	16S library
+10PRr1	1	88	EmptyQuarterSamples_All.xlsx	Trip1	89	Not started	Sequenced	16S library
+10PRr2	1	89	EmptyQuarterSamples_All.xlsx	Trip1	90	Measured	Gel done	16S library
+10PRr3	1	90	EmptyQuarterSamples_All.xlsx	Trip1	91	Measured	Gel done	16S library
+11Dr1	1	91	EmptyQuarterSamples_All.xlsx	Trip1	92	Measured	Gel done	16S library
+11Dr2	1	92	EmptyQuarterSamples_All.xlsx	Trip1	93	Not started	Sequenced	16S library
+11Dr3	1	93	EmptyQuarterSamples_All.xlsx	Trip1	94	Measured	Gel done	16S library
+11Sr1	1	94	EmptyQuarterSamples_All.xlsx	Trip1	95	Measured	No band	16S library
+11Sr2	1	95	EmptyQuarterSamples_All.xlsx	Trip1	96	Measured	Gel done	16S library
+11Sr3	1	96	EmptyQuarterSamples_All.xlsx	Trip1	97	Not started	Sequenced	16S library
+11PRr1	1	97	EmptyQuarterSamples_All.xlsx	Trip1	98	Measured	Sequenced	16S library
+11PRr2	1	98	EmptyQuarterSamples_All.xlsx	Trip1	99	Measured	Gel done	16S library
+11PRr3	1	99	EmptyQuarterSamples_All.xlsx	Trip1	100	Measured	Gel done	16S library
+12Dr1	1	100	EmptyQuarterSamples_All.xlsx	Trip1	101	Not started	Sequenced	16S library
+12Dr2	1	101	EmptyQuarterSamples_All.xlsx	Trip1	102	Measured	Gel done	16S library
+12Dr3	1	102	EmptyQuarterSamples_All.xlsx	Trip1	103	Measured	Gel done	16S library
+12Sr1	1	103	EmptyQuarterSamples_All.xlsx	Trip1	104	Measured	Gel done	16S library
+12Sr2	1	104	EmptyQuarterSamples_All.xlsx	Trip1	105	Measured	Sequenced	16S library
+12Sr3	1	105	EmptyQuarterSamples_All.xlsx	Trip1	106	Measured	Gel done	16S library
+12PRr1	1	106	EmptyQuarterSamples_All.xlsx	Trip1	107	Measured	Gel done	16S library
+12PRr2	1	107	EmptyQuarterSamples_All.xlsx	Trip1	108	Measured	Sequenced	16S library
+12PRr3	1	108	EmptyQuarterSamples_All.xlsx	Trip1	109	Measured	Gel done	16S library
+13Dr1	1	109	EmptyQuarterSamples_All.xlsx	Trip1	110	Measured	Gel done	16S library
+13Dr2	1	110	EmptyQuarterSamples_All.xlsx	Trip1	111	Not started	Sequenced	16S library
+13Dr3	1	111	EmptyQuarterSamples_All.xlsx	Trip1	112	Measured	Gel done	16S library
+13Sr1	1	112	EmptyQuarterSamples_All.xlsx	Trip1	113	Not started	Sequenced	16S library
+13Sr2	1	113	EmptyQuarterSamples_All.xlsx	Trip1	114	Measured	Gel done	16S library
+13Sr3	1	114	EmptyQuarterSamples_All.xlsx	Trip1	115	Measured	No band	16S library
+14Dr1	1	115	EmptyQuarterSamples_All.xlsx	Trip1	116	Measured	Gel done	16S library
+14Dr2	1	116	EmptyQuarterSamples_All.xlsx	Trip1	117	Measured	Sequenced	16S library
+14Dr3	1	117	EmptyQuarterSamples_All.xlsx	Trip1	118	Measured	Gel done	16S library
+14Sr1	1	118	EmptyQuarterSamples_All.xlsx	Trip1	119	Measured	No band	16S library
+14Sr2	1	119	EmptyQuarterSamples_All.xlsx	Trip1	120	Measured	Gel done	16S library
+14Sr3	1	120	EmptyQuarterSamples_All.xlsx	Trip1	121	NOT FOUND	Gel done	16S library
+14PRr1	1	121	EmptyQuarterSamples_All.xlsx	Trip1	122	Measured	Gel done	16S library
+14PRr2	1	122	EmptyQuarterSamples_All.xlsx	Trip1	123	Measured	Gel done	16S library
+14PRr3	1	123	EmptyQuarterSamples_All.xlsx	Trip1	124	Not started	Sequenced	16S library
+15Dr1	1	124	EmptyQuarterSamples_All.xlsx	Trip1	125	Measured	Gel done	16S library
+15Dr2	1	125	EmptyQuarterSamples_All.xlsx	Trip1	126	Not started	Sequenced	16S library
+15Dr3	1	126	EmptyQuarterSamples_All.xlsx	Trip1	127	Measured	Gel done	16S library
+15Sr1	1	127	EmptyQuarterSamples_All.xlsx	Trip1	128	Measured	Gel done	16S library
+15Sr2	1	128	EmptyQuarterSamples_All.xlsx	Trip1	129	Measured	Sequenced	16S library
+15Sr3	1	129	EmptyQuarterSamples_All.xlsx	Trip1	130	Measured	Gel done	16S library
+15PRr1	1	130	EmptyQuarterSamples_All.xlsx	Trip1	131	Measured	Gel done	16S library
+15PRr2	1	131	EmptyQuarterSamples_All.xlsx	Trip1	132	Measured	Gel done	16S library
+15PRr3	1	132	EmptyQuarterSamples_All.xlsx	Trip1	133	Measured	Gel done	16S library
+16Dr1	1	133	EmptyQuarterSamples_All.xlsx	Trip1	134	Measured	Gel done	16S library
+16Dr2	1	134	EmptyQuarterSamples_All.xlsx	Trip1	135	Not started	Sequenced	16S library
+16Dr3	1	135	EmptyQuarterSamples_All.xlsx	Trip1	136	Measured	Gel done	16S library
+16Sr1	1	136	EmptyQuarterSamples_All.xlsx	Trip1	137	Measured	Gel done	16S library
+16Sr2	1	137	EmptyQuarterSamples_All.xlsx	Trip1	138	Not started	Sequenced	16S library
+16Sr3	1	138	EmptyQuarterSamples_All.xlsx	Trip1	139	Measured	No band	16S library
+16PRr1	1	139	EmptyQuarterSamples_All.xlsx	Trip1	140	Measured	Sequenced	16S library
+16PRr2	1	140	EmptyQuarterSamples_All.xlsx	Trip1	141	Measured	Gel done	16S library
+16PRr3	1	141	EmptyQuarterSamples_All.xlsx	Trip1	142	Measured	Gel done	16S library
+17Dr1	1	142	EmptyQuarterSamples_All.xlsx	Trip1	143	Measured	Gel done	16S library
+17Dr2	1	143	EmptyQuarterSamples_All.xlsx	Trip1	144	Measured	Sequenced	16S library
+17Dr3	1	144	EmptyQuarterSamples_All.xlsx	Trip1	145	Measured	Gel done	16S library
+17Sr1	1	145	EmptyQuarterSamples_All.xlsx	Trip1	146	Measured	Sequenced	16S library
+17Sr2	1	146	EmptyQuarterSamples_All.xlsx	Trip1	147	Measured	Gel done	16S library
+17Sr3	1	147	EmptyQuarterSamples_All.xlsx	Trip1	148	Measured	Gel done	16S library
+17PRr1	1	148	EmptyQuarterSamples_All.xlsx	Trip1	149	Measured	Gel done	16S library
+17PRr2	1	149	EmptyQuarterSamples_All.xlsx	Trip1	150	Measured	Gel done	16S library
+17PRr3	1	150	EmptyQuarterSamples_All.xlsx	Trip1	151	Measured	Sequenced	16S library
+18Dr1	1	151	EmptyQuarterSamples_All.xlsx	Trip1	152	Measured	Gel done	16S library
+18Dr2	1	152	EmptyQuarterSamples_All.xlsx	Trip1	153	Measured	Sequenced	16S library
+18Dr3	1	153	EmptyQuarterSamples_All.xlsx	Trip1	154	Measured	No band	16S library
+18Sr1	1	154	EmptyQuarterSamples_All.xlsx	Trip1	155	Measured	Gel done	16S library
+18Sr2	1	155	EmptyQuarterSamples_All.xlsx	Trip1	156	Measured	Gel done	16S library
+18Sr3	1	156	EmptyQuarterSamples_All.xlsx	Trip1	157	Not started	Sequenced	16S library
+18PRr1	1	157	EmptyQuarterSamples_All.xlsx	Trip1	158	Measured	Gel done	16S library
+18PRr2	1	158	EmptyQuarterSamples_All.xlsx	Trip1	159	Measured	Gel done	16S library
+18PRr3	1	159	EmptyQuarterSamples_All.xlsx	Trip1	160	Not started	Sequenced	16S library
+19Dr1	1	160	EmptyQuarterSamples_All.xlsx	Trip1	161	Not started	Sequenced	16S library
+19Dr2	1	161	EmptyQuarterSamples_All.xlsx	Trip1	162	Measured	Gel done	16S library
+19Dr3	1	162	EmptyQuarterSamples_All.xlsx	Trip1	163	Measured	Gel done	16S library
+19Sr1	1	163	EmptyQuarterSamples_All.xlsx	Trip1	164	Measured	Gel done	16S library
+19Sr2	1	164	EmptyQuarterSamples_All.xlsx	Trip1	165	Not started	Sequenced	16S library
+19Sr3	1	165	EmptyQuarterSamples_All.xlsx	Trip1	166	Measured	Gel done	16S library
+19PRr1	1	166	EmptyQuarterSamples_All.xlsx	Trip1	167	Not started	Sequenced	16S library
+19PRr2	1	167	EmptyQuarterSamples_All.xlsx	Trip1	168	Measured	Gel done	16S library
+19PRr3	1	168	EmptyQuarterSamples_All.xlsx	Trip1	169	Measured	Gel done	16S library
+20Dr1	1	169	EmptyQuarterSamples_All.xlsx	Trip1	170	Measured	Gel done	16S library
+20Dr2	1	170	EmptyQuarterSamples_All.xlsx	Trip1	171	Measured	Gel done	16S library
+20Dr3	1	171	EmptyQuarterSamples_All.xlsx	Trip1	172	Not started	Sequenced	16S library
+20Sr1	1	172	EmptyQuarterSamples_All.xlsx	Trip1	173	Measured	Gel done	16S library
+20Sr2	1	173	EmptyQuarterSamples_All.xlsx	Trip1	174	Not started	Sequenced	16S library
+20Sr3	1	174	EmptyQuarterSamples_All.xlsx	Trip1	175	Measured	Gel done	16S library
+20PRr1	1	175	EmptyQuarterSamples_All.xlsx	Trip1	176	Measured	Gel done	16S library
+20PRr2	1	176	EmptyQuarterSamples_All.xlsx	Trip1	177	Measured	Gel done	16S library
+20PRr3	1	177	EmptyQuarterSamples_All.xlsx	Trip1	178	Not started	Sequenced	16S library
+21Dr1	1	178	EmptyQuarterSamples_All.xlsx	Trip1	179	Measured	Gel done	16S library
+21Dr2	1	179	EmptyQuarterSamples_All.xlsx	Trip1	180	Not started	Sequenced	16S library
+21Dr3	1	180	EmptyQuarterSamples_All.xlsx	Trip1	181	Not started	Sequenced	16S library
+21Sr1	1	181	EmptyQuarterSamples_All.xlsx	Trip1	182	Measured	Gel done	16S library
+21Sr2	1	182	EmptyQuarterSamples_All.xlsx	Trip1	183	Measured	Gel done	16S library
+21Sr3	1	183	EmptyQuarterSamples_All.xlsx	Trip1	184	Measured	Sequenced	16S library
+21PRr1	1	184	EmptyQuarterSamples_All.xlsx	Trip1	185	NOT FOUND	Gel done	16S library
+21PRr2	1	185	EmptyQuarterSamples_All.xlsx	Trip1	186		Gel done	16S library
+21PRr3	1	186	EmptyQuarterSamples_All.xlsx	Trip1	187	NOT FOUND	Gel done	16S library
+22Dr1	1	187	EmptyQuarterSamples_All.xlsx	Trip1	188	Measured	Gel done	16S library
+22Dr2	1	188	EmptyQuarterSamples_All.xlsx	Trip1	189	Measured	Gel done	16S library
+22Dr3	1	189	EmptyQuarterSamples_All.xlsx	Trip1	190	Measured	Sequenced	16S library
+22Sr1	1	190	EmptyQuarterSamples_All.xlsx	Trip1	191	Measured	Gel done	16S library
+22Sr2	1	191	EmptyQuarterSamples_All.xlsx	Trip1	192	Not started	Sequenced	16S library
+22Sr3	1	192	EmptyQuarterSamples_All.xlsx	Trip1	193	Measured	Gel done	16S library
+22PRr1	1	193	EmptyQuarterSamples_All.xlsx	Trip1	194	Measured	Gel done	16S library
+22PRr2	1	194	EmptyQuarterSamples_All.xlsx	Trip1	195	Not started	Sequenced	16S library
+22PRr3	1	195	EmptyQuarterSamples_All.xlsx	Trip1	196	Measured	Gel done	16S library
+23Dr1	1	196	EmptyQuarterSamples_All.xlsx	Trip1	197	Measured	Gel done	16S library
+23Dr2	1	197	EmptyQuarterSamples_All.xlsx	Trip1	198	Depleted	Gel done	16S library
+23Dr3	1	198	EmptyQuarterSamples_All.xlsx	Trip1	199	Measured	Sequenced	16S library
+23Sr1	1	199	EmptyQuarterSamples_All.xlsx	Trip1	200	Done	Gel done	16S library
+23Sr2	1	200	EmptyQuarterSamples_All.xlsx	Trip1	201	Depleted	Gel done	16S library
+23Sr3	1	201	EmptyQuarterSamples_All.xlsx	Trip1	202	Measured	Sequenced	16S library
+23PRr1	1	202	EmptyQuarterSamples_All.xlsx	Trip1	203	Measured	Sequenced	16S library
+23PRr2	1	203	EmptyQuarterSamples_All.xlsx	Trip1	204	Measured	Gel done	16S library
+23PRr3	1	204	EmptyQuarterSamples_All.xlsx	Trip1	205	Depleted	Gel done	16S library
+24Dr1	1	205	EmptyQuarterSamples_All.xlsx	Trip1	206	Measured	Gel done	16S library
+24Dr2	1	206	EmptyQuarterSamples_All.xlsx	Trip1	207	Measured	Gel done	16S library
+24Dr3	1	207	EmptyQuarterSamples_All.xlsx	Trip1	208	Not started	Sequenced	16S library
+24Sr1	1	208	EmptyQuarterSamples_All.xlsx	Trip1	209	Depleted	Gel done	16S library
+24Sr2	1	209	EmptyQuarterSamples_All.xlsx	Trip1	210	Measured	Sequenced	16S library
+24Sr3	1	210	EmptyQuarterSamples_All.xlsx	Trip1	211	Measured	Gel done	16S library
+24PRr1	1	211	EmptyQuarterSamples_All.xlsx	Trip1	212	Measured	Gel done	16S library
+24PRr2	1	212	EmptyQuarterSamples_All.xlsx	Trip1	213	Measured	Gel done	16S library
+24PRr3	1	213	EmptyQuarterSamples_All.xlsx	Trip1	214	Depleted	Gel done	16S library
+25Dr1	1	214	EmptyQuarterSamples_All.xlsx	Trip1	215	Measured	Gel done	16S library
+25Dr2	1	215	EmptyQuarterSamples_All.xlsx	Trip1	216	Not started	Sequenced	16S library
+25Dr3	1	216	EmptyQuarterSamples_All.xlsx	Trip1	217	Measured	Gel done	16S library
+25Sr1	1	217	EmptyQuarterSamples_All.xlsx	Trip1	218	Measured	Gel done	16S library
+25Sr2	1	218	EmptyQuarterSamples_All.xlsx	Trip1	219	Measured	Gel done	16S library
+25Sr3	1	219	EmptyQuarterSamples_All.xlsx	Trip1	220	Not started	Sequenced	16S library
+25PRr1	1	220	EmptyQuarterSamples_All.xlsx	Trip1	221	NOT FOUND	Gel done	16S library
+25PRr2	1	221	EmptyQuarterSamples_All.xlsx	Trip1	222	Measured	Gel done	16S library
+25PRr3	1	222	EmptyQuarterSamples_All.xlsx	Trip1	223	Not started	Sequenced	16S library
+26Dr1	1	223	EmptyQuarterSamples_All.xlsx	Trip1	224	Measured	Gel done	16S library
+26Dr2	1	224	EmptyQuarterSamples_All.xlsx	Trip1	225	Measured	Gel done	16S library
+26Dr3	1	225	EmptyQuarterSamples_All.xlsx	Trip1	226	Measured	Gel done	16S library
+26Sr1	1	226	EmptyQuarterSamples_All.xlsx	Trip1	227	Measured	Sequenced	16S library
+26Sr2	1	227	EmptyQuarterSamples_All.xlsx	Trip1	228	Measured	Gel done	16S library
+26Sr3	1	228	EmptyQuarterSamples_All.xlsx	Trip1	229	Measured	Gel done	16S library
+26PRr1	1	229	EmptyQuarterSamples_All.xlsx	Trip1	230	Not started	Sequenced	16S library
+26PRr2	1	230	EmptyQuarterSamples_All.xlsx	Trip1	231	Measured	Gel done	16S library
+26PRr3	1	231	EmptyQuarterSamples_All.xlsx	Trip1	232	Measured	Gel done	16S library
+27Dr1	1	232	EmptyQuarterSamples_All.xlsx	Trip1	233	Measured	Gel done	16S library
+27Dr2	1	233	EmptyQuarterSamples_All.xlsx	Trip1	234	Measured	Sequenced	16S library
+27Dr3	1	234	EmptyQuarterSamples_All.xlsx	Trip1	235	Measured	Gel done	16S library
+27Sr1	1	235	EmptyQuarterSamples_All.xlsx	Trip1	236	Not started	Sequenced	16S library
+27Sr2	1	236	EmptyQuarterSamples_All.xlsx	Trip1	237	Measured	Gel done	16S library
+27Sr3	1	237	EmptyQuarterSamples_All.xlsx	Trip1	238	Measured	Gel done	16S library
+27PRr1	1	238	EmptyQuarterSamples_All.xlsx	Trip1	239	Measured	Gel done	16S library
+27PRr2	1	239	EmptyQuarterSamples_All.xlsx	Trip1	240	Measured	Gel done	16S library
+27PRr3	1	240	EmptyQuarterSamples_All.xlsx	Trip1	241	Not started	Sequenced	16S library
+28Dr1	1	241	EmptyQuarterSamples_All.xlsx	Trip1	242	Measured	Gel done	16S library
+28Dr2	1	242	EmptyQuarterSamples_All.xlsx	Trip1	243	Not started	Sequenced	16S library
+28Dr3	1	243	EmptyQuarterSamples_All.xlsx	Trip1	244	Measured	Gel done	16S library
+28Sr1	1	244	EmptyQuarterSamples_All.xlsx	Trip1	245	Measured	Sequenced	16S library
+28Sr2	1	245	EmptyQuarterSamples_All.xlsx	Trip1	246	Measured	Gel done	16S library
+28Sr3	1	246	EmptyQuarterSamples_All.xlsx	Trip1	247	Depleted	Gel done	16S library
+28PRr1	1	247	EmptyQuarterSamples_All.xlsx	Trip1	248	Measured	Sequenced	16S library
+28PRr2	1	248	EmptyQuarterSamples_All.xlsx	Trip1	249	Measured	Gel done	16S library
+28PRr3	1	249	EmptyQuarterSamples_All.xlsx	Trip1	250	Measured	Gel done	16S library
+29Dr1	1	250	EmptyQuarterSamples_All.xlsx	Trip1	251	Measured	Gel done	16S library
+29Dr2	1	251	EmptyQuarterSamples_All.xlsx	Trip1	252	Measured	Gel done	16S library
+29Dr3	1	252	EmptyQuarterSamples_All.xlsx	Trip1	253	Measured	Gel done	16S library
+29Sr1	1	253	EmptyQuarterSamples_All.xlsx	Trip1	254	Measured	Gel done	16S library
+29Sr2	1	254	EmptyQuarterSamples_All.xlsx	Trip1	255	Measured	Gel done	16S library
+29Sr3	1	255	EmptyQuarterSamples_All.xlsx	Trip1	256	Not started	Sequenced	16S library
+29PRr1	1	256	EmptyQuarterSamples_All.xlsx	Trip1	257	Depleted	Gel done	16S library
+29PRr2	1	257	EmptyQuarterSamples_All.xlsx	Trip1	258	Measured	Gel done	16S library
+29PRr3	1	258	EmptyQuarterSamples_All.xlsx	Trip1	259	Measured	Gel done	16S library
+30Dr1	1	259	EmptyQuarterSamples_All.xlsx	Trip1	260	Measured	Gel done	16S library
+30Dr2	1	260	EmptyQuarterSamples_All.xlsx	Trip1	261	Not started	Sequenced	16S library
+30Dr3	1	261	EmptyQuarterSamples_All.xlsx	Trip1	262	Measured	No band	16S library
+30Sr1	1	262	EmptyQuarterSamples_All.xlsx	Trip1	263	Measured	Gel done	16S library
+30Sr2	1	263	EmptyQuarterSamples_All.xlsx	Trip1	264	Measured	No band	16S library
+30Sr3	1	264	EmptyQuarterSamples_All.xlsx	Trip1	265	Depleted	Gel done	16S library
+30PRr1	1	265	EmptyQuarterSamples_All.xlsx	Trip1	266	Measured	Gel done	16S library
+30PRr2	1	266	EmptyQuarterSamples_All.xlsx	Trip1	267	Not started	Sequenced	16S library
+30PRr3	1	267	EmptyQuarterSamples_All.xlsx	Trip1	268	Measured	Gel done	16S library
+31Dr1	1	268	EmptyQuarterSamples_All.xlsx	Trip1	269	Not started	Sequenced	16S library
+31Dr2	1	269	EmptyQuarterSamples_All.xlsx	Trip1	270	Measured	Gel done	16S library
+31Dr3	1	270	EmptyQuarterSamples_All.xlsx	Trip1	271	Measured	Gel done	16S library
+31Sr1	1	271	EmptyQuarterSamples_All.xlsx	Trip1	272	Not started	Sequenced	16S library
+31Sr2	1	272	EmptyQuarterSamples_All.xlsx	Trip1	273	Measured	Gel done	16S library
+31Sr3	1	273	EmptyQuarterSamples_All.xlsx	Trip1	274		Sequenced	16S library
+31PRr1	1	274	EmptyQuarterSamples_All.xlsx	Trip1	275	Not started	Sequenced	16S library
+31PRr2	1	275	EmptyQuarterSamples_All.xlsx	Trip1	276	Measured	Gel done	16S library
+31PRr3	1	276	EmptyQuarterSamples_All.xlsx	Trip1	277	Measured	Gel done	16S library
+32Dr1	1	277	EmptyQuarterSamples_All.xlsx	Trip1	278	Measured	Gel done	16S library
+32Dr2	1	278	EmptyQuarterSamples_All.xlsx	Trip1	279	Not started	Sequenced	16S library
+32Dr3	1	279	EmptyQuarterSamples_All.xlsx	Trip1	280	Measured	Sequenced	16S library
+32Sr1	1	280	EmptyQuarterSamples_All.xlsx	Trip1	281	Measured	Gel done	16S library
+32Sr2	1	281	EmptyQuarterSamples_All.xlsx	Trip1	282	Not started	Sequenced	16S library
+32Sr3	1	282	EmptyQuarterSamples_All.xlsx	Trip1	283	Measured	Gel done	16S library
+32PRr1	1	283	EmptyQuarterSamples_All.xlsx	Trip1	284	Measured	Gel done	16S library
+32PRr2	1	284	EmptyQuarterSamples_All.xlsx	Trip1	285	Measured	Gel done	16S library
+32PRr3	1	285	EmptyQuarterSamples_All.xlsx	Trip1	286	Measured	Gel done	16S library
+33Dr1	1	286	EmptyQuarterSamples_All.xlsx	Trip1	287	Measured	Gel done	16S library
+33Dr2	1	287	EmptyQuarterSamples_All.xlsx	Trip1	288	Measured	Gel done	16S library
+33Dr3	1	288	EmptyQuarterSamples_All.xlsx	Trip1	289	Measured	Sequenced	16S library
+33Sr1	1	289	EmptyQuarterSamples_All.xlsx	Trip1	290	Measured	Gel done	16S library
+33Sr2	1	290	EmptyQuarterSamples_All.xlsx	Trip1	291	Measured	Gel done	16S library
+33Sr3	1	291	EmptyQuarterSamples_All.xlsx	Trip1	292	Not started	Sequenced	16S library
+33PRr1	1	292	EmptyQuarterSamples_All.xlsx	Trip1	293	Measured	Gel done	16S library
+33PRr2	1	293	EmptyQuarterSamples_All.xlsx	Trip1	294	Measured	Gel done	16S library
+33PRr3	1	294	EmptyQuarterSamples_All.xlsx	Trip1	295	Not started	Sequenced	16S library
+34Dr1	1	295	EmptyQuarterSamples_All.xlsx	Trip1	296	Not started	Sequenced	16S library
+34Dr2	1	296	EmptyQuarterSamples_All.xlsx	Trip1	297	Measured	Gel done	16S library
+34Dr3	1	297	EmptyQuarterSamples_All.xlsx	Trip1	298	Measured	Gel done	16S library
+34Sr1	1	298	EmptyQuarterSamples_All.xlsx	Trip1	299	Measured	Gel done	16S library
+34Sr2	1	299	EmptyQuarterSamples_All.xlsx	Trip1	300	Not started	Sequenced	16S library
+34Sr3	1	300	EmptyQuarterSamples_All.xlsx	Trip1	301	Measured	Gel done	16S library
+34PRr1	1	301	EmptyQuarterSamples_All.xlsx	Trip1	302	Measured	Gel done	16S library
+34PRr2	1	302	EmptyQuarterSamples_All.xlsx	Trip1	303	Not started	Sequenced	16S library
+34PRr3	1	303	EmptyQuarterSamples_All.xlsx	Trip1	304	Measured	Gel done	16S library
+35Dr1	1	304	EmptyQuarterSamples_All.xlsx	Trip1	305	Not started	Sequenced	16S library
+35Dr2	1	305	EmptyQuarterSamples_All.xlsx	Trip1	306	Measured	Gel done	16S library
+35Dr3	1	306	EmptyQuarterSamples_All.xlsx	Trip1	307	Measured	Gel done	16S library
+35Sr1	1	307	EmptyQuarterSamples_All.xlsx	Trip1	308	Done	Gel done	16S library
+35Sr2	1	308	EmptyQuarterSamples_All.xlsx	Trip1	309	Measured	Gel done	16S library
+35Sr3	1	309	EmptyQuarterSamples_All.xlsx	Trip1	310	Not started	Sequenced	16S library
+35PRr1	1	310	EmptyQuarterSamples_All.xlsx	Trip1	311	Measured	No band	16S library
+35PRr2	1	311	EmptyQuarterSamples_All.xlsx	Trip1	312	Measured	Gel done	16S library
+35PRr3	1	312	EmptyQuarterSamples_All.xlsx	Trip1	313	Measured	Sequenced	16S library
+36Dr1	1	313	EmptyQuarterSamples_All.xlsx	Trip1	314	Not started	Sequenced	16S library
+36Dr2	1	314	EmptyQuarterSamples_All.xlsx	Trip1	315	Measured	Gel done	16S library
+36Dr3	1	315	EmptyQuarterSamples_All.xlsx	Trip1	316	Measured	Gel done	16S library
+36Sr1	1	316	EmptyQuarterSamples_All.xlsx	Trip1	317	Measured	No band	16S library
+36Sr2	1	317	EmptyQuarterSamples_All.xlsx	Trip1	318	Measured	Sequenced	16S library
+36Sr3	1	318	EmptyQuarterSamples_All.xlsx	Trip1	319	Measured	Gel done	16S library
+36PRr1	1	319	EmptyQuarterSamples_All.xlsx	Trip1	320	Measured	Gel done	16S library
+36PRr2	1	320	EmptyQuarterSamples_All.xlsx	Trip1	321	Done	Gel done	16S library
+36PRr3	1	321	EmptyQuarterSamples_All.xlsx	Trip1	322	Not started	Sequenced	16S library
+37Dr1	1	322	EmptyQuarterSamples_All.xlsx	Trip1	323	Not started	Sequenced	16S library
+37Dr2	1	323	EmptyQuarterSamples_All.xlsx	Trip1	324	Measured	Gel done	16S library
+37Dr3	1	324	EmptyQuarterSamples_All.xlsx	Trip1	325	Measured	Gel done	16S library
+37Sr1	1	325	EmptyQuarterSamples_All.xlsx	Trip1	326	Measured	Gel done	16S library
+37Sr2	1	326	EmptyQuarterSamples_All.xlsx	Trip1	327	Measured	Gel done	16S library
+37Sr3	1	327	EmptyQuarterSamples_All.xlsx	Trip1	328	Not started	Sequenced	16S library
+37PRr1	1	328	EmptyQuarterSamples_All.xlsx	Trip1	329	Not started	Sequenced	16S library
+37PRr2	1	329	EmptyQuarterSamples_All.xlsx	Trip1	330	Measured	Gel done	16S library
+37PRr3	1	330	EmptyQuarterSamples_All.xlsx	Trip1	331	Measured	Gel done	16S library
+38Dr1	1	331	EmptyQuarterSamples_All.xlsx	Trip1	332	Not started	Sequenced	16S library
+38Dr2	1	332	EmptyQuarterSamples_All.xlsx	Trip1	333	Depleted	Gel done	16S library
+38Dr3	1	333	EmptyQuarterSamples_All.xlsx	Trip1	334	Measured	Gel done	16S library
+38Sr1	1	334	EmptyQuarterSamples_All.xlsx	Trip1	335	Done	Sequenced	16S library
+38Sr2	1	335	EmptyQuarterSamples_All.xlsx	Trip1	336	Depleted	Gel done	16S library
+38Sr3	1	336	EmptyQuarterSamples_All.xlsx	Trip1	337	Measured	Gel done	16S library
+38PRr1	1	337	EmptyQuarterSamples_All.xlsx	Trip1	338	Not started	Sequenced	16S library
+38PRr2	1	338	EmptyQuarterSamples_All.xlsx	Trip1	339	Done	Gel done	16S library
+38PRr3	1	339	EmptyQuarterSamples_All.xlsx	Trip1	340	Measured	Sequenced	16S library
+39Dr1	1	340	EmptyQuarterSamples_All.xlsx	Trip1	341	Done	Gel done	16S library
+39Dr2	1	341	EmptyQuarterSamples_All.xlsx	Trip1	342	Depleted	Gel done	16S library
+39Dr3	1	342	EmptyQuarterSamples_All.xlsx	Trip1	343	Measured	Sequenced	16S library
+39Sr1	1	343	EmptyQuarterSamples_All.xlsx	Trip1	344	Done	Sequenced	16S library
+39Sr2	1	344	EmptyQuarterSamples_All.xlsx	Trip1	345	Measured	Gel done	16S library
+39Sr3	1	345	EmptyQuarterSamples_All.xlsx	Trip1	346	Measured	Gel done	16S library
+39PRr1	1	346	EmptyQuarterSamples_All.xlsx	Trip1	347	Not started	Gel done	16S library
+39PRr2	1	347	EmptyQuarterSamples_All.xlsx	Trip1	348	Measured	Sequenced	16S library
+39PRr3	1	348	EmptyQuarterSamples_All.xlsx	Trip1	349	Measured	Gel done	16S library
+40Dr1	1	349	EmptyQuarterSamples_All.xlsx	Trip1	350	Depleted	Gel done	16S library
+40Dr2	1	350	EmptyQuarterSamples_All.xlsx	Trip1	351	Measured	Gel done	16S library
+40Dr3	1	351	EmptyQuarterSamples_All.xlsx	Trip1	352	Not started	Sequenced	16S library
+40Sr1	1	352	EmptyQuarterSamples_All.xlsx	Trip1	353	Measured	Sequenced	16S library
+40Sr2	1	353	EmptyQuarterSamples_All.xlsx	Trip1	354	Measured	Gel done	16S library
+40Sr3	1	354	EmptyQuarterSamples_All.xlsx	Trip1	355	Measured	Gel done	16S library
+40PRr1	1	355	EmptyQuarterSamples_All.xlsx	Trip1	356	Not started	Sequenced	16S library
+40PRr2	1	356	EmptyQuarterSamples_All.xlsx	Trip1	357	Measured	Gel done	16S library
+40PRr3	1	357	EmptyQuarterSamples_All.xlsx	Trip1	358	Measured	Gel done	16S library
+41Dr1	1	358	EmptyQuarterSamples_All.xlsx	Trip1	359	Measured	Sequenced	16S library
+41Dr2	1	359	EmptyQuarterSamples_All.xlsx	Trip1	360	Measured	Gel done	16S library
+41Dr3	1	360	EmptyQuarterSamples_All.xlsx	Trip1	361	Measured	Gel done	16S library
+41Sr1	1	361	EmptyQuarterSamples_All.xlsx	Trip1	362	Measured	No band	16S library
+41Sr2	1	362	EmptyQuarterSamples_All.xlsx	Trip1	363	Measured	Sequenced	16S library
+41Sr3	1	363	EmptyQuarterSamples_All.xlsx	Trip1	364	Measured		16S library
+41PRr1	1	364	EmptyQuarterSamples_All.xlsx	Trip1	365	Measured		16S library
+41PRr2	1	365	EmptyQuarterSamples_All.xlsx	Trip1	366	Measured		16S library
+41PRr3	1	366	EmptyQuarterSamples_All.xlsx	Trip1	367	Not started	Sequenced	16S library
+42Dr1	1	367	EmptyQuarterSamples_All.xlsx	Trip1	368	Measured		16S library
+42Dr2	1	368	EmptyQuarterSamples_All.xlsx	Trip1	369	Not started	Sequenced	16S library
+42Dr3	1	369	EmptyQuarterSamples_All.xlsx	Trip1	370	Measured		16S library
+42Sr1	1	370	EmptyQuarterSamples_All.xlsx	Trip1	371	Measured		16S library
+42Sr2	1	371	EmptyQuarterSamples_All.xlsx	Trip1	372	Measured		16S library
+42Sr3	1	372	EmptyQuarterSamples_All.xlsx	Trip1	373	Measured	Sequenced	16S library
+42PRr1	1	373	EmptyQuarterSamples_All.xlsx	Trip1	374	Measured		16S library
+42PRr2	1	374	EmptyQuarterSamples_All.xlsx	Trip1	375	Measured		16S library
+42PRr3	1	375	EmptyQuarterSamples_All.xlsx	Trip1	376	Measured	Sequenced	16S library
+43Dr1	1	376	EmptyQuarterSamples_All.xlsx	Trip1	377	Measured		16S library
+43Dr2	1	377	EmptyQuarterSamples_All.xlsx	Trip1	378	Measured		16S library
+43Dr3	1	378	EmptyQuarterSamples_All.xlsx	Trip1	379	Not started	Sequenced	16S library
+43Sr1	1	379	EmptyQuarterSamples_All.xlsx	Trip1	380	Measured	Gel done	16S library
+43Sr2	1	380	EmptyQuarterSamples_All.xlsx	Trip1	381	Measured		16S library
+43Sr3	1	381	EmptyQuarterSamples_All.xlsx	Trip1	382	Not started	Sequenced	16S library
+43PRr1	1	382	EmptyQuarterSamples_All.xlsx	Trip1	383	Not started	Sequenced	16S library
+43PRr2	1	383	EmptyQuarterSamples_All.xlsx	Trip1	384	Measured	Gel done	16S library
+43PRr3	1	384	EmptyQuarterSamples_All.xlsx	Trip1	385	Measured	Gel done	16S library
+44Dr1	1	385	EmptyQuarterSamples_All.xlsx	Trip1	386	Measured	No band	16S library
+44Dr2	1	386	EmptyQuarterSamples_All.xlsx	Trip1	387	Measured	Gel done	16S library
+44Dr3	1	387	EmptyQuarterSamples_All.xlsx	Trip1	388	Measured	Gel done	16S library
+44Sr1	1	388	EmptyQuarterSamples_All.xlsx	Trip1	389	Measured	Gel done	16S library
+44Sr2	1	389	EmptyQuarterSamples_All.xlsx	Trip1	390	Measured	Gel done	16S library
+44Sr3	1	390	EmptyQuarterSamples_All.xlsx	Trip1	391	Not started	Sequenced	16S library
+44PRr1	1	391	EmptyQuarterSamples_All.xlsx	Trip1	392	Not started	Sequenced	16S library
+44PRr2	1	392	EmptyQuarterSamples_All.xlsx	Trip1	393	Measured	Gel done	16S library
+44PRr3	1	393	EmptyQuarterSamples_All.xlsx	Trip1	394	Measured	Gel done	16S library
+45Dr1	1	394	EmptyQuarterSamples_All.xlsx	Trip1	395	Measured	Gel done	16S library
+45Dr2	1	395	EmptyQuarterSamples_All.xlsx	Trip1	396	Measured	Sequenced	16S library
+45Dr3	1	396	EmptyQuarterSamples_All.xlsx	Trip1	397	Depleted	Gel done	16S library
+45Sr1	1	397	EmptyQuarterSamples_All.xlsx	Trip1	398	Measured	Gel done	16S library
+45Sr2	1	398	EmptyQuarterSamples_All.xlsx	Trip1	399	Depleted	Gel done	16S library
+45Sr3	1	399	EmptyQuarterSamples_All.xlsx	Trip1	400	Measured	Sequenced	16S library
+45PRr1	1	400	EmptyQuarterSamples_All.xlsx	Trip1	401	Measured	No band	16S library
+45PRr2	1	401	EmptyQuarterSamples_All.xlsx	Trip1	402	Measured	Gel done	16S library
+45PRr3	1	402	EmptyQuarterSamples_All.xlsx	Trip1	403	Not started	Sequenced	16S library
+46Dr1	1	403	EmptyQuarterSamples_All.xlsx	Trip1	404	Measured	Gel done	16S library
+46Dr2	1	404	EmptyQuarterSamples_All.xlsx	Trip1	405	Done	Sequenced	16S library
+46Dr3	1	405	EmptyQuarterSamples_All.xlsx	Trip1	406	Measured	Gel done	16S library
+46Sr1	1	406	EmptyQuarterSamples_All.xlsx	Trip1	407	Measured	Gel done	16S library
+46Sr2	1	407	EmptyQuarterSamples_All.xlsx	Trip1	408	Done	Sequenced	16S library
+46Sr3	1	408	EmptyQuarterSamples_All.xlsx	Trip1	409	Measured	Gel done	16S library
+46PRr1	1	409	EmptyQuarterSamples_All.xlsx	Trip1	410	Measured	Gel done	16S library
+46PRr2	1	410	EmptyQuarterSamples_All.xlsx	Trip1	411	Done	Sequenced	16S library
+46PRr3	1	411	EmptyQuarterSamples_All.xlsx	Trip1	412	Measured	Gel done	16S library
+47Dr1	1	412	EmptyQuarterSamples_All.xlsx	Trip1	413	Done	Sequenced	16S library
+47Dr2	1	413	EmptyQuarterSamples_All.xlsx	Trip1	414	Measured	Gel done	16S library
+47Dr3	1	414	EmptyQuarterSamples_All.xlsx	Trip1	415	Measured	Gel done	16S library
+47Sr1	1	415	EmptyQuarterSamples_All.xlsx	Trip1	416	Measured	Gel done	16S library
+47Sr2	1	416	EmptyQuarterSamples_All.xlsx	Trip1	417	Done	Sequenced	16S library
+47Sr3	1	417	EmptyQuarterSamples_All.xlsx	Trip1	418	Measured	Gel done	16S library
+47PRr1	1	418	EmptyQuarterSamples_All.xlsx	Trip1	419	Measured	Gel done	16S library
+47PRr2	1	419	EmptyQuarterSamples_All.xlsx	Trip1	420	Measured	Gel done	16S library
+47PRr3	1	420	EmptyQuarterSamples_All.xlsx	Trip1	421	Done	Sequenced	16S library
+48Dr1	1	421	EmptyQuarterSamples_All.xlsx	Trip1	422	Done	Sequenced	16S library
+48Dr2	1	422	EmptyQuarterSamples_All.xlsx	Trip1	423	Measured	Gel done	16S library
+48Dr3	1	423	EmptyQuarterSamples_All.xlsx	Trip1	424	Depleted	Gel done	16S library
+48Sr1	1	424	EmptyQuarterSamples_All.xlsx	Trip1	425	Measured	No band	16S library
+48Sr2	1	425	EmptyQuarterSamples_All.xlsx	Trip1	426	Measured	Gel done	16S library
+48Sr3	1	426	EmptyQuarterSamples_All.xlsx	Trip1	427	Done	Sequenced	16S library
+48PRr1	1	427	EmptyQuarterSamples_All.xlsx	Trip1	428	Done	Sequenced	16S library
+48PRr2	1	428	EmptyQuarterSamples_All.xlsx	Trip1	429	Done	Gel done	16S library
+48PRr3	1	429	EmptyQuarterSamples_All.xlsx	Trip1	430	Measured	Sequenced	16S library
+49Dr1	1	430	EmptyQuarterSamples_All.xlsx	Trip1	431	Done	Sequenced	16S library
+49Dr2	1	431	EmptyQuarterSamples_All.xlsx	Trip1	432	Measured	Gel done	16S library
+49Dr3	1	432	EmptyQuarterSamples_All.xlsx	Trip1	433	Measured	Gel done	16S library
+49Sr1	1	433	EmptyQuarterSamples_All.xlsx	Trip1	434	NOT FOUND	Gel done	16S library
+49Sr2	1	434	EmptyQuarterSamples_All.xlsx	Trip1	435	Measured	Gel done	16S library
+49Sr3	1	435	EmptyQuarterSamples_All.xlsx	Trip1	436	Measured	Gel done	16S library
+49PRr1	1	436	EmptyQuarterSamples_All.xlsx	Trip1	437	Measured	Gel done	16S library
+49PRr2	1	437	EmptyQuarterSamples_All.xlsx	Trip1	438	Measured	Gel done	16S library
+49PRr3	1	438	EmptyQuarterSamples_All.xlsx	Trip1	439	Not started	Sequenced	16S library
+50Dr1	1	439	EmptyQuarterSamples_All.xlsx	Trip1	440	Measured	Gel done	16S library
+50Dr2	1	440	EmptyQuarterSamples_All.xlsx	Trip1	441	Measured	Gel done	16S library
+50Dr3	1	441	EmptyQuarterSamples_All.xlsx	Trip1	442	Done	Sequenced	16S library
+50Sr1	1	442	EmptyQuarterSamples_All.xlsx	Trip1	443	Measured	Gel done	16S library
+50Sr2	1	443	EmptyQuarterSamples_All.xlsx	Trip1	444	Measured	Sequenced	16S library
+50Sr3	1	444	EmptyQuarterSamples_All.xlsx	Trip1	445	Measured	Gel done	16S library
+50PRr1	1	445	EmptyQuarterSamples_All.xlsx	Trip1	446	Measured	Gel done	16S library
+50PRr2	1	446	EmptyQuarterSamples_All.xlsx	Trip1	447	Measured	Gel done	16S library
+50PRr3	1	447	EmptyQuarterSamples_All.xlsx	Trip1	448	Done	Sequenced	16S library
+51Dr1	1	448	EmptyQuarterSamples_All.xlsx	Trip1	449	Measured	Gel done	16S library
+51Dr2	1	449	EmptyQuarterSamples_All.xlsx	Trip1	450	Measured	No band	16S library
+51Dr3	1	450	EmptyQuarterSamples_All.xlsx	Trip1	451	Measured	Gel done	16S library
+51Sr1	1	451	EmptyQuarterSamples_All.xlsx	Trip1	452	Measured	Sequenced	16S library
+51Sr2	1	452	EmptyQuarterSamples_All.xlsx	Trip1	453	Measured	Gel done	16S library
+51Sr3	1	453	EmptyQuarterSamples_All.xlsx	Trip1	454	Measured	No band	16S library
+51PRr1	1	454	EmptyQuarterSamples_All.xlsx	Trip1	455	Measured	No band	16S library
+51PRr2	1	455	EmptyQuarterSamples_All.xlsx	Trip1	456	Done	Sequenced	16S library
+51PRr3	1	456	EmptyQuarterSamples_All.xlsx	Trip1	457	Measured	Gel done	16S library
+52Dr1	1	457	EmptyQuarterSamples_All.xlsx	Trip1	458	Measured	Gel done	16S library
+52Dr2	1	458	EmptyQuarterSamples_All.xlsx	Trip1	459	Measured	Gel done	16S library
+52Dr3	1	459	EmptyQuarterSamples_All.xlsx	Trip1	460	Measured	Gel done	16S library
+52Sr1	1	460	EmptyQuarterSamples_All.xlsx	Trip1	461	Measured	Gel done	16S library
+52Sr2	1	461	EmptyQuarterSamples_All.xlsx	Trip1	462	Measured	No band	16S library
+52Sr3	1	462	EmptyQuarterSamples_All.xlsx	Trip1	463	Measured	Gel done	16S library
+53Dr1	1	463	EmptyQuarterSamples_All.xlsx	Trip1	464	Measured	Gel done	16S library
+53Dr2	1	464	EmptyQuarterSamples_All.xlsx	Trip1	465	Measured	Gel done	16S library
+53Dr3	1	465	EmptyQuarterSamples_All.xlsx	Trip1	466	Measured	Gel done	16S library
+53Sr1	1	466	EmptyQuarterSamples_All.xlsx	Trip1	467	Measured	Gel done	16S library
+53Sr2	1	467	EmptyQuarterSamples_All.xlsx	Trip1	468	Measured	Gel done	16S library
+53Sr3	1	468	EmptyQuarterSamples_All.xlsx	Trip1	469	Measured	Sequenced	16S library
+53PRr1	1	469	EmptyQuarterSamples_All.xlsx	Trip1	470	Measured	Sequenced	16S library
+53PRr2	1	470	EmptyQuarterSamples_All.xlsx	Trip1	471	Measured	Gel done	16S library
+53PRr3	1	471	EmptyQuarterSamples_All.xlsx	Trip1	472	Measured	Gel done	16S library
+54Dr1	1	472	EmptyQuarterSamples_All.xlsx	Trip1	473	Measured	Gel done	16S library
+54Dr2	1	473	EmptyQuarterSamples_All.xlsx	Trip1	474	Measured	Gel done	16S library
+54Dr3	1	474	EmptyQuarterSamples_All.xlsx	Trip1	475	Measured	Gel done	16S library
+54Sr1	1	475	EmptyQuarterSamples_All.xlsx	Trip1	476	Measured	Gel done	16S library
+54Sr2	1	476	EmptyQuarterSamples_All.xlsx	Trip1	477	Measured	Gel done	16S library
+54Sr3	1	477	EmptyQuarterSamples_All.xlsx	Trip1	478	Measured	Gel done	16S library
+54PRr1	1	478	EmptyQuarterSamples_All.xlsx	Trip1	479	Measured	Gel done	16S library
+54PRr2	1	479	EmptyQuarterSamples_All.xlsx	Trip1	480	Measured	Gel done	16S library
+54PRr3	1	480	EmptyQuarterSamples_All.xlsx	Trip1	481	Measured	Gel done	16S library
+55Dr1	1	481	EmptyQuarterSamples_All.xlsx	Trip1	482	Measured	No band	16S library
+55Dr2	1	482	EmptyQuarterSamples_All.xlsx	Trip1	483	Measured	Gel done	16S library
+55Dr3	1	483	EmptyQuarterSamples_All.xlsx	Trip1	484	Done	Sequenced	16S library
+55Sr1	1	484	EmptyQuarterSamples_All.xlsx	Trip1	485	Measured	Sequenced	16S library
+55Sr2	1	485	EmptyQuarterSamples_All.xlsx	Trip1	486	Measured	Gel done	16S library
+55Sr3	1	486	EmptyQuarterSamples_All.xlsx	Trip1	487	Measured	Gel done	16S library
+55PRr1	1	487	EmptyQuarterSamples_All.xlsx	Trip1	488	Measured	Gel done	16S library
+55PRr2	1	488	EmptyQuarterSamples_All.xlsx	Trip1	489	Measured	Sequenced	16S library
+55PRr3	1	489	EmptyQuarterSamples_All.xlsx	Trip1	490	Measured	Gel done	16S library
+56Dr1	1	490	EmptyQuarterSamples_All.xlsx	Trip1	491	Measured	Gel done	16S library
+56Dr2	1	491	EmptyQuarterSamples_All.xlsx	Trip1	492	Done	Sequenced	16S library
+56Dr3	1	492	EmptyQuarterSamples_All.xlsx	Trip1	493	Measured	Gel done	16S library
+56Sr1	1	493	EmptyQuarterSamples_All.xlsx	Trip1	494	Measured	Gel done	16S library
+56Sr2	1	494	EmptyQuarterSamples_All.xlsx	Trip1	495	Measured	Gel done	16S library
+56Sr3	1	495	EmptyQuarterSamples_All.xlsx	Trip1	496	Measured	Gel done	16S library
+57Dr1	1	496	EmptyQuarterSamples_All.xlsx	Trip1	497	Done	Sequenced	16S library
+57Dr2	1	497	EmptyQuarterSamples_All.xlsx	Trip1	498	Measured	Gel done	16S library
+57Dr3	1	498	EmptyQuarterSamples_All.xlsx	Trip1	499	Measured	Gel done	16S library
+57Sr1	1	499	EmptyQuarterSamples_All.xlsx	Trip1	500	Measured	Gel done	16S library
+57Sr2	1	500	EmptyQuarterSamples_All.xlsx	Trip1	501	Measured	Gel done	16S library
+57Sr3	1	501	EmptyQuarterSamples_All.xlsx	Trip1	502	Done	Sequenced	16S library
+57PRr1	1	502	EmptyQuarterSamples_All.xlsx	Trip1	503	Measured	Gel done	16S library
+57PRr2	1	503	EmptyQuarterSamples_All.xlsx	Trip1	504	Done	Sequenced	16S library
+57PRr3	1	504	EmptyQuarterSamples_All.xlsx	Trip1	505	Measured	Gel done	16S library
+58Dr1	1	505	EmptyQuarterSamples_All.xlsx	Trip1	506	Measured	Gel done	16S library
+58Dr2	1	506	EmptyQuarterSamples_All.xlsx	Trip1	507	Done	Sequenced	16S library
+58Dr3	1	507	EmptyQuarterSamples_All.xlsx	Trip1	508	Measured	Gel done	16S library
+58Sr1	1	508	EmptyQuarterSamples_All.xlsx	Trip1	509	Done	Sequenced	16S library
+58Sr2	1	509	EmptyQuarterSamples_All.xlsx	Trip1	510	Measured	Gel done	16S library
+58Sr3	1	510	EmptyQuarterSamples_All.xlsx	Trip1	511	Measured	Gel done	16S library
+58PRr1	1	511	EmptyQuarterSamples_All.xlsx	Trip1	512	Measured	Gel done	16S library
+58PRr2	1	512	EmptyQuarterSamples_All.xlsx	Trip1	513	Measured	Gel done	16S library
+58PRr3	1	513	EmptyQuarterSamples_All.xlsx	Trip1	514	Done	Sequenced	16S library
+59Dr1	1	514	EmptyQuarterSamples_All.xlsx	Trip1	515	Measured	Gel done	16S library
+59Dr2	1	515	EmptyQuarterSamples_All.xlsx	Trip1	516	Measured	Gel done	16S library
+59Dr3	1	516	EmptyQuarterSamples_All.xlsx	Trip1	517	Measured	Sequenced	16S library
+59Sr1	1	517	EmptyQuarterSamples_All.xlsx	Trip1	518	Measured	Gel done	16S library
+59Sr2	1	518	EmptyQuarterSamples_All.xlsx	Trip1	519	Measured	No band	16S library
+59Sr3	1	519	EmptyQuarterSamples_All.xlsx	Trip1	520	Done	Sequenced	16S library
+59PRr1	1	520	EmptyQuarterSamples_All.xlsx	Trip1	521	Done	Sequenced	16S library
+59PRr2	1	521	EmptyQuarterSamples_All.xlsx	Trip1	522	Measured	Gel done	16S library
+59PRr3	1	522	EmptyQuarterSamples_All.xlsx	Trip1	523	Measured	Gel done	16S library
+60Dr1	1	523	EmptyQuarterSamples_All.xlsx	Trip1	524	Done	Sequenced	16S library
+60Dr2	1	524	EmptyQuarterSamples_All.xlsx	Trip1	525	Measured	Gel done	16S library
+60Dr3	1	525	EmptyQuarterSamples_All.xlsx	Trip1	526	Measured	Gel done	16S library
+60Sr1	1	526	EmptyQuarterSamples_All.xlsx	Trip1	527	Measured	Gel done	16S library
+60Sr2	1	527	EmptyQuarterSamples_All.xlsx	Trip1	528	Measured	Gel done	16S library
+60Sr3	1	528	EmptyQuarterSamples_All.xlsx	Trip1	529	Measured	Gel done	16S library
+60PRr1	1	529	EmptyQuarterSamples_All.xlsx	Trip1	530	Done	Sequenced	16S library
+60PRr2	1	530	EmptyQuarterSamples_All.xlsx	Trip1	531	Measured	Gel done	16S library
+60PRr3	1	531	EmptyQuarterSamples_All.xlsx	Trip1	532	Measured	Sequenced	16S library
+61Dr1	1	532	EmptyQuarterSamples_All.xlsx	Trip1	533	Measured	Sequenced	16S library
+61Dr2	1	533	EmptyQuarterSamples_All.xlsx	Trip1	534	Measured	Gel done	16S library
+61Dr3	1	534	EmptyQuarterSamples_All.xlsx	Trip1	535	Measured	Gel done	16S library
+61Sr1	1	535	EmptyQuarterSamples_All.xlsx	Trip1	536	Measured	Gel done	16S library
+61Sr2	1	536	EmptyQuarterSamples_All.xlsx	Trip1	537	Measured	Sequenced	16S library
+61Sr3	1	537	EmptyQuarterSamples_All.xlsx	Trip1	538	Measured	Gel done	16S library
+61PRr1	1	538	EmptyQuarterSamples_All.xlsx	Trip1	539	Measured	Gel done	16S library
+61PRr2	1	539	EmptyQuarterSamples_All.xlsx	Trip1	540	Measured	Gel done	16S library
+61PRr3	1	540	EmptyQuarterSamples_All.xlsx	Trip1	541	Measured	Gel done	16S library
+62Dr1	1	541	EmptyQuarterSamples_All.xlsx	Trip1	542	Measured	Gel done	16S library
+62Dr2	1	542	EmptyQuarterSamples_All.xlsx	Trip1	543	Done	Sequenced	16S library
+62Dr3	1	543	EmptyQuarterSamples_All.xlsx	Trip1	544	Measured	Gel done	16S library
+62Sr1	1	544	EmptyQuarterSamples_All.xlsx	Trip1	545	Measured	Gel done	16S library
+62Sr2	1	545	EmptyQuarterSamples_All.xlsx	Trip1	546	Measured	Sequenced	16S library
+62Sr3	1	546	EmptyQuarterSamples_All.xlsx	Trip1	547	Measured	Gel done	16S library
+62PRr1	1	547	EmptyQuarterSamples_All.xlsx	Trip1	548	Done	Sequenced	16S library
+62PRr2	1	548	EmptyQuarterSamples_All.xlsx	Trip1	549	Measured	Gel done	16S library
+62PRr3	1	549	EmptyQuarterSamples_All.xlsx	Trip1	550	Measured	Gel done	16S library
+63Dr1	1	550	EmptyQuarterSamples_All.xlsx	Trip1	551	Not started	Sequenced	16S library
+63Dr2	1	551	EmptyQuarterSamples_All.xlsx	Trip1	552	Depleted	Gel done	16S library
+63Dr3	1	552	EmptyQuarterSamples_All.xlsx	Trip1	553	Measured	Gel done	16S library
+63Sr1	1	553	EmptyQuarterSamples_All.xlsx	Trip1	554	Done	Sequenced	16S library
+63Sr2	1	554	EmptyQuarterSamples_All.xlsx	Trip1	555	Measured	Gel done	16S library
+63Sr3	1	555	EmptyQuarterSamples_All.xlsx	Trip1	556	Measured	Gel done	16S library
+63PRr1	1	556	EmptyQuarterSamples_All.xlsx	Trip1	557	Depleted	Gel done	16S library
+63PRr2	1	557	EmptyQuarterSamples_All.xlsx	Trip1	558	Measured	Gel done	16S library
+63PRr3	1	558	EmptyQuarterSamples_All.xlsx	Trip1	559	Measured	Gel done	16S library
+64Dr1	1	559	EmptyQuarterSamples_All.xlsx	Trip1	560	Not started	Sequenced	16S library
+64Dr2	1	560	EmptyQuarterSamples_All.xlsx	Trip1	561	Measured	Gel done	16S library
+64Dr3	1	561	EmptyQuarterSamples_All.xlsx	Trip1	562	Measured	Gel done	16S library
+64Sr1	1	562	EmptyQuarterSamples_All.xlsx	Trip1	563	Measured	Gel done	16S library
+64Sr2	1	563	EmptyQuarterSamples_All.xlsx	Trip1	564	Measured	Gel done	16S library
+64Sr3	1	564	EmptyQuarterSamples_All.xlsx	Trip1	565	Measured	Gel done	16S library
+64PRr1	1	565	EmptyQuarterSamples_All.xlsx	Trip1	566	Measured	No band	16S library
+64PRr2	1	566	EmptyQuarterSamples_All.xlsx	Trip1	567	Measured	Gel done	16S library
+64PRr3	1	567	EmptyQuarterSamples_All.xlsx	Trip1	568	Measured	Gel done	16S library
+T1Dr1	2	568	EmptyQuarterSamples_All.xlsx	Trip2	2	Measured	Gel done	16S library
+T1Dr2	2	569	EmptyQuarterSamples_All.xlsx	Trip2	3	Measured	No band	16S library
+T1Dr3	2	570	EmptyQuarterSamples_All.xlsx	Trip2	4	Measured	No band	16S library
+T1Sr1	2	571	EmptyQuarterSamples_All.xlsx	Trip2	5	Measured	No band	16S library
+T1Sr2	2	572	EmptyQuarterSamples_All.xlsx	Trip2	6	Measured	Gel done	16S library
+T1Sr3	2	573	EmptyQuarterSamples_All.xlsx	Trip2	7	Measured	No band	16S library
+T1PRr1	2	574	EmptyQuarterSamples_All.xlsx	Trip2	8	Measured	No band	16S library
+T1PRr2	2	575	EmptyQuarterSamples_All.xlsx	Trip2	9	Measured	Gel done	16S library
+T1PRr3	2	576	EmptyQuarterSamples_All.xlsx	Trip2	10	Measured	Gel done	16S library
+T2Dr1	2	577	EmptyQuarterSamples_All.xlsx	Trip2	11	Measured	No band	16S library
+T2Dr2	2	578	EmptyQuarterSamples_All.xlsx	Trip2	12	Measured	Gel done	16S library
+T2Dr3	2	579	EmptyQuarterSamples_All.xlsx	Trip2	13	Measured	No band	16S library
+T2Sr1	2	580	EmptyQuarterSamples_All.xlsx	Trip2	14	Measured	No band	16S library
+T2Sr2	2	581	EmptyQuarterSamples_All.xlsx	Trip2	15	Measured	Gel done	16S library
+T2Sr3	2	582	EmptyQuarterSamples_All.xlsx	Trip2	16	Measured	Sequenced	16S library
+T2PRr1	2	583	EmptyQuarterSamples_All.xlsx	Trip2	17	Measured	Sequenced	16S library
+T2PRr2	2	584	EmptyQuarterSamples_All.xlsx	Trip2	18	Measured	No band	16S library
+T2PRr3	2	585	EmptyQuarterSamples_All.xlsx	Trip2	19	Measured	Gel done	16S library
+T3Dr1	2	586	EmptyQuarterSamples_All.xlsx	Trip2	20	Measured	No band	16S library
+T3Dr2	2	587	EmptyQuarterSamples_All.xlsx	Trip2	21	Measured	No band	16S library
+T3Dr3	2	588	EmptyQuarterSamples_All.xlsx	Trip2	22	Measured	No band	16S library
+T3Sr1	2	589	EmptyQuarterSamples_All.xlsx	Trip2	23	Depleted	No band	16S library
+T3Sr2	2	590	EmptyQuarterSamples_All.xlsx	Trip2	24	Measured	No band	16S library
+T3Sr3	2	591	EmptyQuarterSamples_All.xlsx	Trip2	25	Measured	No band	16S library
+T3PRr1	2	592	EmptyQuarterSamples_All.xlsx	Trip2	26	Measured	No band	16S library
+T3PRr2	2	593	EmptyQuarterSamples_All.xlsx	Trip2	27	Measured	No band	16S library
+T3PRr3	2	594	EmptyQuarterSamples_All.xlsx	Trip2	28	Measured	No band	16S library
+T4Dr1	2	595	EmptyQuarterSamples_All.xlsx	Trip2	29	Measured	Gel done	16S library
+T4Dr2	2	596	EmptyQuarterSamples_All.xlsx	Trip2	30	Measured	No band	16S library
+T4Dr3	2	597	EmptyQuarterSamples_All.xlsx	Trip2	31	Measured	Gel done	16S library
+T4Sr1	2	598	EmptyQuarterSamples_All.xlsx	Trip2	32	Measured	Gel done	16S library
+T4Sr2	2	599	EmptyQuarterSamples_All.xlsx	Trip2	33	Measured	Gel done	16S library
+T4Sr3	2	600	EmptyQuarterSamples_All.xlsx	Trip2	34	Measured	No band	16S library
+T4PRr1	2	601	EmptyQuarterSamples_All.xlsx	Trip2	35	Measured	Gel done	16S library
+T4PRr2	2	602	EmptyQuarterSamples_All.xlsx	Trip2	36	Measured	Gel done	16S library
+T4PRr3	2	603	EmptyQuarterSamples_All.xlsx	Trip2	37	Measured	Gel done	16S library
+T5Dr1	2	604	EmptyQuarterSamples_All.xlsx	Trip2	38	Measured	No band	16S library
+T5Dr2	2	605	EmptyQuarterSamples_All.xlsx	Trip2	39	Measured	No band	16S library
+T5Dr3	2	606	EmptyQuarterSamples_All.xlsx	Trip2	40	Measured	Sequenced	16S library
+T5Sr1	2	607	EmptyQuarterSamples_All.xlsx	Trip2	41	Measured	Gel done	16S library
+T5Sr2	2	608	EmptyQuarterSamples_All.xlsx	Trip2	42	Measured	Gel done	16S library
+T5Sr3	2	609	EmptyQuarterSamples_All.xlsx	Trip2	43	Measured	Sequenced	16S library
+T5PRr1	2	610	EmptyQuarterSamples_All.xlsx	Trip2	44	Measured	Gel done	16S library
+T5PRr2	2	611	EmptyQuarterSamples_All.xlsx	Trip2	45	Measured	Gel done	16S library
+T5PRr3	2	612	EmptyQuarterSamples_All.xlsx	Trip2	46	Measured	No band	16S library
+T6Dr1	2	613	EmptyQuarterSamples_All.xlsx	Trip2	47	Measured	Gel done	16S library
+T6Dr2	2	614	EmptyQuarterSamples_All.xlsx	Trip2	48	Measured	Gel done	16S library
+T6Dr3	2	615	EmptyQuarterSamples_All.xlsx	Trip2	49	Measured	Gel done	16S library
+T6Sr1	2	616	EmptyQuarterSamples_All.xlsx	Trip2	50	Measured	Sequenced	16S library
+T6Sr2	2	617	EmptyQuarterSamples_All.xlsx	Trip2	51	Measured	Gel done	16S library
+T6Sr3	2	618	EmptyQuarterSamples_All.xlsx	Trip2	52	Measured	Gel done	16S library
+T6PRr1	2	619	EmptyQuarterSamples_All.xlsx	Trip2	53	Measured	Gel done	16S library
+T6PRr2	2	620	EmptyQuarterSamples_All.xlsx	Trip2	54	Measured	Sequenced	16S library
+T6PRr3	2	621	EmptyQuarterSamples_All.xlsx	Trip2	55	Measured	Gel done	16S library
+T7Dr1	2	622	EmptyQuarterSamples_All.xlsx	Trip2	56	Measured	Gel done	16S library
+T7Dr2	2	623	EmptyQuarterSamples_All.xlsx	Trip2	57	Measured	Gel done	16S library
+T7Dr3	2	624	EmptyQuarterSamples_All.xlsx	Trip2	58	Measured	Gel done	16S library
+T7Sr1	2	625	EmptyQuarterSamples_All.xlsx	Trip2	59	Measured	Gel done	16S library
+T7Sr2	2	626	EmptyQuarterSamples_All.xlsx	Trip2	60	Measured	No band	16S library
+T7Sr3	2	627	EmptyQuarterSamples_All.xlsx	Trip2	61	Measured	Gel done	16S library
+T7PRr1	2	628	EmptyQuarterSamples_All.xlsx	Trip2	62	Measured	Gel done	16S library
+T7PRr2	2	629	EmptyQuarterSamples_All.xlsx	Trip2	63	Measured	Sequenced	16S library
+T7PRr3	2	630	EmptyQuarterSamples_All.xlsx	Trip2	64	Measured	Gel done	16S library
+T8Dr1	2	631	EmptyQuarterSamples_All.xlsx	Trip2	65	Measured	Sequenced	16S library
+T8Dr2	2	632	EmptyQuarterSamples_All.xlsx	Trip2	66	Measured	No band	16S library
+T8Dr3	2	633	EmptyQuarterSamples_All.xlsx	Trip2	67	Measured	Gel done	16S library
+T8Sr1	2	634	EmptyQuarterSamples_All.xlsx	Trip2	68	Measured	Gel done	16S library
+T8Sr2	2	635	EmptyQuarterSamples_All.xlsx	Trip2	69	Measured	Gel done	16S library
+T8Sr3	2	636	EmptyQuarterSamples_All.xlsx	Trip2	70	Measured	Gel done	16S library
+T8PRr1	2	637	EmptyQuarterSamples_All.xlsx	Trip2	71	Measured	Sequenced	16S library
+T8PRr2	2	638	EmptyQuarterSamples_All.xlsx	Trip2	72	Measured	Gel done	16S library
+T8PRr3	2	639	EmptyQuarterSamples_All.xlsx	Trip2	73	Measured	Gel done	16S library
+F1Dr1	3	640	EmptyQuarterSamples_All.xlsx	Trip3	2	Measured	Indexed	16S library
+F1Dr2	3	641	EmptyQuarterSamples_All.xlsx	Trip3	3	Measured	Indexed	16S library
+F1Dr3	3	642	EmptyQuarterSamples_All.xlsx	Trip3	4	Measured	Indexed	16S library
+F1Sr1	3	643	EmptyQuarterSamples_All.xlsx	Trip3	5	Measured	Indexed	16S library
+F1Sr2	3	644	EmptyQuarterSamples_All.xlsx	Trip3	6	Measured	Indexed	16S library
+F1Sr3	3	645	EmptyQuarterSamples_All.xlsx	Trip3	7	Measured	Indexed	16S library
+F1PRr1	3	646	EmptyQuarterSamples_All.xlsx	Trip3	8	Measured	Indexed	16S library
+F1PRr2	3	647	EmptyQuarterSamples_All.xlsx	Trip3	9	Measured	Indexed	16S library
+F1PRr3	3	648	EmptyQuarterSamples_All.xlsx	Trip3	10	Measured	Indexed	16S library
+F2Dr1	3	649	EmptyQuarterSamples_All.xlsx	Trip3	11	Measured	Indexed	16S library
+F2Dr2	3	650	EmptyQuarterSamples_All.xlsx	Trip3	12	Measured	Indexed	16S library
+F2Dr3	3	651	EmptyQuarterSamples_All.xlsx	Trip3	13	Measured	Indexed	16S library
+F2Sr1	3	652	EmptyQuarterSamples_All.xlsx	Trip3	14	Measured	Indexing Failed	16S library
+F2Sr2	3	653	EmptyQuarterSamples_All.xlsx	Trip3	15	Measured	Indexed	16S library
+F2Sr3	3	654	EmptyQuarterSamples_All.xlsx	Trip3	16	Measured	Indexed	16S library
+F2PRr1	3	655	EmptyQuarterSamples_All.xlsx	Trip3	17	Measured	Indexed	16S library
+F2PRr2	3	656	EmptyQuarterSamples_All.xlsx	Trip3	18	Measured	Indexed	16S library
+F2PRr3	3	657	EmptyQuarterSamples_All.xlsx	Trip3	19	Measured	Indexed	16S library
+F3Dr1	3	658	EmptyQuarterSamples_All.xlsx	Trip3	20	Measured	Indexed	16S library
+F3Dr2	3	659	EmptyQuarterSamples_All.xlsx	Trip3	21	Measured	Indexed	16S library
+F3Dr3	3	660	EmptyQuarterSamples_All.xlsx	Trip3	22	Measured	Indexed	16S library
+F3Sr1	3	661	EmptyQuarterSamples_All.xlsx	Trip3	23	Measured	Indexed	16S library
+F3Sr2	3	662	EmptyQuarterSamples_All.xlsx	Trip3	24	Measured	Indexed	16S library
+F3Sr3	3	663	EmptyQuarterSamples_All.xlsx	Trip3	25	Measured	Indexed	16S library
+F3PRr1	3	664	EmptyQuarterSamples_All.xlsx	Trip3	26	Measured	Indexed	16S library
+F3PRr2	3	665	EmptyQuarterSamples_All.xlsx	Trip3	27	Measured	Indexed	16S library
+F3PRr3	3	666	EmptyQuarterSamples_All.xlsx	Trip3	28	Measured	No band	16S library
+F4Dr1	3	667	EmptyQuarterSamples_All.xlsx	Trip3	29	Measured	Indexed	16S library
+F4Dr2	3	668	EmptyQuarterSamples_All.xlsx	Trip3	30	Measured	Indexed	16S library
+F4Dr3	3	669	EmptyQuarterSamples_All.xlsx	Trip3	31	Measured	No band	16S library
+F4Sr1	3	670	EmptyQuarterSamples_All.xlsx	Trip3	32	Measured	Indexed	16S library
+F4Sr2	3	671	EmptyQuarterSamples_All.xlsx	Trip3	33	Measured	Indexed	16S library
+F4Sr3	3	672	EmptyQuarterSamples_All.xlsx	Trip3	34	Measured	Indexed	16S library
+F4PRr1	3	673	EmptyQuarterSamples_All.xlsx	Trip3	35	Measured	Indexed	16S library
+F4PRr2	3	674	EmptyQuarterSamples_All.xlsx	Trip3	36	Measured	Indexed	16S library
+F4PRr3	3	675	EmptyQuarterSamples_All.xlsx	Trip3	37	Measured	No band	16S library
+F5Dr1	3	676	EmptyQuarterSamples_All.xlsx	Trip3	38	Measured	No band	16S library
+F5Dr2	3	677	EmptyQuarterSamples_All.xlsx	Trip3	39	Measured	Indexed	16S library
+F5Dr3	3	678	EmptyQuarterSamples_All.xlsx	Trip3	40	Measured	Indexed	16S library
+F5Sr1	3	679	EmptyQuarterSamples_All.xlsx	Trip3	41	Measured	Indexed	16S library
+F5Sr2	3	680	EmptyQuarterSamples_All.xlsx	Trip3	42	Measured	Indexed	16S library
+F5Sr3	3	681	EmptyQuarterSamples_All.xlsx	Trip3	43	Measured	Indexed	16S library
+F5PRr1	3	682	EmptyQuarterSamples_All.xlsx	Trip3	44	Measured	No band	16S library
+F5PRr2	3	683	EmptyQuarterSamples_All.xlsx	Trip3	45	Measured	Indexed	16S library
+F5PRr3	3	684	EmptyQuarterSamples_All.xlsx	Trip3	46	Measured	No band	16S library
+F6Dr1	3	685	EmptyQuarterSamples_All.xlsx	Trip3	47	Measured	Indexed	16S library
+F6Dr2	3	686	EmptyQuarterSamples_All.xlsx	Trip3	48	Measured	No band	16S library
+F6Dr3	3	687	EmptyQuarterSamples_All.xlsx	Trip3	49	Measured	No band	16S library
+F6Sr1	3	688	EmptyQuarterSamples_All.xlsx	Trip3	50	Measured	Indexed	16S library
+F6Sr2	3	689	EmptyQuarterSamples_All.xlsx	Trip3	51	Measured	Indexed	16S library
+F6Sr3	3	690	EmptyQuarterSamples_All.xlsx	Trip3	52	Measured	Indexed	16S library
+F6PRr1	3	691	EmptyQuarterSamples_All.xlsx	Trip3	53	Measured	Indexed	16S library
+F6PRr2	3	692	EmptyQuarterSamples_All.xlsx	Trip3	54	Measured	Indexed	16S library
+F6PRr3	3	693	EmptyQuarterSamples_All.xlsx	Trip3	55	Measured	Indexed	16S library
+F7Dr1	3	694	EmptyQuarterSamples_All.xlsx	Trip3	56	Measured	Indexed	16S library
+F7Dr2	3	695	EmptyQuarterSamples_All.xlsx	Trip3	57	Measured	Indexed	16S library
+F7Dr3	3	696	EmptyQuarterSamples_All.xlsx	Trip3	58	Measured	Indexed	16S library
+F7Sr1	3	697	EmptyQuarterSamples_All.xlsx	Trip3	59	Measured	Indexed	16S library
+F7Sr2	3	698	EmptyQuarterSamples_All.xlsx	Trip3	60	Measured	Indexed	16S library
+F7Sr3	3	699	EmptyQuarterSamples_All.xlsx	Trip3	61	Measured	Indexed	16S library
+F7PRr1	3	700	EmptyQuarterSamples_All.xlsx	Trip3	62	Measured	Indexed	16S library
+F7PRr2	3	701	EmptyQuarterSamples_All.xlsx	Trip3	63	Measured	Indexed	16S library
+F7PRr3	3	702	EmptyQuarterSamples_All.xlsx	Trip3	64	Measured	Indexed	16S library
+F8Dr1	3	703	EmptyQuarterSamples_All.xlsx	Trip3	65	Measured	Indexed	16S library
+F8Dr2	3	704	EmptyQuarterSamples_All.xlsx	Trip3	66	Measured	Indexed	16S library
+F8Dr3	3	705	EmptyQuarterSamples_All.xlsx	Trip3	67	Measured	Indexed	16S library
+F8Sr1	3	706	EmptyQuarterSamples_All.xlsx	Trip3	68	Measured	Indexed	16S library
+F8Sr2	3	707	EmptyQuarterSamples_All.xlsx	Trip3	69	Measured	Indexed	16S library
+F8Sr3	3	708	EmptyQuarterSamples_All.xlsx	Trip3	70	Measured	Indexed	16S library
+F8PRr1	3	709	EmptyQuarterSamples_All.xlsx	Trip3	71	Measured	Indexed	16S library
+F8PRr2	3	710	EmptyQuarterSamples_All.xlsx	Trip3	72	Measured	Indexed	16S library
+F8PRr3	3	711	EmptyQuarterSamples_All.xlsx	Trip3	73	Measured	Indexed	16S library
+F9Dr1	3	712	EmptyQuarterSamples_All.xlsx	Trip3	74	Measured	Indexed	16S library
+F9Dr2	3	713	EmptyQuarterSamples_All.xlsx	Trip3	75	Measured	Indexed	16S library
+F9Dr3	3	714	EmptyQuarterSamples_All.xlsx	Trip3	76	Measured	Indexed	16S library
+F9Sr1	3	715	EmptyQuarterSamples_All.xlsx	Trip3	77	Measured	Indexed	16S library
+F9Sr2	3	716	EmptyQuarterSamples_All.xlsx	Trip3	78	Measured	Indexed	16S library
+F9Sr3	3	717	EmptyQuarterSamples_All.xlsx	Trip3	79	Measured	Indexed	16S library
+F9PRr1	3	718	EmptyQuarterSamples_All.xlsx	Trip3	80	Measured	Indexed	16S library
+F9PRr2	3	719	EmptyQuarterSamples_All.xlsx	Trip3	81	Measured	Indexed	16S library
+F9PRr3	3	720	EmptyQuarterSamples_All.xlsx	Trip3	82	Measured	Indexed	16S library
+F10Dr1	3	721	EmptyQuarterSamples_All.xlsx	Trip3	83	Measured	Indexed	16S library
+F10Dr2	3	722	EmptyQuarterSamples_All.xlsx	Trip3	84	Measured	Indexed	16S library
+F10Dr3	3	723	EmptyQuarterSamples_All.xlsx	Trip3	85	Measured	Indexed	16S library
+F10Sr1	3	724	EmptyQuarterSamples_All.xlsx	Trip3	86	Measured	Indexed	16S library
+F10Sr2	3	725	EmptyQuarterSamples_All.xlsx	Trip3	87	Measured	Indexed	16S library
+F10Sr3	3	726	EmptyQuarterSamples_All.xlsx	Trip3	88	Measured	Indexed	16S library
+F10PRr1	3	727	EmptyQuarterSamples_All.xlsx	Trip3	89	Measured	Indexed	16S library
+F10PRr2	3	728	EmptyQuarterSamples_All.xlsx	Trip3	90	Measured	Indexed	16S library
+F10PRr3	3	729	EmptyQuarterSamples_All.xlsx	Trip3	91	Measured	Indexed	16S library
+F11Dr1	3	730	EmptyQuarterSamples_All.xlsx	Trip3	92	Measured	Indexed	16S library
+F11Dr2	3	731	EmptyQuarterSamples_All.xlsx	Trip3	93	Measured	Indexed	16S library
+F11Dr3	3	732	EmptyQuarterSamples_All.xlsx	Trip3	94	Measured	Indexed	16S library
+F11Sr1	3	733	EmptyQuarterSamples_All.xlsx	Trip3	95	Measured	Indexed	16S library
+F11Sr2	3	734	EmptyQuarterSamples_All.xlsx	Trip3	96	Measured	Indexed	16S library
+F11Sr3	3	735	EmptyQuarterSamples_All.xlsx	Trip3	97	Measured	Indexed	16S library
+F11PRr1	3	736	EmptyQuarterSamples_All.xlsx	Trip3	98	Measured	Gel done	16S library
+F11PRr2	3	737	EmptyQuarterSamples_All.xlsx	Trip3	99	Measured	Gel done	16S library
+F11PRr3	3	738	EmptyQuarterSamples_All.xlsx	Trip3	100	Measured	Gel done	16S library
+F12Dr1	3	739	EmptyQuarterSamples_All.xlsx	Trip3	101	Measured	Gel done	16S library
+F12Dr2	3	740	EmptyQuarterSamples_All.xlsx	Trip3	102	Measured	Gel done	16S library
+F12Dr3	3	741	EmptyQuarterSamples_All.xlsx	Trip3	103	Measured	No band	16S library
+F12Sr1	3	742	EmptyQuarterSamples_All.xlsx	Trip3	104	Measured	No band	16S library
+F12Sr2	3	743	EmptyQuarterSamples_All.xlsx	Trip3	105	Measured	Gel done	16S library
+F12Sr3	3	744	EmptyQuarterSamples_All.xlsx	Trip3	106	Measured	Gel done	16S library
+F12PRr1	3	745	EmptyQuarterSamples_All.xlsx	Trip3	107	Measured	Gel done	16S library
+F12PRr2	3	746	EmptyQuarterSamples_All.xlsx	Trip3	108	Measured	Gel done	16S library
+F12PRr3	3	747	EmptyQuarterSamples_All.xlsx	Trip3	109	Measured	Gel done	16S library
+F13Dr1	3	748	EmptyQuarterSamples_All.xlsx	Trip3	110	Measured	Gel done	16S library
+F13Dr2	3	749	EmptyQuarterSamples_All.xlsx	Trip3	111	Measured	Gel done	16S library
+F13Dr3	3	750	EmptyQuarterSamples_All.xlsx	Trip3	112	Measured	Gel done	16S library
+F13Sr1	3	751	EmptyQuarterSamples_All.xlsx	Trip3	113	Measured	Gel done	16S library
+F13Sr2	3	752	EmptyQuarterSamples_All.xlsx	Trip3	114	Measured	Gel done	16S library
+F13Sr3	3	753	EmptyQuarterSamples_All.xlsx	Trip3	115	Measured	Gel done	16S library
+F13PRr1	3	754	EmptyQuarterSamples_All.xlsx	Trip3	116	Measured	Gel done	16S library
+F13PRr2	3	755	EmptyQuarterSamples_All.xlsx	Trip3	117	Measured	Gel done	16S library
+F13PRr3	3	756	EmptyQuarterSamples_All.xlsx	Trip3	118	Measured	Gel done	16S library
+F14Dr1	3	757	EmptyQuarterSamples_All.xlsx	Trip3	119	Measured	Gel done	16S library
+F14Dr2	3	758	EmptyQuarterSamples_All.xlsx	Trip3	120	Measured	Gel done	16S library
+F14Dr3	3	759	EmptyQuarterSamples_All.xlsx	Trip3	121	Measured	Gel done	16S library
+F14Sr1	3	760	EmptyQuarterSamples_All.xlsx	Trip3	122	Measured	Gel done	16S library
+F14Sr2	3	761	EmptyQuarterSamples_All.xlsx	Trip3	123	Measured	Gel done	16S library
+F14Sr3	3	762	EmptyQuarterSamples_All.xlsx	Trip3	124	Measured	Gel done	16S library
+F14PRr1	3	763	EmptyQuarterSamples_All.xlsx	Trip3	125	Measured	Gel done	16S library
+F14PRr2	3	764	EmptyQuarterSamples_All.xlsx	Trip3	126	Measured	Gel done	16S library
+F14PRr3	3	765	EmptyQuarterSamples_All.xlsx	Trip3	127	Measured	Gel done	16S library
+F15Dr1	3	766	EmptyQuarterSamples_All.xlsx	Trip3	128	Measured	Gel done	16S library
+F15Dr2	3	767	EmptyQuarterSamples_All.xlsx	Trip3	129	Measured	Gel done	16S library
+F15Dr3	3	768	EmptyQuarterSamples_All.xlsx	Trip3	130	Measured	Gel done	16S library
+F15Sr1	3	769	EmptyQuarterSamples_All.xlsx	Trip3	131	Measured	Gel done	16S library
+F15Sr2	3	770	EmptyQuarterSamples_All.xlsx	Trip3	132	Measured	Gel done	16S library
+F15Sr3	3	771	EmptyQuarterSamples_All.xlsx	Trip3	133	Measured	Gel done	16S library
+F15PRr1	3	772	EmptyQuarterSamples_All.xlsx	Trip3	134	Measured	Gel done	16S library
+F15PRr2	3	773	EmptyQuarterSamples_All.xlsx	Trip3	135	Measured	Gel done	16S library
+F15PRr3	3	774	EmptyQuarterSamples_All.xlsx	Trip3	136	Measured	Gel done	16S library
+F16Dr1	3	775	EmptyQuarterSamples_All.xlsx	Trip3	137	Measured	Gel done	16S library
+F16Dr2	3	776	EmptyQuarterSamples_All.xlsx	Trip3	138	Measured	Gel done	16S library
+F16Dr3	3	777	EmptyQuarterSamples_All.xlsx	Trip3	139	Measured	Gel done	16S library
+F16Sr1	3	778	EmptyQuarterSamples_All.xlsx	Trip3	140	Measured	Gel done	16S library
+F16Sr2	3	779	EmptyQuarterSamples_All.xlsx	Trip3	141	Measured	Gel done	16S library
+F16Sr3	3	780	EmptyQuarterSamples_All.xlsx	Trip3	142	Measured	Gel done	16S library
+F16PRr1	3	781	EmptyQuarterSamples_All.xlsx	Trip3	143	Measured	Gel done	16S library
+F16PRr2	3	782	EmptyQuarterSamples_All.xlsx	Trip3	144	Measured	Gel done	16S library
+F16PRr3	3	783	EmptyQuarterSamples_All.xlsx	Trip3	145	Measured	Gel done	16S library
+F17Dr1	3	784	EmptyQuarterSamples_All.xlsx	Trip3	146	Measured	Gel done	16S library
+F17Dr2	3	785	EmptyQuarterSamples_All.xlsx	Trip3	147	Measured	Gel done	16S library
+F17Dr3	3	786	EmptyQuarterSamples_All.xlsx	Trip3	148	Measured	Gel done	16S library
+F17Sr1	3	787	EmptyQuarterSamples_All.xlsx	Trip3	149	Measured	Gel done	16S library
+F17Sr2	3	788	EmptyQuarterSamples_All.xlsx	Trip3	150	Measured	Gel done	16S library
+F17Sr3	3	789	EmptyQuarterSamples_All.xlsx	Trip3	151	Measured	Gel done	16S library
+F17PRr1	3	790	EmptyQuarterSamples_All.xlsx	Trip3	152	Measured	Gel done	16S library
+F17PRr2	3	791	EmptyQuarterSamples_All.xlsx	Trip3	153	Measured	Gel done	16S library
+F17PRr3	3	792	EmptyQuarterSamples_All.xlsx	Trip3	154	Measured	Gel done	16S library
+F18Dr1	3	793	EmptyQuarterSamples_All.xlsx	Trip3	155	Measured	Gel done	16S library
+F18Dr2	3	794	EmptyQuarterSamples_All.xlsx	Trip3	156	Measured	Gel done	16S library
+F18Dr3	3	795	EmptyQuarterSamples_All.xlsx	Trip3	157	Measured	Gel done	16S library
+F18Sr1	3	796	EmptyQuarterSamples_All.xlsx	Trip3	158	Measured	Gel done	16S library
+F18Sr2	3	797	EmptyQuarterSamples_All.xlsx	Trip3	159	Measured	Gel done	16S library
+F18Sr3	3	798	EmptyQuarterSamples_All.xlsx	Trip3	160	Measured	Gel done	16S library
+F18PRr1	3	799	EmptyQuarterSamples_All.xlsx	Trip3	161	Measured	Gel done	16S library
+F18PRr2	3	800	EmptyQuarterSamples_All.xlsx	Trip3	162	Measured	Gel done	16S library
+F18PRr3	3	801	EmptyQuarterSamples_All.xlsx	Trip3	163	Measured	Gel done	16S library
+F19Dr1	3	802	EmptyQuarterSamples_All.xlsx	Trip3	164	Measured	Gel done	16S library
+F19Dr2	3	803	EmptyQuarterSamples_All.xlsx	Trip3	165	Measured	Gel done	16S library
+F19Dr3	3	804	EmptyQuarterSamples_All.xlsx	Trip3	166	Measured	Gel done	16S library
+F19Sr1	3	805	EmptyQuarterSamples_All.xlsx	Trip3	167	Measured	Gel done	16S library
+F19Sr2	3	806	EmptyQuarterSamples_All.xlsx	Trip3	168	Measured	Gel done	16S library
+F19Sr3	3	807	EmptyQuarterSamples_All.xlsx	Trip3	169	Measured	Gel done	16S library
+F19PRr1	3	808	EmptyQuarterSamples_All.xlsx	Trip3	170	Measured	Gel done	16S library
+F19PRr2	3	809	EmptyQuarterSamples_All.xlsx	Trip3	171	Measured	Gel done	16S library
+F19PRr3	3	810	EmptyQuarterSamples_All.xlsx	Trip3	172	Measured	Gel done	16S library
+F20Dr1	3	811	EmptyQuarterSamples_All.xlsx	Trip3	173	Measured	Gel done	16S library
+F20Dr2	3	812	EmptyQuarterSamples_All.xlsx	Trip3	174	Measured	Gel done	16S library
+F20Dr3	3	813	EmptyQuarterSamples_All.xlsx	Trip3	175	Measured	Gel done	16S library
+F20Sr1	3	814	EmptyQuarterSamples_All.xlsx	Trip3	176	Measured	No band	16S library
+F20Sr2	3	815	EmptyQuarterSamples_All.xlsx	Trip3	177	Measured	Gel done	16S library
+F20Sr3	3	816	EmptyQuarterSamples_All.xlsx	Trip3	178	Measured	Gel done	16S library
+F20PRr1	3	817	EmptyQuarterSamples_All.xlsx	Trip3	179	Measured	Gel done	16S library
+F20PRr2	3	818	EmptyQuarterSamples_All.xlsx	Trip3	180	Measured	Gel done	16S library
+F20PRr3	3	819	EmptyQuarterSamples_All.xlsx	Trip3	181	Measured	Gel done	16S library
+F21Dr1	3	820	EmptyQuarterSamples_All.xlsx	Trip3	182	Measured	Gel done	16S library
+F21Dr2	3	821	EmptyQuarterSamples_All.xlsx	Trip3	183	Measured	Gel done	16S library
+F21Dr3	3	822	EmptyQuarterSamples_All.xlsx	Trip3	184	Measured	Gel done	16S library
+F21Sr1	3	823	EmptyQuarterSamples_All.xlsx	Trip3	185	Measured	Gel done	16S library
+F21Sr2	3	824	EmptyQuarterSamples_All.xlsx	Trip3	186	Measured	Gel done	16S library
+F21Sr3	3	825	EmptyQuarterSamples_All.xlsx	Trip3	187	Measured	Gel done	16S library
+F21PRr1	3	826	EmptyQuarterSamples_All.xlsx	Trip3	188	Measured	Gel done	16S library
+F21PRr2	3	827	EmptyQuarterSamples_All.xlsx	Trip3	189	Measured	Gel done	16S library
+F21PRr3	3	828	EmptyQuarterSamples_All.xlsx	Trip3	190	Measured	Gel done	16S library
+F22Dr1	3	829	EmptyQuarterSamples_All.xlsx	Trip3	191	Measured	Gel done	16S library
+F22Dr2	3	830	EmptyQuarterSamples_All.xlsx	Trip3	192	Measured	Gel done	16S library
+F22Dr3	3	831	EmptyQuarterSamples_All.xlsx	Trip3	193	Measured	Gel done	16S library
+F22Sr1	3	832	EmptyQuarterSamples_All.xlsx	Trip3	194	Measured	Gel done	16S library
+F22Sr2	3	833	EmptyQuarterSamples_All.xlsx	Trip3	195	Measured	Gel done	16S library
+F22Sr3	3	834	EmptyQuarterSamples_All.xlsx	Trip3	196	Measured	Gel done	16S library
+F22PRr1	3	835	EmptyQuarterSamples_All.xlsx	Trip3	197	Measured	Gel done	16S library
+F22PRr2	3	836	EmptyQuarterSamples_All.xlsx	Trip3	198	Measured	Gel done	16S library
+F22PRr3	3	837	EmptyQuarterSamples_All.xlsx	Trip3	199	Measured	Gel done	16S library
+F23Dr1	3	838	EmptyQuarterSamples_All.xlsx	Trip3	200	Measured	Gel done	16S library
+F23Dr2	3	839	EmptyQuarterSamples_All.xlsx	Trip3	201	Measured	Gel done	16S library
+F23Dr3	3	840	EmptyQuarterSamples_All.xlsx	Trip3	202	Measured	Gel done	16S library
+F23Sr1	3	841	EmptyQuarterSamples_All.xlsx	Trip3	203	Measured	Gel done	16S library
+F23Sr2	3	842	EmptyQuarterSamples_All.xlsx	Trip3	204	Measured	Gel done	16S library
+F23Sr3	3	843	EmptyQuarterSamples_All.xlsx	Trip3	205	Measured	Gel done	16S library
+F23PRr1	3	844	EmptyQuarterSamples_All.xlsx	Trip3	206	Measured	Gel done	16S library
+F23PRr2	3	845	EmptyQuarterSamples_All.xlsx	Trip3	207	Measured	Gel done	16S library
+F23PRr3	3	846	EmptyQuarterSamples_All.xlsx	Trip3	208	Measured	Gel done	16S library
+F24Dr1	3	847	EmptyQuarterSamples_All.xlsx	Trip3	209	Measured	Gel done	16S library
+F24Dr2	3	848	EmptyQuarterSamples_All.xlsx	Trip3	210	Measured	Gel done	16S library
+F24Dr3	3	849	EmptyQuarterSamples_All.xlsx	Trip3	211	Measured	No band	16S library
+F24Sr1	3	850	EmptyQuarterSamples_All.xlsx	Trip3	212	Measured	Gel done	16S library
+F24Sr2	3	851	EmptyQuarterSamples_All.xlsx	Trip3	213	Measured	Gel done	16S library
+F24Sr3	3	852	EmptyQuarterSamples_All.xlsx	Trip3	214	Measured	Gel done	16S library
+F24PRr1	3	853	EmptyQuarterSamples_All.xlsx	Trip3	215	Measured	Gel done	16S library
+F24PRr2	3	854	EmptyQuarterSamples_All.xlsx	Trip3	216	Measured	Gel done	16S library
+F24PRr3	3	855	EmptyQuarterSamples_All.xlsx	Trip3	217	Measured	Gel done	16S library
+F25Dr1	3	856	EmptyQuarterSamples_All.xlsx	Trip3	218	Measured	Gel done	16S library
+F25Dr2	3	857	EmptyQuarterSamples_All.xlsx	Trip3	219	Measured	Gel done	16S library
+F25Dr3	3	858	EmptyQuarterSamples_All.xlsx	Trip3	220	Measured	Gel done	16S library
+F25Sr1	3	859	EmptyQuarterSamples_All.xlsx	Trip3	221	Measured	Gel done	16S library
+F25Sr2	3	860	EmptyQuarterSamples_All.xlsx	Trip3	222	Measured	Gel done	16S library
+F25Sr3	3	861	EmptyQuarterSamples_All.xlsx	Trip3	223	Measured	Gel done	16S library
+F25PRr1	3	862	EmptyQuarterSamples_All.xlsx	Trip3	224	Measured	Gel done	16S library
+F25PRr2	3	863	EmptyQuarterSamples_All.xlsx	Trip3	225	Measured	Gel done	16S library
+F25PRr3	3	864	EmptyQuarterSamples_All.xlsx	Trip3	226	Measured	Gel done	16S library
+F26Dr1	3	865	EmptyQuarterSamples_All.xlsx	Trip3	227	Measured	Gel done	16S library
+F26Dr2	3	866	EmptyQuarterSamples_All.xlsx	Trip3	228	Measured	Gel done	16S library
+F26Dr3	3	867	EmptyQuarterSamples_All.xlsx	Trip3	229	Measured	Gel done	16S library
+F26Sr1	3	868	EmptyQuarterSamples_All.xlsx	Trip3	230	Measured	Gel done	16S library
+F26Sr2	3	869	EmptyQuarterSamples_All.xlsx	Trip3	231	Measured	Gel done	16S library
+F26Sr3	3	870	EmptyQuarterSamples_All.xlsx	Trip3	232	Measured	Gel done	16S library
+F26PRr1	3	871	EmptyQuarterSamples_All.xlsx	Trip3	233	Measured	Gel done	16S library
+F26PRr2	3	872	EmptyQuarterSamples_All.xlsx	Trip3	234	Measured	Gel done	16S library
+F26PRr3	3	873	EmptyQuarterSamples_All.xlsx	Trip3	235	Measured	Gel done	16S library
+F27Dr1	3	874	EmptyQuarterSamples_All.xlsx	Trip3	236	Measured	Gel done	16S library
+F27Dr2	3	875	EmptyQuarterSamples_All.xlsx	Trip3	237	Measured	Gel done	16S library
+F27Dr3	3	876	EmptyQuarterSamples_All.xlsx	Trip3	238	Measured	Gel done	16S library
+F27Sr1	3	877	EmptyQuarterSamples_All.xlsx	Trip3	239	Measured	Gel done	16S library
+F27Sr2	3	878	EmptyQuarterSamples_All.xlsx	Trip3	240	Measured	Gel done	16S library
+F27Sr3	3	879	EmptyQuarterSamples_All.xlsx	Trip3	241	Measured	Gel done	16S library
+F27PRr1	3	880	EmptyQuarterSamples_All.xlsx	Trip3	242	Measured	Gel done	16S library
+F27PRr2	3	881	EmptyQuarterSamples_All.xlsx	Trip3	243	Measured	Gel done	16S library
+F27PRr3	3	882	EmptyQuarterSamples_All.xlsx	Trip3	244	Measured	Gel done	16S library
+F28Dr1	3	883	EmptyQuarterSamples_All.xlsx	Trip3	245	Measured	Gel done	16S library
+F28Dr2	3	884	EmptyQuarterSamples_All.xlsx	Trip3	246	Measured	Gel done	16S library
+F28Dr3	3	885	EmptyQuarterSamples_All.xlsx	Trip3	247	Measured	Gel done	16S library
+F28Sr1	3	886	EmptyQuarterSamples_All.xlsx	Trip3	248	Measured	Gel done	16S library
+F28Sr2	3	887	EmptyQuarterSamples_All.xlsx	Trip3	249	Measured	Gel done	16S library
+F28Sr3	3	888	EmptyQuarterSamples_All.xlsx	Trip3	250	Measured	Gel done	16S library
+F28PRr1	3	889	EmptyQuarterSamples_All.xlsx	Trip3	251	Measured	Gel done	16S library
+F28PRr2	3	890	EmptyQuarterSamples_All.xlsx	Trip3	252	Measured	Gel done	16S library
+F28PRr3	3	891	EmptyQuarterSamples_All.xlsx	Trip3	253	Measured	Gel done	16S library
+F29Dr1	3	892	EmptyQuarterSamples_All.xlsx	Trip3	254	Measured	Gel done	16S library
+F29Dr2	3	893	EmptyQuarterSamples_All.xlsx	Trip3	255	Measured	Gel done	16S library
+F29Dr3	3	894	EmptyQuarterSamples_All.xlsx	Trip3	256	Measured	Gel done	16S library
+F29Sr1	3	895	EmptyQuarterSamples_All.xlsx	Trip3	257	Measured	Gel done	16S library
+F29Sr2	3	896	EmptyQuarterSamples_All.xlsx	Trip3	258	Measured	Gel done	16S library
+F29Sr3	3	897	EmptyQuarterSamples_All.xlsx	Trip3	259	Measured	Gel done	16S library
+F29PRr1	3	898	EmptyQuarterSamples_All.xlsx	Trip3	260	Measured	Gel done	16S library
+F29PRr2	3	899	EmptyQuarterSamples_All.xlsx	Trip3	261	Measured	Gel done	16S library
+F29PRr3	3	900	EmptyQuarterSamples_All.xlsx	Trip3	262	Measured	Gel done	16S library
+F30Dr1	3	901	EmptyQuarterSamples_All.xlsx	Trip3	263	Measured	Gel done	16S library
+F30Dr2	3	902	EmptyQuarterSamples_All.xlsx	Trip3	264	Measured	Gel done	16S library
+F30Dr3	3	903	EmptyQuarterSamples_All.xlsx	Trip3	265	Measured	Gel done	16S library
+F30Sr1	3	904	EmptyQuarterSamples_All.xlsx	Trip3	266	Measured	Gel done	16S library
+F30Sr2	3	905	EmptyQuarterSamples_All.xlsx	Trip3	267	Measured	Gel done	16S library
+F30Sr3	3	906	EmptyQuarterSamples_All.xlsx	Trip3	268	Measured	Gel done	16S library
+F30PRr1	3	907	EmptyQuarterSamples_All.xlsx	Trip3	269	Measured	Gel done	16S library
+F30PRr2	3	908	EmptyQuarterSamples_All.xlsx	Trip3	270	Measured	Gel done	16S library
+F30PRr3	3	909	EmptyQuarterSamples_All.xlsx	Trip3	271	Measured	Gel done	16S library
+F31Dr1	3	910	EmptyQuarterSamples_All.xlsx	Trip3	272	Measured	Gel done	16S library
+F31Dr2	3	911	EmptyQuarterSamples_All.xlsx	Trip3	273	Measured	Gel done	16S library
+F31Dr3	3	912	EmptyQuarterSamples_All.xlsx	Trip3	274	Measured	Gel done	16S library
+F31Sr1	3	913	EmptyQuarterSamples_All.xlsx	Trip3	275	Measured	No band	16S library
+F31Sr2	3	914	EmptyQuarterSamples_All.xlsx	Trip3	276	Measured	Gel done	16S library
+F31Sr3	3	915	EmptyQuarterSamples_All.xlsx	Trip3	277	Measured	Gel done	16S library
+F31PRr1	3	916	EmptyQuarterSamples_All.xlsx	Trip3	278	Measured	Gel done	16S library
+F31PRr2	3	917	EmptyQuarterSamples_All.xlsx	Trip3	279	Measured	Gel done	16S library
+F31PRr3	3	918	EmptyQuarterSamples_All.xlsx	Trip3	280	Measured	Gel done	16S library
+F32Dr1	3	919	EmptyQuarterSamples_All.xlsx	Trip3	281	Measured	Gel done	16S library
+F32Dr2	3	920	EmptyQuarterSamples_All.xlsx	Trip3	282	Measured	Gel done	16S library
+F32Dr3	3	921	EmptyQuarterSamples_All.xlsx	Trip3	283	Measured	Gel done	16S library
+F32Sr1	3	922	EmptyQuarterSamples_All.xlsx	Trip3	284	Measured	Gel done	16S library
+F32Sr2	3	923	EmptyQuarterSamples_All.xlsx	Trip3	285	Measured	Gel done	16S library
+F32Sr3	3	924	EmptyQuarterSamples_All.xlsx	Trip3	286	Measured	Gel done	16S library
+F32PRr1	3	925	EmptyQuarterSamples_All.xlsx	Trip3	287	Measured	Gel done	16S library
+F32PRr2	3	926	EmptyQuarterSamples_All.xlsx	Trip3	288	Measured	Gel done	16S library
+F32PRr3	3	927	EmptyQuarterSamples_All.xlsx	Trip3	289	Measured	Gel done	16S library
+F33Dr1	3	928	EmptyQuarterSamples_All.xlsx	Trip3	290	Measured	Gel done	16S library
+F33Dr2	3	929	EmptyQuarterSamples_All.xlsx	Trip3	291	Measured	Gel done	16S library
+F33Dr3	3	930	EmptyQuarterSamples_All.xlsx	Trip3	292	Measured	Gel done	16S library
+F33Sr1	3	931	EmptyQuarterSamples_All.xlsx	Trip3	293	Measured	Gel done	16S library
+F33Sr2	3	932	EmptyQuarterSamples_All.xlsx	Trip3	294	Measured	Gel done	16S library
+F33Sr3	3	933	EmptyQuarterSamples_All.xlsx	Trip3	295	Measured	Gel done	16S library
+F33PRr1	3	934	EmptyQuarterSamples_All.xlsx	Trip3	296	Measured	No band	16S library
+F33PRr2	3	935	EmptyQuarterSamples_All.xlsx	Trip3	297	Measured	Gel done	16S library
+F33PRr3	3	936	EmptyQuarterSamples_All.xlsx	Trip3	298	Measured	Gel done	16S library
+F34Dr1	3	937	EmptyQuarterSamples_All.xlsx	Trip3	299	Measured	Gel done	16S library
+F34Dr2	3	938	EmptyQuarterSamples_All.xlsx	Trip3	300	Measured	Gel done	16S library
+F34Dr3	3	939	EmptyQuarterSamples_All.xlsx	Trip3	301	Measured	Gel done	16S library
+F34Sr1	3	940	EmptyQuarterSamples_All.xlsx	Trip3	302	Measured	Gel done	16S library
+F34Sr2	3	941	EmptyQuarterSamples_All.xlsx	Trip3	303	Measured	Gel done	16S library
+F34Sr3	3	942	EmptyQuarterSamples_All.xlsx	Trip3	304	Measured	Gel done	16S library
+F34PRr1	3	943	EmptyQuarterSamples_All.xlsx	Trip3	305	Measured	Gel done	16S library
+F34PRr2	3	944	EmptyQuarterSamples_All.xlsx	Trip3	306	Measured	Gel done	16S library
+F34PRr3	3	945	EmptyQuarterSamples_All.xlsx	Trip3	307	Measured	Gel done	16S library
+F35Dr1	3	946	EmptyQuarterSamples_All.xlsx	Trip3	308	Measured	Gel done	16S library
+F35Dr2	3	947	EmptyQuarterSamples_All.xlsx	Trip3	309	Measured	Gel done	16S library
+F35Dr3	3	948	EmptyQuarterSamples_All.xlsx	Trip3	310	Measured	Gel done	16S library
+F35Sr1	3	949	EmptyQuarterSamples_All.xlsx	Trip3	311	Measured	Gel done	16S library
+F35Sr2	3	950	EmptyQuarterSamples_All.xlsx	Trip3	312	Measured	Gel done	16S library
+F35Sr3	3	951	EmptyQuarterSamples_All.xlsx	Trip3	313	Measured	Gel done	16S library
+F35PRr1	3	952	EmptyQuarterSamples_All.xlsx	Trip3	314	Measured	Gel done	16S library
+F35PRr2	3	953	EmptyQuarterSamples_All.xlsx	Trip3	315	Measured	Gel done	16S library
+F35PRr3	3	954	EmptyQuarterSamples_All.xlsx	Trip3	316	Measured	Gel done	16S library
+F36Dr1	3	955	EmptyQuarterSamples_All.xlsx	Trip3	317	Measured	Gel done	16S library
+F36Dr2	3	956	EmptyQuarterSamples_All.xlsx	Trip3	318	Measured	Gel done	16S library
+F36Dr3	3	957	EmptyQuarterSamples_All.xlsx	Trip3	319	Measured	Gel done	16S library
+F36Sr1	3	958	EmptyQuarterSamples_All.xlsx	Trip3	320	Measured	Gel done	16S library
+F36Sr2	3	959	EmptyQuarterSamples_All.xlsx	Trip3	321	Measured	Gel done	16S library
+F36Sr3	3	960	EmptyQuarterSamples_All.xlsx	Trip3	322	Measured	Gel done	16S library
+F36PRr1	3	961	EmptyQuarterSamples_All.xlsx	Trip3	323	Measured	Gel done	16S library
+F36PRr2	3	962	EmptyQuarterSamples_All.xlsx	Trip3	324	Measured	Gel done	16S library
+F36PRr3	3	963	EmptyQuarterSamples_All.xlsx	Trip3	325	Measured	Gel done	16S library
+F37Dr1	3	964	EmptyQuarterSamples_All.xlsx	Trip3	326	Measured	Gel done	16S library
+F37Dr2	3	965	EmptyQuarterSamples_All.xlsx	Trip3	327	Measured	Gel done	16S library
+F37Dr3	3	966	EmptyQuarterSamples_All.xlsx	Trip3	328	Measured	Gel done	16S library
+F37Sr1	3	967	EmptyQuarterSamples_All.xlsx	Trip3	329	Measured	Gel done	16S library
+F37Sr2	3	968	EmptyQuarterSamples_All.xlsx	Trip3	330	Measured	Gel done	16S library
+F37Sr3	3	969	EmptyQuarterSamples_All.xlsx	Trip3	331	Measured	Gel done	16S library
+F37PRr1	3	970	EmptyQuarterSamples_All.xlsx	Trip3	332	Measured	Gel done	16S library
+F37PRr2	3	971	EmptyQuarterSamples_All.xlsx	Trip3	333	Measured	Gel done	16S library
+F37PRr3	3	972	EmptyQuarterSamples_All.xlsx	Trip3	334	Measured	Gel done	16S library
+F38Dr1	3	973	EmptyQuarterSamples_All.xlsx	Trip3	335	Measured	No band	16S library
+F38Dr2	3	974	EmptyQuarterSamples_All.xlsx	Trip3	336	Measured	Gel done	16S library
+F38Dr3	3	975	EmptyQuarterSamples_All.xlsx	Trip3	337	Measured	Gel done	16S library
+F38Sr1	3	976	EmptyQuarterSamples_All.xlsx	Trip3	338	Measured	Gel done	16S library
+F38Sr2	3	977	EmptyQuarterSamples_All.xlsx	Trip3	339	Measured	Gel done	16S library
+F38Sr3	3	978	EmptyQuarterSamples_All.xlsx	Trip3	340	Measured	Gel done	16S library
+F38PRr1	3	979	EmptyQuarterSamples_All.xlsx	Trip3	341	Measured	Gel done	16S library
+F38PRr2	3	980	EmptyQuarterSamples_All.xlsx	Trip3	342	Measured	Gel done	16S library
+F38PRr3	3	981	EmptyQuarterSamples_All.xlsx	Trip3	343	Measured	Gel done	16S library
+F39Dr1	3	982	EmptyQuarterSamples_All.xlsx	Trip3	344	Measured	Gel done	16S library
+F39Dr2	3	983	EmptyQuarterSamples_All.xlsx	Trip3	345	Measured	Gel done	16S library
+F39Dr3	3	984	EmptyQuarterSamples_All.xlsx	Trip3	346	Measured	Gel done	16S library
+F39Sr1	3	985	EmptyQuarterSamples_All.xlsx	Trip3	347	Measured	Gel done	16S library
+F39Sr2	3	986	EmptyQuarterSamples_All.xlsx	Trip3	348	Measured	Gel done	16S library
+F39Sr3	3	987	EmptyQuarterSamples_All.xlsx	Trip3	349	Measured	Gel done	16S library
+F39PRr1	3	988	EmptyQuarterSamples_All.xlsx	Trip3	350	Measured	Gel done	16S library
+F39PRr2	3	989	EmptyQuarterSamples_All.xlsx	Trip3	351	Measured	Gel done	16S library
+F39PRr3	3	990	EmptyQuarterSamples_All.xlsx	Trip3	352	Measured	Gel done	16S library
+F40Dr1	3	991	EmptyQuarterSamples_All.xlsx	Trip3	353	Measured	Gel done	16S library
+F40Dr2	3	992	EmptyQuarterSamples_All.xlsx	Trip3	354	Measured	Gel done	16S library
+F40Dr3	3	993	EmptyQuarterSamples_All.xlsx	Trip3	355	Measured	Gel done	16S library
+F40Sr1	3	994	EmptyQuarterSamples_All.xlsx	Trip3	356	Measured	Gel done	16S library
+F40Sr2	3	995	EmptyQuarterSamples_All.xlsx	Trip3	357	Measured	Gel done	16S library
+F40Sr3	3	996	EmptyQuarterSamples_All.xlsx	Trip3	358	Measured	Gel done	16S library
+F40PRr1	3	997	EmptyQuarterSamples_All.xlsx	Trip3	359	Measured	Gel done	16S library
+F40PRr2	3	998	EmptyQuarterSamples_All.xlsx	Trip3	360	Measured	Gel done	16S library
+F40PRr3	3	999	EmptyQuarterSamples_All.xlsx	Trip3	361	Measured	Gel done	16S library
+F41Dr1	3	1000	EmptyQuarterSamples_All.xlsx	Trip3	362	Measured	No band	16S library
+F41Dr2	3	1001	EmptyQuarterSamples_All.xlsx	Trip3	363	Measured	No band	16S library
+F41Dr3	3	1002	EmptyQuarterSamples_All.xlsx	Trip3	364	Measured	Gel done	16S library
+F41Sr1	3	1003	EmptyQuarterSamples_All.xlsx	Trip3	365	Measured	No band	16S library
+F41Sr2	3	1004	EmptyQuarterSamples_All.xlsx	Trip3	366	Measured	No band	16S library
+F41Sr3	3	1005	EmptyQuarterSamples_All.xlsx	Trip3	367	Measured	No band	16S library
+F41PRr1	3	1006	EmptyQuarterSamples_All.xlsx	Trip3	368	Measured	Gel done	16S library
+F41PRr2	3	1007	EmptyQuarterSamples_All.xlsx	Trip3	369	Measured	Gel done	16S library
+F41PRr3	3	1008	EmptyQuarterSamples_All.xlsx	Trip3	370	Measured	No band	16S library
+F42Dr1	3	1009	EmptyQuarterSamples_All.xlsx	Trip3	371	Measured	Gel done	16S library
+F42Dr2	3	1010	EmptyQuarterSamples_All.xlsx	Trip3	372	Measured	Gel done	16S library
+F42Dr3	3	1011	EmptyQuarterSamples_All.xlsx	Trip3	373	Measured	Gel done	16S library
+F42Sr1	3	1012	EmptyQuarterSamples_All.xlsx	Trip3	374	Measured	Gel done	16S library
+F42Sr2	3	1013	EmptyQuarterSamples_All.xlsx	Trip3	375	Measured	Gel done	16S library
+F42Sr3	3	1014	EmptyQuarterSamples_All.xlsx	Trip3	376	Measured	Gel done	16S library
+F42PRr1	3	1015	EmptyQuarterSamples_All.xlsx	Trip3	377	Measured	Gel done	16S library
+F42PRr2	3	1016	EmptyQuarterSamples_All.xlsx	Trip3	378	Measured	Gel done	16S library
+F42PRr3	3	1017	EmptyQuarterSamples_All.xlsx	Trip3	379	Measured	Gel done	16S library
+F43Dr1	3	1018	EmptyQuarterSamples_All.xlsx	Trip3	380	Measured	Gel done	16S library
+F43Dr2	3	1019	EmptyQuarterSamples_All.xlsx	Trip3	381	Measured	Gel done	16S library
+F43Dr3	3	1020	EmptyQuarterSamples_All.xlsx	Trip3	382	Measured	Gel done	16S library
+F43Sr1	3	1021	EmptyQuarterSamples_All.xlsx	Trip3	383	Measured	Gel done	16S library
+F43Sr2	3	1022	EmptyQuarterSamples_All.xlsx	Trip3	384	Measured	Gel done	16S library
+F43Sr3	3	1023	EmptyQuarterSamples_All.xlsx	Trip3	385	Measured	Gel done	16S library
+F43PRr1	3	1024	EmptyQuarterSamples_All.xlsx	Trip3	386	Measured	Gel done	16S library
+F43PRr2	3	1025	EmptyQuarterSamples_All.xlsx	Trip3	387	Measured	Gel done	16S library
+F43PRr3	3	1026	EmptyQuarterSamples_All.xlsx	Trip3	388	Measured	Gel done	16S library
+F44Dr1	3	1027	EmptyQuarterSamples_All.xlsx	Trip3	389	Measured	Gel done	16S library
+F44Dr2	3	1028	EmptyQuarterSamples_All.xlsx	Trip3	390	Measured	Gel done	16S library
+F44Dr3	3	1029	EmptyQuarterSamples_All.xlsx	Trip3	391	Measured	Gel done	16S library
+F44Sr1	3	1030	EmptyQuarterSamples_All.xlsx	Trip3	392	Measured	Gel done	16S library
+F44Sr2	3	1031	EmptyQuarterSamples_All.xlsx	Trip3	393	Measured	Gel done	16S library
+F44Sr3	3	1032	EmptyQuarterSamples_All.xlsx	Trip3	394	Measured	Gel done	16S library
+F44PRr1	3	1033	EmptyQuarterSamples_All.xlsx	Trip3	395	Measured	Gel done	16S library
+F44PRr2	3	1034	EmptyQuarterSamples_All.xlsx	Trip3	396	Measured	Gel done	16S library
+F44PRr3	3	1035	EmptyQuarterSamples_All.xlsx	Trip3	397	Measured	Gel done	16S library
+F45Dr1	3	1036	EmptyQuarterSamples_All.xlsx	Trip3	398	Measured	Gel done	16S library
+F45Dr2	3	1037	EmptyQuarterSamples_All.xlsx	Trip3	399	Measured	Gel done	16S library
+F45Dr3	3	1038	EmptyQuarterSamples_All.xlsx	Trip3	400	Measured	Gel done	16S library
+F45Sr1	3	1039	EmptyQuarterSamples_All.xlsx	Trip3	401	Measured	Gel done	16S library
+F45Sr2	3	1040	EmptyQuarterSamples_All.xlsx	Trip3	402	Measured	Gel done	16S library
+F45Sr3	3	1041	EmptyQuarterSamples_All.xlsx	Trip3	403	Measured	Gel done	16S library
+F45PRr1	3	1042	EmptyQuarterSamples_All.xlsx	Trip3	404	Measured	Gel done	16S library
+F45PRr2	3	1043	EmptyQuarterSamples_All.xlsx	Trip3	405	Measured	Gel done	16S library
+F45PRr3	3	1044	EmptyQuarterSamples_All.xlsx	Trip3	406	Measured	Gel done	16S library
+F46Dr1	3	1045	EmptyQuarterSamples_All.xlsx	Trip3	407	Measured	Gel done	16S library
+F46Dr2	3	1046	EmptyQuarterSamples_All.xlsx	Trip3	408	Measured	No band	16S library
+F46Dr3	3	1047	EmptyQuarterSamples_All.xlsx	Trip3	409	Measured	No band	16S library
+F46Sr1	3	1048	EmptyQuarterSamples_All.xlsx	Trip3	410	Measured	Gel done	16S library
+F46Sr2	3	1049	EmptyQuarterSamples_All.xlsx	Trip3	411	Measured	Gel done	16S library
+F46Sr3	3	1050	EmptyQuarterSamples_All.xlsx	Trip3	412	Measured	Gel done	16S library
+F46PRr1	3	1051	EmptyQuarterSamples_All.xlsx	Trip3	413	Measured	Gel done	16S library
+F46PRr2	3	1052	EmptyQuarterSamples_All.xlsx	Trip3	414	Measured	Gel done	16S library
+F46PRr3	3	1053	EmptyQuarterSamples_All.xlsx	Trip3	415	Measured	Gel done	16S library
+F47Dr1	3	1054	EmptyQuarterSamples_All.xlsx	Trip3	416	Measured	Gel done	16S library
+F47Dr2	3	1055	EmptyQuarterSamples_All.xlsx	Trip3	417	Measured	No band	16S library
+F47Dr3	3	1056	EmptyQuarterSamples_All.xlsx	Trip3	418	Measured	Gel done	16S library
+F47Sr1	3	1057	EmptyQuarterSamples_All.xlsx	Trip3	419	Measured	No band	16S library
+F47Sr2	3	1058	EmptyQuarterSamples_All.xlsx	Trip3	420	Measured	No band	16S library
+F47Sr3	3	1059	EmptyQuarterSamples_All.xlsx	Trip3	421	Measured	Gel done	16S library
+F47PRr1	3	1060	EmptyQuarterSamples_All.xlsx	Trip3	422	Measured	Gel done	16S library
+F47PRr2	3	1061	EmptyQuarterSamples_All.xlsx	Trip3	423	Measured	Gel done	16S library
+F47PRr3	3	1062	EmptyQuarterSamples_All.xlsx	Trip3	424	Measured	Gel done	16S library
+F48Dr1	3	1063	EmptyQuarterSamples_All.xlsx	Trip3	425	Measured	Gel done	16S library
+F48Dr2	3	1064	EmptyQuarterSamples_All.xlsx	Trip3	426	Measured	Gel done	16S library
+F48Dr3	3	1065	EmptyQuarterSamples_All.xlsx	Trip3	427	Measured	Gel done	16S library
+F48Sr1	3	1066	EmptyQuarterSamples_All.xlsx	Trip3	428	Measured	Gel done	16S library
+F48Sr2	3	1067	EmptyQuarterSamples_All.xlsx	Trip3	429	Measured	Gel done	16S library
+F48Sr3	3	1068	EmptyQuarterSamples_All.xlsx	Trip3	430	Measured	Gel done	16S library
+F48PRr1	3	1069	EmptyQuarterSamples_All.xlsx	Trip3	431	Measured	Gel done	16S library
+F48PRr2	3	1070	EmptyQuarterSamples_All.xlsx	Trip3	432	Measured	Gel done	16S library
+F48PRr3	3	1071	EmptyQuarterSamples_All.xlsx	Trip3	433	Measured	Gel done	16S library
+F49Dr1	3	1072	EmptyQuarterSamples_All.xlsx	Trip3	434	Measured	Gel done	16S library
+F49Dr2	3	1073	EmptyQuarterSamples_All.xlsx	Trip3	435	Measured	Gel done	16S library
+F49Dr3	3	1074	EmptyQuarterSamples_All.xlsx	Trip3	436	Measured	Gel done	16S library
+F49Sr1	3	1075	EmptyQuarterSamples_All.xlsx	Trip3	437	Measured	Gel done	16S library
+F49Sr2	3	1076	EmptyQuarterSamples_All.xlsx	Trip3	438	Measured	Gel done	16S library
+F49Sr3	3	1077	EmptyQuarterSamples_All.xlsx	Trip3	439	Measured	Gel done	16S library
+F49PRr1	3	1078	EmptyQuarterSamples_All.xlsx	Trip3	440	Measured	Gel done	16S library
+F49PRr2	3	1079	EmptyQuarterSamples_All.xlsx	Trip3	441	Measured	Gel done	16S library
+F49PRr3	3	1080	EmptyQuarterSamples_All.xlsx	Trip3	442	Measured	Gel done	16S library
+F50Dr1	3	1081	EmptyQuarterSamples_All.xlsx	Trip3	443	Measured	Gel done	16S library
+F50Dr2	3	1082	EmptyQuarterSamples_All.xlsx	Trip3	444	Measured	Gel done	16S library
+F50Dr3	3	1083	EmptyQuarterSamples_All.xlsx	Trip3	445	Measured	Gel done	16S library
+F50Sr1	3	1084	EmptyQuarterSamples_All.xlsx	Trip3	446	Measured	Gel done	16S library
+F50Sr2	3	1085	EmptyQuarterSamples_All.xlsx	Trip3	447	Measured	Gel done	16S library
+F50Sr3	3	1086	EmptyQuarterSamples_All.xlsx	Trip3	448	Measured	Gel done	16S library
+F50PRr1	3	1087	EmptyQuarterSamples_All.xlsx	Trip3	449	Measured	Gel done	16S library
+F50PRr2	3	1088	EmptyQuarterSamples_All.xlsx	Trip3	450	Measured	Gel done	16S library
+F50PRr3	3	1089	EmptyQuarterSamples_All.xlsx	Trip3	451	Measured	Gel done	16S library
+F51Dr1	3	1090	EmptyQuarterSamples_All.xlsx	Trip3	452	Measured	No band	16S library
+F51Dr2	3	1091	EmptyQuarterSamples_All.xlsx	Trip3	453	Measured	Gel done	16S library
+F51Dr3	3	1092	EmptyQuarterSamples_All.xlsx	Trip3	454	Measured	Gel done	16S library
+F51Sr1	3	1093	EmptyQuarterSamples_All.xlsx	Trip3	455	Measured	Gel done	16S library
+F51Sr2	3	1094	EmptyQuarterSamples_All.xlsx	Trip3	456	Measured	Gel done	16S library
+F51Sr3	3	1095	EmptyQuarterSamples_All.xlsx	Trip3	457	Measured	Gel done	16S library
+F51PRr1	3	1096	EmptyQuarterSamples_All.xlsx	Trip3	458	Measured	Gel done	16S library
+F51PRr2	3	1097	EmptyQuarterSamples_All.xlsx	Trip3	459	Measured	Gel done	16S library
+F51PRr3	3	1098	EmptyQuarterSamples_All.xlsx	Trip3	460	Measured	Gel done	16S library
+F52Dr1	3	1099	EmptyQuarterSamples_All.xlsx	Trip3	461	Measured	No band	16S library
+F52Dr2	3	1100	EmptyQuarterSamples_All.xlsx	Trip3	462	Measured	No band	16S library
+F52Dr3	3	1101	EmptyQuarterSamples_All.xlsx	Trip3	463	Measured	No band	16S library
+F52Sr1	3	1102	EmptyQuarterSamples_All.xlsx	Trip3	464	Measured	Gel done	16S library
+F52Sr2	3	1103	EmptyQuarterSamples_All.xlsx	Trip3	465	Measured	Gel done	16S library
+F52Sr3	3	1104	EmptyQuarterSamples_All.xlsx	Trip3	466	Measured	Gel done	16S library
+F53Dr1	3	1105	EmptyQuarterSamples_All.xlsx	Trip3	467	Measured	Gel done	16S library
+F53Dr2	3	1106	EmptyQuarterSamples_All.xlsx	Trip3	468	Measured	Gel done	16S library
+F53Dr3	3	1107	EmptyQuarterSamples_All.xlsx	Trip3	469	Measured	Gel done	16S library
+F53Sr1	3	1108	EmptyQuarterSamples_All.xlsx	Trip3	470	Measured	No band	16S library
+F53Sr2	3	1109	EmptyQuarterSamples_All.xlsx	Trip3	471	Measured	Gel done	16S library
+F53Sr3	3	1110	EmptyQuarterSamples_All.xlsx	Trip3	472	Measured	Gel done	16S library
+F53PRr1	3	1111	EmptyQuarterSamples_All.xlsx	Trip3	473	Measured	Gel done	16S library
+F53PRr2	3	1112	EmptyQuarterSamples_All.xlsx	Trip3	474	Measured	Gel done	16S library
+F53PRr3	3	1113	EmptyQuarterSamples_All.xlsx	Trip3	475	Measured	Gel done	16S library
+F54Dr1	3	1114	EmptyQuarterSamples_All.xlsx	Trip3	476	Measured	Gel done	16S library
+F54Dr2	3	1115	EmptyQuarterSamples_All.xlsx	Trip3	477	Measured	No band	16S library
+F54Dr3	3	1116	EmptyQuarterSamples_All.xlsx	Trip3	478	Measured	No band	16S library
+F54Sr1	3	1117	EmptyQuarterSamples_All.xlsx	Trip3	479	Measured	No band	16S library
+F54Sr2	3	1118	EmptyQuarterSamples_All.xlsx	Trip3	480	Measured	Gel done	16S library
+F54Sr3	3	1119	EmptyQuarterSamples_All.xlsx	Trip3	481	Measured	Gel done	16S library
+F54PRr1	3	1120	EmptyQuarterSamples_All.xlsx	Trip3	482	Measured	Gel done	16S library
+F54PRr2	3	1121	EmptyQuarterSamples_All.xlsx	Trip3	483	Measured	Gel done	16S library
+F54PRr3	3	1122	EmptyQuarterSamples_All.xlsx	Trip3	484	Measured	Gel done	16S library
+F55Dr1	3	1123	EmptyQuarterSamples_All.xlsx	Trip3	485	Measured	Gel done	16S library
+F55Dr2	3	1124	EmptyQuarterSamples_All.xlsx	Trip3	486	Measured	Gel done	16S library
+F55Dr3	3	1125	EmptyQuarterSamples_All.xlsx	Trip3	487	Measured	Gel done	16S library
+F55Sr1	3	1126	EmptyQuarterSamples_All.xlsx	Trip3	488	Measured	Gel done	16S library
+F55Sr2	3	1127	EmptyQuarterSamples_All.xlsx	Trip3	489	Measured	Gel done	16S library
+F55Sr3	3	1128	EmptyQuarterSamples_All.xlsx	Trip3	490	Measured	Gel done	16S library
+F55PRr1	3	1129	EmptyQuarterSamples_All.xlsx	Trip3	491	Measured	Gel done	16S library
+F55PRr2	3	1130	EmptyQuarterSamples_All.xlsx	Trip3	492	Measured	Gel done	16S library
+F55PRr3	3	1131	EmptyQuarterSamples_All.xlsx	Trip3	493	Measured	Gel done	16S library
+F56Dr1	3	1132	EmptyQuarterSamples_All.xlsx	Trip3	494	Measured	Gel done	16S library
+F56Dr2	3	1133	EmptyQuarterSamples_All.xlsx	Trip3	495	Measured	No band	16S library
+F56Dr3	3	1134	EmptyQuarterSamples_All.xlsx	Trip3	496	Measured	No band	16S library
+F56Sr1	3	1135	EmptyQuarterSamples_All.xlsx	Trip3	497	Measured	No band	16S library
+F56Sr2	3	1136	EmptyQuarterSamples_All.xlsx	Trip3	498	Measured	Gel done	16S library
+F56Sr3	3	1137	EmptyQuarterSamples_All.xlsx	Trip3	499	Measured	Gel done	16S library
+F57Dr1	3	1138	EmptyQuarterSamples_All.xlsx	Trip3	500	Measured	Gel done	16S library
+F57Dr2	3	1139	EmptyQuarterSamples_All.xlsx	Trip3	501	Measured	Gel done	16S library
+F57Dr3	3	1140	EmptyQuarterSamples_All.xlsx	Trip3	502	Measured	Gel done	16S library
+F57Sr1	3	1141	EmptyQuarterSamples_All.xlsx	Trip3	503	Measured	Gel done	16S library
+F57Sr2	3	1142	EmptyQuarterSamples_All.xlsx	Trip3	504	Measured	Gel done	16S library
+F57Sr3	3	1143	EmptyQuarterSamples_All.xlsx	Trip3	505	Measured	Gel done	16S library
+F57PRr1	3	1144	EmptyQuarterSamples_All.xlsx	Trip3	506	Measured	Gel done	16S library
+F57PRr2	3	1145	EmptyQuarterSamples_All.xlsx	Trip3	507	Measured	Gel done	16S library
+F57PRr3	3	1146	EmptyQuarterSamples_All.xlsx	Trip3	508	Measured	Gel done	16S library
+F58Dr1	3	1147	EmptyQuarterSamples_All.xlsx	Trip3	509	Measured	Gel done	16S library
+F58Dr2	3	1148	EmptyQuarterSamples_All.xlsx	Trip3	510	Measured	Gel done	16S library
+F58Dr3	3	1149	EmptyQuarterSamples_All.xlsx	Trip3	511	Measured	No band	16S library
+F58Sr1	3	1150	EmptyQuarterSamples_All.xlsx	Trip3	512	Measured	Gel done	16S library
+F58Sr2	3	1151	EmptyQuarterSamples_All.xlsx	Trip3	513	Measured	Gel done	16S library
+F58Sr3	3	1152	EmptyQuarterSamples_All.xlsx	Trip3	514	Measured	Gel done	16S library
+F58PRr1	3	1153	EmptyQuarterSamples_All.xlsx	Trip3	515	Measured	Gel done	16S library
+F58PRr2	3	1154	EmptyQuarterSamples_All.xlsx	Trip3	516	Measured	Gel done	16S library
+F58PRr3	3	1155	EmptyQuarterSamples_All.xlsx	Trip3	517	Measured	Gel done	16S library
+F59Dr1	3	1156	EmptyQuarterSamples_All.xlsx	Trip3	518	Measured	Gel done	16S library
+F59Dr2	3	1157	EmptyQuarterSamples_All.xlsx	Trip3	519	Measured	Gel done	16S library
+F59Dr3	3	1158	EmptyQuarterSamples_All.xlsx	Trip3	520	Measured	No band	16S library
+F59Sr1	3	1159	EmptyQuarterSamples_All.xlsx	Trip3	521	Measured	Gel done	16S library
+F59Sr2	3	1160	EmptyQuarterSamples_All.xlsx	Trip3	522	Measured	Gel done	16S library
+F59Sr3	3	1161	EmptyQuarterSamples_All.xlsx	Trip3	523	Measured	Gel done	16S library
+F59PRr1	3	1162	EmptyQuarterSamples_All.xlsx	Trip3	524	Measured	Gel done	16S library
+F59PRr2	3	1163	EmptyQuarterSamples_All.xlsx	Trip3	525	Measured	Gel done	16S library
+F59PRr3	3	1164	EmptyQuarterSamples_All.xlsx	Trip3	526	Measured	Gel done	16S library
+F60Dr1	3	1165	EmptyQuarterSamples_All.xlsx	Trip3	527	Measured	Gel done	16S library
+F60Dr2	3	1166	EmptyQuarterSamples_All.xlsx	Trip3	528	Measured	Gel done	16S library
+F60Dr3	3	1167	EmptyQuarterSamples_All.xlsx	Trip3	529	Measured	No band	16S library
+F60Sr1	3	1168	EmptyQuarterSamples_All.xlsx	Trip3	530	Measured	Gel done	16S library
+F60Sr2	3	1169	EmptyQuarterSamples_All.xlsx	Trip3	531	Measured	Gel done	16S library
+F60Sr3	3	1170	EmptyQuarterSamples_All.xlsx	Trip3	532	Measured	Gel done	16S library
+F60PRr1	3	1171	EmptyQuarterSamples_All.xlsx	Trip3	533	Measured	Gel done	16S library
+F60PRr2	3	1172	EmptyQuarterSamples_All.xlsx	Trip3	534	Measured	Gel done	16S library
+F60PRr3	3	1173	EmptyQuarterSamples_All.xlsx	Trip3	535	Measured	Gel done	16S library
+S1PRr1	4	1174	Copy_of_Sample_Mastersheet.xlsx	Sheet12	2	Measured	True	16S Sequencing
+S1Sr1	4	1175	Copy_of_Sample_Mastersheet.xlsx	Sheet12	3	Measured	True	16S Sequencing
+S1Dr1	4	1176	Copy_of_Sample_Mastersheet.xlsx	Sheet12	4	Measured	True	16S Sequencing
+S2PRr1	4	1177	Copy_of_Sample_Mastersheet.xlsx	Sheet12	5	Measured	True	16S Sequencing
+S2Sr1	4	1178	Copy_of_Sample_Mastersheet.xlsx	Sheet12	6	Measured	True	16S Sequencing
+S2Dr1	4	1179	Copy_of_Sample_Mastersheet.xlsx	Sheet12	7	Measured	True	16S Sequencing
+S3PRr1	4	1180	Copy_of_Sample_Mastersheet.xlsx	Sheet12	8	Measured	True	16S Sequencing
+S3Sr1	4	1181	Copy_of_Sample_Mastersheet.xlsx	Sheet12	9	Measured	True	16S Sequencing
+S3Dr1	4	1182	Copy_of_Sample_Mastersheet.xlsx	Sheet12	10	Measured	True	16S Sequencing
+S4PRr1	4	1183	Copy_of_Sample_Mastersheet.xlsx	Sheet12	11	Measured	True	16S Sequencing
+S4Sr1	4	1184	Copy_of_Sample_Mastersheet.xlsx	Sheet12	12	Measured	True	16S Sequencing
+S4Dr1	4	1185	Copy_of_Sample_Mastersheet.xlsx	Sheet12	13	Measured	True	16S Sequencing
+S5PRr1	4	1186	Copy_of_Sample_Mastersheet.xlsx	Sheet12	14	Measured	True	16S Sequencing
+S5Sr1	4	1187	Copy_of_Sample_Mastersheet.xlsx	Sheet12	15	Measured	True	16S Sequencing
+S5Dr1	4	1188	Copy_of_Sample_Mastersheet.xlsx	Sheet12	16	Measured	True	16S Sequencing
+S6PRr1	4	1189	Copy_of_Sample_Mastersheet.xlsx	Sheet12	17	Measured	True	16S Sequencing
+S6Sr1	4	1190	Copy_of_Sample_Mastersheet.xlsx	Sheet12	18	Measured	True	16S Sequencing
+S6Dr1	4	1191	Copy_of_Sample_Mastersheet.xlsx	Sheet12	19	Measured	True	16S Sequencing
+S7PRr1	4	1192	Copy_of_Sample_Mastersheet.xlsx	Sheet12	20	Measured	True	16S Sequencing
+S7Sr1	4	1193	Copy_of_Sample_Mastersheet.xlsx	Sheet12	21	Measured	True	16S Sequencing
+S7Dr1	4	1194	Copy_of_Sample_Mastersheet.xlsx	Sheet12	22	Measured	True	16S Sequencing
+S8PRr1	4	1195	Copy_of_Sample_Mastersheet.xlsx	Sheet12	23	Measured	True	16S Sequencing
+S8Sr1	4	1196	Copy_of_Sample_Mastersheet.xlsx	Sheet12	24	Measured	True	16S Sequencing
+S8Dr1	4	1197	Copy_of_Sample_Mastersheet.xlsx	Sheet12	25	Measured	True	16S Sequencing
+S9PRr1	4	1198	Copy_of_Sample_Mastersheet.xlsx	Sheet12	26	Measured	True	16S Sequencing
+S9Sr1	4	1199	Copy_of_Sample_Mastersheet.xlsx	Sheet12	27	Measured	True	16S Sequencing
+S9Dr1	4	1200	Copy_of_Sample_Mastersheet.xlsx	Sheet12	28	Measured	True	16S Sequencing
+S10PRr1	4	1201	Copy_of_Sample_Mastersheet.xlsx	Sheet12	29	Measured	True	16S Sequencing
+S10Sr1	4	1202	Copy_of_Sample_Mastersheet.xlsx	Sheet12	30	Measured	True	16S Sequencing
+S10Dr1	4	1203	Copy_of_Sample_Mastersheet.xlsx	Sheet12	31	Measured	True	16S Sequencing
+S11PRr1	4	1204	Copy_of_Sample_Mastersheet.xlsx	Sheet12	32	Measured	True	16S Sequencing
+S11Sr1	4	1205	Copy_of_Sample_Mastersheet.xlsx	Sheet12	33	Measured	True	16S Sequencing
+S11Dr1	4	1206	Copy_of_Sample_Mastersheet.xlsx	Sheet12	34	Measured	True	16S Sequencing
+S12PRr1	4	1207	Copy_of_Sample_Mastersheet.xlsx	Sheet12	35	Measured	True	16S Sequencing
+S12Sr1	4	1208	Copy_of_Sample_Mastersheet.xlsx	Sheet12	36	Measured	True	16S Sequencing
+S12Dr1	4	1209	Copy_of_Sample_Mastersheet.xlsx	Sheet12	37	Measured	True	16S Sequencing
+S13PRr1	4	1210	Copy_of_Sample_Mastersheet.xlsx	Sheet12	38	Measured	True	16S Sequencing
+S13Sr1	4	1211	Copy_of_Sample_Mastersheet.xlsx	Sheet12	39	Measured	True	16S Sequencing
+S13Dr1	4	1212	Copy_of_Sample_Mastersheet.xlsx	Sheet12	40	Measured	True	16S Sequencing
+S14PRr1	4	1213	Copy_of_Sample_Mastersheet.xlsx	Sheet12	41	Measured	True	16S Sequencing
+S14Sr1	4	1214	Copy_of_Sample_Mastersheet.xlsx	Sheet12	42	Measured	True	16S Sequencing
+S14Dr1	4	1215	Copy_of_Sample_Mastersheet.xlsx	Sheet12	43	Measured	True	16S Sequencing
+S15PRr1	4	1216	Copy_of_Sample_Mastersheet.xlsx	Sheet12	44	Measured	True	16S Sequencing
+S15Sr1	4	1217	Copy_of_Sample_Mastersheet.xlsx	Sheet12	45	Measured	True	16S Sequencing
+S15Dr1	4	1218	Copy_of_Sample_Mastersheet.xlsx	Sheet12	46	Measured	True	16S Sequencing
+S16PRr1	4	1219	Copy_of_Sample_Mastersheet.xlsx	Sheet12	47	Measured	True	16S Sequencing
+S16Sr1	4	1220	Copy_of_Sample_Mastersheet.xlsx	Sheet12	48	Measured	True	16S Sequencing
+S16Dr1	4	1221	Copy_of_Sample_Mastersheet.xlsx	Sheet12	49	Measured	True	16S Sequencing
+S17PRr1	4	1222	Copy_of_Sample_Mastersheet.xlsx	Sheet12	50	Measured	True	16S Sequencing
+S17Sr1	4	1223	Copy_of_Sample_Mastersheet.xlsx	Sheet12	51	Measured	True	16S Sequencing
+S17Dr1	4	1224	Copy_of_Sample_Mastersheet.xlsx	Sheet12	52	Measured	True	16S Sequencing
+S19PRr1	4	1225	Copy_of_Sample_Mastersheet.xlsx	Sheet12	53	Measured	True	16S Sequencing
+S19Sr1	4	1226	Copy_of_Sample_Mastersheet.xlsx	Sheet12	54	Measured	True	16S Sequencing
+S19Dr1	4	1227	Copy_of_Sample_Mastersheet.xlsx	Sheet12	55	Measured	True	16S Sequencing
+S20PRr1	4	1228	Copy_of_Sample_Mastersheet.xlsx	Sheet12	56	Measured	True	16S Sequencing
+S20Sr1	4	1229	Copy_of_Sample_Mastersheet.xlsx	Sheet12	57	Measured	True	16S Sequencing
+S20Dr1	4	1230	Copy_of_Sample_Mastersheet.xlsx	Sheet12	58	Measured	True	16S Sequencing
+S21PRr1	4	1231	Copy_of_Sample_Mastersheet.xlsx	Sheet12	59	Measured	True	16S Sequencing
+S21Sr1	4	1232	Copy_of_Sample_Mastersheet.xlsx	Sheet12	60	Measured	True	16S Sequencing
+S21Dr1	4	1233	Copy_of_Sample_Mastersheet.xlsx	Sheet12	61	Measured	True	16S Sequencing
+S22PRr1	4	1234	Copy_of_Sample_Mastersheet.xlsx	Sheet12	62	Measured	True	16S Sequencing
+S22Sr1	4	1235	Copy_of_Sample_Mastersheet.xlsx	Sheet12	63	Measured	True	16S Sequencing
+S22Dr1	4	1236	Copy_of_Sample_Mastersheet.xlsx	Sheet12	64	Measured	True	16S Sequencing
+S23PRr1	4	1237	Copy_of_Sample_Mastersheet.xlsx	Sheet12	65	Measured	True	16S Sequencing
+S23Sr1	4	1238	Copy_of_Sample_Mastersheet.xlsx	Sheet12	66	Measured	True	16S Sequencing
+S23Dr1	4	1239	Copy_of_Sample_Mastersheet.xlsx	Sheet12	67	Measured	True	16S Sequencing
+S24PRr1	4	1240	Copy_of_Sample_Mastersheet.xlsx	Sheet12	68	Measured	True	16S Sequencing
+S24Sr1	4	1241	Copy_of_Sample_Mastersheet.xlsx	Sheet12	69	Measured	True	16S Sequencing
+S24Dr1	4	1242	Copy_of_Sample_Mastersheet.xlsx	Sheet12	70	Measured	True	16S Sequencing
+S25PRr1	4	1243	Copy_of_Sample_Mastersheet.xlsx	Sheet12	71	Measured	True	16S Sequencing
+S25Sr1	4	1244	Copy_of_Sample_Mastersheet.xlsx	Sheet12	72	Measured	True	16S Sequencing
+S25Dr1	4	1245	Copy_of_Sample_Mastersheet.xlsx	Sheet12	73	Measured	True	16S Sequencing
+S26PRr1	4	1246	Copy_of_Sample_Mastersheet.xlsx	Sheet12	74	Measured	True	16S Sequencing
+S26Sr1	4	1247	Copy_of_Sample_Mastersheet.xlsx	Sheet12	75	Measured	True	16S Sequencing
+S26Dr1	4	1248	Copy_of_Sample_Mastersheet.xlsx	Sheet12	76	Measured	True	16S Sequencing
+S27PRr1	4	1249	Copy_of_Sample_Mastersheet.xlsx	Sheet12	77	Measured	True	16S Sequencing
+S27Sr1	4	1250	Copy_of_Sample_Mastersheet.xlsx	Sheet12	78	Measured	True	16S Sequencing
+S27Dr1	4	1251	Copy_of_Sample_Mastersheet.xlsx	Sheet12	79	Measured	True	16S Sequencing
+S28PRr1	4	1252	Copy_of_Sample_Mastersheet.xlsx	Sheet12	80	Measured	True	16S Sequencing
+S28Sr1	4	1253	Copy_of_Sample_Mastersheet.xlsx	Sheet12	81	Measured	True	16S Sequencing
+S28Dr2	4	1254	Copy_of_Sample_Mastersheet.xlsx	Sheet12	82	Measured	True	16S Sequencing
+S29PRr1	4	1255	Copy_of_Sample_Mastersheet.xlsx	Sheet12	83	Measured	True	16S Sequencing
+S29Sr1	4	1256	Copy_of_Sample_Mastersheet.xlsx	Sheet12	84	Measured	True	16S Sequencing
+S29Dr1	4	1257	Copy_of_Sample_Mastersheet.xlsx	Sheet12	85	Measured	True	16S Sequencing
+S30PRr1	4	1258	Copy_of_Sample_Mastersheet.xlsx	Sheet12	86	Measured	True	16S Sequencing
+S30Sr1	4	1259	Copy_of_Sample_Mastersheet.xlsx	Sheet12	87	Measured	True	16S Sequencing
+S30Dr1	4	1260	Copy_of_Sample_Mastersheet.xlsx	Sheet12	88	Measured	True	16S Sequencing
+S31PRr1	4	1261	Copy_of_Sample_Mastersheet.xlsx	Sheet12	89	Measured	True	16S Sequencing
+S31Sr1	4	1262	Copy_of_Sample_Mastersheet.xlsx	Sheet12	90	Measured	True	16S Sequencing
+S31Dr1	4	1263	Copy_of_Sample_Mastersheet.xlsx	Sheet12	91	Measured	True	16S Sequencing
+S32PRr1	4	1264	Copy_of_Sample_Mastersheet.xlsx	Sheet12	92	Measured	True	16S Sequencing
+S32Sr1	4	1265	Copy_of_Sample_Mastersheet.xlsx	Sheet12	93	Measured	True	16S Sequencing
+S32Dr1	4	1266	Copy_of_Sample_Mastersheet.xlsx	Sheet12	94	Measured	True	16S Sequencing
+S33PRr1	4	1267	Copy_of_Sample_Mastersheet.xlsx	Sheet12	95	Measured	True	16S Sequencing
+S33Sr1	4	1268	Copy_of_Sample_Mastersheet.xlsx	Sheet12	96	Measured	True	16S Sequencing
+S33Dr1	4	1269	Copy_of_Sample_Mastersheet.xlsx	Sheet12	97	Measured	True	16S Sequencing
+S34PRr1	4	1270	Copy_of_Sample_Mastersheet.xlsx	Sheet12	98	Measured	True	16S Sequencing
+S34Sr1	4	1271	Copy_of_Sample_Mastersheet.xlsx	Sheet12	99	Measured	True	16S Sequencing
+S34Dr1	4	1272	Copy_of_Sample_Mastersheet.xlsx	Sheet12	100	Measured	True	16S Sequencing
+S35PRr1	4	1273	Copy_of_Sample_Mastersheet.xlsx	Sheet12	101	Measured	True	16S Sequencing
+S35Sr1	4	1274	Copy_of_Sample_Mastersheet.xlsx	Sheet12	102	Measured	True	16S Sequencing
+S35Dr1	4	1275	Copy_of_Sample_Mastersheet.xlsx	Sheet12	103	Measured	True	16S Sequencing
+S36Sr1	4	1276	Copy_of_Sample_Mastersheet.xlsx	Sheet12	104	Measured	True	16S Sequencing
+S36PRr1	4	1277	Copy_of_Sample_Mastersheet.xlsx	Sheet12	105	Measured	True	16S Sequencing
+S36Dr1	4	1278	Copy_of_Sample_Mastersheet.xlsx	Sheet12	106	Measured	True	16S Sequencing
+S37PRr1	4	1279	Copy_of_Sample_Mastersheet.xlsx	Sheet12	107	Measured	True	16S Sequencing
+S37Sr1	4	1280	Copy_of_Sample_Mastersheet.xlsx	Sheet12	108	Measured	True	16S Sequencing
+S37Dr1	4	1281	Copy_of_Sample_Mastersheet.xlsx	Sheet12	109	Measured	True	16S Sequencing
+S38PRr1	4	1282	Copy_of_Sample_Mastersheet.xlsx	Sheet12	110	Measured	True	16S Sequencing
+S38Sr1	4	1283	Copy_of_Sample_Mastersheet.xlsx	Sheet12	111	Measured	True	16S Sequencing
+S38Dr1	4	1284	Copy_of_Sample_Mastersheet.xlsx	Sheet12	112	Measured	True	16S Sequencing
+S39PRr1	4	1285	Copy_of_Sample_Mastersheet.xlsx	Sheet12	113	Measured	True	16S Sequencing
+S39Sr1	4	1286	Copy_of_Sample_Mastersheet.xlsx	Sheet12	114	Measured	True	16S Sequencing
+S39Dr1	4	1287	Copy_of_Sample_Mastersheet.xlsx	Sheet12	115	Measured	True	16S Sequencing
+S40PRr1	4	1288	Copy_of_Sample_Mastersheet.xlsx	Sheet12	116	Measured	True	16S Sequencing
+S40Sr1	4	1289	Copy_of_Sample_Mastersheet.xlsx	Sheet12	117	Measured	True	16S Sequencing
+S40Dr1	4	1290	Copy_of_Sample_Mastersheet.xlsx	Sheet12	118	Measured	True	16S Sequencing
+S41PRr1	4	1291	Copy_of_Sample_Mastersheet.xlsx	Sheet12	119	Measured	True	16S Sequencing
+S41Sr1	4	1292	Copy_of_Sample_Mastersheet.xlsx	Sheet12	120	Measured	True	16S Sequencing
+S41Dr1	4	1293	Copy_of_Sample_Mastersheet.xlsx	Sheet12	121	Measured	True	16S Sequencing
+S42PRr1	4	1294	Copy_of_Sample_Mastersheet.xlsx	Sheet12	122	Measured	True	16S Sequencing
+S42Sr1	4	1295	Copy_of_Sample_Mastersheet.xlsx	Sheet12	123	Measured	True	16S Sequencing
+S42Dr1	4	1296	Copy_of_Sample_Mastersheet.xlsx	Sheet12	124	Measured	True	16S Sequencing
+S43PRr1	4	1297	Copy_of_Sample_Mastersheet.xlsx	Sheet12	125	Measured	True	16S Sequencing
+S43Sr1	4	1298	Copy_of_Sample_Mastersheet.xlsx	Sheet12	126	Measured	True	16S Sequencing
+S43Dr1	4	1299	Copy_of_Sample_Mastersheet.xlsx	Sheet12	127	Measured	True	16S Sequencing
+S44PRr1	4	1300	Copy_of_Sample_Mastersheet.xlsx	Sheet12	128	Measured	True	16S Sequencing
+S44Sr1	4	1301	Copy_of_Sample_Mastersheet.xlsx	Sheet12	129	Measured	True	16S Sequencing
+S44Dr1	4	1302	Copy_of_Sample_Mastersheet.xlsx	Sheet12	130	Measured	True	16S Sequencing
+S45PRr1	4	1303	Copy_of_Sample_Mastersheet.xlsx	Sheet12	131	Measured	True	16S Sequencing
+S45Sr1	4	1304	Copy_of_Sample_Mastersheet.xlsx	Sheet12	132	Measured	True	16S Sequencing
+S45Dr1	4	1305	Copy_of_Sample_Mastersheet.xlsx	Sheet12	133	Measured	True	16S Sequencing
+S46PRr1	4	1306	Copy_of_Sample_Mastersheet.xlsx	Sheet12	134	Measured	True	16S Sequencing
+S46Sr1	4	1307	Copy_of_Sample_Mastersheet.xlsx	Sheet12	135	Measured	True	16S Sequencing
+S46Dr1	4	1308	Copy_of_Sample_Mastersheet.xlsx	Sheet12	136	Measured	True	16S Sequencing
+S47PRr1	4	1309	Copy_of_Sample_Mastersheet.xlsx	Sheet12	137	Measured	True	16S Sequencing
+S47Sr1	4	1310	Copy_of_Sample_Mastersheet.xlsx	Sheet12	138	Measured	True	16S Sequencing
+S47Dr1	4	1311	Copy_of_Sample_Mastersheet.xlsx	Sheet12	139	Measured	True	16S Sequencing
+S48PRr1	4	1312	Copy_of_Sample_Mastersheet.xlsx	Sheet12	140	Measured	True	16S Sequencing
+S48Sr1	4	1313	Copy_of_Sample_Mastersheet.xlsx	Sheet12	141	Measured	True	16S Sequencing
+S48Dr1	4	1314	Copy_of_Sample_Mastersheet.xlsx	Sheet12	142	Measured	True	16S Sequencing
+S49PRr1	4	1315	Copy_of_Sample_Mastersheet.xlsx	Sheet12	143	Measured	True	16S Sequencing
+S49Sr1	4	1316	Copy_of_Sample_Mastersheet.xlsx	Sheet12	144	Measured	True	16S Sequencing
+S49Dr1	4	1317	Copy_of_Sample_Mastersheet.xlsx	Sheet12	145	Measured	True	16S Sequencing
+S50PRr1	4	1318	Copy_of_Sample_Mastersheet.xlsx	Sheet12	146	Measured	True	16S Sequencing
+S50Sr1	4	1319	Copy_of_Sample_Mastersheet.xlsx	Sheet12	147	Measured	True	16S Sequencing
+S50Dr1	4	1320	Copy_of_Sample_Mastersheet.xlsx	Sheet12	148	Measured	True	16S Sequencing
+S51PRr1	4	1321	Copy_of_Sample_Mastersheet.xlsx	Sheet12	149	Measured	True	16S Sequencing
+S51Sr1	4	1322	Copy_of_Sample_Mastersheet.xlsx	Sheet12	150	Measured	True	16S Sequencing
+S51Dr1	4	1323	Copy_of_Sample_Mastersheet.xlsx	Sheet12	151	Measured	True	16S Sequencing
+S52PRr1	4	1324	Copy_of_Sample_Mastersheet.xlsx	Sheet12	152	Measured	True	16S Sequencing
+S52Sr1	4	1325	Copy_of_Sample_Mastersheet.xlsx	Sheet12	153	Measured	True	16S Sequencing
+S52Dr1	4	1326	Copy_of_Sample_Mastersheet.xlsx	Sheet12	154	Measured	True	16S Sequencing
+S53PRr1	4	1327	Copy_of_Sample_Mastersheet.xlsx	Sheet12	155	Measured	True	16S Sequencing
+S53Sr1	4	1328	Copy_of_Sample_Mastersheet.xlsx	Sheet12	156	Measured	True	16S Sequencing
+S53Dr1	4	1329	Copy_of_Sample_Mastersheet.xlsx	Sheet12	157	Measured	True	16S Sequencing
+S54PRr1	4	1330	Copy_of_Sample_Mastersheet.xlsx	Sheet12	158	Measured	True	16S Sequencing
+S54Sr1	4	1331	Copy_of_Sample_Mastersheet.xlsx	Sheet12	159	Measured	True	16S Sequencing
+S54Dr1	4	1332	Copy_of_Sample_Mastersheet.xlsx	Sheet12	160	Measured	True	16S Sequencing
+S55PRr1	4	1333	Copy_of_Sample_Mastersheet.xlsx	Sheet12	161	Measured	True	16S Sequencing
+S55Sr1	4	1334	Copy_of_Sample_Mastersheet.xlsx	Sheet12	162	Measured	True	16S Sequencing
+S55Dr1	4	1335	Copy_of_Sample_Mastersheet.xlsx	Sheet12	163	Measured	True	16S Sequencing
+S56PRr1	4	1336	Copy_of_Sample_Mastersheet.xlsx	Sheet12	164	Measured	True	16S Sequencing
+S56Sr1	4	1337	Copy_of_Sample_Mastersheet.xlsx	Sheet12	165	Measured	True	16S Sequencing
+S56Dr1	4	1338	Copy_of_Sample_Mastersheet.xlsx	Sheet12	166	Measured	True	16S Sequencing
+S57PRr1	4	1339	Copy_of_Sample_Mastersheet.xlsx	Sheet12	167	Measured	True	16S Sequencing
+S57Sr1	4	1340	Copy_of_Sample_Mastersheet.xlsx	Sheet12	168	Measured	True	16S Sequencing
+S57Dr1	4	1341	Copy_of_Sample_Mastersheet.xlsx	Sheet12	169	Measured	True	16S Sequencing
+S58PRr1	4	1342	Copy_of_Sample_Mastersheet.xlsx	Sheet12	170	Measured	True	16S Sequencing
+S58Sr1	4	1343	Copy_of_Sample_Mastersheet.xlsx	Sheet12	171	Measured	True	16S Sequencing
+S58Dr1	4	1344	Copy_of_Sample_Mastersheet.xlsx	Sheet12	172	Measured	True	16S Sequencing
+S59PRr1	4	1345	Copy_of_Sample_Mastersheet.xlsx	Sheet12	173	Measured	True	16S Sequencing
+S59Sr1	4	1346	Copy_of_Sample_Mastersheet.xlsx	Sheet12	174	Measured	True	16S Sequencing
+S59Dr1	4	1347	Copy_of_Sample_Mastersheet.xlsx	Sheet12	175	Measured	True	16S Sequencing
+S60PRr1	4	1348	Copy_of_Sample_Mastersheet.xlsx	Sheet12	176	Measured	True	16S Sequencing
+S60Sr1	4	1349	Copy_of_Sample_Mastersheet.xlsx	Sheet12	177	Measured	True	16S Sequencing
+S60Dr1	4	1350	Copy_of_Sample_Mastersheet.xlsx	Sheet12	178	Measured	True	16S Sequencing
+V5PRr1	5	1351	EQ_Fifth_trip_Oct2025.xlsx	All Samples	14	Measured	Passed	Gel electrophoresis
+V5Sr1	5	1352	EQ_Fifth_trip_Oct2025.xlsx	All Samples	15	Measured	Passed	Gel electrophoresis
+V5Dr1	5	1353	EQ_Fifth_trip_Oct2025.xlsx	All Samples	16	Measured	Passed	Gel electrophoresis
+V7PRr1	5	1354	EQ_Fifth_trip_Oct2025.xlsx	All Samples	17	Measured	Passed faint band	Gel electrophoresis
+V16PRr1	5	1355	EQ_Fifth_trip_Oct2025.xlsx	All Samples	18	Measured	Passed faint band	Gel electrophoresis
+V16Sr1	5	1356	EQ_Fifth_trip_Oct2025.xlsx	All Samples	19	Measured	Failed	Gel electrophoresis
+V16Dr1	5	1357	EQ_Fifth_trip_Oct2025.xlsx	All Samples	20	Measured	Failed	Gel electrophoresis
+V60PRr1	5	1358	EQ_Fifth_trip_Oct2025.xlsx	All Samples	21	Measured	Passed	Gel electrophoresis
+V60Sr1	5	1359	EQ_Fifth_trip_Oct2025.xlsx	All Samples	22	Measured	Failed	Gel electrophoresis
+V60Dr1	5	1360	EQ_Fifth_trip_Oct2025.xlsx	All Samples	23	Measured	Failed	Gel electrophoresis
+V7Dr1	5	1361	EQ_Fifth_trip_Oct2025.xlsx	All Samples	25	Measured	Failed	Gel electrophoresis
+V12PRr1	5	1362	EQ_Fifth_trip_Oct2025.xlsx	All Samples	26	Measured	Passed	Gel electrophoresis
+V12Sr1	5	1363	EQ_Fifth_trip_Oct2025.xlsx	All Samples	27	Measured	Passed	Gel electrophoresis
+V23PRr1	5	1364	EQ_Fifth_trip_Oct2025.xlsx	All Samples	28	Measured	Passed	Gel electrophoresis
+V23Sr1	5	1365	EQ_Fifth_trip_Oct2025.xlsx	All Samples	29	Measured	Failed	Gel electrophoresis
+V23Dr1	5	1366	EQ_Fifth_trip_Oct2025.xlsx	All Samples	30	Measured	Passed	Gel electrophoresis
+V25PRr1	5	1367	EQ_Fifth_trip_Oct2025.xlsx	All Samples	31	Measured	Passed	Gel electrophoresis
+V25Sr1	5	1368	EQ_Fifth_trip_Oct2025.xlsx	All Samples	32	Measured	Failed	Gel electrophoresis
+V25Dr1	5	1369	EQ_Fifth_trip_Oct2025.xlsx	All Samples	33	Measured	Failed	Gel electrophoresis
+V33PRr1	5	1370	EQ_Fifth_trip_Oct2025.xlsx	All Samples	34	Measured	Passed	Gel electrophoresis
+V33Sr1	5	1371	EQ_Fifth_trip_Oct2025.xlsx	All Samples	35	Measured	Failed	Gel electrophoresis
+V33Dr1	5	1372	EQ_Fifth_trip_Oct2025.xlsx	All Samples	36	Measured	Failed	Gel electrophoresis
+V3PRr1	5	1373	EQ_Fifth_trip_Oct2025.xlsx	All Samples	37	Measured	Passed 2nd Gel	Gel electrophoresis
+V3Sr1	5	1374	EQ_Fifth_trip_Oct2025.xlsx	All Samples	38	Measured	Failed	Gel electrophoresis
+V3Dr1	5	1375	EQ_Fifth_trip_Oct2025.xlsx	All Samples	39	Measured	Failed	Gel electrophoresis
+V19PRr1	5	1376	EQ_Fifth_trip_Oct2025.xlsx	All Samples	40	Measured	Passed	Gel electrophoresis
+V19Sr1	5	1377	EQ_Fifth_trip_Oct2025.xlsx	All Samples	41	Measured	Failed	Gel electrophoresis
+V19Dr1	5	1378	EQ_Fifth_trip_Oct2025.xlsx	All Samples	42	Measured	Failed	Gel electrophoresis
+V24PRr1	5	1379	EQ_Fifth_trip_Oct2025.xlsx	All Samples	43	Measured	Passed	Gel electrophoresis
+V24Sr1	5	1380	EQ_Fifth_trip_Oct2025.xlsx	All Samples	44	Measured	Failed	Gel electrophoresis
+V24Dr1	5	1381	EQ_Fifth_trip_Oct2025.xlsx	All Samples	45	Measured	Passed	Gel electrophoresis
+V27PRr1	5	1382	EQ_Fifth_trip_Oct2025.xlsx	All Samples	46	Measured	Passed 2nd Gel	Gel electrophoresis
+V27Sr1	5	1383	EQ_Fifth_trip_Oct2025.xlsx	All Samples	47	Measured	Failed	Gel electrophoresis
+V27Dr1	5	1384	EQ_Fifth_trip_Oct2025.xlsx	All Samples	48	Measured	Failed	Gel electrophoresis
+V10PRr1	5	1385	EQ_Fifth_trip_Oct2025.xlsx	All Samples	49	Measured	Failed	Gel electrophoresis
+V10Sr1	5	1386	EQ_Fifth_trip_Oct2025.xlsx	All Samples	50	Measured	Failed	Gel electrophoresis
+V10Dr1	5	1387	EQ_Fifth_trip_Oct2025.xlsx	All Samples	51	Measured	Passed	Gel electrophoresis
+V15PRr1	5	1388	EQ_Fifth_trip_Oct2025.xlsx	All Samples	52	Measured	Passed 2nd Gel	Gel electrophoresis
+V15Sr1	5	1389	EQ_Fifth_trip_Oct2025.xlsx	All Samples	53	Measured	Passed	Gel electrophoresis
+V15Dr1	5	1390	EQ_Fifth_trip_Oct2025.xlsx	All Samples	54	Measured	Passed 2nd Gel	Gel electrophoresis
+V28PRr1	5	1391	EQ_Fifth_trip_Oct2025.xlsx	All Samples	55	Measured	Passed	Gel electrophoresis
+V28Sr1	5	1392	EQ_Fifth_trip_Oct2025.xlsx	All Samples	56	Measured	Failed	Gel electrophoresis
+V31PRr1	5	1393	EQ_Fifth_trip_Oct2025.xlsx	All Samples	57	Measured	Failed	Gel electrophoresis
+V31Sr1	5	1394	EQ_Fifth_trip_Oct2025.xlsx	All Samples	58	Measured	Failed	Gel electrophoresis
+V31Dr1	5	1395	EQ_Fifth_trip_Oct2025.xlsx	All Samples	59	Measured	Passed 2nd Gel	Gel electrophoresis
+V2PRr1	5	1396	EQ_Fifth_trip_Oct2025.xlsx	All Samples	61	Measured	Passed	Gel electrophoresis
+V2Sr1	5	1397	EQ_Fifth_trip_Oct2025.xlsx	All Samples	62	Measured	Passed faint band	Gel electrophoresis
+V2Dr1	5	1398	EQ_Fifth_trip_Oct2025.xlsx	All Samples	63	Measured	Passed	Gel electrophoresis
+V13PRr1	5	1399	EQ_Fifth_trip_Oct2025.xlsx	All Samples	64	Measured	Passed faint band	Gel electrophoresis
+V13Sr1	5	1400	EQ_Fifth_trip_Oct2025.xlsx	All Samples	65	Measured	Failed	Gel electrophoresis
+V13Dr1	5	1401	EQ_Fifth_trip_Oct2025.xlsx	All Samples	66	Measured	Failed	Gel electrophoresis
+V18PRr1	5	1402	EQ_Fifth_trip_Oct2025.xlsx	All Samples	67	Measured	Failed	Gel electrophoresis
+V18Sr1	5	1403	EQ_Fifth_trip_Oct2025.xlsx	All Samples	68	Measured	Failed	Gel electrophoresis
+V18Dr1	5	1404	EQ_Fifth_trip_Oct2025.xlsx	All Samples	69	Measured	Failed	Gel electrophoresis
+V22PRr1	5	1405	EQ_Fifth_trip_Oct2025.xlsx	All Samples	70	Measured	Failed	Gel electrophoresis
+V22Sr1	5	1406	EQ_Fifth_trip_Oct2025.xlsx	All Samples	71	Measured	Failed	Gel electrophoresis
+V22Dr1	5	1407	EQ_Fifth_trip_Oct2025.xlsx	All Samples	72	Measured	Failed	Gel electrophoresis
+V8PRr1	5	1408	EQ_Fifth_trip_Oct2025.xlsx	All Samples	73	Measured	Passed	Gel electrophoresis
+V8Sr1	5	1409	EQ_Fifth_trip_Oct2025.xlsx	All Samples	74	Measured	Failed	Gel electrophoresis
+V8Dr1	5	1410	EQ_Fifth_trip_Oct2025.xlsx	All Samples	75	Measured	Failed	Gel electrophoresis
+V9PRr1	5	1411	EQ_Fifth_trip_Oct2025.xlsx	All Samples	76	Measured	Passed	Gel electrophoresis
+V9Sr1	5	1412	EQ_Fifth_trip_Oct2025.xlsx	All Samples	77	Measured	Failed	Gel electrophoresis
+V9Dr1	5	1413	EQ_Fifth_trip_Oct2025.xlsx	All Samples	78	Measured	Failed	Gel electrophoresis
+V36PRr1	5	1414	EQ_Fifth_trip_Oct2025.xlsx	All Samples	79	Measured	Failed	Gel electrophoresis
+V36Sr1	5	1415	EQ_Fifth_trip_Oct2025.xlsx	All Samples	80	Measured	Failed	Gel electrophoresis
+V36Dr1	5	1416	EQ_Fifth_trip_Oct2025.xlsx	All Samples	81	Measured	Failed	Gel electrophoresis
+V44PRr1	5	1417	EQ_Fifth_trip_Oct2025.xlsx	All Samples	82	Measured	Passed	Gel electrophoresis
+V44Sr1	5	1418	EQ_Fifth_trip_Oct2025.xlsx	All Samples	83	Measured	Failed	Gel electrophoresis
+V21PRr1	5	1419	EQ_Fifth_trip_Oct2025.xlsx	All Samples	84	Measured	Passed	Gel electrophoresis
+V21Sr1	5	1420	EQ_Fifth_trip_Oct2025.xlsx	All Samples	85	Measured	Failed	Gel electrophoresis
+V21Dr1	5	1421	EQ_Fifth_trip_Oct2025.xlsx	All Samples	86	Measured	Passed faint band	Gel electrophoresis
+V30PRr1	5	1422	EQ_Fifth_trip_Oct2025.xlsx	All Samples	87	Measured	Passed	Gel electrophoresis
+V30Sr1	5	1423	EQ_Fifth_trip_Oct2025.xlsx	All Samples	88	Measured	Failed	Gel electrophoresis
+V30Dr1	5	1424	EQ_Fifth_trip_Oct2025.xlsx	All Samples	89	Measured	Failed	Gel electrophoresis
+V40PRr1	5	1425	EQ_Fifth_trip_Oct2025.xlsx	All Samples	90	Measured	Passed 2nd Gel	Gel electrophoresis
+V40Sr1	5	1426	EQ_Fifth_trip_Oct2025.xlsx	All Samples	91	Measured	Failed	Gel electrophoresis
+V41PRr1	5	1427	EQ_Fifth_trip_Oct2025.xlsx	All Samples	92	Measured	Failed	Gel electrophoresis
+V41Sr1	5	1428	EQ_Fifth_trip_Oct2025.xlsx	All Samples	93	Measured	Failed	Gel electrophoresis
+V41Dr1	5	1429	EQ_Fifth_trip_Oct2025.xlsx	All Samples	94	Measured	Failed	Gel electrophoresis
+V44Dr1	5	1430	EQ_Fifth_trip_Oct2025.xlsx	All Samples	95	Measured	Passed	Gel electrophoresis
+V14PRr1	5	1431	EQ_Fifth_trip_Oct2025.xlsx	All Samples	97	Measured	Passed	Gel electrophoresis
+V14Sr1	5	1432	EQ_Fifth_trip_Oct2025.xlsx	All Samples	98	Measured	Passed faint band	Gel electrophoresis
+V14Dr1	5	1433	EQ_Fifth_trip_Oct2025.xlsx	All Samples	99	Measured	Failed	Gel electrophoresis
+V32PRr1	5	1434	EQ_Fifth_trip_Oct2025.xlsx	All Samples	100	Measured	Passed	Gel electrophoresis
+V32Sr1	5	1435	EQ_Fifth_trip_Oct2025.xlsx	All Samples	101	Measured	Failed	Gel electrophoresis
+V32Dr1	5	1436	EQ_Fifth_trip_Oct2025.xlsx	All Samples	102	Measured	Failed	Gel electrophoresis
+V37PRr1	5	1437	EQ_Fifth_trip_Oct2025.xlsx	All Samples	103	Measured	Failed	Gel electrophoresis
+V37Sr1	5	1438	EQ_Fifth_trip_Oct2025.xlsx	All Samples	104	Measured	Failed	Gel electrophoresis
+V37Dr1	5	1439	EQ_Fifth_trip_Oct2025.xlsx	All Samples	105	Measured	Passed	Gel electrophoresis
+V42PRr1	5	1440	EQ_Fifth_trip_Oct2025.xlsx	All Samples	106	Measured	Failed	Gel electrophoresis
+V42Sr1	5	1441	EQ_Fifth_trip_Oct2025.xlsx	All Samples	107	Measured	Failed	Gel electrophoresis
+V42Dr1	5	1442	EQ_Fifth_trip_Oct2025.xlsx	All Samples	108	Measured	Failed	Gel electrophoresis
+V29PRr1	5	1443	EQ_Fifth_trip_Oct2025.xlsx	All Samples	109	Measured	Failed	Gel electrophoresis
+V29Sr1	5	1444	EQ_Fifth_trip_Oct2025.xlsx	All Samples	110	Measured	Failed	Gel electrophoresis
+V29Dr1	5	1445	EQ_Fifth_trip_Oct2025.xlsx	All Samples	111	Measured	Failed	Gel electrophoresis
+V38PRr1	5	1446	EQ_Fifth_trip_Oct2025.xlsx	All Samples	112	Measured	Failed	Gel electrophoresis
+V38Sr1	5	1447	EQ_Fifth_trip_Oct2025.xlsx	All Samples	113	Measured	Failed	Gel electrophoresis
+V38Dr1	5	1448	EQ_Fifth_trip_Oct2025.xlsx	All Samples	114	Measured	Failed	Gel electrophoresis
+V43PRr1	5	1449	EQ_Fifth_trip_Oct2025.xlsx	All Samples	115	Measured	Passed	Gel electrophoresis
+V43Sr1	5	1450	EQ_Fifth_trip_Oct2025.xlsx	All Samples	116	Measured	Failed	Gel electrophoresis
+V43Dr1	5	1451	EQ_Fifth_trip_Oct2025.xlsx	All Samples	117	Measured	Passed	Gel electrophoresis
+V50PRr1	5	1452	EQ_Fifth_trip_Oct2025.xlsx	All Samples	118	Measured	Failed	Gel electrophoresis
+V50Sr1	5	1453	EQ_Fifth_trip_Oct2025.xlsx	All Samples	119	Measured	Failed	Gel electrophoresis
+V50Dr1	5	1454	EQ_Fifth_trip_Oct2025.xlsx	All Samples	120	Measured	Failed	Gel electrophoresis
+V45PRr1	5	1455	EQ_Fifth_trip_Oct2025.xlsx	All Samples	121	Measured	Passed	Gel electrophoresis
+V45Sr1	5	1456	EQ_Fifth_trip_Oct2025.xlsx	All Samples	122	Measured	Failed	Gel electrophoresis
+V45Dr1	5	1457	EQ_Fifth_trip_Oct2025.xlsx	All Samples	123	Measured	Passed faint band	Gel electrophoresis
+V47PRr1	5	1458	EQ_Fifth_trip_Oct2025.xlsx	All Samples	124	Measured	Passed	Gel electrophoresis
+V47Sr1	5	1459	EQ_Fifth_trip_Oct2025.xlsx	All Samples	125	Measured	Failed	Gel electrophoresis
+V47Dr1	5	1460	EQ_Fifth_trip_Oct2025.xlsx	All Samples	126	Measured	Failed	Gel electrophoresis
+V48PRr1	5	1461	EQ_Fifth_trip_Oct2025.xlsx	All Samples	127	Measured	Passed faint band	Gel electrophoresis
+V48Sr1	5	1462	EQ_Fifth_trip_Oct2025.xlsx	All Samples	128	Measured	Failed	Gel electrophoresis
+V49PRr1	5	1463	EQ_Fifth_trip_Oct2025.xlsx	All Samples	129	Measured	Failed	Gel electrophoresis
+V49Sr1	5	1464	EQ_Fifth_trip_Oct2025.xlsx	All Samples	130	Measured	Failed	Gel electrophoresis
+V49Dr1	5	1465	EQ_Fifth_trip_Oct2025.xlsx	All Samples	131	Measured	Failed	Gel electrophoresis
+V34PRr1	5	1466	EQ_Fifth_trip_Oct2025.xlsx	All Samples	133	Measured	Passed	Gel electrophoresis
+V34Sr1	5	1467	EQ_Fifth_trip_Oct2025.xlsx	All Samples	134	Measured	Failed	Gel electrophoresis
+V34Dr1	5	1468	EQ_Fifth_trip_Oct2025.xlsx	All Samples	135	Measured	Failed	Gel electrophoresis
+V35PRr1	5	1469	EQ_Fifth_trip_Oct2025.xlsx	All Samples	136	Measured	Passed 2nd Gel	Gel electrophoresis
+V35Sr1	5	1470	EQ_Fifth_trip_Oct2025.xlsx	All Samples	137	Measured	Failed	Gel electrophoresis
+V35Dr1	5	1471	EQ_Fifth_trip_Oct2025.xlsx	All Samples	138	Measured	Passed	Gel electrophoresis
+V39PRr1	5	1472	EQ_Fifth_trip_Oct2025.xlsx	All Samples	139	Measured	Passed 2nd Gel	Gel electrophoresis
+V39Sr1	5	1473	EQ_Fifth_trip_Oct2025.xlsx	All Samples	140	Measured	Failed	Gel electrophoresis
+V39Dr1	5	1474	EQ_Fifth_trip_Oct2025.xlsx	All Samples	141	Measured	Passed	Gel electrophoresis
+V46PRr1	5	1475	EQ_Fifth_trip_Oct2025.xlsx	All Samples	142	Measured	Passed 2nd Gel	Gel electrophoresis
+V46Sr1	5	1476	EQ_Fifth_trip_Oct2025.xlsx	All Samples	143	Measured	Failed	Gel electrophoresis
+V46Dr1	5	1477	EQ_Fifth_trip_Oct2025.xlsx	All Samples	144	Measured	Failed	Gel electrophoresis
+V54PRr1	5	1478	EQ_Fifth_trip_Oct2025.xlsx	All Samples	145	Measured	Passed	Gel electrophoresis
+V54Sr1	5	1479	EQ_Fifth_trip_Oct2025.xlsx	All Samples	146	Measured	Failed	Gel electrophoresis
+V54Dr1	5	1480	EQ_Fifth_trip_Oct2025.xlsx	All Samples	147	Measured	Failed	Gel electrophoresis
+V55PRr1	5	1481	EQ_Fifth_trip_Oct2025.xlsx	All Samples	148	Measured	Passed	Gel electrophoresis
+V55Sr1	5	1482	EQ_Fifth_trip_Oct2025.xlsx	All Samples	149	Measured	Failed	Gel electrophoresis
+V55Dr1	5	1483	EQ_Fifth_trip_Oct2025.xlsx	All Samples	150	Measured	Passed	Gel electrophoresis
+V57PRr1	5	1484	EQ_Fifth_trip_Oct2025.xlsx	All Samples	151	Measured	Failed	Gel electrophoresis
+V57Sr1	5	1485	EQ_Fifth_trip_Oct2025.xlsx	All Samples	152	Measured	Failed	Gel electrophoresis
+V57Dr1	5	1486	EQ_Fifth_trip_Oct2025.xlsx	All Samples	153	Measured	Failed	Gel electrophoresis
+V58PRr1	5	1487	EQ_Fifth_trip_Oct2025.xlsx	All Samples	154	Measured	Passed	Gel electrophoresis
+V58Sr1	5	1488	EQ_Fifth_trip_Oct2025.xlsx	All Samples	155	Measured	Failed	Gel electrophoresis
+V58Dr1	5	1489	EQ_Fifth_trip_Oct2025.xlsx	All Samples	156	Measured	Failed	Gel electrophoresis
+V1PRr1	5	1490	EQ_Fifth_trip_Oct2025.xlsx	All Samples	157	Measured	Passed	Gel electrophoresis
+V1Sr1	5	1491	EQ_Fifth_trip_Oct2025.xlsx	All Samples	158	Measured	Failed	Gel electrophoresis
+V4PRr1	5	1492	EQ_Fifth_trip_Oct2025.xlsx	All Samples	159	Measured	Passed	Gel electrophoresis
+V4Sr1	5	1493	EQ_Fifth_trip_Oct2025.xlsx	All Samples	160	Measured	Passed	Gel electrophoresis
+V4Dr1	5	1494	EQ_Fifth_trip_Oct2025.xlsx	All Samples	161	Measured	Passed	Gel electrophoresis
+V6PRr1	5	1495	EQ_Fifth_trip_Oct2025.xlsx	All Samples	162	Measured	Passed	Gel electrophoresis
+V6Sr1	5	1496	EQ_Fifth_trip_Oct2025.xlsx	All Samples	163	Measured	Passed	Gel electrophoresis
+V6Dr1	5	1497	EQ_Fifth_trip_Oct2025.xlsx	All Samples	164	Measured	Passed	Gel electrophoresis
+V17PRr1	5	1498	EQ_Fifth_trip_Oct2025.xlsx	All Samples	165	Measured	Passed	Gel electrophoresis
+V17Sr1	5	1499	EQ_Fifth_trip_Oct2025.xlsx	All Samples	166	Measured	Failed	Gel electrophoresis
+V17Dr1	5	1500	EQ_Fifth_trip_Oct2025.xlsx	All Samples	167	Measured	Passed	Gel electrophoresis
+V20PRr1	5	1501	EQ_Fifth_trip_Oct2025.xlsx	All Samples	169	Measured	Passed	Gel electrophoresis
+V20Sr1	5	1502	EQ_Fifth_trip_Oct2025.xlsx	All Samples	170	Measured	Failed	Gel electrophoresis
+V20Dr1	5	1503	EQ_Fifth_trip_Oct2025.xlsx	All Samples	171	Measured	Failed	Gel electrophoresis
+V26PRr1	5	1504	EQ_Fifth_trip_Oct2025.xlsx	All Samples	172	Measured	Passed	Gel electrophoresis
+V26Sr1	5	1505	EQ_Fifth_trip_Oct2025.xlsx	All Samples	173	Measured	Failed	Gel electrophoresis
+V26Dr1	5	1506	EQ_Fifth_trip_Oct2025.xlsx	All Samples	174	Measured	Failed	Gel electrophoresis
+V51PRr1	5	1507	EQ_Fifth_trip_Oct2025.xlsx	All Samples	175	Measured	Failed	Gel electrophoresis
+V51Sr1	5	1508	EQ_Fifth_trip_Oct2025.xlsx	All Samples	176	Measured	Failed	Gel electrophoresis
+V51Dr1	5	1509	EQ_Fifth_trip_Oct2025.xlsx	All Samples	177	Measured	Failed	Gel electrophoresis
+V53PRr1	5	1510	EQ_Fifth_trip_Oct2025.xlsx	All Samples	178	Measured	Failed	Gel electrophoresis
+V53Sr1	5	1511	EQ_Fifth_trip_Oct2025.xlsx	All Samples	179	Measured	Failed	Gel electrophoresis
+V53Dr1	5	1512	EQ_Fifth_trip_Oct2025.xlsx	All Samples	180	Measured	Failed	Gel electrophoresis
+V11PRr1	5	1513	EQ_Fifth_trip_Oct2025.xlsx	All Samples	181	Measured	Failed	Gel electrophoresis
+V11Sr1	5	1514	EQ_Fifth_trip_Oct2025.xlsx	All Samples	182	Measured	Failed	Gel electrophoresis
+V11Dr1	5	1515	EQ_Fifth_trip_Oct2025.xlsx	All Samples	183	Measured	Failed	Gel electrophoresis
+V52Sr1	5	1516	EQ_Fifth_trip_Oct2025.xlsx	All Samples	184	Measured	Failed	Gel electrophoresis
+V52Dr1	5	1517	EQ_Fifth_trip_Oct2025.xlsx	All Samples	185	Measured	Failed	Gel electrophoresis
+V56Sr1	5	1518	EQ_Fifth_trip_Oct2025.xlsx	All Samples	186	Measured	Failed	Gel electrophoresis
+V56Dr1	5	1519	EQ_Fifth_trip_Oct2025.xlsx	All Samples	187	Measured	Failed	Gel electrophoresis
+V59PRr1	5	1520	EQ_Fifth_trip_Oct2025.xlsx	All Samples	189	Measured	Failed	Gel electrophoresis
+V59Sr1	5	1521	EQ_Fifth_trip_Oct2025.xlsx	All Samples	190	Measured	Passed	Gel electrophoresis
+V59Dr1	5	1522	EQ_Fifth_trip_Oct2025.xlsx	All Samples	191	Measured	Failed	Gel electrophoresis
+V1Dr1	5	1523	EQ_Fifth_trip_Oct2025.xlsx	All Samples	193	Measured	Passed	Gel electrophoresis
+V12Dr1	5	1524	EQ_Fifth_trip_Oct2025.xlsx	All Samples	194	Measured	Failed	Gel electrophoresis
+V28Dr1	5	1525	EQ_Fifth_trip_Oct2025.xlsx	All Samples	195	Measured	Passed faint band	Gel electrophoresis
+V40Dr1	5	1526	EQ_Fifth_trip_Oct2025.xlsx	All Samples	196	Measured	Passed faint band	Gel electrophoresis
+V48Dr1	5	1527	EQ_Fifth_trip_Oct2025.xlsx	All Samples	197	Measured	Passed	Gel electrophoresis
+V18PRr2	5	1528	EQ_Fifth_trip_Oct2025.xlsx	All Samples	198	Measured	Passed	Gel electrophoresis
+V18PRr3	5	1529	EQ_Fifth_trip_Oct2025.xlsx	All Samples	199	Measured	Passed	Gel electrophoresis
+V18Sr2	5	1530	EQ_Fifth_trip_Oct2025.xlsx	All Samples	200	Measured	Failed	Gel electrophoresis
+V18Sr3	5	1531	EQ_Fifth_trip_Oct2025.xlsx	All Samples	201	Measured	Failed	Gel electrophoresis
+V18Dr2	5	1532	EQ_Fifth_trip_Oct2025.xlsx	All Samples	202	Measured	Failed	Gel electrophoresis
+V18Dr3	5	1533	EQ_Fifth_trip_Oct2025.xlsx	All Samples	203	Measured	Failed	Gel electrophoresis
+V19PRr2	5	1534	EQ_Fifth_trip_Oct2025.xlsx	All Samples	204	Measured	Passed	Gel electrophoresis
+V19PRr3	5	1535	EQ_Fifth_trip_Oct2025.xlsx	All Samples	205	Measured	Passed	Gel electrophoresis
+V19Sr2	5	1536	EQ_Fifth_trip_Oct2025.xlsx	All Samples	206	Measured	Failed	Gel electrophoresis
+V19Sr3	5	1537	EQ_Fifth_trip_Oct2025.xlsx	All Samples	207	Measured	Passed	Gel electrophoresis
+V19Dr2	5	1538	EQ_Fifth_trip_Oct2025.xlsx	All Samples	208	Measured	Passed	Gel electrophoresis
+V19Dr3	5	1539	EQ_Fifth_trip_Oct2025.xlsx	All Samples	209	Measured	Passed faint band	Gel electrophoresis
+V1PRr2	5	1540	EQ_Fifth_trip_Oct2025.xlsx	All Samples	210	Measured	Passed	Gel electrophoresis
+V1PRr3	5	1541	EQ_Fifth_trip_Oct2025.xlsx	All Samples	211	Measured	Passed	Gel electrophoresis
+V1Sr2	5	1542	EQ_Fifth_trip_Oct2025.xlsx	All Samples	212	Measured	Failed	Gel electrophoresis
+V1Sr3	5	1543	EQ_Fifth_trip_Oct2025.xlsx	All Samples	213	Measured	Failed	Gel electrophoresis
+V1Dr2	5	1544	EQ_Fifth_trip_Oct2025.xlsx	All Samples	214	Measured	Failed	Gel electrophoresis
+V1Dr3	5	1545	EQ_Fifth_trip_Oct2025.xlsx	All Samples	215	Measured	Passed faint band	Gel electrophoresis
+V2PRr2	5	1546	EQ_Fifth_trip_Oct2025.xlsx	All Samples	216	Measured	Passed	Gel electrophoresis
+V2Sr2	5	1547	EQ_Fifth_trip_Oct2025.xlsx	All Samples	217	Measured	Passed	Gel electrophoresis
+V2Sr3	5	1548	EQ_Fifth_trip_Oct2025.xlsx	All Samples	218	Measured	Failed	Gel electrophoresis
+V2Dr2	5	1549	EQ_Fifth_trip_Oct2025.xlsx	All Samples	219	Measured	Passed	Gel electrophoresis
+V2Dr3	5	1550	EQ_Fifth_trip_Oct2025.xlsx	All Samples	220	Measured	Failed	Gel electrophoresis
+V6PRr2	5	1551	EQ_Fifth_trip_Oct2025.xlsx	All Samples	222	Measured	Passed	Gel electrophoresis
+V6PRr3	5	1552	EQ_Fifth_trip_Oct2025.xlsx	All Samples	223	Measured	Passed	Gel electrophoresis
+V6Sr2	5	1553	EQ_Fifth_trip_Oct2025.xlsx	All Samples	224	Measured	Failed	Gel electrophoresis
+V6Sr3	5	1554	EQ_Fifth_trip_Oct2025.xlsx	All Samples	225	Measured	Passed	Gel electrophoresis
+V6Dr2	5	1555	EQ_Fifth_trip_Oct2025.xlsx	All Samples	226	Measured	Failed	Gel electrophoresis
+V6Dr3	5	1556	EQ_Fifth_trip_Oct2025.xlsx	All Samples	227	Measured	Failed	Gel electrophoresis
+V7PRr2	5	1557	EQ_Fifth_trip_Oct2025.xlsx	All Samples	228	Measured	Passed	Gel electrophoresis
+V7PRr3	5	1558	EQ_Fifth_trip_Oct2025.xlsx	All Samples	229	Measured	Passed	Gel electrophoresis
+V7Sr2	5	1559	EQ_Fifth_trip_Oct2025.xlsx	All Samples	230	Measured	Failed	Gel electrophoresis
+V7Sr3	5	1560	EQ_Fifth_trip_Oct2025.xlsx	All Samples	231	Measured	Failed	Gel electrophoresis
+V7Dr2	5	1561	EQ_Fifth_trip_Oct2025.xlsx	All Samples	232	Measured	Failed	Gel electrophoresis
+V7Dr3	5	1562	EQ_Fifth_trip_Oct2025.xlsx	All Samples	233	Measured	Passed faint band	Gel electrophoresis
+V29PRr2	5	1563	EQ_Fifth_trip_Oct2025.xlsx	All Samples	234	Measured	Passed	Gel electrophoresis
+V29PRr3	5	1564	EQ_Fifth_trip_Oct2025.xlsx	All Samples	235	Measured	Passed	Gel electrophoresis
+V29Sr2	5	1565	EQ_Fifth_trip_Oct2025.xlsx	All Samples	236	Measured	Failed	Gel electrophoresis
+V29Sr3	5	1566	EQ_Fifth_trip_Oct2025.xlsx	All Samples	237	Measured	Failed	Gel electrophoresis
+V29Dr2	5	1567	EQ_Fifth_trip_Oct2025.xlsx	All Samples	238	Measured	Failed	Gel electrophoresis
+V29Dr3	5	1568	EQ_Fifth_trip_Oct2025.xlsx	All Samples	239	Measured	Failed	Gel electrophoresis
+V34PRr2	5	1569	EQ_Fifth_trip_Oct2025.xlsx	All Samples	240	Measured	Passed faint band	Gel electrophoresis
+V34PRr3	5	1570	EQ_Fifth_trip_Oct2025.xlsx	All Samples	241	Measured	Passed	Gel electrophoresis
+V34Sr2	5	1571	EQ_Fifth_trip_Oct2025.xlsx	All Samples	242	Measured	Failed	Gel electrophoresis
+V34Sr3	5	1572	EQ_Fifth_trip_Oct2025.xlsx	All Samples	243	Measured	Failed	Gel electrophoresis
+V34Dr2	5	1573	EQ_Fifth_trip_Oct2025.xlsx	All Samples	244	Measured	Passed	Gel electrophoresis
+V34Dr3	5	1574	EQ_Fifth_trip_Oct2025.xlsx	All Samples	245	Measured	Failed	Gel electrophoresis
+V28PRr2	5	1575	EQ_Fifth_trip_Oct2025.xlsx	All Samples	246	Measured	Passed	Gel electrophoresis
+V28PRr3	5	1576	EQ_Fifth_trip_Oct2025.xlsx	All Samples	247	Measured	Passed	Gel electrophoresis
+V28Sr2	5	1577	EQ_Fifth_trip_Oct2025.xlsx	All Samples	248	Measured	Failed	Gel electrophoresis
+V28Sr3	5	1578	EQ_Fifth_trip_Oct2025.xlsx	All Samples	249	Measured	Failed	Gel electrophoresis
+V28Dr2	5	1579	EQ_Fifth_trip_Oct2025.xlsx	All Samples	250	Measured	Failed	Gel electrophoresis
+V28Dr3	5	1580	EQ_Fifth_trip_Oct2025.xlsx	All Samples	251	Measured	Passed faint band	Gel electrophoresis
+V35PRr2	5	1581	EQ_Fifth_trip_Oct2025.xlsx	All Samples	252	Measured	Passed 2nd Gel	Gel electrophoresis
+V35Sr2	5	1582	EQ_Fifth_trip_Oct2025.xlsx	All Samples	253	Measured	Failed	Gel electrophoresis
+V35Sr3	5	1583	EQ_Fifth_trip_Oct2025.xlsx	All Samples	254	Measured	Failed	Gel electrophoresis
+V35Dr2	5	1584	EQ_Fifth_trip_Oct2025.xlsx	All Samples	255	Measured	Failed	Gel electrophoresis
+V35Dr3	5	1585	EQ_Fifth_trip_Oct2025.xlsx	All Samples	256	Measured	Failed	Gel electrophoresis
+V4PRr2	5	1586	EQ_Fifth_trip_Oct2025.xlsx	All Samples	258	Measured	Passed	Gel electrophoresis
+V4PRr3	5	1587	EQ_Fifth_trip_Oct2025.xlsx	All Samples	259	Measured	Passed	Gel electrophoresis
+V4Sr2	5	1588	EQ_Fifth_trip_Oct2025.xlsx	All Samples	260	Measured	Failed	Gel electrophoresis
+V4Sr3	5	1589	EQ_Fifth_trip_Oct2025.xlsx	All Samples	261	Measured	Passed faint band	Gel electrophoresis
+V4Dr2	5	1590	EQ_Fifth_trip_Oct2025.xlsx	All Samples	262	Measured	Passed	Gel electrophoresis
+V4Dr3	5	1591	EQ_Fifth_trip_Oct2025.xlsx	All Samples	263	Measured	Passed	Gel electrophoresis
+V17PRr2	5	1592	EQ_Fifth_trip_Oct2025.xlsx	All Samples	264	Measured	Passed	Gel electrophoresis
+V17PRr3	5	1593	EQ_Fifth_trip_Oct2025.xlsx	All Samples	265	Measured	Passed	Gel electrophoresis
+V17Sr2	5	1594	EQ_Fifth_trip_Oct2025.xlsx	All Samples	266	Measured	Failed	Gel electrophoresis
+V17Sr3	5	1595	EQ_Fifth_trip_Oct2025.xlsx	All Samples	267	Measured	Failed	Gel electrophoresis
+V17Dr2	5	1596	EQ_Fifth_trip_Oct2025.xlsx	All Samples	268	Measured	Passed	Gel electrophoresis
+V17Dr3	5	1597	EQ_Fifth_trip_Oct2025.xlsx	All Samples	269	Measured	Failed	Gel electrophoresis
+V8PRr2	5	1598	EQ_Fifth_trip_Oct2025.xlsx	All Samples	270	Measured	Passed	Gel electrophoresis
+V8PRr3	5	1599	EQ_Fifth_trip_Oct2025.xlsx	All Samples	271	Measured	Passed	Gel electrophoresis
+V8Sr2	5	1600	EQ_Fifth_trip_Oct2025.xlsx	All Samples	272	Measured	Failed	Gel electrophoresis
+V8Sr3	5	1601	EQ_Fifth_trip_Oct2025.xlsx	All Samples	273	Measured	Failed	Gel electrophoresis
+V8Dr2	5	1602	EQ_Fifth_trip_Oct2025.xlsx	All Samples	274	Measured	Failed	Gel electrophoresis
+V8Dr3	5	1603	EQ_Fifth_trip_Oct2025.xlsx	All Samples	275	Measured	Passed faint band	Gel electrophoresis
+V9PRr2	5	1604	EQ_Fifth_trip_Oct2025.xlsx	All Samples	276	Measured	Passed	Gel electrophoresis
+V9PRr3	5	1605	EQ_Fifth_trip_Oct2025.xlsx	All Samples	277	Measured	Passed	Gel electrophoresis
+V9Sr2	5	1606	EQ_Fifth_trip_Oct2025.xlsx	All Samples	278	Measured	Failed	Gel electrophoresis
+V9Sr3	5	1607	EQ_Fifth_trip_Oct2025.xlsx	All Samples	279	Measured	Failed	Gel electrophoresis
+V9Dr2	5	1608	EQ_Fifth_trip_Oct2025.xlsx	All Samples	280	Measured	Failed	Gel electrophoresis
+V9Dr3	5	1609	EQ_Fifth_trip_Oct2025.xlsx	All Samples	281	Measured	Failed	Gel electrophoresis
+V22PRr2	5	1610	EQ_Fifth_trip_Oct2025.xlsx	All Samples	282	Measured	Passed faint band	Gel electrophoresis
+V22PRr3	5	1611	EQ_Fifth_trip_Oct2025.xlsx	All Samples	283	Measured	Failed	Gel electrophoresis
+V22Sr2	5	1612	EQ_Fifth_trip_Oct2025.xlsx	All Samples	284	Measured	Failed	Gel electrophoresis
+V22Sr3	5	1613	EQ_Fifth_trip_Oct2025.xlsx	All Samples	285	Measured	Failed	Gel electrophoresis
+V22Dr2	5	1614	EQ_Fifth_trip_Oct2025.xlsx	All Samples	286	Measured	Failed	Gel electrophoresis
+V22Dr3	5	1615	EQ_Fifth_trip_Oct2025.xlsx	All Samples	287	Measured	Failed	Gel electrophoresis
+V44PRr2	5	1616	EQ_Fifth_trip_Oct2025.xlsx	All Samples	288	Measured	Passed	Gel electrophoresis
+V44PRr3	5	1617	EQ_Fifth_trip_Oct2025.xlsx	All Samples	289	Measured	Failed	Gel electrophoresis
+V44Sr2	5	1618	EQ_Fifth_trip_Oct2025.xlsx	All Samples	290	Measured	Failed	Gel electrophoresis
+V44Sr3	5	1619	EQ_Fifth_trip_Oct2025.xlsx	All Samples	291	Measured	Failed	Gel electrophoresis
+V44Dr2	5	1620	EQ_Fifth_trip_Oct2025.xlsx	All Samples	292	Measured	Failed	Gel electrophoresis
+V11PRr2	5	1621	EQ_Fifth_trip_Oct2025.xlsx	All Samples	294	Measured	Passed faint band	Gel electrophoresis
+V11PRr3	5	1622	EQ_Fifth_trip_Oct2025.xlsx	All Samples	295	Measured	Passed	Gel electrophoresis
+V11Sr2	5	1623	EQ_Fifth_trip_Oct2025.xlsx	All Samples	296	Measured	Passed faint band	Gel electrophoresis
+V11Sr3	5	1624	EQ_Fifth_trip_Oct2025.xlsx	All Samples	297	Measured	Failed	Gel electrophoresis
+V11Dr2	5	1625	EQ_Fifth_trip_Oct2025.xlsx	All Samples	298	Measured	Failed	Gel electrophoresis
+V11Dr3	5	1626	EQ_Fifth_trip_Oct2025.xlsx	All Samples	299	Measured	Passed faint band	Gel electrophoresis
+V13PRr2	5	1627	EQ_Fifth_trip_Oct2025.xlsx	All Samples	300	Measured	Passed	Gel electrophoresis
+V13PRr3	5	1628	EQ_Fifth_trip_Oct2025.xlsx	All Samples	301	Measured	Failed	Gel electrophoresis
+V13Sr2	5	1629	EQ_Fifth_trip_Oct2025.xlsx	All Samples	302	Measured	Failed	Gel electrophoresis
+V13Sr3	5	1630	EQ_Fifth_trip_Oct2025.xlsx	All Samples	303	Measured	Passed faint band	Gel electrophoresis
+V13Dr2	5	1631	EQ_Fifth_trip_Oct2025.xlsx	All Samples	304	Measured	Failed	Gel electrophoresis
+V13Dr3	5	1632	EQ_Fifth_trip_Oct2025.xlsx	All Samples	305	Measured	Failed	Gel electrophoresis
+V36PRr2	5	1633	EQ_Fifth_trip_Oct2025.xlsx	All Samples	306	Measured	Failed	Gel electrophoresis
+V36PRr3	5	1634	EQ_Fifth_trip_Oct2025.xlsx	All Samples	307	Measured	Failed	Gel electrophoresis
+V36Sr2	5	1635	EQ_Fifth_trip_Oct2025.xlsx	All Samples	308	Measured	Failed	Gel electrophoresis
+V36Sr3	5	1636	EQ_Fifth_trip_Oct2025.xlsx	All Samples	309	Measured	Failed	Gel electrophoresis
+V36Dr2	5	1637	EQ_Fifth_trip_Oct2025.xlsx	All Samples	310	Measured	Failed	Gel electrophoresis
+V46PRr2	5	1638	EQ_Fifth_trip_Oct2025.xlsx	All Samples	311	Measured	Passed	Gel electrophoresis
+V46PRr3	5	1639	EQ_Fifth_trip_Oct2025.xlsx	All Samples	312	Measured	Passed	Gel electrophoresis
+V46Sr2	5	1640	EQ_Fifth_trip_Oct2025.xlsx	All Samples	313	Measured	Failed	Gel electrophoresis
+V46Sr3	5	1641	EQ_Fifth_trip_Oct2025.xlsx	All Samples	314	Measured	Failed	Gel electrophoresis
+V46Dr2	5	1642	EQ_Fifth_trip_Oct2025.xlsx	All Samples	315	Measured	Failed	Gel electrophoresis
+V46Dr3	5	1643	EQ_Fifth_trip_Oct2025.xlsx	All Samples	316	Measured	Failed	Gel electrophoresis
+V25PRr2	5	1644	EQ_Fifth_trip_Oct2025.xlsx	All Samples	318	Measured	Passed	Gel electrophoresis
+V25PRr3	5	1645	EQ_Fifth_trip_Oct2025.xlsx	All Samples	319	Measured	Passed	Gel electrophoresis
+V25Sr2	5	1646	EQ_Fifth_trip_Oct2025.xlsx	All Samples	320	Measured	Passed	Gel electrophoresis
+V25Sr3	5	1647	EQ_Fifth_trip_Oct2025.xlsx	All Samples	321	Measured	Passed faint band	Gel electrophoresis
+V25Dr2	5	1648	EQ_Fifth_trip_Oct2025.xlsx	All Samples	322	Measured	Failed	Gel electrophoresis
+V25Dr3	5	1649	EQ_Fifth_trip_Oct2025.xlsx	All Samples	323	Measured	Passed	Gel electrophoresis
+V33PRr2	5	1650	EQ_Fifth_trip_Oct2025.xlsx	All Samples	324	Measured	Passed	Gel electrophoresis
+V33PRr3	5	1651	EQ_Fifth_trip_Oct2025.xlsx	All Samples	325	Measured	Passed	Gel electrophoresis
+V33Sr2	5	1652	EQ_Fifth_trip_Oct2025.xlsx	All Samples	326	Measured	Failed	Gel electrophoresis
+V33Sr3	5	1653	EQ_Fifth_trip_Oct2025.xlsx	All Samples	327	Measured	Failed	Gel electrophoresis
+V33Dr2	5	1654	EQ_Fifth_trip_Oct2025.xlsx	All Samples	328	Measured	Failed	Gel electrophoresis
+V33Dr3	5	1655	EQ_Fifth_trip_Oct2025.xlsx	All Samples	329	Measured	Failed	Gel electrophoresis
+V12PRr2	5	1656	EQ_Fifth_trip_Oct2025.xlsx	All Samples	330	Measured	Passed	Gel electrophoresis
+V12PRr3	5	1657	EQ_Fifth_trip_Oct2025.xlsx	All Samples	331	Measured	Passed	Gel electrophoresis
+V12Sr2	5	1658	EQ_Fifth_trip_Oct2025.xlsx	All Samples	332	Measured	Failed	Gel electrophoresis
+V12Sr3	5	1659	EQ_Fifth_trip_Oct2025.xlsx	All Samples	333	Measured	Passed faint band	Gel electrophoresis
+V12Dr2	5	1660	EQ_Fifth_trip_Oct2025.xlsx	All Samples	334	Measured	Failed	Gel electrophoresis
+V12Dr3	5	1661	EQ_Fifth_trip_Oct2025.xlsx	All Samples	335	Measured	Passed	Gel electrophoresis
+V16PRr2	5	1662	EQ_Fifth_trip_Oct2025.xlsx	All Samples	336	Measured	Passed	Gel electrophoresis
+V16PRr3	5	1663	EQ_Fifth_trip_Oct2025.xlsx	All Samples	337	Measured	Passed	Gel electrophoresis
+V16Sr2	5	1664	EQ_Fifth_trip_Oct2025.xlsx	All Samples	338	Measured	Failed	Gel electrophoresis
+V16Sr3	5	1665	EQ_Fifth_trip_Oct2025.xlsx	All Samples	339	Measured	Failed	Gel electrophoresis
+V16Dr2	5	1666	EQ_Fifth_trip_Oct2025.xlsx	All Samples	340	Measured	Failed	Gel electrophoresis
+V16Dr3	5	1667	EQ_Fifth_trip_Oct2025.xlsx	All Samples	341	Measured	Passed faint band	Gel electrophoresis
+V47PRr2	5	1668	EQ_Fifth_trip_Oct2025.xlsx	All Samples	342	Measured	Passed	Gel electrophoresis
+V47PRr3	5	1669	EQ_Fifth_trip_Oct2025.xlsx	All Samples	343	Measured	Passed	Gel electrophoresis
+V47Sr2	5	1670	EQ_Fifth_trip_Oct2025.xlsx	All Samples	344	Measured	Failed	Gel electrophoresis
+V47Sr3	5	1671	EQ_Fifth_trip_Oct2025.xlsx	All Samples	345	Measured	Failed	Gel electrophoresis
+V47Dr2	5	1672	EQ_Fifth_trip_Oct2025.xlsx	All Samples	346	Measured	Failed	Gel electrophoresis
+V60PRr2	5	1673	EQ_Fifth_trip_Oct2025.xlsx	All Samples	347	Measured	Passed	Gel electrophoresis
+V60PRr3	5	1674	EQ_Fifth_trip_Oct2025.xlsx	All Samples	348	Measured	Failed	Gel electrophoresis
+V60Sr2	5	1675	EQ_Fifth_trip_Oct2025.xlsx	All Samples	349	Measured	Failed	Gel electrophoresis
+V60Sr3	5	1676	EQ_Fifth_trip_Oct2025.xlsx	All Samples	350	Measured	Failed	Gel electrophoresis
+V60Dr2	5	1677	EQ_Fifth_trip_Oct2025.xlsx	All Samples	351	Measured	Failed	Gel electrophoresis
+V60Dr3	5	1678	EQ_Fifth_trip_Oct2025.xlsx	All Samples	352	Measured	Failed	Gel electrophoresis
+V10PRr2	5	1679	EQ_Fifth_trip_Oct2025.xlsx	All Samples	354	Measured	Passed faint band	Gel electrophoresis
+V10PRr3	5	1680	EQ_Fifth_trip_Oct2025.xlsx	All Samples	355	Measured	Failed	Gel electrophoresis
+V10Sr2	5	1681	EQ_Fifth_trip_Oct2025.xlsx	All Samples	356	Measured	Failed	Gel electrophoresis
+V10Sr3	5	1682	EQ_Fifth_trip_Oct2025.xlsx	All Samples	357	Measured	Failed	Gel electrophoresis
+V10Dr2	5	1683	EQ_Fifth_trip_Oct2025.xlsx	All Samples	358	Measured	Failed	Gel electrophoresis
+V10Dr3	5	1684	EQ_Fifth_trip_Oct2025.xlsx	All Samples	359	Measured	Failed	Gel electrophoresis
+V15PRr2	5	1685	EQ_Fifth_trip_Oct2025.xlsx	All Samples	360	Measured	Passed	Gel electrophoresis
+V15PRr3	5	1686	EQ_Fifth_trip_Oct2025.xlsx	All Samples	361	Measured	Passed	Gel electrophoresis
+V15Sr2	5	1687	EQ_Fifth_trip_Oct2025.xlsx	All Samples	362	Measured	Passed	Gel electrophoresis
+V15Sr3	5	1688	EQ_Fifth_trip_Oct2025.xlsx	All Samples	363	Measured	Failed	Gel electrophoresis
+V15Dr2	5	1689	EQ_Fifth_trip_Oct2025.xlsx	All Samples	364	Measured	Passed faint band	Gel electrophoresis
+V15Dr3	5	1690	EQ_Fifth_trip_Oct2025.xlsx	All Samples	365	Measured	Passed faint band	Gel electrophoresis
+V37PRr2	5	1691	EQ_Fifth_trip_Oct2025.xlsx	All Samples	366	Measured	Passed	Gel electrophoresis
+V37PRr3	5	1692	EQ_Fifth_trip_Oct2025.xlsx	All Samples	367	Measured	Passed	Gel electrophoresis
+V37Sr2	5	1693	EQ_Fifth_trip_Oct2025.xlsx	All Samples	368	Measured	Failed	Gel electrophoresis
+V37Sr3	5	1694	EQ_Fifth_trip_Oct2025.xlsx	All Samples	369	Measured	Failed	Gel electrophoresis
+V37Dr2	5	1695	EQ_Fifth_trip_Oct2025.xlsx	All Samples	370	Measured	Failed	Gel electrophoresis
+V37Dr3	5	1696	EQ_Fifth_trip_Oct2025.xlsx	All Samples	371	Measured	Failed	Gel electrophoresis
+V40PRr2	5	1697	EQ_Fifth_trip_Oct2025.xlsx	All Samples	372	Measured	Passed	Gel electrophoresis
+V40PRr3	5	1698	EQ_Fifth_trip_Oct2025.xlsx	All Samples	373	Measured	Passed	Gel electrophoresis
+V40Sr2	5	1699	EQ_Fifth_trip_Oct2025.xlsx	All Samples	374	Measured	Failed	Gel electrophoresis
+V40Sr3	5	1700	EQ_Fifth_trip_Oct2025.xlsx	All Samples	375	Measured	Passed faint band	Gel electrophoresis
+V40Dr2	5	1701	EQ_Fifth_trip_Oct2025.xlsx	All Samples	376	Measured	Failed	Gel electrophoresis
+V40Dr3	5	1702	EQ_Fifth_trip_Oct2025.xlsx	All Samples	377	Measured	Failed	Gel electrophoresis
+V21PRr2	5	1703	EQ_Fifth_trip_Oct2025.xlsx	All Samples	378	Measured	Passed	Gel electrophoresis
+V21PRr3	5	1704	EQ_Fifth_trip_Oct2025.xlsx	All Samples	379	Measured	Passed	Gel electrophoresis
+V21Sr2	5	1705	EQ_Fifth_trip_Oct2025.xlsx	All Samples	380	Measured	Failed	Gel electrophoresis
+V21Sr3	5	1706	EQ_Fifth_trip_Oct2025.xlsx	All Samples	381	Measured	Passed	Gel electrophoresis
+V21Dr2	5	1707	EQ_Fifth_trip_Oct2025.xlsx	All Samples	382	Measured	Passed	Gel electrophoresis
+V23PRr2	5	1708	EQ_Fifth_trip_Oct2025.xlsx	All Samples	383	Measured	Passed	Gel electrophoresis
+V23PRr3	5	1709	EQ_Fifth_trip_Oct2025.xlsx	All Samples	384	Measured	Failed	Gel electrophoresis
+V23Sr2	5	1710	EQ_Fifth_trip_Oct2025.xlsx	All Samples	385	Measured	Failed	Gel electrophoresis
+V23Sr3	5	1711	EQ_Fifth_trip_Oct2025.xlsx	All Samples	386	Measured	Failed	Gel electrophoresis
+V23Dr2	5	1712	EQ_Fifth_trip_Oct2025.xlsx	All Samples	387	Measured	Failed	Gel electrophoresis
+V23Dr3	5	1713	EQ_Fifth_trip_Oct2025.xlsx	All Samples	388	Measured	Failed	Gel electrophoresis
+V30PRr2	5	1714	EQ_Fifth_trip_Oct2025.xlsx	All Samples	390	Measured	Passed	Gel electrophoresis
+V30PRr3	5	1715	EQ_Fifth_trip_Oct2025.xlsx	All Samples	391	Measured	Passed	Gel electrophoresis
+V30Sr2	5	1716	EQ_Fifth_trip_Oct2025.xlsx	All Samples	392	Measured	Passed faint band	Gel electrophoresis
+V30Sr3	5	1717	EQ_Fifth_trip_Oct2025.xlsx	All Samples	393	Measured	Failed	Gel electrophoresis
+V30Dr2	5	1718	EQ_Fifth_trip_Oct2025.xlsx	All Samples	394	Measured	Failed	Gel electrophoresis
+V30Dr3	5	1719	EQ_Fifth_trip_Oct2025.xlsx	All Samples	395	Measured	Failed	Gel electrophoresis
+V31PRr2	5	1720	EQ_Fifth_trip_Oct2025.xlsx	All Samples	396	Measured	Failed	Gel electrophoresis
+V31PRr3	5	1721	EQ_Fifth_trip_Oct2025.xlsx	All Samples	397	Measured	Failed	Gel electrophoresis
+V31Sr2	5	1722	EQ_Fifth_trip_Oct2025.xlsx	All Samples	398	Measured	Failed	Gel electrophoresis
+V31Sr3	5	1723	EQ_Fifth_trip_Oct2025.xlsx	All Samples	399	Measured	Failed	Gel electrophoresis
+V31Dr2	5	1724	EQ_Fifth_trip_Oct2025.xlsx	All Samples	400	Measured	Failed	Gel electrophoresis
+V31Dr3	5	1725	EQ_Fifth_trip_Oct2025.xlsx	All Samples	401	Measured	Passed faint band	Gel electrophoresis
+V55PRr2	5	1726	EQ_Fifth_trip_Oct2025.xlsx	All Samples	402	Measured	Passed	Gel electrophoresis
+V55PRr3	5	1727	EQ_Fifth_trip_Oct2025.xlsx	All Samples	403	Measured	Passed	Gel electrophoresis
+V55Sr2	5	1728	EQ_Fifth_trip_Oct2025.xlsx	All Samples	404	Measured	Passed	Gel electrophoresis
+V55Sr3	5	1729	EQ_Fifth_trip_Oct2025.xlsx	All Samples	405	Measured	Passed	Gel electrophoresis
+V55Dr2	5	1730	EQ_Fifth_trip_Oct2025.xlsx	All Samples	406	Measured	Failed	Gel electrophoresis
+V55Dr3	5	1731	EQ_Fifth_trip_Oct2025.xlsx	All Samples	407	Measured	Failed	Gel electrophoresis
+V56Sr2	5	1732	EQ_Fifth_trip_Oct2025.xlsx	All Samples	408	Measured	Failed	Gel electrophoresis
+V56Sr3	5	1733	EQ_Fifth_trip_Oct2025.xlsx	All Samples	409	Measured	Failed	Gel electrophoresis
+V56Dr2	5	1734	EQ_Fifth_trip_Oct2025.xlsx	All Samples	410	Measured	Failed	Gel electrophoresis
+V56Dr3	5	1735	EQ_Fifth_trip_Oct2025.xlsx	All Samples	411	Measured	Failed	Gel electrophoresis
+V48PRr2	5	1736	EQ_Fifth_trip_Oct2025.xlsx	All Samples	413	Measured	Failed	Gel electrophoresis
+V48PRr3	5	1737	EQ_Fifth_trip_Oct2025.xlsx	All Samples	414	Measured	Failed	Gel electrophoresis
+V48Sr2	5	1738	EQ_Fifth_trip_Oct2025.xlsx	All Samples	415	Measured	Failed	Gel electrophoresis
+V48Sr3	5	1739	EQ_Fifth_trip_Oct2025.xlsx	All Samples	416	Measured	Failed	Gel electrophoresis
+V48Dr2	5	1740	EQ_Fifth_trip_Oct2025.xlsx	All Samples	417	Measured	Passed	Gel electrophoresis
+V48Dr3	5	1741	EQ_Fifth_trip_Oct2025.xlsx	All Samples	418	Measured	Passed faint band	Gel electrophoresis
+V49PRr2	5	1742	EQ_Fifth_trip_Oct2025.xlsx	All Samples	419	Measured	Failed	Gel electrophoresis
+V49PRr3	5	1743	EQ_Fifth_trip_Oct2025.xlsx	All Samples	420	Measured	Failed	Gel electrophoresis
+V49Sr2	5	1744	EQ_Fifth_trip_Oct2025.xlsx	All Samples	421	Measured	Failed	Gel electrophoresis
+V49Sr3	5	1745	EQ_Fifth_trip_Oct2025.xlsx	All Samples	422	Measured	Failed	Gel electrophoresis
+V49Dr2	5	1746	EQ_Fifth_trip_Oct2025.xlsx	All Samples	423	Measured	Passed 2nd Gel	Gel electrophoresis
+V49Dr3	5	1747	EQ_Fifth_trip_Oct2025.xlsx	All Samples	424	Measured	Failed	Gel electrophoresis
+V41PRr2	5	1748	EQ_Fifth_trip_Oct2025.xlsx	All Samples	425	Measured	Failed	Gel electrophoresis
+V41PRr3	5	1749	EQ_Fifth_trip_Oct2025.xlsx	All Samples	426	Measured	Failed	Gel electrophoresis
+V41Sr2	5	1750	EQ_Fifth_trip_Oct2025.xlsx	All Samples	427	Measured	Failed	Gel electrophoresis
+V41Sr3	5	1751	EQ_Fifth_trip_Oct2025.xlsx	All Samples	428	Measured	Failed	Gel electrophoresis
+V41Dr2	5	1752	EQ_Fifth_trip_Oct2025.xlsx	All Samples	429	Measured	Failed	Gel electrophoresis
+V57PRr2	5	1753	EQ_Fifth_trip_Oct2025.xlsx	All Samples	430	Measured	Passed	Gel electrophoresis
+V57PRr3	5	1754	EQ_Fifth_trip_Oct2025.xlsx	All Samples	431	Measured	Passed	Gel electrophoresis
+V57Sr2	5	1755	EQ_Fifth_trip_Oct2025.xlsx	All Samples	432	Measured	Failed	Gel electrophoresis
+V57Sr3	5	1756	EQ_Fifth_trip_Oct2025.xlsx	All Samples	433	Measured	Failed	Gel electrophoresis
+V57Dr2	5	1757	EQ_Fifth_trip_Oct2025.xlsx	All Samples	434	Measured	Failed	Gel electrophoresis
+V57Dr3	5	1758	EQ_Fifth_trip_Oct2025.xlsx	All Samples	435	Measured	Failed	Gel electrophoresis
+V53PRr2	5	1759	EQ_Fifth_trip_Oct2025.xlsx	All Samples	437	Measured	Passed	Gel electrophoresis
+V53PRr3	5	1760	EQ_Fifth_trip_Oct2025.xlsx	All Samples	438	Measured	Failed	Gel electrophoresis
+V53Sr2	5	1761	EQ_Fifth_trip_Oct2025.xlsx	All Samples	439	Measured	Failed	Gel electrophoresis
+V53Sr3	5	1762	EQ_Fifth_trip_Oct2025.xlsx	All Samples	440	Measured	Failed	Gel electrophoresis
+V53Dr2	5	1763	EQ_Fifth_trip_Oct2025.xlsx	All Samples	441	Measured	Failed	Gel electrophoresis
+V53Dr3	5	1764	EQ_Fifth_trip_Oct2025.xlsx	All Samples	442	Measured	Failed	Gel electrophoresis
+V54PRr2	5	1765	EQ_Fifth_trip_Oct2025.xlsx	All Samples	443	Measured	Passed faint band	Gel electrophoresis
+V54PRr3	5	1766	EQ_Fifth_trip_Oct2025.xlsx	All Samples	444	Measured	Passed	Gel electrophoresis
+V54Sr2	5	1767	EQ_Fifth_trip_Oct2025.xlsx	All Samples	445	Measured	Failed	Gel electrophoresis
+V54Sr3	5	1768	EQ_Fifth_trip_Oct2025.xlsx	All Samples	446	Measured	Failed	Gel electrophoresis
+V54Dr2	5	1769	EQ_Fifth_trip_Oct2025.xlsx	All Samples	447	Measured	Failed	Gel electrophoresis
+V54Dr3	5	1770	EQ_Fifth_trip_Oct2025.xlsx	All Samples	448	Measured	Failed	Gel electrophoresis
+V14PRr2	5	1771	EQ_Fifth_trip_Oct2025.xlsx	All Samples	449	Measured	Passed	Gel electrophoresis
+V14PRr3	5	1772	EQ_Fifth_trip_Oct2025.xlsx	All Samples	450	Measured	Passed	Gel electrophoresis
+V14Sr2	5	1773	EQ_Fifth_trip_Oct2025.xlsx	All Samples	451	Measured	Failed	Gel electrophoresis
+V14Sr3	5	1774	EQ_Fifth_trip_Oct2025.xlsx	All Samples	452	Measured	Failed	Gel electrophoresis
+V14Dr2	5	1775	EQ_Fifth_trip_Oct2025.xlsx	All Samples	453	Measured	Failed	Gel electrophoresis
+V14Dr3	5	1776	EQ_Fifth_trip_Oct2025.xlsx	All Samples	454	Measured	Passed	Gel electrophoresis
+V20PRr2	5	1777	EQ_Fifth_trip_Oct2025.xlsx	All Samples	455	Measured	Passed	Gel electrophoresis
+V20PRr3	5	1778	EQ_Fifth_trip_Oct2025.xlsx	All Samples	456	Measured	Passed	Gel electrophoresis
+V20Sr2	5	1779	EQ_Fifth_trip_Oct2025.xlsx	All Samples	457	Measured	Passed faint band	Gel electrophoresis
+V20Sr3	5	1780	EQ_Fifth_trip_Oct2025.xlsx	All Samples	458	Measured	Failed	Gel electrophoresis
+V20Dr2	5	1781	EQ_Fifth_trip_Oct2025.xlsx	All Samples	459	Measured	Failed	Gel electrophoresis
+V20Dr3	5	1782	EQ_Fifth_trip_Oct2025.xlsx	All Samples	460	Measured	Failed	Gel electrophoresis
+V24PRr2	5	1783	EQ_Fifth_trip_Oct2025.xlsx	All Samples	461	Measured	Failed	Gel electrophoresis
+V24PRr3	5	1784	EQ_Fifth_trip_Oct2025.xlsx	All Samples	462	Measured	Passed faint band	Gel electrophoresis
+V24Sr2	5	1785	EQ_Fifth_trip_Oct2025.xlsx	All Samples	463	Measured	Failed	Gel electrophoresis
+V24Sr3	5	1786	EQ_Fifth_trip_Oct2025.xlsx	All Samples	464	Measured	Failed	Gel electrophoresis
+V24Dr2	5	1787	EQ_Fifth_trip_Oct2025.xlsx	All Samples	465	Measured	Failed	Gel electrophoresis
+V24Dr3	5	1788	EQ_Fifth_trip_Oct2025.xlsx	All Samples	466	Measured	Failed	Gel electrophoresis
+V26PRr2	5	1789	EQ_Fifth_trip_Oct2025.xlsx	All Samples	467	Measured	Passed faint band	Gel electrophoresis
+V26PRr3	5	1790	EQ_Fifth_trip_Oct2025.xlsx	All Samples	468	Measured	Failed	Gel electrophoresis
+V26Sr2	5	1791	EQ_Fifth_trip_Oct2025.xlsx	All Samples	469	Measured	Passed	Gel electrophoresis
+V26Sr3	5	1792	EQ_Fifth_trip_Oct2025.xlsx	All Samples	470	Measured	Failed	Gel electrophoresis
+V26Dr2	5	1793	EQ_Fifth_trip_Oct2025.xlsx	All Samples	471	Measured	Passed faint band	Gel electrophoresis
+V26Dr3	5	1794	EQ_Fifth_trip_Oct2025.xlsx	All Samples	472	Measured	Passed	Gel electrophoresis
+V50PRr2	5	1795	EQ_Fifth_trip_Oct2025.xlsx	All Samples	473	Measured	Passed faint band	Gel electrophoresis
+V50PRr3	5	1796	EQ_Fifth_trip_Oct2025.xlsx	All Samples	474	Measured	Failed	Gel electrophoresis
+V50Sr2	5	1797	EQ_Fifth_trip_Oct2025.xlsx	All Samples	475	Measured	Failed	Gel electrophoresis
+V50Sr3	5	1798	EQ_Fifth_trip_Oct2025.xlsx	All Samples	476	Measured	Failed	Gel electrophoresis
+V50Dr2	5	1799	EQ_Fifth_trip_Oct2025.xlsx	All Samples	477	Measured	Failed	Gel electrophoresis
+V51PRr2	5	1800	EQ_Fifth_trip_Oct2025.xlsx	All Samples	478	Measured	Passed	Gel electrophoresis
+V51PRr3	5	1801	EQ_Fifth_trip_Oct2025.xlsx	All Samples	479	Measured	Passed	Gel electrophoresis
+V51Sr2	5	1802	EQ_Fifth_trip_Oct2025.xlsx	All Samples	480	Measured	Failed	Gel electrophoresis
+V51Sr3	5	1803	EQ_Fifth_trip_Oct2025.xlsx	All Samples	481	Measured	Failed	Gel electrophoresis
+V51Dr2	5	1804	EQ_Fifth_trip_Oct2025.xlsx	All Samples	482	Measured	Failed	Gel electrophoresis
+V51Dr3	5	1805	EQ_Fifth_trip_Oct2025.xlsx	All Samples	483	Measured	Failed	Gel electrophoresis
+V3PRr2	5	1806	EQ_Fifth_trip_Oct2025.xlsx	All Samples	485	Measured	Passed	Gel electrophoresis
+V3PRr3	5	1807	EQ_Fifth_trip_Oct2025.xlsx	All Samples	486	Measured	Passed	Gel electrophoresis
+V3Sr2	5	1808	EQ_Fifth_trip_Oct2025.xlsx	All Samples	487	Measured	Failed	Gel electrophoresis
+V3Sr3	5	1809	EQ_Fifth_trip_Oct2025.xlsx	All Samples	488	Measured	Failed	Gel electrophoresis
+V3Dr2	5	1810	EQ_Fifth_trip_Oct2025.xlsx	All Samples	489	Measured	Failed	Gel electrophoresis
+V3Dr3	5	1811	EQ_Fifth_trip_Oct2025.xlsx	All Samples	490	Measured	Failed	Gel electrophoresis
+V5PRr2	5	1812	EQ_Fifth_trip_Oct2025.xlsx	All Samples	491	Measured	Passed	Gel electrophoresis
+V5PRr3	5	1813	EQ_Fifth_trip_Oct2025.xlsx	All Samples	492	Measured	Passed	Gel electrophoresis
+V5Sr2	5	1814	EQ_Fifth_trip_Oct2025.xlsx	All Samples	493	Measured	Failed	Gel electrophoresis
+V5Sr3	5	1815	EQ_Fifth_trip_Oct2025.xlsx	All Samples	494	Measured	Passed	Gel electrophoresis
+V5Dr2	5	1816	EQ_Fifth_trip_Oct2025.xlsx	All Samples	495	Measured	Failed	Gel electrophoresis
+V5Dr3	5	1817	EQ_Fifth_trip_Oct2025.xlsx	All Samples	496	Measured	Failed	Gel electrophoresis
+V42PRr2	5	1818	EQ_Fifth_trip_Oct2025.xlsx	All Samples	497	Measured	Passed	Gel electrophoresis
+V42PRr3	5	1819	EQ_Fifth_trip_Oct2025.xlsx	All Samples	498	Measured	Failed	Gel electrophoresis
+V42Sr2	5	1820	EQ_Fifth_trip_Oct2025.xlsx	All Samples	499	Measured	Passed faint band	Gel electrophoresis
+V42Sr3	5	1821	EQ_Fifth_trip_Oct2025.xlsx	All Samples	500	Measured	Failed	Gel electrophoresis
+V42Dr2	5	1822	EQ_Fifth_trip_Oct2025.xlsx	All Samples	501	Measured	Failed	Gel electrophoresis
+V42Dr3	5	1823	EQ_Fifth_trip_Oct2025.xlsx	All Samples	502	Measured	Failed	Gel electrophoresis
+V43PRr2	5	1824	EQ_Fifth_trip_Oct2025.xlsx	All Samples	503	Measured	Passed	Gel electrophoresis
+V43PRr3	5	1825	EQ_Fifth_trip_Oct2025.xlsx	All Samples	504	Measured	Passed	Gel electrophoresis
+V43Sr2	5	1826	EQ_Fifth_trip_Oct2025.xlsx	All Samples	505	Measured	Failed	Gel electrophoresis
+V43Sr3	5	1827	EQ_Fifth_trip_Oct2025.xlsx	All Samples	506	Measured	Failed	Gel electrophoresis
+V43Dr2	5	1828	EQ_Fifth_trip_Oct2025.xlsx	All Samples	507	Measured	Passed	Gel electrophoresis
+V43Dr3	5	1829	EQ_Fifth_trip_Oct2025.xlsx	All Samples	508	Measured	Passed	Gel electrophoresis
+V45PRr2	5	1830	EQ_Fifth_trip_Oct2025.xlsx	All Samples	509	Measured	Passed	Gel electrophoresis
+V45PRr3	5	1831	EQ_Fifth_trip_Oct2025.xlsx	All Samples	510	Measured	Passed	Gel electrophoresis
+V45Sr2	5	1832	EQ_Fifth_trip_Oct2025.xlsx	All Samples	511	Measured	Failed	Gel electrophoresis
+V45Sr3	5	1833	EQ_Fifth_trip_Oct2025.xlsx	All Samples	512	Measured	Passed	Gel electrophoresis
+V45Dr2	5	1834	EQ_Fifth_trip_Oct2025.xlsx	All Samples	513	Measured	Passed	Gel electrophoresis
+V45Dr3	5	1835	EQ_Fifth_trip_Oct2025.xlsx	All Samples	514	Measured	Passed	Gel electrophoresis
+V52Sr2	5	1836	EQ_Fifth_trip_Oct2025.xlsx	All Samples	515	Measured	Failed	Gel electrophoresis
+V52Sr3	5	1837	EQ_Fifth_trip_Oct2025.xlsx	All Samples	516	Measured	Failed	Gel electrophoresis
+V52Dr2	5	1838	EQ_Fifth_trip_Oct2025.xlsx	All Samples	519	Measured	Failed	Gel electrophoresis
+V52Dr3	5	1839	EQ_Fifth_trip_Oct2025.xlsx	All Samples	520	Measured	Failed	Gel electrophoresis
+V27PRr2	5	1840	EQ_Fifth_trip_Oct2025.xlsx	All Samples	521	Measured	Passed	Gel electrophoresis
+V27PRr3	5	1841	EQ_Fifth_trip_Oct2025.xlsx	All Samples	522	Measured	Passed	Gel electrophoresis
+V27Sr2	5	1842	EQ_Fifth_trip_Oct2025.xlsx	All Samples	523	Measured	Failed	Gel electrophoresis
+V27Sr3	5	1843	EQ_Fifth_trip_Oct2025.xlsx	All Samples	524	Measured	Failed	Gel electrophoresis
+V27Dr2	5	1844	EQ_Fifth_trip_Oct2025.xlsx	All Samples	525	Measured	Passed	Gel electrophoresis
+V32PRr2	5	1845	EQ_Fifth_trip_Oct2025.xlsx	All Samples	526	Measured	Passed	Gel electrophoresis
+V32PRr3	5	1846	EQ_Fifth_trip_Oct2025.xlsx	All Samples	527	Measured	Passed	Gel electrophoresis
+V32Sr2	5	1847	EQ_Fifth_trip_Oct2025.xlsx	All Samples	528	Measured	Failed	Gel electrophoresis
+V32Sr3	5	1848	EQ_Fifth_trip_Oct2025.xlsx	All Samples	529	Measured	Failed	Gel electrophoresis
+V32Dr2	5	1849	EQ_Fifth_trip_Oct2025.xlsx	All Samples	530	Measured	Failed	Gel electrophoresis
+V32Dr3	5	1850	EQ_Fifth_trip_Oct2025.xlsx	All Samples	531	Measured	Failed	Gel electrophoresis
+V38PRr2	5	1851	EQ_Fifth_trip_Oct2025.xlsx	All Samples	533	Measured	Failed	Gel electrophoresis
+V38PRr3	5	1852	EQ_Fifth_trip_Oct2025.xlsx	All Samples	534	Measured	Failed	Gel electrophoresis
+V38Sr2	5	1853	EQ_Fifth_trip_Oct2025.xlsx	All Samples	535	Measured	Passed	Gel electrophoresis
+V38Sr3	5	1854	EQ_Fifth_trip_Oct2025.xlsx	All Samples	536	Measured	Failed	Gel electrophoresis
+V38Dr2	5	1855	EQ_Fifth_trip_Oct2025.xlsx	All Samples	537	Measured	Failed	Gel electrophoresis
+V38Dr3	5	1856	EQ_Fifth_trip_Oct2025.xlsx	All Samples	538	Measured	Failed	Gel electrophoresis
+V39PRr2	5	1857	EQ_Fifth_trip_Oct2025.xlsx	All Samples	539	Measured	Passed	Gel electrophoresis
+V39PRr3	5	1858	EQ_Fifth_trip_Oct2025.xlsx	All Samples	540	Measured	Passed 2nd Gel	Gel electrophoresis
+V39Sr2	5	1859	EQ_Fifth_trip_Oct2025.xlsx	All Samples	541	Measured	Passed	Gel electrophoresis
+V39Sr3	5	1860	EQ_Fifth_trip_Oct2025.xlsx	All Samples	542	Measured	Failed	Gel electrophoresis
+V39Dr2	5	1861	EQ_Fifth_trip_Oct2025.xlsx	All Samples	543	Measured	Failed	Gel electrophoresis
+V39Dr3	5	1862	EQ_Fifth_trip_Oct2025.xlsx	All Samples	544	Measured	Passed	Gel electrophoresis
+V58PRr2	5	1863	EQ_Fifth_trip_Oct2025.xlsx	All Samples	545	Measured	Passed	Gel electrophoresis
+V58PRr3	5	1864	EQ_Fifth_trip_Oct2025.xlsx	All Samples	546	Measured	Passed	Gel electrophoresis
+V58Sr2	5	1865	EQ_Fifth_trip_Oct2025.xlsx	All Samples	547	Measured	Failed	Gel electrophoresis
+V58Sr3	5	1866	EQ_Fifth_trip_Oct2025.xlsx	All Samples	548	Measured	Failed	Gel electrophoresis
+V58Dr2	5	1867	EQ_Fifth_trip_Oct2025.xlsx	All Samples	549	Measured	Failed	Gel electrophoresis
+V59PRr2	5	1868	EQ_Fifth_trip_Oct2025.xlsx	All Samples	550	Measured	Failed	Gel electrophoresis
+V59PRr3	5	1869	EQ_Fifth_trip_Oct2025.xlsx	All Samples	551	Measured	Failed	Gel electrophoresis
+V59Sr2	5	1870	EQ_Fifth_trip_Oct2025.xlsx	All Samples	552	Measured	Failed	Gel electrophoresis
+V59Sr3	5	1871	EQ_Fifth_trip_Oct2025.xlsx	All Samples	553	Measured	Failed	Gel electrophoresis
+V59Dr2	5	1872	EQ_Fifth_trip_Oct2025.xlsx	All Samples	554	Measured	Failed	Gel electrophoresis
+V59Dr3	5	1873	EQ_Fifth_trip_Oct2025.xlsx	All Samples	555	Measured	Failed	Gel electrophoresis
+V2PRr3	5	1874	EQ_Fifth_trip_Oct2025.xlsx	All Samples	557	Measured	Passed	Gel electrophoresis
+V21Dr3	5	1875	EQ_Fifth_trip_Oct2025.xlsx	All Samples	558	Measured	Failed	Gel electrophoresis
+V27Dr3	5	1876	EQ_Fifth_trip_Oct2025.xlsx	All Samples	559	Measured	Passed	Gel electrophoresis
+V36Dr3	5	1877	EQ_Fifth_trip_Oct2025.xlsx	All Samples	560	Measured	Failed	Gel electrophoresis
+V41Dr3	5	1878	EQ_Fifth_trip_Oct2025.xlsx	All Samples	561	Measured	Passed	Gel electrophoresis
+V44Dr3	5	1879	EQ_Fifth_trip_Oct2025.xlsx	All Samples	562	Measured	Failed	Gel electrophoresis
+V47Dr3	5	1880	EQ_Fifth_trip_Oct2025.xlsx	All Samples	563	Measured	Failed	Gel electrophoresis
+V50Dr3	5	1881	EQ_Fifth_trip_Oct2025.xlsx	All Samples	564	Measured	Failed	Gel electrophoresis
+V58Dr3	5	1882	EQ_Fifth_trip_Oct2025.xlsx	All Samples	567	Measured	Failed	Gel electrophoresis
+V7Sr1	5	1883	EQ_Fifth_trip_Oct2025.xlsx	All Samples	568	Measured	Failed	Gel electrophoresis
+V35PRr3	5	1884	EQ_Fifth_trip_Oct2025.xlsx	All Samples	569	Measured	Passed	Gel electrophoresis

@@ -1,0 +1,8 @@
+genomes 5438; Pyrodigal genes 20451986; Bakta CDS 19185632; Bakta CDS matched to a Pyrodigal gene 18187942; eggNOG records 16119759; genomes without annotation 0
+match_class	eggnog_record	genes	share	mean_length_nt
+exact	egg	14702328	0.7189	993
+exact	noegg	1953443	0.0955	493
+same_stop	egg	1367850	0.0669	868
+same_stop	noegg	164321	0.0080	528
+overlap	noegg	365154	0.0179	1007
+none	noegg	1898890	0.0928	624

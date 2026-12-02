@@ -57,8 +57,33 @@ names.
 - The exact `combined_samplesheet.csv` used on the cluster is not archived; it
   carried absolute IBEX scratch paths. The sheet here is an equivalent rebuilt
   from the submission records, not a byte copy.
-- No container digest was recorded for the `-profile singularity` run, so the
-  exact image versions are not pinned.
+- What the repository holds for the run: the pipeline release (nf-core/ampliseq
+  2.14.0), the full command line above (primers, `--illumina_novaseq`, SILVA
+  138.2 taxonomy, `--skip_qiime`) and the resource configuration. All other
+  parameters, including the DADA2 truncation and filtering settings, are the
+  defaults of that release; the values the pipeline chose at run time are not
+  recorded here. The run's own `pipeline_info` records (parameter file,
+  software versions, execution trace) were not archived, and no container
+  image digest was recorded for the `-profile singularity` run, so the image
+  versions are pinned only through the pipeline release.
+
+## Deposited runs and canonical profiles
+
+`python scripts/metadata/amplicon_bundle_accounting.py` compares the 1,268 runs
+of the portable sheet with the 1,271 profiles of the canonical feature table
+(1,247 biological, 24 controls):
+
+- Runs: 1,238 distinct sample names plus 30 second libraries (`__lib2`). The
+  names are 1,195 specimens, 17 reprocessed Trip 5 aliquots (suffixes `O`,
+  `T`, `R`, `RE`) and 26 controls.
+- Profiles: 1,242 distinct names plus 29 second profiles (the 29 doubly
+  prepared specimens). The names are 1,201 specimens, the same 17 aliquots and
+  24 controls.
+- 1,231 names occur in both. Eleven profiles of the four Trip 1-only locations
+  (source sites 61-64) have no run in the deposited submission sheets. Seven
+  submitted names have no profile: five specimens (`10Dr1`, `48Dr3`, `F50Sr2`,
+  `T7Dr2`, `T7Sr3`) and the two Trip 2 negative controls. `T2Dr2` has two runs
+  but one profile.
 
 ## Downstream filtering
 
