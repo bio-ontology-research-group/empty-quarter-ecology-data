@@ -1,0 +1,4 @@
+subset	genomes	unmatched_af10	share_unmatched_af10	unmatched_af30	share_unmatched_af30	unmatched_af50	share_unmatched_af50	unmatched_afquery30	share_unmatched_afquery30	no_gtdb_species	unmatched_af30_and_no_gtdb_species	share_unmatched_af30_and_no_gtdb_species
+all	5438	5292	0.9732	5311	0.9766	5333	0.9807	5328	0.9798	5251	5158	0.9485
+gunc_pass	4319	4208	0.9743	4223	0.9778	4237	0.981	4237	0.981	4171	4095	0.9481
+hq_c90_x5	2258	2206	0.977	2207	0.9774	2208	0.9779	2208	0.9779	2154	2119	0.9384

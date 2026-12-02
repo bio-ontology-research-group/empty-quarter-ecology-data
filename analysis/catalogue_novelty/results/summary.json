@@ -1,0 +1,188 @@
+{
+ "n_catalogue": 5438,
+ "match_rule": "ANI >= 95 and aligned fraction of the shorter genome (max of skani AF_query, AF_ref) >= AF",
+ "main_af": 30,
+ "collections": {
+  "leung_survey": 911,
+  "tengger": 1440,
+  "negev_crust": 102,
+  "spire_hot_desert_soil": 232,
+  "spire_cold_soil_polar": 663,
+  "spire_other_soil": 1796,
+  "qaidam": 1773,
+  "li2026": 1871,
+  "smag": 40350,
+  "mfd": 19253
+ },
+ "overall": [
+  {
+   "subset": "all",
+   "genomes": 5438,
+   "unmatched_af10": 5292,
+   "share_unmatched_af10": 0.9732,
+   "unmatched_af30": 5311,
+   "share_unmatched_af30": 0.9766,
+   "unmatched_af50": 5333,
+   "share_unmatched_af50": 0.9807,
+   "unmatched_afquery30": 5328,
+   "share_unmatched_afquery30": 0.9798,
+   "no_gtdb_species": 5251,
+   "unmatched_af30_and_no_gtdb_species": 5158,
+   "share_unmatched_af30_and_no_gtdb_species": 0.9485
+  },
+  {
+   "subset": "gunc_pass",
+   "genomes": 4319,
+   "unmatched_af10": 4208,
+   "share_unmatched_af10": 0.9743,
+   "unmatched_af30": 4223,
+   "share_unmatched_af30": 0.9778,
+   "unmatched_af50": 4237,
+   "share_unmatched_af50": 0.981,
+   "unmatched_afquery30": 4237,
+   "share_unmatched_afquery30": 0.981,
+   "no_gtdb_species": 4171,
+   "unmatched_af30_and_no_gtdb_species": 4095,
+   "share_unmatched_af30_and_no_gtdb_species": 0.9481
+  },
+  {
+   "subset": "hq_c90_x5",
+   "genomes": 2258,
+   "unmatched_af10": 2206,
+   "share_unmatched_af10": 0.977,
+   "unmatched_af30": 2207,
+   "share_unmatched_af30": 0.9774,
+   "unmatched_af50": 2208,
+   "share_unmatched_af50": 0.9779,
+   "unmatched_afquery30": 2208,
+   "share_unmatched_afquery30": 0.9779,
+   "no_gtdb_species": 2154,
+   "unmatched_af30_and_no_gtdb_species": 2119,
+   "share_unmatched_af30_and_no_gtdb_species": 0.9384
+  }
+ ],
+ "by_collection": [
+  {
+   "collection": "leung_survey",
+   "label": "Global desert survey (Leung et al.)",
+   "genomes_in_collection": 911,
+   "matched_af10": 12,
+   "share_matched_af10": 0.0022,
+   "matched_af30": 12,
+   "share_matched_af30": 0.0022,
+   "matched_af50": 10,
+   "share_matched_af50": 0.0018
+  },
+  {
+   "collection": "tengger",
+   "label": "Tengger Desert (PRJEB60065)",
+   "genomes_in_collection": 1440,
+   "matched_af10": 54,
+   "share_matched_af10": 0.0099,
+   "matched_af30": 35,
+   "share_matched_af30": 0.0064,
+   "matched_af50": 15,
+   "share_matched_af50": 0.0028
+  },
+  {
+   "collection": "negev_crust",
+   "label": "Negev biocrust (PRJEB36534)",
+   "genomes_in_collection": 102,
+   "matched_af10": 0,
+   "share_matched_af10": 0.0,
+   "matched_af30": 0,
+   "share_matched_af30": 0.0,
+   "matched_af50": 0,
+   "share_matched_af50": 0.0
+  },
+  {
+   "collection": "spire_hot_desert_soil",
+   "label": "SPIRE hot-desert soil",
+   "genomes_in_collection": 232,
+   "matched_af10": 1,
+   "share_matched_af10": 0.0002,
+   "matched_af30": 1,
+   "share_matched_af30": 0.0002,
+   "matched_af50": 1,
+   "share_matched_af50": 0.0002
+  },
+  {
+   "collection": "spire_cold_soil_polar",
+   "label": "SPIRE cold and polar soil",
+   "genomes_in_collection": 663,
+   "matched_af10": 0,
+   "share_matched_af10": 0.0,
+   "matched_af30": 0,
+   "share_matched_af30": 0.0,
+   "matched_af50": 0,
+   "share_matched_af50": 0.0
+  },
+  {
+   "collection": "spire_other_soil",
+   "label": "SPIRE other soil",
+   "genomes_in_collection": 1796,
+   "matched_af10": 1,
+   "share_matched_af10": 0.0002,
+   "matched_af30": 1,
+   "share_matched_af30": 0.0002,
+   "matched_af50": 0,
+   "share_matched_af50": 0.0
+  },
+  {
+   "collection": "qaidam",
+   "label": "Qaidam Basin (Liu et al. 2025)",
+   "genomes_in_collection": 1773,
+   "matched_af10": 13,
+   "share_matched_af10": 0.0024,
+   "matched_af30": 12,
+   "share_matched_af30": 0.0022,
+   "matched_af50": 12,
+   "share_matched_af50": 0.0022
+  },
+  {
+   "collection": "li2026",
+   "label": "NW China deserts (Li et al. 2026)",
+   "genomes_in_collection": 1871,
+   "matched_af10": 48,
+   "share_matched_af10": 0.0088,
+   "matched_af30": 48,
+   "share_matched_af30": 0.0088,
+   "matched_af50": 48,
+   "share_matched_af50": 0.0088
+  },
+  {
+   "collection": "smag",
+   "label": "SMAG soil catalogue (Ma et al. 2023)",
+   "genomes_in_collection": 40350,
+   "matched_af10": 47,
+   "share_matched_af10": 0.0086,
+   "matched_af30": 43,
+   "share_matched_af30": 0.0079,
+   "matched_af50": 35,
+   "share_matched_af50": 0.0064
+  },
+  {
+   "collection": "mfd",
+   "label": "Microflora Danica",
+   "genomes_in_collection": 19253,
+   "matched_af10": 4,
+   "share_matched_af10": 0.0007,
+   "matched_af30": 4,
+   "share_matched_af30": 0.0007,
+   "matched_af50": 4,
+   "share_matched_af50": 0.0007
+  },
+  {
+   "collection": "any",
+   "label": "Any collection",
+   "genomes_in_collection": 68391,
+   "matched_af10": 146,
+   "share_matched_af10": 0.0268,
+   "matched_af30": 127,
+   "share_matched_af30": 0.0234,
+   "matched_af50": 105,
+   "share_matched_af50": 0.0193
+  }
+ ],
+ "detection_rule": "covered fraction >= 0.10 in a library (CoverM, EQ-COVERM-REFINED-v1.0.0)"
+}

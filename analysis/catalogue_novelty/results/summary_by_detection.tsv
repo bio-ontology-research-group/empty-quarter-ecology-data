@@ -1,0 +1,5 @@
+detection_bin	genomes	unmatched_af10	share_unmatched_af10	unmatched_af30	share_unmatched_af30	unmatched_af50	share_unmatched_af50	no_gtdb_species
+>20	2408	2301	0.9556	2319	0.963	2340	0.9718	2309
+6-20	1650	1621	0.9824	1622	0.983	1623	0.9836	1609
+2-5	1067	1061	0.9944	1061	0.9944	1061	0.9944	1032
+0-1	313	309	0.9872	309	0.9872	309	0.9872	301

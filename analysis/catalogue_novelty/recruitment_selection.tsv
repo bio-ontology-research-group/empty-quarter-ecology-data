@@ -1,0 +1,18 @@
+run_accession	study_accession	sample_accession	country	location	site_label	collection_date	read_count_ena	selected	reason
+ERR16685241	PRJEB108235	SAMEA121531767	Kuwait		Desert soil sample K1	2024-09-15	94957408	yes	all runs of the study
+ERR16685242	PRJEB108235	SAMEA121531768	Kuwait		Desert soil sample K2	2024-09-15	16130976	yes	all runs of the study
+ERR16685243	PRJEB108235	SAMEA121531769	Kuwait		Desert soil sample K3	2024-09-15	14896348	yes	all runs of the study
+SRR18218230	PRJNA810925	SAMN26293018	Egypt: Sinai desert	31.11 N 33.7 E	C	2016-04	135946224	yes	two lowest run accessions of Sinai site label C
+SRR18218231	PRJNA810925	SAMN26293017	Egypt: Sinai desert	31.09 N 33.76 E	B	2016-04	172406349	yes	two lowest run accessions of Sinai site label B
+SRR18218232	PRJNA810925	SAMN26293016	Egypt: Sinai desert	31.09 N 33.76 E	B	2016-04	120350952	yes	two lowest run accessions of Sinai site label B
+SRR18218233	PRJNA810925	SAMN26293015	Egypt: Sinai desert	31.09 N 33.76 E	B	2016-04	116056550	no	beyond two runs per Sinai site label
+SRR18218234	PRJNA810925	SAMN26293014	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	138058467	yes	two lowest run accessions of Sinai site label A
+SRR18218235	PRJNA810925	SAMN26293013	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	157132029	yes	two lowest run accessions of Sinai site label A
+SRR18218236	PRJNA810925	SAMN26293012	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	125218940	no	beyond two runs per Sinai site label
+SRR18218237	PRJNA810925	SAMN26293011	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	118254934	no	beyond two runs per Sinai site label
+SRR18218238	PRJNA810925	SAMN26293022	Egypt: Sinai desert	30.82 N 32.38 E	D	2016-04	127843571	yes	two lowest run accessions of Sinai site label D
+SRR18218239	PRJNA810925	SAMN26293021	Egypt: Sinai desert	30.82 N 32.38 E	D	2016-04	134462898	yes	two lowest run accessions of Sinai site label D
+SRR18218240	PRJNA810925	SAMN26293020	Egypt: Sinai desert	31.11 N 33.7 E	C	2016-04	172902885	yes	two lowest run accessions of Sinai site label C
+SRR18218241	PRJNA810925	SAMN26293019	Egypt: Sinai desert	31.11 N 33.7 E	C	2016-04	130367786	no	beyond two runs per Sinai site label
+SRR18218242	PRJNA810925	SAMN26293010	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	168276559	no	beyond two runs per Sinai site label
+SRR18218243	PRJNA810925	SAMN26293009	Egypt: Sinai desert	31.13 N 33.83 E	A	2016-04	120875002	no	beyond two runs per Sinai site label

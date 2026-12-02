@@ -1,0 +1,12 @@
+collection	label	genomes_in_collection	matched_af10	share_matched_af10	matched_af30	share_matched_af30	matched_af50	share_matched_af50
+leung_survey	Global desert survey (Leung et al.)	911	12	0.0022	12	0.0022	10	0.0018
+tengger	Tengger Desert (PRJEB60065)	1440	54	0.0099	35	0.0064	15	0.0028
+negev_crust	Negev biocrust (PRJEB36534)	102	0	0.0	0	0.0	0	0.0
+spire_hot_desert_soil	SPIRE hot-desert soil	232	1	0.0002	1	0.0002	1	0.0002
+spire_cold_soil_polar	SPIRE cold and polar soil	663	0	0.0	0	0.0	0	0.0
+spire_other_soil	SPIRE other soil	1796	1	0.0002	1	0.0002	0	0.0
+qaidam	Qaidam Basin (Liu et al. 2025)	1773	13	0.0024	12	0.0022	12	0.0022
+li2026	NW China deserts (Li et al. 2026)	1871	48	0.0088	48	0.0088	48	0.0088
+smag	SMAG soil catalogue (Ma et al. 2023)	40350	47	0.0086	43	0.0079	35	0.0064
+mfd	Microflora Danica	19253	4	0.0007	4	0.0007	4	0.0007
+any	Any collection	68391	146	0.0268	127	0.0234	105	0.0193
