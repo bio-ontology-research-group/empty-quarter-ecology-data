@@ -62,6 +62,8 @@ Pyrodigal protein set and marks the remainder as unmatched, which connects
 results obtained on either gene set. Earlier analytical products are needed
 only to repeat earlier companion analyses (Supplementary Section~S5).
 
+\todo[inline]{Analysis (with the ecology lead): the comparison of amplicon and genome-resolved profiles on the 442 specimens with both assays, proposed by a reviewer as a method benchmark, was not done here because it overlaps with the ecology paper. Decide where it belongs.}
+
 The genome catalogue is inclusive, and its quality and chimerism tables
 allow three selections. The 5,438 representatives form the
 most complete reference for read recruitment and abundance profiling. The
@@ -84,6 +86,8 @@ companion analysis of protein families shows the size of this effect
 families, returned 10,489 families associated with habitat, and 6,837 of
 them (65\%) were returned again for the same habitat variable and direction
 when the flagged and unscored genomes were excluded.
+\todo[inline]{Robert and the lead of the protein-family paper: the earlier sentence on the 1,295 candidate habitat markers was removed because its count (1,030 returned on the passing subset) did not reproduce. The protein-family revision proposes: ``The companion study reports 1,295 families that both this screen and a second, tree-based test support, 867 of which a third, permutation-based test also supports. Of the 1,295, 994 (77\%) were returned again by the screen for the same habitat variable when the flagged and unscored genomes were excluded.'' Insert it once that paper has fixed these numbers; they are not produced by the package of this article.}
+
 
 For genome abundance, the relative-abundance product is the default and the
 one used by the companion studies of community ecology and of protein
@@ -123,6 +127,8 @@ replicate~2, whereas the Trip~4 profiles and libraries come from the other
 replicates; Trip~4 pH is therefore compared with community profiles at the
 level of campaign, site and compartment. The pH table gives the confirmed
 specimen of every measurement.
+\todo[inline]{Wet lab: pH, electrical conductivity and organic carbon measured on the tubes that have a shotgun library would give same-tube chemistry for the genome data; in Trip~4 no tube has pH together with a profile or a library. This needs archived soil and new measurements.}
+
 
 Field and laboratory XRF observations have separate acquisition
 provenance, and their values are instrument signals without a documented
@@ -317,7 +323,9 @@ assemblies, the 12,434 refined bins as binned metagenomes, and 5,437 of the
 MAG only below 10\% contamination, so \texttt{48Dr2\_\_self\_SemiBin\_25} is
 deposited as a binned metagenome. Both studies have assigned accessions and
 are held under embargo at ENA until 3~December 2026; on 2~December 2026 their
-records were not yet publicly retrievable. The data repository lists the
+records were not yet publicly retrievable.
+\todo[inline]{Robert: when ENA has released the two studies, replace the last sentence by ``Both studies are public.'' and check one run, one assembly and one genome accession anonymously. Decide which umbrella study to cite: the proteome and virus revisions report that the umbrella is PRJEB107792 (children PRJEB106069, PRJEB111735 and PRJEB125153) and that PRJEB104209 is an empty study; only the submission account shows this, so no umbrella is named here.}
+ The data repository lists the
 BioSample, run, assembly and genome accessions of every amplicon profile,
 shotgun library, bin and MAG.
 
@@ -344,5 +352,7 @@ release.
 
 \section{Code availability}\label{code}
 The data-processing sources are maintained at \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}: the RDF generators, the Nextflow workflow, the scripts that produce the tables, figures and numbers of this article, the manuscript sources and the tests. The archived KG v3.0.1 release includes the rebuild kit and its version-specific manifest~\cite{rubalkhali_kg301}. RDF generation uses Groovy scripts with OWL API v5.1.20 \cite{owlapi}; the ELK validation wrapper uses OWL API v4.5.26. The repository supplies execution profiles, a pinned Conda recipe and a hash-locked Python environment. Project software is MIT-licensed.
+
+\todo[inline]{Robert: the web application and ontology-development repository is private, so its sentence was removed from this section. Make the repository public and restore the sentence, or leave it out.}
 
 \end{revision}

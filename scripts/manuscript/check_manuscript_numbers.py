@@ -93,6 +93,9 @@ class Prose:
         lines: list[int] = []
         for number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             line = re.sub(r"(?<!\\)%.*$", "", raw)
+            if line.lstrip().startswith("\\todo"):
+                # Notes to authors (todonotes, one per line) are not manuscript text.
+                line = ""
             for ch in line + " ":
                 if ch.isspace():
                     if chars and chars[-1] == " ":

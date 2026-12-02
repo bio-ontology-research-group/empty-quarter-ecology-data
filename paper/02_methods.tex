@@ -51,6 +51,8 @@ At each site, we sampled three soil compartments: bulk surface soil (hereafter `
 in an Engel MR040F portable freezer, and transferred samples to an $-80$\degree C freezer in the laboratory at the end of each campaign. Table~\ref{tab:sample_coverage} lists the soil specimens of the primary sites by campaign and compartment, together with the specimens that yielded a retained amplicon profile or a shotgun library, and Figure~\ref{fig:assay_completeness} shows the assays available at each site.
 
 The specimen catalogue contains 2,550 source records: 2,268 soil specimens, 248 plant specimens and 34 laboratory-control rows. The 2,516 non-control entries are the soil and plant specimens. Of the soil specimens, 2,232 come from the 60 primary sites (nine tubes at each of 60 sites in Trips~1, 3, 4 and 5 and at eight sites in Trip~2) and 36 from four further locations sampled only in Trip~1 (source site numbers 61--64). Assay coverage is uneven and depends on campaign and compartment (Table~\ref{tab:sample_coverage}). A retained amplicon profile exists for 1,186 of the 2,232 primary-site specimens (53\%), ranging from 33\% in Trips~2 and~4 to 83\% in Trip~3, and from 17\% for surface soil to 74\% for root-adjacent soil in Trip~5. A shotgun library exists for 547 specimens (25\%), with root-adjacent soil represented about twice as often as surface soil. The laboratory records (extraction sheets of each campaign, the 16S library book of Trips~1--3, the Trip~5 extraction and PCR workbook) record a DNA extract for 1,850 of the 2,232 primary-site specimens: 531, 71, 534, 180 and 534 in Trips~1--5. In Trip~4, one replicate per site and compartment was extracted. Table~\ref{tab:missingness} assigns each primary-site specimen without a retained amplicon profile to the step at which it left the workflow. The main causes differ by campaign: most Trip~4 specimens were not extracted, whereas most Trip~5 specimens without a profile were extracted but gave no PCR product (313 of 534 extracts, of which 149 surface and 123 subsurface specimens), and most Trips~1--3 specimens without a profile had an extract and a PCR product but no deposited profile. Because amplification failed most often in surface soil, the profiled specimens are not a random sample of the collected specimens, and analyses that compare compartments or campaigns should use the per-specimen assay flags of the catalogue. Shotgun libraries were prepared from a selection of specimens with an extract, generally one replicate per site, campaign and compartment. The laboratory records contain no written selection rule. In Trip~4 the sequenced replicate was always replicate~1, and in Trips~1 and~3, where one replicate of a site and compartment was sequenced, it was the replicate with the highest recorded DNA concentration in 34 of 39 and 57 of 63 cases.
+\todo[inline]{Laboratory: state the rule by which specimens were chosen for shotgun sequencing. The records contain no written rule; the pattern given here was inferred from the DNA concentrations and cannot be tested for Trip~5.}
+
 
 \begin{table}[h]
 \centering
@@ -75,6 +77,8 @@ The specimen catalogue contains 2,550 source records: 2,268 soil specimens, 248 
 \small
 \input{updated_tables/missingness_table.tex}
 \end{table}
+
+\todo[inline]{Laboratory: the counts of specimens without extract, without PCR product and without profile reproduce from the status table extracted from the laboratory workbooks on 23 November 2026; that extraction itself was not repeated from the workbooks. Please confirm the status table against the workbooks of each campaign.}
 
 \subsubsection{Field observations}
 We recorded air temperature, atmospheric pressure, and relative humidity during site visits, although coverage varied between campaigns (Table~\ref{tab:env_summary}). Temperature is reported in degrees Celsius, pressure in pascals, and relative humidity in percent. The field logs record pressure in hectopascals (millibars); we multiplied these values by 100 and assert them in pascals (\texttt{obo:UO\_0000110}) in the graph. Trip~2 recorded only temperature, with eight measurements spanning 34.5--41.9\degree C. Field observations entered the dataset only when their site identity and measurement range could be established. Additionally, field researchers classified each site by an observed environmental feature (\textit{e.g.} sand dune, saline pan, gravel), and we mapped these features to ENVO \cite{envo}.
@@ -179,11 +183,15 @@ Both aliquots followed the same exposure procedure: they were kept in the dark f
 Raw amplicon reads were processed with nf-core/ampliseq (v2.14.0)
 \cite{nfcore, ampliseq}, using DADA2 \cite{dada2} for error
 correction and denoising, and SILVA (v138.2) \cite{silva} for taxonomic assignment. This resulted in 351,472 amplicon sequence variants (ASVs) in 1,271 profiles (Table~\ref{tab:reconciliation}). Twenty-four profiles are laboratory controls (18 extraction blanks and six no-template controls of Trip~5). Of the 1,247 biological profiles, 1,230 belong to 1,201 catalogued soil specimens, 29 of which have two profiles from separate library preparations, and 17 belong to reprocessed aliquots of 13 Trip~5 specimens (identifiers with the suffixes O, T, R and RE). For each of the 29 specimens (28 of Trip~3 and \texttt{T1Dr1} of Trip~2), one profile comes from the 2023--2024 preparation recorded in the library book and sequenced on NovaSeq~6000 flow cell HVJY5DRX3, and the other from the 2025 preparation sequenced on flow cell H2JLYDRX7; the deduplicated cohort retains the 2025 profile for 25 specimens and the earlier profile for four. Quality filtering excludes the 24 control profiles and ten biological profiles with fewer than 1,000 reads, including one \texttt{T1Dr1} run with 934 reads. This leaves 1,237 profiles: 1,227 from sites~1--60 and ten from the Trip~1-only locations. The 1,227 primary-site profiles represent 1,186 specimens, 1,183 under their catalogue identifier and three only through a reprocessed aliquot; the deduplicated cohort retains one profile for each of these 1,186 specimens. The complete table is distributed unfiltered. The repository records the pipeline version, the reference database and the sample sheets; the container digest and the parameter file of the original runs were not kept.
+\todo[inline]{Analysis (whoever ran the amplicon pipeline): recover the container image digest and the parameter file of the two amplicon runs from the cluster, or rerun the pipeline with a recorded container and confirm that the feature table is reproduced. The original run folders were not archived.}
+
 
 Gene family and pathway abundances were predicted from the 16S rRNA data with PICRUSt2 v2.4.1 \cite{picrust2}. Two executions used the Trips~1--4 ampliseq output and the Trip~5 output (330,830 ASVs). KEGG Orthology (KO) prediction used the phylogenetic independent contrasts method, edge exponent 0.5, and random seed 100. Enzyme Commission (EC) and KO abundances required 100 reads, and pathway abundances were inferred from the EC predictions.
 
 \subsection{Soil chemistry and climate observations}\label{methods:xrf}
 Soil elemental composition was measured by X-ray fluorescence (XRF) using an Olympus Vanta VMR-XXX-G3-E handheld analyser (serial no.\ 841307), both in the field during Trip~5 and in the laboratory on archived soil samples from all campaigns. The field log contains 106 entries across 59 sites. For field measurements, the instrument was used in Geochem (3-Beam) mode with NORMAL settings, and 71 complete measurement sessions from 58 sites were retained, including repeated sessions at nine sites. In the laboratory, we analyzed 725 samples with the instrument in Fast Mode with the Fast Screening-He8mm setting. Instrument-reported elemental and oxide values are stored as separate variables. The exported records do not state the unit of the values; we therefore release the values as instrument signals and not as concentrations. They support comparisons of one analyte among samples measured with the same workflow and campaign. For laboratory samples with repeated readings, the reported value is the largest positive reading in Trips~1--4 and the last reading in Trip~5, as in the source workbooks, which are distributed with the repository; a maximum exceeds a single reading on average, so laboratory values are compared within a campaign, or between Trips~1--4, and after standardisation within campaign otherwise. The result of a transformation that depends on the unit, such as $\log(1+x)$, changes with the unknown scale; ranks and values standardised within workflow and campaign do not.
+\todo[inline]{Wet lab: the unit of the X-ray fluorescence values is unknown. Recover it from the export settings of the instrument, or measure certified soil reference materials and about 30 archived tubes in both workflows, so that the signals can be converted to concentrations. This needs the instrument and new measurements.}
+
 
 To assess agreement between field and laboratory measurements, the comparison paired the median of repeated field sessions at each site with the corresponding Trip~5 laboratory measurements at the 58 sites measured using both methods. This comparison assesses agreement in site-level rankings, with correlations reported in Technical Validation.
 
@@ -238,7 +246,9 @@ for 81 runs were prepared with the NEBNext Ultra II DNA Library Prep Kit
 and for 473 runs with the QIAseq FX DNA Library UDI Kit. Reads are
 $2\times151$~bp, except for the 69 Trip~4 libraries of flow cell HCV25DSXY
 ($2\times101$~bp). The input DNA amount and the number of PCR cycles of the
-library preparations were not recorded. The shotgun study is registered at ENA
+library preparations were not recorded.
+\todo[inline]{Laboratory (the person who prepared the shotgun libraries, and the sequencing facility): supply the input DNA amount, the number of PCR cycles, fragmentation and size selection of both library kits, and the name of the facility that sequenced the shotgun libraries. None of these is in the laboratory records of the repository.}
+ The shotgun study is registered at ENA
 under \texttt{PRJEB125153} (secondary accession \texttt{ERP204894}).
 
 Reads were quality-filtered with fastp \cite{fastp}, v1.0.1 for 548
@@ -286,7 +296,9 @@ no assembly of this library: with
 1.63 billion read pairs after quality control, 21 times the median library,
 it received 57\% of the reads of its flow-cell lane. Its reads are part of
 the mapping products, and its composition is closest to that of libraries
-from the neighbouring eastern sites~57 and~58. The two SemiBin2 runs produced 16,333 and 21,616 bins of at least
+from the neighbouring eastern sites~57 and~58.
+\todo[inline]{Analysis: an assembly of the first 200 million read pairs of library 51Sr1 is still running on the cluster; when it has finished, state the number and total length of its contigs here (it is not added to the catalogue). Wet lab: a shotgun library of replicate 51Sr2 or 51Sr3 would show whether the size of 51Sr1 comes from the sequencing pool. For F5Dr1 no assembly log exists; the statement rests on its 616 read pairs.}
+ The two SemiBin2 runs produced 16,333 and 21,616 bins of at least
 medium quality, 37,949 in total, and DAS Tool reconciled them into 14,426
 refined bins from 539 libraries. CheckM2 v1.1.0 \cite{checkm2} estimated completeness and contamination for the
 refined bins, and 12,434 refined bins reached at least 50\% completeness
@@ -304,6 +316,8 @@ The provenance table links each identifier to its source library,
 binning strategy and bin, and records quality estimates from the refined-bin
 CheckM2 report; for 44 representatives, all from library \texttt{48PRr1},
 the binning strategy was not recorded.
+\todo[inline]{Analysis or the person who ran the binning: recover the binning strategy of the 44 representatives of library 48PRr1. No file in the data repository or on the cluster records it.}
+
 
 Taxonomic assignments for the refined representatives used GTDB-Tk
 v2.7.2 with GTDB release R232 \cite{gtdb}. The two native classification
@@ -369,6 +383,8 @@ aligned all read pairs of each library with the minimap2
 \cite{li2018minimap2} bundled with it and reported the share of reads assigned to each genome
 and the unmapped share (settings in Section~\ref{methods:coverm_comparison}).
 This product defines the shotgun cohorts.
+\todo[inline]{Analysis: state the minimap2 version used inside CoverM v0.7.0 for the relative-abundance product. The CoverM logs of these runs are on the IBEX cluster and were not read in this revision; the ecology paper states v2.31, and the container on Shaheen bundles v2.30.}
+
 Exact specimen joins and post-QC read-depth availability define these
 nested subsets (Table~\ref{tab:shotgun_cohorts}), while per-library
 admission flags and excluded sample identifiers are recorded in the

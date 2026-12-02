@@ -98,7 +98,9 @@ from the Trip~5 root-adjacent library \texttt{V42PRr2}, and the reads of this
 standard covered 94\% of it. We therefore flag this genome as a
 probable laboratory contaminant in the genome flag table of the archive; it remains in the catalogue so that the
 archive matches the ENA records, and analyses of the soil community should
-exclude it. The 16S extraction blanks of Trip~5 had a median
+exclude it.
+\todo[inline]{Wet lab: the Trip~5 shotgun standard recovered one of its ten members, and Trips~4 and~5 have no 16S standard. A whole-cell standard taken through extraction and shotgun library preparation, with one blank per batch, is needed before the shotgun controls can validate recovery. This requires new laboratory work.}
+ The 16S extraction blanks of Trip~5 had a median
 of 279,546 reads and 1,182 ASVs, against a median of 629,595 reads in the
 biological profiles of the same campaign, and no ASV exceeded 13\% of the
 reads of a blank. These blanks therefore carry a diverse community at a
@@ -204,6 +206,8 @@ of Trip~5 specimens measure a different component, because each derives
 from a new aliquot and extraction of the tube: their median dissimilarity
 to the other profiles of the specimen was 0.27, the level of field
 replicates of that campaign (0.28).
+\todo[inline]{Laboratory: confirm whether the two library preparations of the 29 specimens started from the same DNA extract or from separate extractions. The records do not say, and the answer decides whether the 0.07 includes extraction. Analysis: the denoising error models were learned per run; this was not checked.}
+
 
 \begin{figure}[!htbp]
   \centering
@@ -299,6 +303,8 @@ submitted, assigns the two profiles to the opposite runs, and for specimen
 table of the data repository gives the run of every profile and the basis
 of each assignment; for these 30 specimens the file names of the ENA run
 records decide between the two pairings.
+\todo[inline]{Analysis: when the ENA run records are public, rebuild the crosswalk from the ENA file names and state here which run each of the two profiles of the 30 specimens belongs to; the records were private on 2 December 2026. Robert: the graph then needs a corrected release in which every profile has exactly one run; the same check found that the sequence-quality module attaches the raw files of a specimen to each of its runs, and two malformed term identifiers.}
+
 
 Regression fixtures execute the taxonomic and environmental queries in Usage Notes on deliberately confusable
 inputs. The taxonomy fixture assigns the same genus different
@@ -337,6 +343,8 @@ map to more than one reference clade; in lineages with few reference genomes
 this can also arise without chimerism, and an unscored genome has too few
 mapped genes for a decision. We therefore keep all representatives in the
 catalogue and provide the status for filtering (Usage Notes).
+
+\todo[inline]{Wet lab (optional): long-read sequencing of a few contrasting specimens would test the fragmented and flagged genomes directly. It needs remaining DNA and new sequencing.}
 
 \begin{figure}[!htbp]
   \centering
@@ -395,6 +403,8 @@ with at least 90\% completeness and less than 5\% contamination (97.7\%),
 and it is 98.0\% for bacteria and 94.9\% for archaea. Of the 5,438
 representatives, 5,158 (94.9\%) have neither a counterpart in these
 collections nor a species name in GTDB R232.
+\todo[inline]{Analysis: a test of what the catalogue adds for other deserts is still running on the cluster. Eleven public shotgun read sets from the Sinai and Kuwait deserts are mapped to desert genomes of other collections with and without the catalogue; when it has finished, add the share of reads recruited in both cases here. A first partial value was 0.93\% without and 1.39\% with the catalogue. The quality of the external genomes and the overlap between the SPIRE and SMAG collections were not checked.}
+
 
 \begin{table}[h]
 \centering

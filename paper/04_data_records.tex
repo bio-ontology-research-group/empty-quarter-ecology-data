@@ -38,6 +38,8 @@ Units Ontology & Units Ontology, 25 May 2023 \\
 \end{table}
 
 Table~\ref{tab:products} distinguishes the biological products from their graph metadata. KG v3.0.1 contains the specimens, DNA extracts, amplicon libraries and runs, taxon observations, controls and environmental measurements. The shotgun libraries, assemblies, genomes, annotations and abundances are tables and sequence files that carry the specimen identifiers of the graph. A supplementary RDF module (genome bridge v1.0.0, 210,071 triples), generated from these tables and distributed in the data repository, links the 551 shotgun libraries, 554 runs, 549 primary assemblies and 5,438 representative genomes to the specimens and DNA extracts of KG v3.0.1; 536 libraries take an existing DNA extract as input and 15 the specimen, for which the graph has no extract. Each genome carries its source assembly, quality estimates, chimerism status, GTDB R232 lineage and accession, and an optional file adds 470,825 detections of genomes in libraries from the relative-abundance product. The module is separate from the archived KG v3.0.1 and from the public endpoint.
+\todo[inline]{Robert: decide whether the genome bridge module is loaded into the public endpoint and archived as a new version of the knowledge graph. It was built and tested locally only, because deployment and archiving change public services.}
+
 The sample catalogue links collection visits, specimens, extractions, libraries and runs;
 these entities retain separate identifiers because a specimen can yield several assays or runs.
 The data dictionary specifies types, units and missing-value conventions; the climate inventory

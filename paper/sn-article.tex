@@ -10,6 +10,7 @@
 \usepackage[title]{appendix}
 \usepackage{xcolor}
 \usepackage[textsize=small]{todonotes}
+\setlength{\marginparwidth}{2cm}
 \newif\ifshowedits
 \showeditsfalse
 \newenvironment{revision}{\ifshowedits\color{blue!65!black}\fi}{}
@@ -89,6 +90,20 @@
 \keywords{Knowledge graph, Amplicon sequencing, Shotgun metagenomics, Metagenome-assembled genomes, Rub' al Khali, SIO, Semantic web}
 
 \maketitle
+
+\listoftodos
+
+\todo[inline]{Robert: push the local commits of the manuscript (Overleaf) and of the data repository (GitHub). The revision was committed locally only, because pushing was reserved for you.}
+
+\todo[inline]{Robert: deposit the genome archive v1.1.0 at Zenodo and insert its DOI in Data Availability and in the reference list. The files, metadata, checksums, upload script and checklist are prepared in the data repository; depositing cannot be undone and needs your account. Before uploading, replace the pH table of the staged archive by the corrected table of the repository, and decide whether the per-library batch table is public.}
+
+\todo[inline]{Robert and all authors: supply the acknowledgements and the author contributions, and complete the funding statement (KAUST funding is not named). Confirm the ORCID of Rund Tawfiq and of Marwa Abdelhakim, and agree on one spelling and affiliation per author for all five papers (Martinez Arbas, Alarawi, Aldakhil, Gr\"unberg, Lopez-Velazquez, Zubair, Tawfiq differ between the drafts). Only the authors can state these.}
+
+\todo[inline]{Robert: the Zenodo record of the knowledge graph lists 18 creators and this manuscript 19. A new version of the record is needed; it changes a public record and was therefore left to you.}
+
+\todo[inline]{Robert: the article has 53 pages with five new figures and five new tables. If the journal asks for a shorter text, the SPARQL listings of the Usage Notes and the ShEx and reasoning subsections can move to the Supplementary Information; this is an editorial choice.}
+
+\todo[inline]{Analysis: three documentation files of the data repository still name internal machines (release notes of the graph, workflow notes, genome catalogue notes), and the continuous-integration file still runs the old test list. They were outside the files changed in this revision; a proposed replacement of the integration file exists.}
 
 
 

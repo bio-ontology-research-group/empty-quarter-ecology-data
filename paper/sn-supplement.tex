@@ -10,6 +10,7 @@
 \usepackage[title]{appendix}
 \usepackage{xcolor}
 \usepackage[textsize=small]{todonotes}
+\setlength{\marginparwidth}{2cm}
 \newif\ifshowedits
 \showeditsfalse
 \newenvironment{revision}{\ifshowedits\color{blue!65!black}\fi}{}
@@ -37,6 +38,8 @@
 \begin{document}
 \title[Supplementary Information]{Supplementary Information: A linked resource of microbial genomes, community profiles and environmental data from the Rub' al-Khali}
 \maketitle
+
+\listoftodos
 This document gives the formal modelling patterns of the knowledge graph and worked RDF examples. The article describes the data model, its implementation and its validation.
 
 \section{Modelling patterns and their implementation}
@@ -460,6 +463,8 @@ Four products that companion analyses used before the present release are kept i
 The earlier analytical taxonomy has the same 5,438 genome identifiers and CheckM2 quality values as the release taxonomy and differs from the GTDB R232 classification in the lineage of 1,898 genomes: none at domain, 247 at phylum, 34 at class, 220 at order, 511 at family, 1,124 at genus and 46 at species rank. Both taxonomies contain the same 237 Thermoplasmatota genomes; among these, 42 lineages differ, and GTDB R232 assigns four named orders and 19 named genera, with two genomes without an order and 135 without a genus, against four named orders, 14 named genera and 139 genomes without a genus in the earlier taxonomy. A reconciliation table links the two taxonomies genome by genome.
 
 The earlier analytical KO matrix contains 11,395 distinct KOs across the 5,438 representatives, of which 8,860 also occur in the PICRUSt2 predictions; it is separate from the release annotation, which contains 11,386 KOs.
+\todo[inline]{Analysis: the earlier KO matrix prepared for the genome archive was written from the matrix of the ecology build and was not compared byte for byte with its upstream source file, which exists only on the IBEX cluster. Compare the two before the archive is deposited. Robert and the protein-family lead: the archaeal competitive mapping below is no longer used by any current companion draft; decide whether it stays in the release.}
+
 
 An archaeal competitive mapping covers 193 shotgun libraries from 68 site visits at 36 sites, mapped against the 5,438 representatives combined with 301 external Thermoplasmatota reference genomes, with genome-breadth thresholds of 0\%, 10\%, 20\% and 50\% and a mapping-quality filter of at least 20 as a separate sensitivity analysis.
 
