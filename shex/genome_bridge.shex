@@ -1,0 +1,123 @@
+# ShEx shapes of the genome bridge module v1.0.0 (release/genome-bridge).
+# Shape map: every rak:0000600 -> @<ShotgunLibrary>, every rak:0000065 with a rak:0000600 output ->
+# @<ShotgunLibraryPreparation>, every rak:0000066 with a rak:0000600 input -> @<ShotgunSequencing>,
+# every rak:0000063 with a rak:2000103 accession -> @<ShotgunRun>, every rak:0000602 -> @<AssemblyProcess>,
+# every rak:0000601 -> @<Assembly>, every rak:0000603 -> @<BinningProcess>, every rak:0000604 -> @<Genome>.
+# Shapes are open (extra properties allowed); links into KG v3.0.1 (specimen, DNA extract) are checked
+# as IRIs here and against the specimen module in tests/test_genome_bridge.py.
+
+PREFIX rak: <https://rubalkhali.science/kb/RAK_>
+PREFIX sio: <http://semanticscience.org/resource/SIO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<ShotgunLibraryPreparation> {
+  a [rak:0000065] ;
+  rdfs:label xsd:string ;
+  sio:000230 IRI ;                       # DNA extract or specimen of KG v3.0.1
+  sio:000229 @<ShotgunLibrary> ;
+  sio:000339 IRI ;                       # protocol
+  rak:2000100 IRI +                      # library preparation kit
+}
+
+<ShotgunLibrary> {
+  a [rak:0000600] ;
+  rdfs:label xsd:string ;
+  dc:identifier xsd:string ;
+  sio:000244 IRI ;                       # specimen of KG v3.0.1
+  rdfs:seeAlso IRI ;                     # BioSample
+  rak:2000115 xsd:integer ?
+}
+
+<ShotgunSequencing> {
+  a [rak:0000066] ;
+  rdfs:label xsd:string ;
+  sio:000230 @<ShotgunLibrary> ;
+  sio:000229 @<ShotgunRun> ;
+  sio:000068 IRI ;                       # study PRJEB125153
+  rak:2000101 IRI ;                      # instrument
+  rak:2000102 xsd:string ;               # flow cell
+  rak:2000116 xsd:string ;               # lanes
+  rdfs:seeAlso IRI
+}
+
+<ShotgunRun> {
+  a [rak:0000063] ;
+  rdfs:label xsd:string ;
+  rak:2000103 xsd:string /^ERR[0-9]+$/ ;
+  rdfs:seeAlso IRI
+}
+
+<AssemblyProcess> {
+  a [rak:0000602] ;
+  rdfs:label xsd:string ;
+  sio:000339 IRI ;
+  sio:000230 @<ShotgunRun> + ;
+  sio:000229 @<Assembly>
+}
+
+<Assembly> {
+  a [rak:0000601] ;
+  rdfs:label xsd:string ;
+  rak:2000103 xsd:string /^ERZ[0-9]+$/ ;
+  rdfs:seeAlso IRI ;
+  rak:2000106 xsd:integer ;
+  rak:2000107 xsd:integer
+}
+
+<BinningProcess> {
+  a [rak:0000603] ;
+  rdfs:label xsd:string ;
+  sio:000339 IRI ;
+  sio:000230 @<Assembly> ;
+  sio:000229 @<Genome> +
+}
+
+<Genome> {
+  a [rak:0000604] ;
+  rdfs:label xsd:string ;
+  dc:identifier xsd:string ;
+  sio:000244 @<Assembly> ;
+  rak:2000111 ["single_sample" "self_supervised" "not_recorded"] ;
+  rak:2000110 xsd:boolean ;
+  rak:2000106 xsd:integer ;
+  rak:2000107 xsd:integer ;
+  rak:2000108 ["high" "medium" "below-medium"] ;
+  rak:2000109 ["pass" "flagged" "unscored"] ;
+  rak:2000112 xsd:boolean ;
+  rak:2000025 xsd:string /^d__(Bacteria|Archaea);/ ;
+  rak:2000113 ["domain" "phylum" "class" "order" "family" "genus" "species"] ;
+  rak:2000114 xsd:string ;
+  rak:2000103 xsd:string /^(GCA_[0-9]+|ERZ[0-9]+)$/ ;
+  rdfs:seeAlso IRI ;
+  sio:000008 @<CompletenessQuality> ;
+  sio:000008 @<ContaminationQuality>
+}
+
+<CompletenessQuality> {
+  a [rak:0000605] ;
+  sio:000011 IRI ;
+  sio:000216 @<CompletenessValue>
+}
+
+<CompletenessValue> {
+  a [rak:0000607] ;
+  sio:000215 IRI ;
+  sio:000221 [obo:UO_0000187] ;
+  rak:2000104 xsd:double
+}
+
+<ContaminationQuality> {
+  a [rak:0000606] ;
+  sio:000011 IRI ;
+  sio:000216 @<ContaminationValue>
+}
+
+<ContaminationValue> {
+  a [rak:0000608] ;
+  sio:000215 IRI ;
+  sio:000221 [obo:UO_0000187] ;
+  rak:2000105 xsd:double
+}

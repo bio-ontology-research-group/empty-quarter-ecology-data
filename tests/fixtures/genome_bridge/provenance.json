@@ -1,0 +1,9 @@
+{
+  "kg301_extract.nt.gz": "Read-only CONSTRUCT extract of KG v3.0.1 from the public endpoint for the 551 specimens of the shotgun libraries (query, endpoint and retrieval time in the file header). Rebuild: python scripts/rdf/generate_genome_bridge.py --fetch-kg-extract tests/fixtures/genome_bridge/kg301_extract.nt.gz",
+  "detection_10Dr2.tsv.gz": {
+    "content": "rows of library 10Dr2 (682 detected genomes) from the long-format export of the CoverM 0.7.0 relative-abundance product EQ-COVERM-REL-ABUND-v1.0.0",
+    "source_long_table_sha256": "80e21bc5157fb85a400f3b83a6d69dbd322ec28b3008581b5841e182d2a3b305",
+    "source_matrix": "sample_by_mag_coverm_relative_abundance.npz, sha256 7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110 (equal to matrix_sha256 of EQ-COVERM-REL-ABUND-v1.0.0 in metadata/cohorts/cohort_product_manifest.json)",
+    "note": "the full matrix is not part of the package; the detection file of the genome bridge is built only when it is supplied with --detection"
+  }
+}

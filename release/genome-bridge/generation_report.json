@@ -1,0 +1,23 @@
+{
+  "assemblies": 549,
+  "binning_processes": 473,
+  "genomes": 5438,
+  "genomes_domain_Archaea": 591,
+  "genomes_domain_Bacteria": 4847,
+  "genomes_gunc_flagged": 837,
+  "genomes_gunc_pass": 4319,
+  "genomes_gunc_unscored": 282,
+  "genomes_mimag_below-medium": 1,
+  "genomes_mimag_high": 126,
+  "genomes_mimag_medium": 5311,
+  "libraries": 551,
+  "libraries_input_dna_extract": 536,
+  "libraries_input_specimen": 15,
+  "libraries_without_post_qc_read_count": 2,
+  "module_bytes": 7580779,
+  "module_file": "rubalkhali_genome_bridge_v1.0.0.ttl",
+  "module_sha256": "85d81e804ba7b52cf8fbb8df620c5d1b9afa5b68ddd4ec868e5cb6c97cfbd5fb",
+  "module_term_triples": 163,
+  "module_triples": 210071,
+  "runs": 554
+}

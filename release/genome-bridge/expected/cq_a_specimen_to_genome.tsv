@@ -1,0 +1,2 @@
+specimen	amplicon_run	shotgun_run	assembly	genome	relative_abundance	lineage	completeness	contamination	chimerism	genome_accession
+https://rubalkhali.science/kb/RAK_6000083	ERR16062320	ERR17796560	ERZ30552869	10Dr2__single_SemiBin_6	0.015091293	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Micromonosporaceae;g__;s__	97.14	3.37	pass	GCA_990080536

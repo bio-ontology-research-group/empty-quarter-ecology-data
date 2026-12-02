@@ -1,0 +1,24 @@
+# CQ-C (reduced, without the detection file). Genomes assembled from the shotgun libraries of
+# specimens whose accepted soil pH is above 8.5 and which also have a 16S amplicon profile.
+# Needs: KG v3.0.1 + genome bridge module.
+# Triple patterns are written in join order (each pattern shares a variable bound by an earlier one).
+# Type checks after the first pattern are written as `?x a ?tN ... FILTER(?tN = C)` (equivalent to `?x a C`),
+# which rdflib evaluates much faster; with rdflib also disable its triple reordering as tests/test_genome_bridge.py does.
+PREFIX rak: <https://rubalkhali.science/kb/RAK_>
+PREFIX sio: <http://semanticscience.org/resource/SIO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+SELECT DISTINCT ?genome WHERE {
+  ?phq a <http://purl.obolibrary.org/obo/PATO_PATO_0001842> ; sio:000216 ?phv ; sio:000011 ?specimen .
+  ?phv sio:000300 ?ph .
+  FILTER(?ph > 8.5)
+  ?lib sio:000244 ?specimen ; a ?t1 .  FILTER(?t1 = rak:0000600)
+  ?extraction sio:000230 ?specimen ; sio:000229 ?extract .
+  ?amp_prep sio:000230 ?extract ; a ?t2 ; sio:000229 ?amp_lib .  FILTER(?t2 = rak:0000065)
+  ?amp_lib a ?t3 .  FILTER(?t3 = rak:0000060)
+  ?amp_seq sio:000230 ?amp_lib ; sio:000229 ?amp_fastq .
+  ?workflow sio:000230 ?amp_fastq ; a ?t4 .  FILTER(?t4 = rak:0000071)
+  ?seq sio:000230 ?lib ; sio:000229 ?fastq .
+  ?asm_proc sio:000230 ?fastq ; sio:000229 ?asm .
+  ?g sio:000244 ?asm ; a ?t5 ; rdfs:label ?genome .  FILTER(?t5 = rak:0000604)
+} ORDER BY ?genome

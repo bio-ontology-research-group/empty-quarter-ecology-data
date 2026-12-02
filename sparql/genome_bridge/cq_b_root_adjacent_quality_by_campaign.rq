@@ -1,0 +1,29 @@
+# CQ-B. Genomes that pass the chimerism screen with completeness >= 90% and contamination < 5%,
+# assembled from root-adjacent (rhizosphere) specimens, counted per campaign.
+# Needs: KG v3.0.1 (samples module: specimen class and sampling context) + genome bridge module.
+# Triple patterns are written in join order (each pattern shares a variable bound by an earlier one).
+# Type checks after the first pattern are written as `?x a ?tN ... FILTER(?tN = C)` (equivalent to `?x a C`),
+# which rdflib evaluates much faster; with rdflib also disable its triple reordering as tests/test_genome_bridge.py does.
+PREFIX rak: <https://rubalkhali.science/kb/RAK_>
+PREFIX sio: <http://semanticscience.org/resource/SIO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+SELECT ?campaign (COUNT(DISTINCT ?g) AS ?genomes) WHERE {
+  ?g a rak:0000604 ; rak:2000109 "pass" ; sio:000008 ?cq .
+  ?cq a ?t1 ; sio:000216 ?cv .  FILTER(?t1 = rak:0000605)
+  ?cv rak:2000104 ?c .
+  FILTER(?c >= 90)
+  ?g sio:000008 ?xq .
+  ?xq a ?t2 ; sio:000216 ?xv .  FILTER(?t2 = rak:0000606)
+  ?xv rak:2000105 ?x .
+  FILTER(?x < 5)
+  ?g sio:000244 ?asm .
+  ?asm_proc sio:000229 ?asm ; sio:000230 ?fastq .
+  ?seq sio:000229 ?fastq ; sio:000230 ?lib .
+  ?lib sio:000244 ?specimen .
+  ?specimen a ?t3 .  FILTER(?t3 = rak:0000022)
+  ?collection sio:000059 ?specimen .
+  ?sampling sio:000229 ?collection ; sio:000068 ?visit .
+  ?visit sio:000068 ?trip .
+  ?trip rdfs:label ?campaign .
+} GROUP BY ?campaign ORDER BY ?campaign

@@ -1,0 +1,213 @@
+@prefix rak: <https://rubalkhali.science/kb/RAK_> .
+@prefix sio: <http://semanticscience.org/resource/SIO_> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix edam: <http://edamontology.org/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Terms of the genome bridge module (supplementary to KG v3.0.1, version 1.0.0).
+# Identifier ranges established for this module (unused in KG v3.0.1, checked against the public
+# endpoint and the released ontology on 2 December 2026):
+#   classes     RAK_0000600 - RAK_0000614   (KG v3.0.1 classes end at RAK_0000591; project taxa start at RAK_0010001)
+#   properties  RAK_2000100 - RAK_2000116   (KG v3.0.1 properties end at RAK_2000098)
+# Every external IRI used below was looked up in SIO 1.59 (sio.owl) or the EBI OLS on 2 December 2026.
+# Reused KG v3.0.1 terms: RAK_0000063 FASTQ dataset, RAK_0000065 library preparation process,
+# RAK_0000066 sequencing process, RAK_0000070 bioinformatic workflow, RAK_0000073 relative abundance
+# measurement value, RAK_2000020 has relative abundance value, RAK_2000025 has lineage string.
+
+rak:0000600 a owl:Class ;
+    rdfs:subClassOf sio:001173 ;
+    rdfs:label "shotgun metagenomic library" ;
+    obo:IAO_0000115 "A double-stranded DNA library prepared from the total DNA of a soil specimen by fragmentation and adapter ligation, for untargeted (shotgun) metagenomic sequencing."@en ;
+    skos:definition "A double-stranded DNA library prepared from the total DNA of a soil specimen by fragmentation and adapter ligation, for untargeted (shotgun) metagenomic sequencing."@en .
+
+rak:0000601 a owl:Class ;
+    rdfs:subClassOf sio:000989 ;
+    rdfs:label "metagenome assembly" ;
+    skos:closeMatch edam:data_0925 ;
+    obo:IAO_0000115 "A sequence assembly of contigs reconstructed de novo from the shotgun reads of one metagenomic library (primary assembly)."@en ;
+    skos:definition "A sequence assembly of contigs reconstructed de novo from the shotgun reads of one metagenomic library (primary assembly)."@en .
+
+rak:0000602 a owl:Class ;
+    rdfs:subClassOf rak:0000070 ;
+    rdfs:label "metagenome assembly process" ;
+    skos:closeMatch edam:operation_0524 ;
+    obo:IAO_0000115 "A bioinformatic workflow that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en ;
+    skos:definition "A bioinformatic workflow that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en .
+
+rak:0000603 a owl:Class ;
+    rdfs:subClassOf rak:0000070 ;
+    rdfs:label "metagenome binning process" ;
+    skos:closeMatch obo:OBI_0003926 ;
+    obo:IAO_0000115 "A bioinformatic workflow that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en ;
+    skos:definition "A bioinformatic workflow that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en .
+
+rak:0000604 a owl:Class ;
+    rdfs:subClassOf sio:000989 ;
+    rdfs:label "metagenome-assembled genome" ;
+    obo:IAO_0000115 "A sequence assembly made of the contigs of one metagenome assembly that a binning process assigned to a single population genome."@en ;
+    skos:definition "A sequence assembly made of the contigs of one metagenome assembly that a binning process assigned to a single population genome."@en .
+
+rak:0000605 a owl:Class ;
+    rdfs:subClassOf sio:000614 ;
+    rdfs:label "genome completeness quality" ;
+    skos:closeMatch obo:GENEPIO_0100844 ;
+    obo:IAO_0000115 "An attribute of a genome assembly that is the estimated fraction of the complete genome that the assembly contains, as estimated from marker genes."@en ;
+    skos:definition "An attribute of a genome assembly that is the estimated fraction of the complete genome that the assembly contains, as estimated from marker genes."@en .
+
+rak:0000606 a owl:Class ;
+    rdfs:subClassOf sio:000614 ;
+    rdfs:label "genome contamination quality" ;
+    obo:IAO_0000115 "An attribute of a genome assembly that is the estimated amount of sequence from other genomes that the assembly contains, as estimated from redundant marker genes."@en ;
+    skos:definition "An attribute of a genome assembly that is the estimated amount of sequence from other genomes that the assembly contains, as estimated from redundant marker genes."@en .
+
+rak:0000607 a owl:Class ;
+    rdfs:subClassOf sio:000070 ;
+    rdfs:label "genome completeness value" ;
+    obo:IAO_0000115 "A measurement value, in percent, of a genome completeness quality."@en ;
+    skos:definition "A measurement value, in percent, of a genome completeness quality."@en .
+
+rak:0000608 a owl:Class ;
+    rdfs:subClassOf sio:000070 ;
+    rdfs:label "genome contamination value" ;
+    obo:IAO_0000115 "A measurement value, in percent, of a genome contamination quality."@en ;
+    skos:definition "A measurement value, in percent, of a genome contamination quality."@en .
+
+rak:0000609 a owl:Class ;
+    rdfs:subClassOf rak:0000070 ;
+    rdfs:label "shotgun read mapping process" ;
+    skos:closeMatch edam:operation_3198 ;
+    obo:IAO_0000115 "A bioinformatic workflow that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en ;
+    skos:definition "A bioinformatic workflow that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en .
+
+rak:0000610 a owl:Class ;
+    rdfs:subClassOf sio:000089 ;
+    rdfs:label "genome relative abundance dataset" ;
+    obo:IAO_0000115 "A dataset whose members are the relative abundances of reference genomes detected in one shotgun metagenomic library."@en ;
+    skos:definition "A dataset whose members are the relative abundances of reference genomes detected in one shotgun metagenomic library."@en .
+
+rak:0000611 a owl:Class ;
+    rdfs:subClassOf sio:000614 ;
+    rdfs:label "genome relative abundance quality" ;
+    obo:IAO_0000115 "An attribute of a genome in a shotgun metagenomic library that is the fraction of all reads of the library assigned to that genome."@en ;
+    skos:definition "An attribute of a genome in a shotgun metagenomic library that is the fraction of all reads of the library assigned to that genome."@en .
+
+rak:0000612 a owl:Class ;
+    rdfs:subClassOf rak:0000073 ;
+    rdfs:label "genome relative abundance value" ;
+    obo:IAO_0000115 "A relative abundance measurement value of a genome relative abundance quality, given as a fraction of all reads of the library (unmapped reads included in the denominator)."@en ;
+    skos:definition "A relative abundance measurement value of a genome relative abundance quality, given as a fraction of all reads of the library (unmapped reads included in the denominator)."@en .
+
+rak:0000613 a owl:Class ;
+    rdfs:subClassOf sio:000616 ;
+    rdfs:label "shotgun library cohort" ;
+    obo:IAO_0000115 "A collection of shotgun metagenomic libraries selected by a documented admission rule for a downstream analysis."@en ;
+    skos:definition "A collection of shotgun metagenomic libraries selected by a documented admission rule for a downstream analysis."@en .
+
+rak:0000614 a owl:Class ;
+    rdfs:subClassOf sio:000616 ;
+    rdfs:label "species-representative genome catalogue" ;
+    obo:IAO_0000115 "A collection of metagenome-assembled genomes in which each member represents one dereplicated species-level genome cluster."@en ;
+    skos:definition "A collection of metagenome-assembled genomes in which each member represents one dereplicated species-level genome cluster."@en .
+
+rak:2000100 a owl:ObjectProperty ;
+    rdfs:label "uses library preparation kit" ;
+    obo:IAO_0000115 "Relates a library preparation process to the commercial kit used in it."@en ;
+    skos:definition "Relates a library preparation process to the commercial kit used in it."@en .
+
+rak:2000101 a owl:ObjectProperty ;
+    rdfs:label "uses sequencing instrument" ;
+    obo:IAO_0000115 "Relates a sequencing process to the sequencing instrument on which it ran."@en ;
+    skos:definition "Relates a sequencing process to the sequencing instrument on which it ran."@en .
+
+rak:2000102 a owl:DatatypeProperty ;
+    rdfs:label "has flow cell identifier" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The identifier of the flow cell on which a sequencing process ran."@en ;
+    skos:definition "The identifier of the flow cell on which a sequencing process ran."@en .
+
+rak:2000103 a owl:DatatypeProperty ;
+    rdfs:label "has INSDC accession" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The accession under which an entity is registered in the International Nucleotide Sequence Database Collaboration (ENA, NCBI, DDBJ)."@en ;
+    skos:definition "The accession under which an entity is registered in the International Nucleotide Sequence Database Collaboration (ENA, NCBI, DDBJ)."@en .
+
+rak:2000104 a owl:DatatypeProperty ;
+    rdfs:label "has completeness value" ;
+    rdfs:range xsd:double ;
+    obo:IAO_0000115 "The numerical value, in percent, of a genome completeness value."@en ;
+    skos:definition "The numerical value, in percent, of a genome completeness value."@en .
+
+rak:2000105 a owl:DatatypeProperty ;
+    rdfs:label "has contamination value" ;
+    rdfs:range xsd:double ;
+    obo:IAO_0000115 "The numerical value, in percent, of a genome contamination value."@en ;
+    skos:definition "The numerical value, in percent, of a genome contamination value."@en .
+
+rak:2000106 a owl:DatatypeProperty ;
+    rdfs:label "has contig count" ;
+    rdfs:range xsd:integer ;
+    obo:IAO_0000115 "The number of contigs in a sequence assembly."@en ;
+    skos:definition "The number of contigs in a sequence assembly."@en .
+
+rak:2000107 a owl:DatatypeProperty ;
+    rdfs:label "has total sequence length" ;
+    rdfs:range xsd:integer ;
+    obo:IAO_0000115 "The summed length, in base pairs, of the contigs of a sequence assembly."@en ;
+    skos:definition "The summed length, in base pairs, of the contigs of a sequence assembly."@en .
+
+rak:2000108 a owl:DatatypeProperty ;
+    rdfs:label "has MIMAG quality tier" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The quality tier (high, medium or below-medium) of a metagenome-assembled genome under the Minimum Information about a Metagenome-Assembled Genome standard, as deposited."@en ;
+    skos:definition "The quality tier (high, medium or below-medium) of a metagenome-assembled genome under the Minimum Information about a Metagenome-Assembled Genome standard, as deposited."@en .
+
+rak:2000109 a owl:DatatypeProperty ;
+    rdfs:label "has chimerism screen status" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The verdict (pass, flagged or unscored) of a chimerism screen of a genome; unscored means the reference representation was too low for a verdict."@en ;
+    skos:definition "The verdict (pass, flagged or unscored) of a chimerism screen of a genome; unscored means the reference representation was too low for a verdict."@en .
+
+rak:2000110 a owl:DatatypeProperty ;
+    rdfs:label "is refined contig subset" ;
+    rdfs:range xsd:boolean ;
+    obo:IAO_0000115 "True when a genome was produced by refinement as a subset of the contigs of a parent bin."@en ;
+    skos:definition "True when a genome was produced by refinement as a subset of the contigs of a parent bin."@en .
+
+rak:2000111 a owl:DatatypeProperty ;
+    rdfs:label "has binning strategy" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The binning mode that produced a genome bin (single_sample, self_supervised, or not_recorded)."@en ;
+    skos:definition "The binning mode that produced a genome bin (single_sample, self_supervised, or not_recorded)."@en .
+
+rak:2000112 a owl:DatatypeProperty ;
+    rdfs:label "is probable laboratory contaminant" ;
+    rdfs:range xsd:boolean ;
+    obo:IAO_0000115 "True when a genome is judged likely to derive from laboratory reagent or handling contamination rather than from the sampled soil."@en ;
+    skos:definition "True when a genome is judged likely to derive from laboratory reagent or handling contamination rather than from the sampled soil."@en .
+
+rak:2000113 a owl:DatatypeProperty ;
+    rdfs:label "has lowest named rank" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The most specific rank (domain to species) that carries a name in the taxonomic lineage assigned to a genome."@en ;
+    skos:definition "The most specific rank (domain to species) that carries a name in the taxonomic lineage assigned to a genome."@en .
+
+rak:2000114 a owl:DatatypeProperty ;
+    rdfs:label "has lowest named taxon" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The taxon name at the lowest named rank of the taxonomic lineage assigned to a genome."@en ;
+    skos:definition "The taxon name at the lowest named rank of the taxonomic lineage assigned to a genome."@en .
+
+rak:2000115 a owl:DatatypeProperty ;
+    rdfs:label "has post-QC read count" ;
+    rdfs:range xsd:integer ;
+    obo:IAO_0000115 "The number of reads of a sequencing library that remained after read quality control."@en ;
+    skos:definition "The number of reads of a sequencing library that remained after read quality control."@en .
+
+rak:2000116 a owl:DatatypeProperty ;
+    rdfs:label "has flow cell lane" ;
+    rdfs:range xsd:string ;
+    obo:IAO_0000115 "The flow cell lane or lanes on which a sequencing process ran."@en ;
+    skos:definition "The flow cell lane or lanes on which a sequencing process ran."@en .

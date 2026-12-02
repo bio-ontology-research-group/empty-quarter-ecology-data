@@ -1,0 +1,37 @@
+# CQ-A. For specimen 10Dr2: its amplicon run, shotgun run, primary assembly and the most abundant
+# genome in its shotgun library, with taxonomy, quality and accession.
+# Needs: KG v3.0.1 (samples, dna, sra modules) + genome bridge module + genome bridge detection file.
+# Triple patterns are written in join order (each pattern shares a variable bound by an earlier one).
+# Type checks after the first pattern are written as `?x a ?tN ... FILTER(?tN = C)` (equivalent to `?x a C`),
+# which rdflib evaluates much faster; with rdflib also disable its triple reordering as tests/test_genome_bridge.py does.
+PREFIX rak: <https://rubalkhali.science/kb/RAK_>
+PREFIX sio: <http://semanticscience.org/resource/SIO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+SELECT ?specimen ?amplicon_run ?shotgun_run ?assembly ?genome ?relative_abundance ?lineage
+       ?completeness ?contamination ?chimerism ?genome_accession WHERE {
+  ?specimen dc:identifier "10Dr2" .
+  ?extraction sio:000230 ?specimen ; sio:000229 ?extract .
+  ?amp_prep sio:000230 ?extract ; a rak:0000065 ; sio:000229 ?amp_lib .
+  ?amp_lib a ?t1 .  FILTER(?t1 = rak:0000060)
+  ?amp_seq sio:000230 ?amp_lib ; sio:000229 ?amp_fastq .
+  ?amp_fastq rdfs:seeAlso ?amp_run_iri .
+  ?lib sio:000244 ?specimen ; a ?t2 .  FILTER(?t2 = rak:0000600)
+  ?seq sio:000230 ?lib ; sio:000229 ?fastq .
+  ?fastq rak:2000103 ?shotgun_run .
+  ?asm_proc sio:000230 ?fastq ; sio:000229 ?asm .
+  ?asm a ?t3 ; rak:2000103 ?assembly .  FILTER(?t3 = rak:0000601)
+  ?q2 sio:000011 ?lib ; a ?t4 ; sio:000011 ?g .  FILTER(?t4 = rak:0000611)
+  ?g a ?t5 .  FILTER(?t5 = rak:0000604)
+  ?val2 sio:000215 ?q2 ; rak:2000020 ?relative_abundance .
+  FILTER NOT EXISTS { ?q3 sio:000011 ?lib ; a ?t6 . FILTER(?t6 = rak:0000611) ?val3 sio:000215 ?q3 ; rak:2000020 ?larger .
+                      FILTER(?larger > ?relative_abundance) }
+  ?g rdfs:label ?genome ; rak:2000025 ?lineage ; rak:2000109 ?chimerism ; rak:2000103 ?genome_accession ;
+     sio:000008 ?cq .
+  ?cq a ?t7 ; sio:000216 ?cv .  FILTER(?t7 = rak:0000605)
+  ?cv rak:2000104 ?completeness .
+  ?g sio:000008 ?xq .
+  ?xq a ?t8 ; sio:000216 ?xv .  FILTER(?t8 = rak:0000606)
+  ?xv rak:2000105 ?contamination .
+  BIND(STRAFTER(STR(?amp_run_iri), "insdc.run/") AS ?amplicon_run)
+}

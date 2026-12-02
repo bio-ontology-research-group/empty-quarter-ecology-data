@@ -1,0 +1,16 @@
+# Entity counts of the genome bridge module.
+PREFIX rak: <https://rubalkhali.science/kb/RAK_>
+PREFIX sio: <http://semanticscience.org/resource/SIO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?what (COUNT(DISTINCT ?x) AS ?n) WHERE {
+  { ?x a rak:0000600 . BIND("shotgun libraries" AS ?what) }
+  UNION { ?x a rak:0000063 ; rak:2000103 ?acc . BIND("shotgun runs" AS ?what) }
+  UNION { ?x a rak:0000601 . BIND("primary assemblies" AS ?what) }
+  UNION { ?x a rak:0000604 . BIND("representative genomes" AS ?what) }
+  UNION { ?x a rak:0000604 ; rak:2000025 ?l . FILTER(STRSTARTS(?l, "d__Bacteria")) BIND("bacterial genomes" AS ?what) }
+  UNION { ?x a rak:0000604 ; rak:2000025 ?l . FILTER(STRSTARTS(?l, "d__Archaea")) BIND("archaeal genomes" AS ?what) }
+  UNION { ?x a rak:0000604 ; rak:2000109 ?s . BIND(CONCAT("chimerism screen ", ?s) AS ?what) }
+  UNION { ?x a rak:0000604 ; rak:2000108 "high" . BIND("MIMAG high-quality genomes" AS ?what) }
+} GROUP BY ?what ORDER BY ?what
