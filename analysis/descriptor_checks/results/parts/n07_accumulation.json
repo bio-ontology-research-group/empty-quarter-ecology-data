@@ -1,0 +1,189 @@
+{
+ "item": "n07_accumulation",
+ "sources": [
+  "metadata/cohorts/cohort_product_manifest.json",
+  "metadata/cohorts/shotgun_cohort_accounting.tsv",
+  "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+  "metadata/metagenome/canonical/refined_representatives.tsv"
+ ],
+ "entries": {
+  "relabund_matrix": {
+   "path": "<external:sample_by_mag_coverm_relative_abundance.npz>",
+   "sha256": "7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110"
+  },
+  "accumulation_core_546": {
+   "libraries": 546,
+   "species_detected": 5428,
+   "never_detected": 10,
+   "detected_in_exactly_one_library": 169,
+   "detected_at_exactly_one_site": 295,
+   "detected_in_exactly_one_campaign": 300,
+   "detected_in_every_campaign": 2990,
+   "median_libraries_per_detected_species": 36.0,
+   "species_detected_by_campaign": {
+    "1": 5059,
+    "2": 3247,
+    "3": 4789,
+    "4": 4586,
+    "5": 4834
+   },
+   "libraries_by_campaign": {
+    "1": 206,
+    "2": 37,
+    "3": 127,
+    "4": 85,
+    "5": 91
+   },
+   "assembled_campaign_by_campaigns_detected": {
+    "1": {
+     "0": 10,
+     "1": 110,
+     "2": 146,
+     "3": 258,
+     "4": 526,
+     "5": 1115
+    },
+    "2": {
+     "0": 0,
+     "1": 7,
+     "2": 12,
+     "3": 16,
+     "4": 32,
+     "5": 260
+    },
+    "3": {
+     "0": 0,
+     "1": 63,
+     "2": 78,
+     "3": 93,
+     "4": 237,
+     "5": 795
+    },
+    "4": {
+     "0": 0,
+     "1": 25,
+     "2": 24,
+     "3": 69,
+     "4": 113,
+     "5": 258
+    },
+    "5": {
+     "0": 0,
+     "1": 95,
+     "2": 97,
+     "3": 137,
+     "4": 300,
+     "5": 562
+    }
+   },
+   "representatives_assembled_by_campaign": {
+    "1": 2165,
+    "2": 327,
+    "3": 1266,
+    "4": 489,
+    "5": 1191
+   },
+   "detected_in_every_campaign_by_assembled_campaign": {
+    "1": 1115,
+    "2": 260,
+    "3": 795,
+    "4": 258,
+    "5": 562
+   },
+   "detected_in_campaign_of_assembly": 5423,
+   "random_order_at_n": {
+    "50": 4414.8,
+    "100": 4849.27,
+    "200": 5165.99,
+    "300": 5293.84,
+    "400": 5364.76,
+    "500": 5409.61,
+    "546": 5428.0
+   },
+   "random_order_last_50_libraries_add_mean": 20.11,
+   "campaign_order_after_each_campaign_mean": {
+    "1": 5059.0,
+    "2": 5114.0,
+    "3": 5266.0,
+    "4": 5333.0,
+    "5": 5428.0
+   }
+  },
+  "accumulation_all_551": {
+   "libraries": 551,
+   "species_detected": 5438,
+   "never_detected": 0,
+   "detected_in_exactly_one_library": 164,
+   "detected_at_exactly_one_site": 289,
+   "detected_in_exactly_one_campaign": 304,
+   "detected_in_every_campaign": 2990,
+   "median_libraries_per_detected_species": 36.0,
+   "species_detected_by_campaign": {
+    "1": 5086,
+    "2": 3247,
+    "3": 4789,
+    "4": 4586,
+    "5": 4834
+   },
+   "libraries_by_campaign": {
+    "1": 210,
+    "2": 37,
+    "3": 128,
+    "4": 85,
+    "5": 91
+   },
+   "assembled_campaign_by_campaigns_detected": {
+    "1": {
+     "1": 117,
+     "2": 147,
+     "3": 260,
+     "4": 526,
+     "5": 1115
+    },
+    "2": {
+     "1": 7,
+     "2": 11,
+     "3": 17,
+     "4": 32,
+     "5": 260
+    },
+    "3": {
+     "1": 63,
+     "2": 76,
+     "3": 92,
+     "4": 240,
+     "5": 795
+    },
+    "4": {
+     "1": 25,
+     "2": 24,
+     "3": 69,
+     "4": 113,
+     "5": 258
+    },
+    "5": {
+     "1": 92,
+     "2": 98,
+     "3": 138,
+     "4": 301,
+     "5": 562
+    }
+   },
+   "representatives_assembled_by_campaign": {
+    "1": 2165,
+    "2": 327,
+    "3": 1266,
+    "4": 489,
+    "5": 1191
+   },
+   "detected_in_every_campaign_by_assembled_campaign": {
+    "1": 1115,
+    "2": 260,
+    "3": 795,
+    "4": 258,
+    "5": 562
+   },
+   "detected_in_campaign_of_assembly": 5438
+  }
+ }
+}

@@ -1,0 +1,54 @@
+assay	campaign	control	role	sequenced	deposited_ENA	in_canonical_table	reads	expected_genera_recovered	note	in_relabund_matrix_rows	in_outcomes_table
+16S	1	e0323_Ctrl_1_Trip1	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	1	e0553_Ctrl_2	positive standard	True	False	False	294992.0	3 of 7			True
+16S	1	e0554_Ctrl_3	positive standard	True	False	False	184826.0	2 of 7			True
+16S	1	e0555_PCR_Ctrl_Trip1	PCR blank / no-template control	True	False	False					False
+16S	2	e0870_Neg_Ctrl_1_Trip2	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	2	e0871_Neg_Ctrl_2_Trip2	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	2	e0872_TMC1	positive standard	True	False	False	57214.0	7 of 7			True
+16S	2	e0874_Positive	positive standard	True	False	False	113753.0	0 of 7			True
+16S	2	e0875_NTC_2	PCR blank / no-template control	True	False	False					False
+16S	1	e0929_Extraction_Ctrl_Pro_Trip1	extraction blank	True	False	False					True
+16S	3	e8294_FPosCtrl1	positive standard	True	False	False	151408.0	1 of 8			True
+16S	3	e8649_NegCtrl3	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	3	e8661_FPosCtrl2	positive standard	True	False	False	187278.0	8 of 8			True
+16S	3	e8667_PCRCtrl	PCR blank / no-template control	True	False	False					False
+16S	3	e8672_FNegCtrl1	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	3	e8676_FNegCtrl2	negative (UV-treated soil or unresolved)	True	False	False					False
+16S	3	e8665_FPosCtrl3	positive standard	True	False	False	375077.0	8 of 8			True
+16S	4	Trip4_EB	extraction blank	True	False	False					True
+16S	4	Trip4_EB1	extraction blank	True	False	False					True
+16S	4	Trip4_EB2	extraction blank	True	False	False					True
+16S	4	Trip4_EB3	extraction blank	True	False	False					True
+16S	4	Trip4_EB4	extraction blank	True	False	False					True
+16S	4	Trip4_EB5	extraction blank	True	False	False					True
+16S	5	EB1	extraction blank	True	True	True					True
+16S	5	EB10	extraction blank	True	True	True					True
+16S	5	EB11	extraction blank	True	True	True					True
+16S	5	EB12	extraction blank	True	True	True					True
+16S	5	EB13	extraction blank	True	True	True					True
+16S	5	EB14	extraction blank	True	True	True					True
+16S	5	EB15	extraction blank	True	True	True					True
+16S	5	EB16	extraction blank	True	True	True					True
+16S	5	EB17	extraction blank	True	True	True					True
+16S	5	EB18	extraction blank	True	True	True					True
+16S	5	EB2	extraction blank	True	True	True					True
+16S	5	EB3	extraction blank	True	True	True					True
+16S	5	EB4	extraction blank	True	True	True					True
+16S	5	EB5	extraction blank	True	True	True					True
+16S	5	EB6	extraction blank	True	True	True					True
+16S	5	EB7	extraction blank	True	True	True					True
+16S	5	EB8	extraction blank	True	True	True					True
+16S	5	EB9	extraction blank	True	True	True					True
+16S	5	Negative1	PCR blank / no-template control	True	True	True					True
+16S	5	Negative2	PCR blank / no-template control	True	True	True					True
+16S	5	Negative4	PCR blank / no-template control	True	True	True					True
+16S	5	Negative5	PCR blank / no-template control	True	True	True					True
+16S	5	Negative6	PCR blank / no-template control	True	True	True					True
+16S	5	Negative7	PCR blank / no-template control	True	True	True					True
+16S	2	T_Neg_Ctrl1	negative (deposited label)	True	True	False			ENA run ERR16061177; no identifier link to e0870/e0871 Neg_Ctrl_1/2_Trip2 in the package		False
+16S	2	T_Neg_Ctrl2	negative (deposited label)	True	True	False			ENA run ERR16061178; no identifier link to e0870/e0871 Neg_Ctrl_1/2_Trip2 in the package		False
+shotgun	4 (run HCV25DSXY)	SPositive	positive (product not recorded)	True	False	False	2000000.0		read pairs analysed (subsample)	True	True
+shotgun	4 (run HCV25DSXY)	SNTC	PCR blank / no-template control	True	False	False	167595.0		read pairs analysed (subsample)	True	True
+shotgun	X run 10 (Trips 1 and 4)	P34	positive (product not recorded)	True	False	False	2000000.0		read pairs analysed (subsample)	True	True
+shotgun	5	T5pos	positive standard	True	False	False	2000000.0		read pairs analysed (subsample)	False	True

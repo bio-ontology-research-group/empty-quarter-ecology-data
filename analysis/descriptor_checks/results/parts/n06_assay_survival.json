@@ -1,0 +1,123 @@
+{
+ "item": "n06_assay_survival",
+ "sources": [
+  "<external:specimen_assay_outcomes.tsv>",
+  "evidence/release/sample_ledger.tsv",
+  "metadata/cohorts/shotgun_cohort_accounting.tsv",
+  "metadata/cohorts/source/included_samples_1186.tsv",
+  "metadata/geochemistry/xrf_lab_table_filtered.tsv",
+  "metadata/geochemistry/xrf_lab_table_trips1-4.tsv",
+  "metadata/ph/ph_accepted_measurements.tsv",
+  "metadata/samples/ph/versions/EQ-PH-SHARED-v1.0.1/trip4_specimen_reconciliation.tsv"
+ ],
+ "entries": {
+  "assay_survival_totals": {
+   "campaign": "All",
+   "compartment": "All",
+   "collected": 2232,
+   "extract_catalogue": 1615,
+   "extract_lab_records": 1850,
+   "amplicon": 1186,
+   "shotgun": 547,
+   "ph": 712,
+   "xrf_lab": 725,
+   "amplicon_and_shotgun": 442,
+   "amplicon_shotgun_ph": 212,
+   "amplicon_shotgun_ph_xrf": 111
+  },
+  "assay_survival_by_campaign": {
+   "1": {
+    "campaign": 1,
+    "compartment": "All",
+    "collected": 540,
+    "extract_catalogue": 507,
+    "extract_lab_records": 531,
+    "amplicon": 315,
+    "shotgun": 206,
+    "ph": 157,
+    "xrf_lab": 175,
+    "amplicon_and_shotgun": 139,
+    "amplicon_shotgun_ph": 67,
+    "amplicon_shotgun_ph_xrf": 25
+   },
+   "2": {
+    "campaign": 2,
+    "compartment": "All",
+    "collected": 72,
+    "extract_catalogue": 63,
+    "extract_lab_records": 71,
+    "amplicon": 24,
+    "shotgun": 37,
+    "ph": 23,
+    "xrf_lab": 24,
+    "amplicon_and_shotgun": 17,
+    "amplicon_shotgun_ph": 15,
+    "amplicon_shotgun_ph_xrf": 7
+   },
+   "3": {
+    "campaign": 3,
+    "compartment": "All",
+    "collected": 540,
+    "extract_catalogue": 534,
+    "extract_lab_records": 534,
+    "amplicon": 450,
+    "shotgun": 128,
+    "ph": 156,
+    "xrf_lab": 169,
+    "amplicon_and_shotgun": 114,
+    "amplicon_shotgun_ph": 41,
+    "amplicon_shotgun_ph_xrf": 31
+   },
+   "4": {
+    "campaign": 4,
+    "compartment": "All",
+    "collected": 540,
+    "extract_catalogue": 185,
+    "extract_lab_records": 180,
+    "amplicon": 177,
+    "shotgun": 85,
+    "ph": 156,
+    "xrf_lab": 179,
+    "amplicon_and_shotgun": 83,
+    "amplicon_shotgun_ph": 0,
+    "amplicon_shotgun_ph_xrf": 0
+   },
+   "5": {
+    "campaign": 5,
+    "compartment": "All",
+    "collected": 540,
+    "extract_catalogue": 326,
+    "extract_lab_records": 534,
+    "amplicon": 220,
+    "shotgun": 91,
+    "ph": 220,
+    "xrf_lab": 178,
+    "amplicon_and_shotgun": 89,
+    "amplicon_shotgun_ph": 89,
+    "amplicon_shotgun_ph_xrf": 48
+   },
+   "All": {
+    "campaign": "All",
+    "compartment": "All",
+    "collected": 2232,
+    "extract_catalogue": 1615,
+    "extract_lab_records": 1850,
+    "amplicon": 1186,
+    "shotgun": 547,
+    "ph": 712,
+    "xrf_lab": 725,
+    "amplicon_and_shotgun": 442,
+    "amplicon_shotgun_ph": 212,
+    "amplicon_shotgun_ph_xrf": 111
+   }
+  },
+  "specimens_outside_primary_set": {
+   "ph": 0,
+   "xrf_lab": 0,
+   "amplicon": 0
+  },
+  "ph_trip4_rule": "Trip 4 pH from trip4_specimen_reconciliation.tsv (confirmed replicate 2, ADMITTED_MEASUREMENT)",
+  "site_campaign_compartment_cells": 744,
+  "cells_with_all_four_assays": 351
+ }
+}

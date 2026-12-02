@@ -1,0 +1,19 @@
+assay	campaign	role	sequenced	deposited_ENA	in_canonical_table	in_outcomes_table	controls
+16S	1	PCR blank / no-template control	1	0	0	0	e0555_PCR_Ctrl_Trip1
+16S	1	extraction blank	1	0	0	1	e0929_Extraction_Ctrl_Pro_Trip1
+16S	1	negative (UV-treated soil or unresolved)	1	0	0	0	e0323_Ctrl_1_Trip1
+16S	1	positive standard	2	0	0	2	e0553_Ctrl_2, e0554_Ctrl_3
+16S	2	PCR blank / no-template control	1	0	0	0	e0875_NTC_2
+16S	2	negative (UV-treated soil or unresolved)	2	0	0	0	e0870_Neg_Ctrl_1_Trip2, e0871_Neg_Ctrl_2_Trip2
+16S	2	negative (deposited label)	2	2	0	0	T_Neg_Ctrl1, T_Neg_Ctrl2
+16S	2	positive standard	2	0	0	2	e0872_TMC1, e0874_Positive
+16S	3	PCR blank / no-template control	1	0	0	0	e8667_PCRCtrl
+16S	3	negative (UV-treated soil or unresolved)	3	0	0	0	e8649_NegCtrl3, e8672_FNegCtrl1, e8676_FNegCtrl2
+16S	3	positive standard	3	0	0	3	e8294_FPosCtrl1, e8661_FPosCtrl2, e8665_FPosCtrl3
+16S	4	extraction blank	6	0	0	6	Trip4_EB, Trip4_EB1, Trip4_EB2, Trip4_EB3, Trip4_EB4, Trip4_EB5
+16S	5	PCR blank / no-template control	6	6	6	6	Negative1, Negative2, Negative4, Negative5, Negative6, Negative7
+16S	5	extraction blank	18	18	18	18	EB1, EB10, EB11, EB12, EB13, EB14, EB15, EB16, EB17, EB18, EB2, EB3, EB4, EB5, EB6, EB7, EB8, EB9
+shotgun	4 (run HCV25DSXY)	PCR blank / no-template control	1	0	0	1	SNTC
+shotgun	4 (run HCV25DSXY)	positive (product not recorded)	1	0	0	1	SPositive
+shotgun	5	positive standard	1	0	0	1	T5pos
+shotgun	X run 10 (Trips 1 and 4)	positive (product not recorded)	1	0	0	1	P34

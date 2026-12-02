@@ -1,0 +1,162 @@
+{
+ "item": "n01_genome_quality",
+ "sources": [
+  "metadata/cohorts/mimag_quality_boundary.tsv",
+  "metadata/metagenome/canonical/genome_quality_flags.tsv",
+  "metadata/metagenome/canonical/gunc_progenomes3.tsv",
+  "metadata/metagenome/canonical/refined_representatives.tsv"
+ ],
+ "entries": {
+  "gunc_all_bins": {
+   "bins": 12434,
+   "pass": 9597,
+   "flagged": 2300,
+   "unscored": 537
+  },
+  "gunc_representatives": {
+   "representatives": 5438,
+   "pass": 4319,
+   "flagged": 837,
+   "unscored": 282
+  },
+  "reps_completeness_gt90": {
+   "n": 2673,
+   "pass": 2348,
+   "flagged": 196,
+   "unscored": 129,
+   "predicate": "Completeness > 90"
+  },
+  "reps_completeness_ge90": {
+   "n": 2675,
+   "pass": 2350,
+   "flagged": 196,
+   "unscored": 129,
+   "predicate": "Completeness >= 90"
+  },
+  "pass_compl_ge90_contam_lt5": {
+   "pass": 2003,
+   "pass_excluding_lab_contaminant": 2002,
+   "all_gunc_statuses": 2258,
+   "status_pass": 2003,
+   "status_flagged": 150,
+   "status_unscored": 105
+  },
+  "pass_compl_gt90_contam_lt5": {
+   "pass": 2001,
+   "pass_excluding_lab_contaminant": 2000,
+   "all_gunc_statuses": 2256,
+   "status_pass": 2001,
+   "status_flagged": 150,
+   "status_unscored": 105
+  },
+  "pass_compl_ge90_contam_le5": {
+   "pass": 2003,
+   "pass_excluding_lab_contaminant": 2002,
+   "all_gunc_statuses": 2259,
+   "status_pass": 2003,
+   "status_flagged": 151,
+   "status_unscored": 105
+  },
+  "pass_compl_gt90_contam_le5": {
+   "pass": 2001,
+   "pass_excluding_lab_contaminant": 2000,
+   "all_gunc_statuses": 2257,
+   "status_pass": 2001,
+   "status_flagged": 151,
+   "status_unscored": 105
+  },
+  "probable_laboratory_contaminant": [
+   {
+    "mag": "V42PRr2__single_SemiBin_33",
+    "Completeness": 94.17,
+    "Contamination": 1.52,
+    "gunc_status": "pass"
+   }
+  ],
+  "mimag_strict_tier_by_gunc": {
+   "below-medium": {
+    "flagged": 0,
+    "pass": 1,
+    "unscored": 0
+   },
+   "high": {
+    "flagged": 5,
+    "pass": 103,
+    "unscored": 18
+   },
+   "medium": {
+    "flagged": 832,
+    "pass": 4215,
+    "unscored": 264
+   }
+  },
+  "mimag_strict_tier_counts": {
+   "medium": 5311,
+   "high": 126,
+   "below-medium": 1
+  },
+  "medians_by_gunc_status": {
+   "all": {
+    "n": 5438,
+    "completeness_pct_median": 89.8,
+    "completeness_pct_q1": 79.0825,
+    "completeness_pct_q3": 96.0,
+    "contamination_pct_median": 3.04,
+    "contamination_pct_q1": 1.49,
+    "contamination_pct_q3": 4.87,
+    "contigs_median": 319.0,
+    "contigs_q1": 159.0,
+    "contigs_q3": 609.75,
+    "genome_size_mb_median": 3.447297,
+    "genome_size_mb_q1": 2.707792,
+    "genome_size_mb_q3": 4.539152
+   },
+   "pass": {
+    "n": 4319,
+    "completeness_pct_median": 91.34,
+    "completeness_pct_q1": 82.195,
+    "completeness_pct_q3": 96.57,
+    "contamination_pct_median": 2.87,
+    "contamination_pct_q1": 1.39,
+    "contamination_pct_q3": 4.7,
+    "contigs_median": 283.0,
+    "contigs_q1": 146.0,
+    "contigs_q3": 509.0,
+    "genome_size_mb_median": 3.578013,
+    "genome_size_mb_q1": 2.82692,
+    "genome_size_mb_q3": 4.72416
+   },
+   "flagged": {
+    "n": 837,
+    "completeness_pct_median": 78.21,
+    "completeness_pct_q1": 66.46,
+    "completeness_pct_q3": 89.41,
+    "contamination_pct_median": 3.84,
+    "contamination_pct_q1": 2.24,
+    "contamination_pct_q3": 5.67,
+    "contigs_median": 637.0,
+    "contigs_q1": 345.0,
+    "contigs_q3": 1041.0,
+    "genome_size_mb_median": 2.996756,
+    "genome_size_mb_q1": 2.291488,
+    "genome_size_mb_q3": 3.868312
+   },
+   "unscored": {
+    "n": 282,
+    "completeness_pct_median": 88.56,
+    "completeness_pct_q1": 74.805,
+    "completeness_pct_q3": 94.5725,
+    "contamination_pct_median": 3.115,
+    "contamination_pct_q1": 1.6125,
+    "contamination_pct_q3": 5.1775,
+    "contigs_median": 322.5,
+    "contigs_q1": 148.75,
+    "contigs_q3": 751.5,
+    "genome_size_mb_median": 2.866111,
+    "genome_size_mb_q1": 1.724463,
+    "genome_size_mb_q3": 4.432377
+   }
+  },
+  "predicate_note": "Completeness and contamination are CheckM2 values of refined_representatives.tsv (identical in mimag_quality_boundary.tsv and the legacy analytical table). 'more than 90%' and 'at least 90%' differ by 2 genomes (both GUNC pass)."
+ }
+}

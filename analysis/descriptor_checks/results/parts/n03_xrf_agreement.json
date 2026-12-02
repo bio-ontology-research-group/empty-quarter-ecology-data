@@ -1,0 +1,69 @@
+{
+ "item": "n03_xrf_agreement",
+ "sources": [
+  "metadata/geochemistry/xrf_field_table.tsv",
+  "metadata/geochemistry/xrf_lab_table_filtered.tsv",
+  "scripts/xrf/audit_xrf_provenance.py"
+ ],
+ "entries": {
+  "xrf_field_lab": {
+   "matched_sites": 58,
+   "shared_element_analytes": 24,
+   "analytes_with_more_than_10_positive_pairs": 12,
+   "median_spearman": 0.211227,
+   "min_spearman": -0.403926,
+   "max_spearman": 0.480602,
+   "per_analyte": {
+    "Ba": {
+     "rho": -0.403926,
+     "n_pairs": 18
+    },
+    "Al": {
+     "rho": -0.090241,
+     "n_pairs": 51
+    },
+    "K": {
+     "rho": -0.081047,
+     "n_pairs": 58
+    },
+    "Sr": {
+     "rho": -0.04936,
+     "n_pairs": 33
+    },
+    "Cr": {
+     "rho": 0.07438,
+     "n_pairs": 13
+    },
+    "Fe": {
+     "rho": 0.157883,
+     "n_pairs": 58
+    },
+    "Ti": {
+     "rho": 0.26457,
+     "n_pairs": 37
+    },
+    "Zr": {
+     "rho": 0.308116,
+     "n_pairs": 32
+    },
+    "Ca": {
+     "rho": 0.327934,
+     "n_pairs": 58
+    },
+    "S": {
+     "rho": 0.385786,
+     "n_pairs": 43
+    },
+    "Mg": {
+     "rho": 0.452536,
+     "n_pairs": 17
+    },
+    "Si": {
+     "rho": 0.480602,
+     "n_pairs": 58
+    }
+   },
+   "note": "rho is Spearman over sites where both the field-session median and the Trip 5 subsurface laboratory value are positive (the published statistic)."
+  }
+ }
+}

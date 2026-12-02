@@ -1,0 +1,13 @@
+campaign	flowcell	instrument_model	kit	runs	libraries
+1	235YJ5LT4	Illumina NovaSeq X	QIAseq	23	23
+1	23J2WMLT4	Illumina NovaSeq X	QIAseq	129	129
+1	HF3FJDSXC	Illumina NovaSeq 6000	NEBNext	49	49
+1	HF3FJDSXC	Illumina NovaSeq 6000	QIAseq	9	9
+2	23J2WMLT4	Illumina NovaSeq X	QIAseq	22	22
+2	HF3FJDSXC	Illumina NovaSeq 6000	QIAseq	15	15
+3	23J2WMLT4	Illumina NovaSeq X	QIAseq	52	52
+3	HF3FJDSXC	Illumina NovaSeq 6000	NEBNext	32	32
+3	HF3FJDSXC	Illumina NovaSeq 6000	QIAseq	47	47
+4	235YJ5LT4	Illumina NovaSeq X	QIAseq	16	16
+4	HCV25DSXY	Illumina NovaSeq 6000	QIAseq	69	69
+5	23J2WMLT4	Illumina NovaSeq X	QIAseq	91	91

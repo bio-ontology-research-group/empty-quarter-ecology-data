@@ -1,0 +1,1602 @@
+{
+ "generated_by": "analysis/descriptor_checks/scripts/run_all.py",
+ "options": {
+  "rel_abund_matrix": true,
+  "lab_derived": true,
+  "manuscript_dir": true
+ },
+ "items": {
+  "n01_genome_quality": {
+   "sources": [
+    "metadata/cohorts/mimag_quality_boundary.tsv",
+    "metadata/metagenome/canonical/genome_quality_flags.tsv",
+    "metadata/metagenome/canonical/gunc_progenomes3.tsv",
+    "metadata/metagenome/canonical/refined_representatives.tsv"
+   ],
+   "entries": {
+    "gunc_all_bins": {
+     "bins": 12434,
+     "pass": 9597,
+     "flagged": 2300,
+     "unscored": 537
+    },
+    "gunc_representatives": {
+     "representatives": 5438,
+     "pass": 4319,
+     "flagged": 837,
+     "unscored": 282
+    },
+    "reps_completeness_gt90": {
+     "n": 2673,
+     "pass": 2348,
+     "flagged": 196,
+     "unscored": 129,
+     "predicate": "Completeness > 90"
+    },
+    "reps_completeness_ge90": {
+     "n": 2675,
+     "pass": 2350,
+     "flagged": 196,
+     "unscored": 129,
+     "predicate": "Completeness >= 90"
+    },
+    "pass_compl_ge90_contam_lt5": {
+     "pass": 2003,
+     "pass_excluding_lab_contaminant": 2002,
+     "all_gunc_statuses": 2258,
+     "status_pass": 2003,
+     "status_flagged": 150,
+     "status_unscored": 105
+    },
+    "pass_compl_gt90_contam_lt5": {
+     "pass": 2001,
+     "pass_excluding_lab_contaminant": 2000,
+     "all_gunc_statuses": 2256,
+     "status_pass": 2001,
+     "status_flagged": 150,
+     "status_unscored": 105
+    },
+    "pass_compl_ge90_contam_le5": {
+     "pass": 2003,
+     "pass_excluding_lab_contaminant": 2002,
+     "all_gunc_statuses": 2259,
+     "status_pass": 2003,
+     "status_flagged": 151,
+     "status_unscored": 105
+    },
+    "pass_compl_gt90_contam_le5": {
+     "pass": 2001,
+     "pass_excluding_lab_contaminant": 2000,
+     "all_gunc_statuses": 2257,
+     "status_pass": 2001,
+     "status_flagged": 151,
+     "status_unscored": 105
+    },
+    "probable_laboratory_contaminant": [
+     {
+      "mag": "V42PRr2__single_SemiBin_33",
+      "Completeness": 94.17,
+      "Contamination": 1.52,
+      "gunc_status": "pass"
+     }
+    ],
+    "mimag_strict_tier_by_gunc": {
+     "below-medium": {
+      "flagged": 0,
+      "pass": 1,
+      "unscored": 0
+     },
+     "high": {
+      "flagged": 5,
+      "pass": 103,
+      "unscored": 18
+     },
+     "medium": {
+      "flagged": 832,
+      "pass": 4215,
+      "unscored": 264
+     }
+    },
+    "mimag_strict_tier_counts": {
+     "medium": 5311,
+     "high": 126,
+     "below-medium": 1
+    },
+    "medians_by_gunc_status": {
+     "all": {
+      "n": 5438,
+      "completeness_pct_median": 89.8,
+      "completeness_pct_q1": 79.0825,
+      "completeness_pct_q3": 96.0,
+      "contamination_pct_median": 3.04,
+      "contamination_pct_q1": 1.49,
+      "contamination_pct_q3": 4.87,
+      "contigs_median": 319.0,
+      "contigs_q1": 159.0,
+      "contigs_q3": 609.75,
+      "genome_size_mb_median": 3.447297,
+      "genome_size_mb_q1": 2.707792,
+      "genome_size_mb_q3": 4.539152
+     },
+     "pass": {
+      "n": 4319,
+      "completeness_pct_median": 91.34,
+      "completeness_pct_q1": 82.195,
+      "completeness_pct_q3": 96.57,
+      "contamination_pct_median": 2.87,
+      "contamination_pct_q1": 1.39,
+      "contamination_pct_q3": 4.7,
+      "contigs_median": 283.0,
+      "contigs_q1": 146.0,
+      "contigs_q3": 509.0,
+      "genome_size_mb_median": 3.578013,
+      "genome_size_mb_q1": 2.82692,
+      "genome_size_mb_q3": 4.72416
+     },
+     "flagged": {
+      "n": 837,
+      "completeness_pct_median": 78.21,
+      "completeness_pct_q1": 66.46,
+      "completeness_pct_q3": 89.41,
+      "contamination_pct_median": 3.84,
+      "contamination_pct_q1": 2.24,
+      "contamination_pct_q3": 5.67,
+      "contigs_median": 637.0,
+      "contigs_q1": 345.0,
+      "contigs_q3": 1041.0,
+      "genome_size_mb_median": 2.996756,
+      "genome_size_mb_q1": 2.291488,
+      "genome_size_mb_q3": 3.868312
+     },
+     "unscored": {
+      "n": 282,
+      "completeness_pct_median": 88.56,
+      "completeness_pct_q1": 74.805,
+      "completeness_pct_q3": 94.5725,
+      "contamination_pct_median": 3.115,
+      "contamination_pct_q1": 1.6125,
+      "contamination_pct_q3": 5.1775,
+      "contigs_median": 322.5,
+      "contigs_q1": 148.75,
+      "contigs_q3": 751.5,
+      "genome_size_mb_median": 2.866111,
+      "genome_size_mb_q1": 1.724463,
+      "genome_size_mb_q3": 4.432377
+     }
+    },
+    "predicate_note": "Completeness and contamination are CheckM2 values of refined_representatives.tsv (identical in mimag_quality_boundary.tsv and the legacy analytical table). 'more than 90%' and 'at least 90%' differ by 2 genomes (both GUNC pass)."
+   }
+  },
+  "n02_read_recruitment": {
+   "sources": [
+    "evidence/round5-20261124/per_library_genome_agreement.tsv",
+    "evidence/round5-20261124/per_library_recruitment.tsv",
+    "metadata/cohorts/cohort_product_manifest.json",
+    "metadata/cohorts/shotgun_cohort_accounting.tsv",
+    "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+    "metadata/metagenome/canonical/genome_quality_flags.tsv"
+   ],
+   "entries": {
+    "recruitment_all_551": {
+     "relative_abundance_product_mapped_pct": {
+      "n": 551,
+      "median": 48.525227,
+      "q1": 40.313343,
+      "q3": 56.646564,
+      "min": 0.0,
+      "max": 92.667925
+     },
+     "bowtie2_overall_alignment_pct": {
+      "n": 551,
+      "median": 45.9,
+      "q1": 36.89,
+      "q3": 53.415,
+      "min": 3.93,
+      "max": 83.84
+     },
+     "bowtie2_reads_ge95id_pct": {
+      "n": 551,
+      "median": 36.98458,
+      "q1": 27.832231,
+      "q3": 45.287829,
+      "min": 2.350514,
+      "max": 78.748493
+     }
+    },
+    "recruitment_nonzero_550": {
+     "relative_abundance_product_mapped_pct": {
+      "n": 550,
+      "median": 48.581387,
+      "q1": 40.363199,
+      "q3": 56.657461,
+      "min": 0.99697,
+      "max": 92.667925
+     },
+     "bowtie2_overall_alignment_pct": {
+      "n": 550,
+      "median": 45.925,
+      "q1": 36.96,
+      "q3": 53.4325,
+      "min": 3.93,
+      "max": 83.84
+     },
+     "bowtie2_reads_ge95id_pct": {
+      "n": 550,
+      "median": 37.055175,
+      "q1": 27.886183,
+      "q3": 45.296578,
+      "min": 2.350514,
+      "max": 78.748493
+     }
+    },
+    "recruitment_core_546": {
+     "relative_abundance_product_mapped_pct": {
+      "n": 546,
+      "median": 48.664815,
+      "q1": 40.436877,
+      "q3": 56.684162,
+      "min": 0.99697,
+      "max": 92.667925
+     },
+     "bowtie2_overall_alignment_pct": {
+      "n": 546,
+      "median": 45.98,
+      "q1": 37.1175,
+      "q3": 53.495,
+      "min": 3.93,
+      "max": 83.84
+     },
+     "bowtie2_reads_ge95id_pct": {
+      "n": 546,
+      "median": 37.16418,
+      "q1": 28.098138,
+      "q3": 45.389719,
+      "min": 2.350514,
+      "max": 78.748493
+     }
+    },
+    "recruitment_read_depth_545": {
+     "relative_abundance_product_mapped_pct": {
+      "n": 545,
+      "median": 48.67605,
+      "q1": 40.545418,
+      "q3": 56.68943,
+      "min": 0.99697,
+      "max": 92.667925
+     },
+     "bowtie2_overall_alignment_pct": {
+      "n": 545,
+      "median": 45.99,
+      "q1": 37.08,
+      "q3": 53.51,
+      "min": 3.93,
+      "max": 83.84
+     },
+     "bowtie2_reads_ge95id_pct": {
+      "n": 545,
+      "median": 37.171394,
+      "q1": 28.089357,
+      "q3": 45.41785,
+      "min": 2.350514,
+      "max": 78.748493
+     }
+    },
+    "recruitment_amplicon_matched_442": {
+     "relative_abundance_product_mapped_pct": {
+      "n": 442,
+      "median": 48.581387,
+      "q1": 40.557653,
+      "q3": 57.004176,
+      "min": 0.99697,
+      "max": 92.667925
+     },
+     "bowtie2_overall_alignment_pct": {
+      "n": 442,
+      "median": 46.12,
+      "q1": 37.99,
+      "q3": 53.6475,
+      "min": 3.93,
+      "max": 83.84
+     },
+     "bowtie2_reads_ge95id_pct": {
+      "n": 442,
+      "median": 37.370724,
+      "q1": 28.474904,
+      "q3": 45.402085,
+      "min": 2.350514,
+      "max": 78.748493
+     }
+    },
+    "recruitment_core546_by_campaign": {
+     "1": {
+      "n": 206,
+      "median_pct": 52.2568,
+      "q1": 45.064453,
+      "q3": 57.391496
+     },
+     "2": {
+      "n": 37,
+      "median_pct": 38.007492,
+      "q1": 33.43773,
+      "q3": 49.944412
+     },
+     "3": {
+      "n": 127,
+      "median_pct": 46.015583,
+      "q1": 34.37304,
+      "q3": 55.997879
+     },
+     "4": {
+      "n": 85,
+      "median_pct": 43.81118,
+      "q1": 37.42356,
+      "q3": 50.330013
+     },
+     "5": {
+      "n": 91,
+      "median_pct": 50.17075,
+      "q1": 45.904166,
+      "q3": 57.943514
+     }
+    },
+    "recruitment_core546_by_compartment": {
+     "Root-adjacent": {
+      "n": 266,
+      "median_pct": 52.897555,
+      "q1": 44.831818,
+      "q3": 59.303495
+     },
+     "Subsurface": {
+      "n": 164,
+      "median_pct": 46.26404,
+      "q1": 38.153495,
+      "q3": 51.86588
+     },
+     "Surface": {
+      "n": 116,
+      "median_pct": 45.746618,
+      "q1": 35.953767,
+      "q3": 51.242169
+     }
+    },
+    "product_difference_551": {
+     "relabund_minus_bowtie2_pp": {
+      "n": 551,
+      "median": 3.610067,
+      "q1": 0.13108,
+      "q3": 6.222543,
+      "min": -34.50296,
+      "max": 39.957925
+     },
+     "relabund_higher_in": 414,
+     "libraries": 551,
+     "spearman_relabund_vs_bowtie2": 0.926848,
+     "relabund_minus_bowtie2ge95_pp_median": 11.341502,
+     "capped_200M_pairs": 7,
+     "platform::NovaSeq 6000": {
+      "n": 218,
+      "diff_median_pp": 1.58166
+     },
+     "platform::NovaSeq 6000;NovaSeq X": {
+      "n": 3,
+      "diff_median_pp": 9.213556
+     },
+     "platform::NovaSeq X": {
+      "n": 330,
+      "diff_median_pp": 4.442732
+     }
+    },
+    "genome_agreement_550": {
+     "libraries": 550,
+     "same_top_genome": 324,
+     "detected_relabund_median": 844.5,
+     "detected_bowtie2_cf10_median": 499.0,
+     "pearson_log_abundance_both_median": 0.915182,
+     "spearman_union_median": 0.824007,
+     "bray_curtis_mapped_median": 0.212695,
+     "detection_jaccard_median": 0.63427
+    },
+    "not_rederivable_locally": [
+     "Per-library Bowtie2 alignment rates, the >=95% identity read counts, the per-genome CoverM 0.6.1 coverage (detected genomes at >=10% covered fraction, log-abundance correlation, Bray-Curtis, top genome) come from the bulk Bowtie2 logs and EQ-COVERM-REFINED-v1.0.0 tables (refined_coverm_profiles.tar.gz, not in the repository); this script recounts the medians from the released per-library tables of evidence/round5-20261124/ but cannot recompute the per-library values themselves."
+    ],
+    "abundance_share_by_gunc_core546_pct_of_mapped": {
+     "pass": {
+      "n": 546,
+      "median": 82.15122,
+      "q1": 78.563372,
+      "q3": 85.624688,
+      "min": 49.500533,
+      "max": 100.0
+     },
+     "flagged": {
+      "n": 546,
+      "median": 15.139724,
+      "q1": 10.870054,
+      "q3": 19.133486,
+      "min": 0.0,
+      "max": 49.675004
+     },
+     "unscored": {
+      "n": 546,
+      "median": 1.612409,
+      "q1": 0.741743,
+      "q3": 3.452253,
+      "min": 0.0,
+      "max": 16.626709
+     }
+    },
+    "relabund_matrix": {
+     "path": "<external:sample_by_mag_coverm_relative_abundance.npz>",
+     "sha256": "7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110",
+     "mag_index_sha256": "73beac74e732db8059830e61bdaed8938030d24a81fc9643b6f56fe4b4f5ebf5"
+    }
+   }
+  },
+  "n03_xrf_agreement": {
+   "sources": [
+    "metadata/geochemistry/xrf_field_table.tsv",
+    "metadata/geochemistry/xrf_lab_table_filtered.tsv",
+    "scripts/xrf/audit_xrf_provenance.py"
+   ],
+   "entries": {
+    "xrf_field_lab": {
+     "matched_sites": 58,
+     "shared_element_analytes": 24,
+     "analytes_with_more_than_10_positive_pairs": 12,
+     "median_spearman": 0.211227,
+     "min_spearman": -0.403926,
+     "max_spearman": 0.480602,
+     "per_analyte": {
+      "Ba": {
+       "rho": -0.403926,
+       "n_pairs": 18
+      },
+      "Al": {
+       "rho": -0.090241,
+       "n_pairs": 51
+      },
+      "K": {
+       "rho": -0.081047,
+       "n_pairs": 58
+      },
+      "Sr": {
+       "rho": -0.04936,
+       "n_pairs": 33
+      },
+      "Cr": {
+       "rho": 0.07438,
+       "n_pairs": 13
+      },
+      "Fe": {
+       "rho": 0.157883,
+       "n_pairs": 58
+      },
+      "Ti": {
+       "rho": 0.26457,
+       "n_pairs": 37
+      },
+      "Zr": {
+       "rho": 0.308116,
+       "n_pairs": 32
+      },
+      "Ca": {
+       "rho": 0.327934,
+       "n_pairs": 58
+      },
+      "S": {
+       "rho": 0.385786,
+       "n_pairs": 43
+      },
+      "Mg": {
+       "rho": 0.452536,
+       "n_pairs": 17
+      },
+      "Si": {
+       "rho": 0.480602,
+       "n_pairs": 58
+      }
+     },
+     "note": "rho is Spearman over sites where both the field-session median and the Trip 5 subsurface laboratory value are positive (the published statistic)."
+    }
+   }
+  },
+  "n04_16s_runs": {
+   "sources": [
+    "<external:amplicon_fastq_headers.tsv>",
+    "evidence/contaminant-screen/removal_fraction_by_sample.tsv",
+    "evidence/controls/source_snapshots/ibex_20250714_16s_samplesheet.tsv",
+    "evidence/controls/source_snapshots/ibex_trip5_16s_samplesheet.tsv",
+    "metadata/cohorts/source/included_samples_1186.tsv"
+   ],
+   "entries": {
+    "runs_all_1271_by_campaign_package_evidence": {
+     "Trip1": {
+      "A: M-25 submission, lane 2": 330,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 0,
+      "All": 330
+     },
+     "Trip2": {
+      "A: M-25 submission, lane 2": 9,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 19,
+      "Trip 5 sheet: M-25 submission, lane 1": 0,
+      "All": 28
+     },
+     "Trip3": {
+      "A: M-25 submission, lane 2": 29,
+      "B: M-23 submission, lane 1": 449,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 0,
+      "All": 478
+     },
+     "Trip4": {
+      "A: M-25 submission, lane 2": 177,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 0,
+      "All": 177
+     },
+     "Trip5": {
+      "A: M-25 submission, lane 2": 0,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 234,
+      "All": 234
+     },
+     "unassigned": {
+      "A: M-25 submission, lane 2": 0,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 24,
+      "All": 24
+     },
+     "All": {
+      "A: M-25 submission, lane 2": 545,
+      "B: M-23 submission, lane 1": 449,
+      "B: no submission prefix, xGen, lane 1": 19,
+      "Trip 5 sheet: M-25 submission, lane 1": 258,
+      "All": 1271
+     }
+    },
+    "runs_1186_by_campaign_cohort_label": {
+     "Trip1": {
+      "JUL_M23": 0,
+      "JUL_M25": 315,
+      "T5_M25": 0,
+      "unknown": 0,
+      "All": 315
+     },
+     "Trip2": {
+      "JUL_M23": 0,
+      "JUL_M25": 9,
+      "T5_M25": 0,
+      "unknown": 15,
+      "All": 24
+     },
+     "Trip3": {
+      "JUL_M23": 425,
+      "JUL_M25": 25,
+      "T5_M25": 0,
+      "unknown": 0,
+      "All": 450
+     },
+     "Trip4": {
+      "JUL_M23": 0,
+      "JUL_M25": 177,
+      "T5_M25": 0,
+      "unknown": 0,
+      "All": 177
+     },
+     "Trip5": {
+      "JUL_M23": 0,
+      "JUL_M25": 0,
+      "T5_M25": 220,
+      "unknown": 0,
+      "All": 220
+     },
+     "All": {
+      "JUL_M23": 425,
+      "JUL_M25": 526,
+      "T5_M25": 220,
+      "unknown": 15,
+      "All": 1186
+     }
+    },
+    "cohort_label_vs_package_run": {
+     "JUL_M23": {
+      "A: M-25 submission, lane 2": 0,
+      "B: M-23 submission, lane 1": 425,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 0
+     },
+     "JUL_M25": {
+      "A: M-25 submission, lane 2": 526,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 0
+     },
+     "T5_M25": {
+      "A: M-25 submission, lane 2": 0,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 0,
+      "Trip 5 sheet: M-25 submission, lane 1": 220
+     },
+     "unknown": {
+      "A: M-25 submission, lane 2": 0,
+      "B: M-23 submission, lane 1": 0,
+      "B: no submission prefix, xGen, lane 1": 15,
+      "Trip 5 sheet: M-25 submission, lane 1": 0
+     }
+    },
+    "flowcell_all_1271_by_campaign": {
+     "Trip1": {
+      "H2JLYDRX7": 330,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 0,
+      "All": 330
+     },
+     "Trip2": {
+      "H2JLYDRX7": 9,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 19,
+      "All": 28
+     },
+     "Trip3": {
+      "H2JLYDRX7": 29,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 449,
+      "All": 478
+     },
+     "Trip4": {
+      "H2JLYDRX7": 177,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 0,
+      "All": 177
+     },
+     "Trip5": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 234,
+      "HVJY5DRX3": 0,
+      "All": 234
+     },
+     "unassigned": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 24,
+      "HVJY5DRX3": 0,
+      "All": 24
+     },
+     "All": {
+      "H2JLYDRX7": 545,
+      "H7L25DRX7": 258,
+      "HVJY5DRX3": 468,
+      "All": 1271
+     }
+    },
+    "flowcell_1186_by_campaign": {
+     "Trip1": {
+      "H2JLYDRX7": 315,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 0,
+      "All": 315
+     },
+     "Trip2": {
+      "H2JLYDRX7": 9,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 15,
+      "All": 24
+     },
+     "Trip3": {
+      "H2JLYDRX7": 25,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 425,
+      "All": 450
+     },
+     "Trip4": {
+      "H2JLYDRX7": 177,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 0,
+      "All": 177
+     },
+     "Trip5": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 220,
+      "HVJY5DRX3": 0,
+      "All": 220
+     },
+     "All": {
+      "H2JLYDRX7": 526,
+      "H7L25DRX7": 220,
+      "HVJY5DRX3": 440,
+      "All": 1186
+     }
+    },
+    "flowcell_by_cohort_label": {
+     "JUL_M23": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 425
+     },
+     "JUL_M25": {
+      "H2JLYDRX7": 526,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 0
+     },
+     "T5_M25": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 220,
+      "HVJY5DRX3": 0
+     },
+     "unknown": {
+      "H2JLYDRX7": 0,
+      "H7L25DRX7": 0,
+      "HVJY5DRX3": 15
+     }
+    },
+    "flowcell_totals_1271": {
+     "H2JLYDRX7": 545,
+     "HVJY5DRX3": 468,
+     "H7L25DRX7": 258
+    },
+    "unknown_label_profiles": {
+     "n": 15,
+     "campaigns": {
+      "Trip2": 15
+     },
+     "profiles": [
+      "e683_T4PRr1",
+      "e695_T6Dr2",
+      "e705_T5PRr1",
+      "e707_T7Dr3",
+      "e717_T6PRr3",
+      "e719_T8Sr3",
+      "e730_T6Dr1",
+      "e734_T5Sr2",
+      "e740_T6Sr3",
+      "e744_T8PRr3",
+      "e753_T4Sr1",
+      "e756_T2PRr3",
+      "e758_T7PRr3",
+      "e767_T1PRr3",
+      "e768_T5Sr1"
+     ],
+     "package_run": {
+      "B: no submission prefix, xGen, lane 1": 15
+     },
+     "flowcell": {
+      "HVJY5DRX3": 15
+     },
+     "explanation": "Profiles named eNNN_ (three digits, no core-lab submission prefix in the raw-file name), so the cohort builder could not parse a run label. The archived IBEX sample sheet puts them in run group B with the M-23 (2023-24 preparation) Trip 3 files, with the same xGen UDI index kit and lane 1."
+    },
+    "trip3_largest_run_share_all_1271": {
+     "B: M-23 submission, lane 1": 449,
+     "A: M-25 submission, lane 2": 29
+    },
+    "trip3_largest_run_share_cohort_1186": {
+     "B: M-23 submission, lane 1": 425,
+     "A: M-25 submission, lane 2": 25
+    }
+   }
+  },
+  "n05_shotgun_runs": {
+   "sources": [
+    "evidence/mag-catalogue-20261024/source/ena_deposit/wgs_runs.tsv",
+    "metadata/cohorts/shotgun_cohort_accounting.tsv",
+    "metadata/metagenome/canonical/library_metadata.tsv"
+   ],
+   "entries": {
+    "runs": {
+     "runs": 554,
+     "libraries": 551,
+     "libraries_with_two_runs": 3,
+     "by_instrument": {
+      "Illumina NovaSeq X": 333,
+      "Illumina NovaSeq 6000": 221
+     },
+     "by_kit": {
+      "QIAseq": 473,
+      "NEBNext": 81
+     },
+     "runs_by_flowcell": {
+      "23J2WMLT4": 294,
+      "HF3FJDSXC": 152,
+      "HCV25DSXY": 69,
+      "235YJ5LT4": 39
+     },
+     "libraries_by_flowcell": {
+      "235YJ5LT4": 39,
+      "23J2WMLT4": 294,
+      "HCV25DSXY": 69,
+      "HF3FJDSXC": 152
+     },
+     "campaigns_by_flowcell": {
+      "235YJ5LT4": [
+       1,
+       4
+      ],
+      "23J2WMLT4": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "HCV25DSXY": [
+       4
+      ],
+      "HF3FJDSXC": [
+       1,
+       2,
+       3
+      ]
+     },
+     "nebnext_campaigns": [
+      1,
+      3
+     ],
+     "nebnext_by_campaign": {
+      "1": 49,
+      "3": 32
+     },
+     "libraries_by_campaign": {
+      "1": 210,
+      "2": 37,
+      "3": 128,
+      "4": 85,
+      "5": 91
+     }
+    },
+    "libraries_on_both_instruments": [
+     "F2Dr1",
+     "F5Sr2",
+     "F9PRr2"
+    ],
+    "core_546": {
+     "libraries": 546,
+     "sites": 59,
+     "site_campaign_visits": 215,
+     "site_campaign_compartment_groups": 410,
+     "compartments": {
+      "Root-adjacent": 266,
+      "Subsurface": 164,
+      "Surface": 116
+     },
+     "libraries_per_group": {
+      "1": 312,
+      "2": 60,
+      "3": 38
+     }
+    },
+    "all_551": {
+     "libraries": 551,
+     "compartments": {
+      "Root-adjacent": 268,
+      "Subsurface": 166,
+      "Surface": 117
+     },
+     "site_campaign_visits": 217,
+     "site_codes": 61,
+     "by_campaign": {
+      "1": 210,
+      "2": 37,
+      "3": 128,
+      "4": 85,
+      "5": 91
+     }
+    },
+    "primary_site_547": {
+     "libraries": 547,
+     "compartments": {
+      "Root-adjacent": 266,
+      "Subsurface": 165,
+      "Surface": 116
+     }
+    }
+   }
+  },
+  "n06_assay_survival": {
+   "sources": [
+    "<external:specimen_assay_outcomes.tsv>",
+    "evidence/release/sample_ledger.tsv",
+    "metadata/cohorts/shotgun_cohort_accounting.tsv",
+    "metadata/cohorts/source/included_samples_1186.tsv",
+    "metadata/geochemistry/xrf_lab_table_filtered.tsv",
+    "metadata/geochemistry/xrf_lab_table_trips1-4.tsv",
+    "metadata/ph/ph_accepted_measurements.tsv",
+    "metadata/samples/ph/versions/EQ-PH-SHARED-v1.0.1/trip4_specimen_reconciliation.tsv"
+   ],
+   "entries": {
+    "assay_survival_totals": {
+     "campaign": "All",
+     "compartment": "All",
+     "collected": 2232,
+     "extract_catalogue": 1615,
+     "extract_lab_records": 1850,
+     "amplicon": 1186,
+     "shotgun": 547,
+     "ph": 712,
+     "xrf_lab": 725,
+     "amplicon_and_shotgun": 442,
+     "amplicon_shotgun_ph": 212,
+     "amplicon_shotgun_ph_xrf": 111
+    },
+    "assay_survival_by_campaign": {
+     "1": {
+      "campaign": 1,
+      "compartment": "All",
+      "collected": 540,
+      "extract_catalogue": 507,
+      "extract_lab_records": 531,
+      "amplicon": 315,
+      "shotgun": 206,
+      "ph": 157,
+      "xrf_lab": 175,
+      "amplicon_and_shotgun": 139,
+      "amplicon_shotgun_ph": 67,
+      "amplicon_shotgun_ph_xrf": 25
+     },
+     "2": {
+      "campaign": 2,
+      "compartment": "All",
+      "collected": 72,
+      "extract_catalogue": 63,
+      "extract_lab_records": 71,
+      "amplicon": 24,
+      "shotgun": 37,
+      "ph": 23,
+      "xrf_lab": 24,
+      "amplicon_and_shotgun": 17,
+      "amplicon_shotgun_ph": 15,
+      "amplicon_shotgun_ph_xrf": 7
+     },
+     "3": {
+      "campaign": 3,
+      "compartment": "All",
+      "collected": 540,
+      "extract_catalogue": 534,
+      "extract_lab_records": 534,
+      "amplicon": 450,
+      "shotgun": 128,
+      "ph": 156,
+      "xrf_lab": 169,
+      "amplicon_and_shotgun": 114,
+      "amplicon_shotgun_ph": 41,
+      "amplicon_shotgun_ph_xrf": 31
+     },
+     "4": {
+      "campaign": 4,
+      "compartment": "All",
+      "collected": 540,
+      "extract_catalogue": 185,
+      "extract_lab_records": 180,
+      "amplicon": 177,
+      "shotgun": 85,
+      "ph": 156,
+      "xrf_lab": 179,
+      "amplicon_and_shotgun": 83,
+      "amplicon_shotgun_ph": 0,
+      "amplicon_shotgun_ph_xrf": 0
+     },
+     "5": {
+      "campaign": 5,
+      "compartment": "All",
+      "collected": 540,
+      "extract_catalogue": 326,
+      "extract_lab_records": 534,
+      "amplicon": 220,
+      "shotgun": 91,
+      "ph": 220,
+      "xrf_lab": 178,
+      "amplicon_and_shotgun": 89,
+      "amplicon_shotgun_ph": 89,
+      "amplicon_shotgun_ph_xrf": 48
+     },
+     "All": {
+      "campaign": "All",
+      "compartment": "All",
+      "collected": 2232,
+      "extract_catalogue": 1615,
+      "extract_lab_records": 1850,
+      "amplicon": 1186,
+      "shotgun": 547,
+      "ph": 712,
+      "xrf_lab": 725,
+      "amplicon_and_shotgun": 442,
+      "amplicon_shotgun_ph": 212,
+      "amplicon_shotgun_ph_xrf": 111
+     }
+    },
+    "specimens_outside_primary_set": {
+     "ph": 0,
+     "xrf_lab": 0,
+     "amplicon": 0
+    },
+    "ph_trip4_rule": "Trip 4 pH from trip4_specimen_reconciliation.tsv (confirmed replicate 2, ADMITTED_MEASUREMENT)",
+    "site_campaign_compartment_cells": 744,
+    "cells_with_all_four_assays": 351
+   }
+  },
+  "n07_accumulation": {
+   "sources": [
+    "metadata/cohorts/cohort_product_manifest.json",
+    "metadata/cohorts/shotgun_cohort_accounting.tsv",
+    "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+    "metadata/metagenome/canonical/refined_representatives.tsv"
+   ],
+   "entries": {
+    "relabund_matrix": {
+     "path": "<external:sample_by_mag_coverm_relative_abundance.npz>",
+     "sha256": "7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110"
+    },
+    "accumulation_core_546": {
+     "libraries": 546,
+     "species_detected": 5428,
+     "never_detected": 10,
+     "detected_in_exactly_one_library": 169,
+     "detected_at_exactly_one_site": 295,
+     "detected_in_exactly_one_campaign": 300,
+     "detected_in_every_campaign": 2990,
+     "median_libraries_per_detected_species": 36.0,
+     "species_detected_by_campaign": {
+      "1": 5059,
+      "2": 3247,
+      "3": 4789,
+      "4": 4586,
+      "5": 4834
+     },
+     "libraries_by_campaign": {
+      "1": 206,
+      "2": 37,
+      "3": 127,
+      "4": 85,
+      "5": 91
+     },
+     "assembled_campaign_by_campaigns_detected": {
+      "1": {
+       "0": 10,
+       "1": 110,
+       "2": 146,
+       "3": 258,
+       "4": 526,
+       "5": 1115
+      },
+      "2": {
+       "0": 0,
+       "1": 7,
+       "2": 12,
+       "3": 16,
+       "4": 32,
+       "5": 260
+      },
+      "3": {
+       "0": 0,
+       "1": 63,
+       "2": 78,
+       "3": 93,
+       "4": 237,
+       "5": 795
+      },
+      "4": {
+       "0": 0,
+       "1": 25,
+       "2": 24,
+       "3": 69,
+       "4": 113,
+       "5": 258
+      },
+      "5": {
+       "0": 0,
+       "1": 95,
+       "2": 97,
+       "3": 137,
+       "4": 300,
+       "5": 562
+      }
+     },
+     "representatives_assembled_by_campaign": {
+      "1": 2165,
+      "2": 327,
+      "3": 1266,
+      "4": 489,
+      "5": 1191
+     },
+     "detected_in_every_campaign_by_assembled_campaign": {
+      "1": 1115,
+      "2": 260,
+      "3": 795,
+      "4": 258,
+      "5": 562
+     },
+     "detected_in_campaign_of_assembly": 5423,
+     "random_order_at_n": {
+      "50": 4414.8,
+      "100": 4849.27,
+      "200": 5165.99,
+      "300": 5293.84,
+      "400": 5364.76,
+      "500": 5409.61,
+      "546": 5428.0
+     },
+     "random_order_last_50_libraries_add_mean": 20.11,
+     "campaign_order_after_each_campaign_mean": {
+      "1": 5059.0,
+      "2": 5114.0,
+      "3": 5266.0,
+      "4": 5333.0,
+      "5": 5428.0
+     }
+    },
+    "accumulation_all_551": {
+     "libraries": 551,
+     "species_detected": 5438,
+     "never_detected": 0,
+     "detected_in_exactly_one_library": 164,
+     "detected_at_exactly_one_site": 289,
+     "detected_in_exactly_one_campaign": 304,
+     "detected_in_every_campaign": 2990,
+     "median_libraries_per_detected_species": 36.0,
+     "species_detected_by_campaign": {
+      "1": 5086,
+      "2": 3247,
+      "3": 4789,
+      "4": 4586,
+      "5": 4834
+     },
+     "libraries_by_campaign": {
+      "1": 210,
+      "2": 37,
+      "3": 128,
+      "4": 85,
+      "5": 91
+     },
+     "assembled_campaign_by_campaigns_detected": {
+      "1": {
+       "1": 117,
+       "2": 147,
+       "3": 260,
+       "4": 526,
+       "5": 1115
+      },
+      "2": {
+       "1": 7,
+       "2": 11,
+       "3": 17,
+       "4": 32,
+       "5": 260
+      },
+      "3": {
+       "1": 63,
+       "2": 76,
+       "3": 92,
+       "4": 240,
+       "5": 795
+      },
+      "4": {
+       "1": 25,
+       "2": 24,
+       "3": 69,
+       "4": 113,
+       "5": 258
+      },
+      "5": {
+       "1": 92,
+       "2": 98,
+       "3": 138,
+       "4": 301,
+       "5": 562
+      }
+     },
+     "representatives_assembled_by_campaign": {
+      "1": 2165,
+      "2": 327,
+      "3": 1266,
+      "4": 489,
+      "5": 1191
+     },
+     "detected_in_every_campaign_by_assembled_campaign": {
+      "1": 1115,
+      "2": 260,
+      "3": 795,
+      "4": 258,
+      "5": 562
+     },
+     "detected_in_campaign_of_assembly": 5438
+    }
+   }
+  },
+  "n08_taxonomic_novelty": {
+   "sources": [
+    "metadata/metagenome/canonical/refined_representatives.tsv"
+   ],
+   "entries": {
+    "taxonomic_novelty": {
+     "All::phylum": {
+      "unnamed": 0,
+      "of": 5438,
+      "pct": 0.0,
+      "distinct_named": 51,
+      "named_with_placeholder": 10,
+      "without_latin_name": 10
+     },
+     "All::class": {
+      "unnamed": 0,
+      "of": 5438,
+      "pct": 0.0,
+      "distinct_named": 111,
+      "named_with_placeholder": 570,
+      "without_latin_name": 570
+     },
+     "All::order": {
+      "unnamed": 11,
+      "of": 5438,
+      "pct": 0.2,
+      "distinct_named": 280,
+      "named_with_placeholder": 823,
+      "without_latin_name": 834
+     },
+     "All::family": {
+      "unnamed": 153,
+      "of": 5438,
+      "pct": 2.8,
+      "distinct_named": 597,
+      "named_with_placeholder": 1664,
+      "without_latin_name": 1817
+     },
+     "All::genus": {
+      "unnamed": 1496,
+      "of": 5438,
+      "pct": 27.5,
+      "distinct_named": 1303,
+      "named_with_placeholder": 1912,
+      "without_latin_name": 3408
+     },
+     "All::species": {
+      "unnamed": 5251,
+      "of": 5438,
+      "pct": 96.6,
+      "distinct_named": 184,
+      "named_with_placeholder": 65,
+      "without_latin_name": 5316
+     },
+     "Archaea::phylum": {
+      "unnamed": 0,
+      "of": 591,
+      "pct": 0.0,
+      "distinct_named": 8,
+      "named_with_placeholder": 4,
+      "without_latin_name": 4
+     },
+     "Archaea::class": {
+      "unnamed": 0,
+      "of": 591,
+      "pct": 0.0,
+      "distinct_named": 10,
+      "named_with_placeholder": 240,
+      "without_latin_name": 240
+     },
+     "Archaea::order": {
+      "unnamed": 2,
+      "of": 591,
+      "pct": 0.3,
+      "distinct_named": 12,
+      "named_with_placeholder": 242,
+      "without_latin_name": 244
+     },
+     "Archaea::family": {
+      "unnamed": 14,
+      "of": 591,
+      "pct": 2.4,
+      "distinct_named": 35,
+      "named_with_placeholder": 253,
+      "without_latin_name": 267
+     },
+     "Archaea::genus": {
+      "unnamed": 222,
+      "of": 591,
+      "pct": 37.6,
+      "distinct_named": 105,
+      "named_with_placeholder": 163,
+      "without_latin_name": 385
+     },
+     "Archaea::species": {
+      "unnamed": 576,
+      "of": 591,
+      "pct": 97.5,
+      "distinct_named": 15,
+      "named_with_placeholder": 10,
+      "without_latin_name": 586
+     },
+     "Bacteria::phylum": {
+      "unnamed": 0,
+      "of": 4847,
+      "pct": 0.0,
+      "distinct_named": 43,
+      "named_with_placeholder": 6,
+      "without_latin_name": 6
+     },
+     "Bacteria::class": {
+      "unnamed": 0,
+      "of": 4847,
+      "pct": 0.0,
+      "distinct_named": 101,
+      "named_with_placeholder": 330,
+      "without_latin_name": 330
+     },
+     "Bacteria::order": {
+      "unnamed": 9,
+      "of": 4847,
+      "pct": 0.2,
+      "distinct_named": 268,
+      "named_with_placeholder": 581,
+      "without_latin_name": 590
+     },
+     "Bacteria::family": {
+      "unnamed": 139,
+      "of": 4847,
+      "pct": 2.9,
+      "distinct_named": 562,
+      "named_with_placeholder": 1411,
+      "without_latin_name": 1550
+     },
+     "Bacteria::genus": {
+      "unnamed": 1274,
+      "of": 4847,
+      "pct": 26.3,
+      "distinct_named": 1198,
+      "named_with_placeholder": 1749,
+      "without_latin_name": 3023
+     },
+     "Bacteria::species": {
+      "unnamed": 4675,
+      "of": 4847,
+      "pct": 96.5,
+      "distinct_named": 169,
+      "named_with_placeholder": 55,
+      "without_latin_name": 4730
+     }
+    },
+    "domains": {
+     "Bacteria": 4847,
+     "Archaea": 591
+    },
+    "phyla": {
+     "all": 51,
+     "Archaea": 8,
+     "Bacteria": 43
+    }
+   }
+  },
+  "n09_controls": {
+   "sources": [
+    "<external:05_validation.tex>",
+    "evidence/contaminant-screen/removal_fraction_by_sample.tsv",
+    "evidence/control-audit/positive_control_profiles.tsv",
+    "evidence/controls/control_ground_truth.tsv",
+    "evidence/controls/control_inventory.tsv",
+    "evidence/controls/source_snapshots/ibex_20250714_qiime2/controls-metadata.tsv",
+    "evidence/mag-catalogue-20261024/source/ena_deposit/wgs_runs.tsv",
+    "evidence/round5-20261124/shotgun_control_mapping.txt",
+    "metadata/amplicon/combined_samplesheet_accessions.tsv",
+    "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+    "metadata/controls/control_aliases.tsv",
+    "metadata/controls/control_roles.tsv",
+    "metadata/controls/control_sequence_occurrences.tsv"
+   ],
+   "entries": {
+    "sample_sheet_control_rows": {
+     "Trip1": {
+      "PCR control": 2,
+      "extraction control": 2,
+      "negative (- Ctrl n)": 3,
+      "positive (=+ Ctrl)": 3
+     },
+     "Trip3": {
+      "PCR control": 1,
+      "extraction control": 1,
+      "negative (- Ctrl n)": 3,
+      "positive (=+ Ctrl)": 3
+     },
+     "Trip4": {
+      "PCR control": 1,
+      "extraction control": 1,
+      "negative (- Ctrl n)": 3,
+      "positive (=+ Ctrl)": 3
+     },
+     "Trip5": {
+      "PCR control": 1,
+      "extraction control": 1,
+      "negative (- Ctrl n)": 3,
+      "positive (=+ Ctrl)": 3
+     }
+    },
+    "sample_sheet_control_rows_total": 34,
+    "ledger": [
+     {
+      "assay": "16S",
+      "campaign": "1",
+      "role": "PCR blank / no-template control",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "1",
+      "role": "extraction blank",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 1
+     },
+     {
+      "assay": "16S",
+      "campaign": "1",
+      "role": "negative (UV-treated soil or unresolved)",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "1",
+      "role": "positive standard",
+      "sequenced": 2,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 2
+     },
+     {
+      "assay": "16S",
+      "campaign": "2",
+      "role": "PCR blank / no-template control",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "2",
+      "role": "negative (UV-treated soil or unresolved)",
+      "sequenced": 2,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "2",
+      "role": "negative (deposited label)",
+      "sequenced": 2,
+      "deposited_ENA": 2,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "2",
+      "role": "positive standard",
+      "sequenced": 2,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 2
+     },
+     {
+      "assay": "16S",
+      "campaign": "3",
+      "role": "PCR blank / no-template control",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "3",
+      "role": "negative (UV-treated soil or unresolved)",
+      "sequenced": 3,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 0
+     },
+     {
+      "assay": "16S",
+      "campaign": "3",
+      "role": "positive standard",
+      "sequenced": 3,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 3
+     },
+     {
+      "assay": "16S",
+      "campaign": "4",
+      "role": "extraction blank",
+      "sequenced": 6,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 6
+     },
+     {
+      "assay": "16S",
+      "campaign": "5",
+      "role": "PCR blank / no-template control",
+      "sequenced": 6,
+      "deposited_ENA": 6,
+      "in_canonical_table": 6,
+      "in_outcomes_table": 6
+     },
+     {
+      "assay": "16S",
+      "campaign": "5",
+      "role": "extraction blank",
+      "sequenced": 18,
+      "deposited_ENA": 18,
+      "in_canonical_table": 18,
+      "in_outcomes_table": 18
+     },
+     {
+      "assay": "shotgun",
+      "campaign": "4 (run HCV25DSXY)",
+      "role": "PCR blank / no-template control",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 1
+     },
+     {
+      "assay": "shotgun",
+      "campaign": "4 (run HCV25DSXY)",
+      "role": "positive (product not recorded)",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 1
+     },
+     {
+      "assay": "shotgun",
+      "campaign": "5",
+      "role": "positive standard",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 1
+     },
+     {
+      "assay": "shotgun",
+      "campaign": "X run 10 (Trips 1 and 4)",
+      "role": "positive (product not recorded)",
+      "sequenced": 1,
+      "deposited_ENA": 0,
+      "in_canonical_table": 0,
+      "in_outcomes_table": 1
+     }
+    ],
+    "positive_standards_16S_sequenced_by_campaign": {
+     "1": [
+      "e0553_Ctrl_2",
+      "e0554_Ctrl_3"
+     ],
+     "2": [
+      "e0872_TMC1",
+      "e0874_Positive"
+     ],
+     "3": [
+      "e8294_FPosCtrl1",
+      "e8661_FPosCtrl2",
+      "e8665_FPosCtrl3"
+     ]
+    },
+    "positive_products_by_campaign": {
+     "Trip 1 positive-control design": "ZymoBIOMICS HMW DNA Standard D6322",
+     "Trip 2 positive-control design": "ZymoBIOMICS HMW DNA Standard D6322",
+     "Trip 3 positive-control design": "ZymoBIOMICS Microbial Community Standard D6300",
+     "Trip 4 positive-control design": "none",
+     "Trip 5 positive-control design": "ZymoBIOMICS Microbial Community Standard D6300"
+    }
+   }
+  }
+ }
+}

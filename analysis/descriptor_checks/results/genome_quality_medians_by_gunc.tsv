@@ -1,0 +1,5 @@
+gunc_status	n	completeness_pct_median	completeness_pct_q1	completeness_pct_q3	contamination_pct_median	contamination_pct_q1	contamination_pct_q3	contigs_median	contigs_q1	contigs_q3	genome_size_mb_median	genome_size_mb_q1	genome_size_mb_q3
+all	5438	89.8	79.082	96.0	3.04	1.49	4.87	319.0	159.0	609.75	3.447	2.708	4.539
+pass	4319	91.34	82.195	96.57	2.87	1.39	4.7	283.0	146.0	509.0	3.578	2.827	4.724
+flagged	837	78.21	66.46	89.41	3.84	2.24	5.67	637.0	345.0	1041.0	2.997	2.291	3.868
+unscored	282	88.56	74.805	94.572	3.115	1.612	5.178	322.5	148.75	751.5	2.866	1.724	4.432

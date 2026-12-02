@@ -1,0 +1,233 @@
+{
+ "item": "n09_controls",
+ "sources": [
+  "<external:05_validation.tex>",
+  "evidence/contaminant-screen/removal_fraction_by_sample.tsv",
+  "evidence/control-audit/positive_control_profiles.tsv",
+  "evidence/controls/control_ground_truth.tsv",
+  "evidence/controls/control_inventory.tsv",
+  "evidence/controls/source_snapshots/ibex_20250714_qiime2/controls-metadata.tsv",
+  "evidence/mag-catalogue-20261024/source/ena_deposit/wgs_runs.tsv",
+  "evidence/round5-20261124/shotgun_control_mapping.txt",
+  "metadata/amplicon/combined_samplesheet_accessions.tsv",
+  "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+  "metadata/controls/control_aliases.tsv",
+  "metadata/controls/control_roles.tsv",
+  "metadata/controls/control_sequence_occurrences.tsv"
+ ],
+ "entries": {
+  "sample_sheet_control_rows": {
+   "Trip1": {
+    "PCR control": 2,
+    "extraction control": 2,
+    "negative (- Ctrl n)": 3,
+    "positive (=+ Ctrl)": 3
+   },
+   "Trip3": {
+    "PCR control": 1,
+    "extraction control": 1,
+    "negative (- Ctrl n)": 3,
+    "positive (=+ Ctrl)": 3
+   },
+   "Trip4": {
+    "PCR control": 1,
+    "extraction control": 1,
+    "negative (- Ctrl n)": 3,
+    "positive (=+ Ctrl)": 3
+   },
+   "Trip5": {
+    "PCR control": 1,
+    "extraction control": 1,
+    "negative (- Ctrl n)": 3,
+    "positive (=+ Ctrl)": 3
+   }
+  },
+  "sample_sheet_control_rows_total": 34,
+  "ledger": [
+   {
+    "assay": "16S",
+    "campaign": "1",
+    "role": "PCR blank / no-template control",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "1",
+    "role": "extraction blank",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 1
+   },
+   {
+    "assay": "16S",
+    "campaign": "1",
+    "role": "negative (UV-treated soil or unresolved)",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "1",
+    "role": "positive standard",
+    "sequenced": 2,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 2
+   },
+   {
+    "assay": "16S",
+    "campaign": "2",
+    "role": "PCR blank / no-template control",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "2",
+    "role": "negative (UV-treated soil or unresolved)",
+    "sequenced": 2,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "2",
+    "role": "negative (deposited label)",
+    "sequenced": 2,
+    "deposited_ENA": 2,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "2",
+    "role": "positive standard",
+    "sequenced": 2,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 2
+   },
+   {
+    "assay": "16S",
+    "campaign": "3",
+    "role": "PCR blank / no-template control",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "3",
+    "role": "negative (UV-treated soil or unresolved)",
+    "sequenced": 3,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 0
+   },
+   {
+    "assay": "16S",
+    "campaign": "3",
+    "role": "positive standard",
+    "sequenced": 3,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 3
+   },
+   {
+    "assay": "16S",
+    "campaign": "4",
+    "role": "extraction blank",
+    "sequenced": 6,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 6
+   },
+   {
+    "assay": "16S",
+    "campaign": "5",
+    "role": "PCR blank / no-template control",
+    "sequenced": 6,
+    "deposited_ENA": 6,
+    "in_canonical_table": 6,
+    "in_outcomes_table": 6
+   },
+   {
+    "assay": "16S",
+    "campaign": "5",
+    "role": "extraction blank",
+    "sequenced": 18,
+    "deposited_ENA": 18,
+    "in_canonical_table": 18,
+    "in_outcomes_table": 18
+   },
+   {
+    "assay": "shotgun",
+    "campaign": "4 (run HCV25DSXY)",
+    "role": "PCR blank / no-template control",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 1
+   },
+   {
+    "assay": "shotgun",
+    "campaign": "4 (run HCV25DSXY)",
+    "role": "positive (product not recorded)",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 1
+   },
+   {
+    "assay": "shotgun",
+    "campaign": "5",
+    "role": "positive standard",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 1
+   },
+   {
+    "assay": "shotgun",
+    "campaign": "X run 10 (Trips 1 and 4)",
+    "role": "positive (product not recorded)",
+    "sequenced": 1,
+    "deposited_ENA": 0,
+    "in_canonical_table": 0,
+    "in_outcomes_table": 1
+   }
+  ],
+  "positive_standards_16S_sequenced_by_campaign": {
+   "1": [
+    "e0553_Ctrl_2",
+    "e0554_Ctrl_3"
+   ],
+   "2": [
+    "e0872_TMC1",
+    "e0874_Positive"
+   ],
+   "3": [
+    "e8294_FPosCtrl1",
+    "e8661_FPosCtrl2",
+    "e8665_FPosCtrl3"
+   ]
+  },
+  "positive_products_by_campaign": {
+   "Trip 1 positive-control design": "ZymoBIOMICS HMW DNA Standard D6322",
+   "Trip 2 positive-control design": "ZymoBIOMICS HMW DNA Standard D6322",
+   "Trip 3 positive-control design": "ZymoBIOMICS Microbial Community Standard D6300",
+   "Trip 4 positive-control design": "none",
+   "Trip 5 positive-control design": "ZymoBIOMICS Microbial Community Standard D6300"
+  }
+ }
+}

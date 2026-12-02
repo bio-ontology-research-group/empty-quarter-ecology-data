@@ -1,0 +1,163 @@
+{
+ "item": "n08_taxonomic_novelty",
+ "sources": [
+  "metadata/metagenome/canonical/refined_representatives.tsv"
+ ],
+ "entries": {
+  "taxonomic_novelty": {
+   "All::phylum": {
+    "unnamed": 0,
+    "of": 5438,
+    "pct": 0.0,
+    "distinct_named": 51,
+    "named_with_placeholder": 10,
+    "without_latin_name": 10
+   },
+   "All::class": {
+    "unnamed": 0,
+    "of": 5438,
+    "pct": 0.0,
+    "distinct_named": 111,
+    "named_with_placeholder": 570,
+    "without_latin_name": 570
+   },
+   "All::order": {
+    "unnamed": 11,
+    "of": 5438,
+    "pct": 0.2,
+    "distinct_named": 280,
+    "named_with_placeholder": 823,
+    "without_latin_name": 834
+   },
+   "All::family": {
+    "unnamed": 153,
+    "of": 5438,
+    "pct": 2.8,
+    "distinct_named": 597,
+    "named_with_placeholder": 1664,
+    "without_latin_name": 1817
+   },
+   "All::genus": {
+    "unnamed": 1496,
+    "of": 5438,
+    "pct": 27.5,
+    "distinct_named": 1303,
+    "named_with_placeholder": 1912,
+    "without_latin_name": 3408
+   },
+   "All::species": {
+    "unnamed": 5251,
+    "of": 5438,
+    "pct": 96.6,
+    "distinct_named": 184,
+    "named_with_placeholder": 65,
+    "without_latin_name": 5316
+   },
+   "Archaea::phylum": {
+    "unnamed": 0,
+    "of": 591,
+    "pct": 0.0,
+    "distinct_named": 8,
+    "named_with_placeholder": 4,
+    "without_latin_name": 4
+   },
+   "Archaea::class": {
+    "unnamed": 0,
+    "of": 591,
+    "pct": 0.0,
+    "distinct_named": 10,
+    "named_with_placeholder": 240,
+    "without_latin_name": 240
+   },
+   "Archaea::order": {
+    "unnamed": 2,
+    "of": 591,
+    "pct": 0.3,
+    "distinct_named": 12,
+    "named_with_placeholder": 242,
+    "without_latin_name": 244
+   },
+   "Archaea::family": {
+    "unnamed": 14,
+    "of": 591,
+    "pct": 2.4,
+    "distinct_named": 35,
+    "named_with_placeholder": 253,
+    "without_latin_name": 267
+   },
+   "Archaea::genus": {
+    "unnamed": 222,
+    "of": 591,
+    "pct": 37.6,
+    "distinct_named": 105,
+    "named_with_placeholder": 163,
+    "without_latin_name": 385
+   },
+   "Archaea::species": {
+    "unnamed": 576,
+    "of": 591,
+    "pct": 97.5,
+    "distinct_named": 15,
+    "named_with_placeholder": 10,
+    "without_latin_name": 586
+   },
+   "Bacteria::phylum": {
+    "unnamed": 0,
+    "of": 4847,
+    "pct": 0.0,
+    "distinct_named": 43,
+    "named_with_placeholder": 6,
+    "without_latin_name": 6
+   },
+   "Bacteria::class": {
+    "unnamed": 0,
+    "of": 4847,
+    "pct": 0.0,
+    "distinct_named": 101,
+    "named_with_placeholder": 330,
+    "without_latin_name": 330
+   },
+   "Bacteria::order": {
+    "unnamed": 9,
+    "of": 4847,
+    "pct": 0.2,
+    "distinct_named": 268,
+    "named_with_placeholder": 581,
+    "without_latin_name": 590
+   },
+   "Bacteria::family": {
+    "unnamed": 139,
+    "of": 4847,
+    "pct": 2.9,
+    "distinct_named": 562,
+    "named_with_placeholder": 1411,
+    "without_latin_name": 1550
+   },
+   "Bacteria::genus": {
+    "unnamed": 1274,
+    "of": 4847,
+    "pct": 26.3,
+    "distinct_named": 1198,
+    "named_with_placeholder": 1749,
+    "without_latin_name": 3023
+   },
+   "Bacteria::species": {
+    "unnamed": 4675,
+    "of": 4847,
+    "pct": 96.5,
+    "distinct_named": 169,
+    "named_with_placeholder": 55,
+    "without_latin_name": 4730
+   }
+  },
+  "domains": {
+   "Bacteria": 4847,
+   "Archaea": 591
+  },
+  "phyla": {
+   "all": 51,
+   "Archaea": 8,
+   "Bacteria": 43
+  }
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "item": "n02_read_recruitment",
+ "sources": [
+  "evidence/round5-20261124/per_library_genome_agreement.tsv",
+  "evidence/round5-20261124/per_library_recruitment.tsv",
+  "metadata/cohorts/cohort_product_manifest.json",
+  "metadata/cohorts/shotgun_cohort_accounting.tsv",
+  "metadata/cohorts/source/shotgun_mapping_qc_source.tsv",
+  "metadata/metagenome/canonical/genome_quality_flags.tsv"
+ ],
+ "entries": {
+  "recruitment_all_551": {
+   "relative_abundance_product_mapped_pct": {
+    "n": 551,
+    "median": 48.525227,
+    "q1": 40.313343,
+    "q3": 56.646564,
+    "min": 0.0,
+    "max": 92.667925
+   },
+   "bowtie2_overall_alignment_pct": {
+    "n": 551,
+    "median": 45.9,
+    "q1": 36.89,
+    "q3": 53.415,
+    "min": 3.93,
+    "max": 83.84
+   },
+   "bowtie2_reads_ge95id_pct": {
+    "n": 551,
+    "median": 36.98458,
+    "q1": 27.832231,
+    "q3": 45.287829,
+    "min": 2.350514,
+    "max": 78.748493
+   }
+  },
+  "recruitment_nonzero_550": {
+   "relative_abundance_product_mapped_pct": {
+    "n": 550,
+    "median": 48.581387,
+    "q1": 40.363199,
+    "q3": 56.657461,
+    "min": 0.99697,
+    "max": 92.667925
+   },
+   "bowtie2_overall_alignment_pct": {
+    "n": 550,
+    "median": 45.925,
+    "q1": 36.96,
+    "q3": 53.4325,
+    "min": 3.93,
+    "max": 83.84
+   },
+   "bowtie2_reads_ge95id_pct": {
+    "n": 550,
+    "median": 37.055175,
+    "q1": 27.886183,
+    "q3": 45.296578,
+    "min": 2.350514,
+    "max": 78.748493
+   }
+  },
+  "recruitment_core_546": {
+   "relative_abundance_product_mapped_pct": {
+    "n": 546,
+    "median": 48.664815,
+    "q1": 40.436877,
+    "q3": 56.684162,
+    "min": 0.99697,
+    "max": 92.667925
+   },
+   "bowtie2_overall_alignment_pct": {
+    "n": 546,
+    "median": 45.98,
+    "q1": 37.1175,
+    "q3": 53.495,
+    "min": 3.93,
+    "max": 83.84
+   },
+   "bowtie2_reads_ge95id_pct": {
+    "n": 546,
+    "median": 37.16418,
+    "q1": 28.098138,
+    "q3": 45.389719,
+    "min": 2.350514,
+    "max": 78.748493
+   }
+  },
+  "recruitment_read_depth_545": {
+   "relative_abundance_product_mapped_pct": {
+    "n": 545,
+    "median": 48.67605,
+    "q1": 40.545418,
+    "q3": 56.68943,
+    "min": 0.99697,
+    "max": 92.667925
+   },
+   "bowtie2_overall_alignment_pct": {
+    "n": 545,
+    "median": 45.99,
+    "q1": 37.08,
+    "q3": 53.51,
+    "min": 3.93,
+    "max": 83.84
+   },
+   "bowtie2_reads_ge95id_pct": {
+    "n": 545,
+    "median": 37.171394,
+    "q1": 28.089357,
+    "q3": 45.41785,
+    "min": 2.350514,
+    "max": 78.748493
+   }
+  },
+  "recruitment_amplicon_matched_442": {
+   "relative_abundance_product_mapped_pct": {
+    "n": 442,
+    "median": 48.581387,
+    "q1": 40.557653,
+    "q3": 57.004176,
+    "min": 0.99697,
+    "max": 92.667925
+   },
+   "bowtie2_overall_alignment_pct": {
+    "n": 442,
+    "median": 46.12,
+    "q1": 37.99,
+    "q3": 53.6475,
+    "min": 3.93,
+    "max": 83.84
+   },
+   "bowtie2_reads_ge95id_pct": {
+    "n": 442,
+    "median": 37.370724,
+    "q1": 28.474904,
+    "q3": 45.402085,
+    "min": 2.350514,
+    "max": 78.748493
+   }
+  },
+  "recruitment_core546_by_campaign": {
+   "1": {
+    "n": 206,
+    "median_pct": 52.2568,
+    "q1": 45.064453,
+    "q3": 57.391496
+   },
+   "2": {
+    "n": 37,
+    "median_pct": 38.007492,
+    "q1": 33.43773,
+    "q3": 49.944412
+   },
+   "3": {
+    "n": 127,
+    "median_pct": 46.015583,
+    "q1": 34.37304,
+    "q3": 55.997879
+   },
+   "4": {
+    "n": 85,
+    "median_pct": 43.81118,
+    "q1": 37.42356,
+    "q3": 50.330013
+   },
+   "5": {
+    "n": 91,
+    "median_pct": 50.17075,
+    "q1": 45.904166,
+    "q3": 57.943514
+   }
+  },
+  "recruitment_core546_by_compartment": {
+   "Root-adjacent": {
+    "n": 266,
+    "median_pct": 52.897555,
+    "q1": 44.831818,
+    "q3": 59.303495
+   },
+   "Subsurface": {
+    "n": 164,
+    "median_pct": 46.26404,
+    "q1": 38.153495,
+    "q3": 51.86588
+   },
+   "Surface": {
+    "n": 116,
+    "median_pct": 45.746618,
+    "q1": 35.953767,
+    "q3": 51.242169
+   }
+  },
+  "product_difference_551": {
+   "relabund_minus_bowtie2_pp": {
+    "n": 551,
+    "median": 3.610067,
+    "q1": 0.13108,
+    "q3": 6.222543,
+    "min": -34.50296,
+    "max": 39.957925
+   },
+   "relabund_higher_in": 414,
+   "libraries": 551,
+   "spearman_relabund_vs_bowtie2": 0.926848,
+   "relabund_minus_bowtie2ge95_pp_median": 11.341502,
+   "capped_200M_pairs": 7,
+   "platform::NovaSeq 6000": {
+    "n": 218,
+    "diff_median_pp": 1.58166
+   },
+   "platform::NovaSeq 6000;NovaSeq X": {
+    "n": 3,
+    "diff_median_pp": 9.213556
+   },
+   "platform::NovaSeq X": {
+    "n": 330,
+    "diff_median_pp": 4.442732
+   }
+  },
+  "genome_agreement_550": {
+   "libraries": 550,
+   "same_top_genome": 324,
+   "detected_relabund_median": 844.5,
+   "detected_bowtie2_cf10_median": 499.0,
+   "pearson_log_abundance_both_median": 0.915182,
+   "spearman_union_median": 0.824007,
+   "bray_curtis_mapped_median": 0.212695,
+   "detection_jaccard_median": 0.63427
+  },
+  "not_rederivable_locally": [
+   "Per-library Bowtie2 alignment rates, the >=95% identity read counts, the per-genome CoverM 0.6.1 coverage (detected genomes at >=10% covered fraction, log-abundance correlation, Bray-Curtis, top genome) come from the bulk Bowtie2 logs and EQ-COVERM-REFINED-v1.0.0 tables (refined_coverm_profiles.tar.gz, not in the repository); this script recounts the medians from the released per-library tables of evidence/round5-20261124/ but cannot recompute the per-library values themselves."
+  ],
+  "abundance_share_by_gunc_core546_pct_of_mapped": {
+   "pass": {
+    "n": 546,
+    "median": 82.15122,
+    "q1": 78.563372,
+    "q3": 85.624688,
+    "min": 49.500533,
+    "max": 100.0
+   },
+   "flagged": {
+    "n": 546,
+    "median": 15.139724,
+    "q1": 10.870054,
+    "q3": 19.133486,
+    "min": 0.0,
+    "max": 49.675004
+   },
+   "unscored": {
+    "n": 546,
+    "median": 1.612409,
+    "q1": 0.741743,
+    "q3": 3.452253,
+    "min": 0.0,
+    "max": 16.626709
+   }
+  },
+  "relabund_matrix": {
+   "path": "<external:sample_by_mag_coverm_relative_abundance.npz>",
+   "sha256": "7878362692a1fc008077e605cb1cc6ea191b85efb1d1cf590a191dd435336110",
+   "mag_index_sha256": "73beac74e732db8059830e61bdaed8938030d24a81fc9643b6f56fe4b4f5ebf5"
+  }
+ }
+}

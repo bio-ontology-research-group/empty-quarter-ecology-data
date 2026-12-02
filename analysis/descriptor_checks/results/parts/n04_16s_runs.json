@@ -1,0 +1,280 @@
+{
+ "item": "n04_16s_runs",
+ "sources": [
+  "<external:amplicon_fastq_headers.tsv>",
+  "evidence/contaminant-screen/removal_fraction_by_sample.tsv",
+  "evidence/controls/source_snapshots/ibex_20250714_16s_samplesheet.tsv",
+  "evidence/controls/source_snapshots/ibex_trip5_16s_samplesheet.tsv",
+  "metadata/cohorts/source/included_samples_1186.tsv"
+ ],
+ "entries": {
+  "runs_all_1271_by_campaign_package_evidence": {
+   "Trip1": {
+    "A: M-25 submission, lane 2": 330,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 0,
+    "All": 330
+   },
+   "Trip2": {
+    "A: M-25 submission, lane 2": 9,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 19,
+    "Trip 5 sheet: M-25 submission, lane 1": 0,
+    "All": 28
+   },
+   "Trip3": {
+    "A: M-25 submission, lane 2": 29,
+    "B: M-23 submission, lane 1": 449,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 0,
+    "All": 478
+   },
+   "Trip4": {
+    "A: M-25 submission, lane 2": 177,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 0,
+    "All": 177
+   },
+   "Trip5": {
+    "A: M-25 submission, lane 2": 0,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 234,
+    "All": 234
+   },
+   "unassigned": {
+    "A: M-25 submission, lane 2": 0,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 24,
+    "All": 24
+   },
+   "All": {
+    "A: M-25 submission, lane 2": 545,
+    "B: M-23 submission, lane 1": 449,
+    "B: no submission prefix, xGen, lane 1": 19,
+    "Trip 5 sheet: M-25 submission, lane 1": 258,
+    "All": 1271
+   }
+  },
+  "runs_1186_by_campaign_cohort_label": {
+   "Trip1": {
+    "JUL_M23": 0,
+    "JUL_M25": 315,
+    "T5_M25": 0,
+    "unknown": 0,
+    "All": 315
+   },
+   "Trip2": {
+    "JUL_M23": 0,
+    "JUL_M25": 9,
+    "T5_M25": 0,
+    "unknown": 15,
+    "All": 24
+   },
+   "Trip3": {
+    "JUL_M23": 425,
+    "JUL_M25": 25,
+    "T5_M25": 0,
+    "unknown": 0,
+    "All": 450
+   },
+   "Trip4": {
+    "JUL_M23": 0,
+    "JUL_M25": 177,
+    "T5_M25": 0,
+    "unknown": 0,
+    "All": 177
+   },
+   "Trip5": {
+    "JUL_M23": 0,
+    "JUL_M25": 0,
+    "T5_M25": 220,
+    "unknown": 0,
+    "All": 220
+   },
+   "All": {
+    "JUL_M23": 425,
+    "JUL_M25": 526,
+    "T5_M25": 220,
+    "unknown": 15,
+    "All": 1186
+   }
+  },
+  "cohort_label_vs_package_run": {
+   "JUL_M23": {
+    "A: M-25 submission, lane 2": 0,
+    "B: M-23 submission, lane 1": 425,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 0
+   },
+   "JUL_M25": {
+    "A: M-25 submission, lane 2": 526,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 0
+   },
+   "T5_M25": {
+    "A: M-25 submission, lane 2": 0,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 0,
+    "Trip 5 sheet: M-25 submission, lane 1": 220
+   },
+   "unknown": {
+    "A: M-25 submission, lane 2": 0,
+    "B: M-23 submission, lane 1": 0,
+    "B: no submission prefix, xGen, lane 1": 15,
+    "Trip 5 sheet: M-25 submission, lane 1": 0
+   }
+  },
+  "flowcell_all_1271_by_campaign": {
+   "Trip1": {
+    "H2JLYDRX7": 330,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 0,
+    "All": 330
+   },
+   "Trip2": {
+    "H2JLYDRX7": 9,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 19,
+    "All": 28
+   },
+   "Trip3": {
+    "H2JLYDRX7": 29,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 449,
+    "All": 478
+   },
+   "Trip4": {
+    "H2JLYDRX7": 177,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 0,
+    "All": 177
+   },
+   "Trip5": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 234,
+    "HVJY5DRX3": 0,
+    "All": 234
+   },
+   "unassigned": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 24,
+    "HVJY5DRX3": 0,
+    "All": 24
+   },
+   "All": {
+    "H2JLYDRX7": 545,
+    "H7L25DRX7": 258,
+    "HVJY5DRX3": 468,
+    "All": 1271
+   }
+  },
+  "flowcell_1186_by_campaign": {
+   "Trip1": {
+    "H2JLYDRX7": 315,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 0,
+    "All": 315
+   },
+   "Trip2": {
+    "H2JLYDRX7": 9,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 15,
+    "All": 24
+   },
+   "Trip3": {
+    "H2JLYDRX7": 25,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 425,
+    "All": 450
+   },
+   "Trip4": {
+    "H2JLYDRX7": 177,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 0,
+    "All": 177
+   },
+   "Trip5": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 220,
+    "HVJY5DRX3": 0,
+    "All": 220
+   },
+   "All": {
+    "H2JLYDRX7": 526,
+    "H7L25DRX7": 220,
+    "HVJY5DRX3": 440,
+    "All": 1186
+   }
+  },
+  "flowcell_by_cohort_label": {
+   "JUL_M23": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 425
+   },
+   "JUL_M25": {
+    "H2JLYDRX7": 526,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 0
+   },
+   "T5_M25": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 220,
+    "HVJY5DRX3": 0
+   },
+   "unknown": {
+    "H2JLYDRX7": 0,
+    "H7L25DRX7": 0,
+    "HVJY5DRX3": 15
+   }
+  },
+  "flowcell_totals_1271": {
+   "H2JLYDRX7": 545,
+   "HVJY5DRX3": 468,
+   "H7L25DRX7": 258
+  },
+  "unknown_label_profiles": {
+   "n": 15,
+   "campaigns": {
+    "Trip2": 15
+   },
+   "profiles": [
+    "e683_T4PRr1",
+    "e695_T6Dr2",
+    "e705_T5PRr1",
+    "e707_T7Dr3",
+    "e717_T6PRr3",
+    "e719_T8Sr3",
+    "e730_T6Dr1",
+    "e734_T5Sr2",
+    "e740_T6Sr3",
+    "e744_T8PRr3",
+    "e753_T4Sr1",
+    "e756_T2PRr3",
+    "e758_T7PRr3",
+    "e767_T1PRr3",
+    "e768_T5Sr1"
+   ],
+   "package_run": {
+    "B: no submission prefix, xGen, lane 1": 15
+   },
+   "flowcell": {
+    "HVJY5DRX3": 15
+   },
+   "explanation": "Profiles named eNNN_ (three digits, no core-lab submission prefix in the raw-file name), so the cohort builder could not parse a run label. The archived IBEX sample sheet puts them in run group B with the M-23 (2023-24 preparation) Trip 3 files, with the same xGen UDI index kit and lane 1."
+  },
+  "trip3_largest_run_share_all_1271": {
+   "B: M-23 submission, lane 1": 449,
+   "A: M-25 submission, lane 2": 29
+  },
+  "trip3_largest_run_share_cohort_1186": {
+   "B: M-23 submission, lane 1": 425,
+   "A: M-25 submission, lane 2": 25
+  }
+ }
+}
