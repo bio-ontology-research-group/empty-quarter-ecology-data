@@ -1,0 +1,1541 @@
+{
+  "inputs": {
+    "feature_table_sha256": "129f47d8f0db8d9afd6f8c67b8d80b5bead90155d8c91d2f43ea6a4139b0cb12",
+    "taxonomy": "metadata/taxonomy/taxonomy-trips1-5.tsv",
+    "taxonomy_sha256": "fcf0a3ea0ca8ed956532fb4d7bffa0c20249e3048779a219155cc1bb7e483d35",
+    "rarefaction_depth_reads": 10000,
+    "rarefactions": 100,
+    "bootstrap_replicates": 2000,
+    "seed": 20261202
+  },
+  "C_recount": {
+    "variants": {
+      "value": 351472,
+      "definition": "rows of the canonical feature table"
+    },
+    "profiles": {
+      "value": 1271,
+      "definition": "columns of the canonical feature table"
+    },
+    "controls": {
+      "value": 24,
+      "definition": "columns named EB* (extraction blanks) or Negative* (registered as pcr_blank, i.e. no-template controls)",
+      "extraction_blanks": 18,
+      "no_template_controls": 6
+    },
+    "biological_profiles": {
+      "value": 1247,
+      "definition": "columns whose name parses as site/compartment/tube"
+    },
+    "biological_profiles_zero_reads": 1,
+    "biological_profiles_under_1000_reads": {
+      "value": 10,
+      "definition": "biological profiles with column sum < 1,000 reads",
+      "profiles": {
+        "e0384_24PRr2": 4,
+        "e0533_63Sr3": 349,
+        "e0805_1Dr3": 585,
+        "e0847_32Dr3": 253,
+        "e0856_48PRr3": 2,
+        "e681_T1Dr1": 934,
+        "e729_T8Dr3": 510,
+        "e743_T4PRr2": 80,
+        "e752_T7PRr1": 3,
+        "V5PRr1O": 0
+      }
+    },
+    "doubly_prepared_specimens": {
+      "value": 29,
+      "definition": "specimens with one profile from the 2023-2024 preparation (library series M-23, or Trip 2 e6xx/e7xx libraries) and one from the July 2025 preparation (M-25)",
+      "by_campaign": {
+        "2": 1,
+        "3": 28
+      },
+      "specimens": [
+        "F15PRr1",
+        "F1PRr2",
+        "F20Sr3",
+        "F24PRr3",
+        "F31Sr2",
+        "F31Sr3",
+        "F33Dr1",
+        "F34Sr1",
+        "F40Dr3",
+        "F41Dr3",
+        "F43Dr1",
+        "F47PRr1",
+        "F48PRr3",
+        "F51Sr3",
+        "F52Sr2",
+        "F55Sr1",
+        "F56Sr2",
+        "F56Sr3",
+        "F57Dr1",
+        "F57Sr3",
+        "F58Dr1",
+        "F58Sr3",
+        "F59Dr2",
+        "F59PRr1",
+        "F59Sr3",
+        "F60PRr1",
+        "F60PRr2",
+        "F60Sr3",
+        "T1Dr1"
+      ]
+    },
+    "extraction_blanks_reads": {
+      "median": 279545.5,
+      "min": 11130,
+      "max": 722664,
+      "n": 18,
+      "definition": "column sums of EB1-EB18"
+    },
+    "extraction_blanks_variants": {
+      "median": 1181.5,
+      "min": 122,
+      "max": 2317,
+      "definition": "non-zero variants per blank, EB1-EB18"
+    },
+    "extraction_blanks_EB1_EB17_reads_median": 264450.0,
+    "extraction_blanks_EB1_EB17_variants_median": 1175.0,
+    "extraction_blanks_max_top_variant_share": {
+      "value": 0.1270440251572327,
+      "blank": "EB6",
+      "definition": "largest share of a blank's reads held by its most abundant variant, over EB1-EB18"
+    },
+    "no_template_controls_reads": {
+      "median": 44041.0,
+      "min": 5657,
+      "max": 156754,
+      "n": 6
+    },
+    "no_template_controls_variants": {
+      "median": 181.0,
+      "min": 44,
+      "max": 581
+    },
+    "no_template_controls_max_top_variant_share": 0.1463388788810003,
+    "variant_identifier_is_md5_of_sequence": {
+      "checked": 354251,
+      "matching": 354251,
+      "definition": "FASTA records whose header equals MD5(sequence)"
+    }
+  },
+  "A_inputs": {
+    "genus_keys": 2251,
+    "variants_without_genus": 182590,
+    "genus_definition": "SILVA 138.2 lineage to genus; variants without a genus pooled per deepest named rank"
+  },
+  "A_technical_variation": {
+    "definitions": {
+      "prep_run": "29 specimens with one profile from the 2023-2024 preparation (HVJY5DRX3) and one from the July 2025 preparation (H2JLYDRX7): 28 of Trip 3 and T1Dr1 of Trip 2",
+      "trip5_aliquot": "all pairs of profiles of one Trip 5 specimen where at least one profile is a reprocessed aliquot (suffix O original, T alternative method, R/RE re-extraction)",
+      "reference_profiles": "one profile per specimen (Trip 3: the 2023-2024 preparation; Trip 5: the unsuffixed profile, else O, else T), only profiles with >= depth reads",
+      "i_field_replicate": "different tubes of the same site, campaign and compartment, same preparation and run",
+      "ii_same_site_other_compartment": "same site and campaign, different compartments",
+      "iii_same_site_compartment_other_campaign": "same site number and compartment, other campaign (necessarily also another preparation and run)",
+      "iv_other_site_same_compartment": "different sites, same campaign and compartment",
+      "bc_*_unrarefied": "Bray-Curtis on relative abundance",
+      "jac_*_unrarefied": "Jaccard distance on presence in the unrarefied profiles",
+      "*_rarefied": "mean over rarefactions of the metric after subsampling both profiles to the rarefaction depth without replacement",
+      "genus_shared_read_share": "share of a profile's reads in genera detected in the other profile, averaged over both directions",
+      "ci95": "2.5 and 97.5 percentiles of the median over cluster-bootstrap replicates: technical pairs resample specimens, reference pairs resample sites"
+    },
+    "variant_level_comparability": "All profiles of Trips 1-5 are in one nf-core/ampliseq 2.14.0 output (metadata/amplicon/README.md) and variant identifiers are MD5 digests of the exact sequence (C_recount.variant_identifier_is_md5_of_sequence), so the same sequence carries the same identifier in every campaign and run. Whether DADA2 learned error models per sequencing run is not recorded (the cluster samplesheet is not archived), so detection of rare variants can differ between runs; genus-level results are the primary comparison.",
+    "prep_run": {
+      "pairs": 29,
+      "specimens": 29,
+      "pairs_both_at_depth": 25,
+      "specimens_both_at_depth": 25,
+      "pairs_below_depth": [
+        {
+          "specimen": "F1PRr2",
+          "profile_a": "e8374_F1PRr2",
+          "reads_a": 68130,
+          "profile_b": "e0873_F1PRr2",
+          "reads_b": 4027
+        },
+        {
+          "specimen": "F55Sr1",
+          "profile_a": "e8670_F55Sr1",
+          "reads_a": 1171,
+          "profile_b": "e0791_F55Sr1",
+          "reads_b": 1060384
+        },
+        {
+          "specimen": "F58Dr1",
+          "profile_a": "e8662_F58Dr1",
+          "reads_a": 6319,
+          "profile_b": "e0796_F58Dr1",
+          "reads_b": 3571
+        },
+        {
+          "specimen": "T1Dr1",
+          "profile_a": "e681_T1Dr1",
+          "reads_a": 934,
+          "profile_b": "e0804_T1Dr1",
+          "reads_b": 1485
+        }
+      ],
+      "technical": {
+        "bc_asv_unrarefied": {
+          "median": 0.0565,
+          "ci95": [
+            0.0426,
+            0.0766
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "bc_asv_rarefied": {
+          "median": 0.1134,
+          "ci95": [
+            0.0611,
+            0.1872
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_asv_unrarefied": {
+          "median": 0.3056,
+          "ci95": [
+            0.2514,
+            0.4221
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_asv_rarefied": {
+          "median": 0.3826,
+          "ci95": [
+            0.2918,
+            0.4349
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "bc_genus_unrarefied": {
+          "median": 0.0339,
+          "ci95": [
+            0.0278,
+            0.0428
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "bc_genus_rarefied": {
+          "median": 0.0675,
+          "ci95": [
+            0.0442,
+            0.074
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_genus_unrarefied": {
+          "median": 0.1858,
+          "ci95": [
+            0.1299,
+            0.3514
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_genus_rarefied": {
+          "median": 0.2443,
+          "ci95": [
+            0.1943,
+            0.3057
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "genus_shared_read_share_unrarefied": {
+          "median": 0.9986,
+          "ci95": [
+            0.998,
+            0.9993
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "genus_shared_read_share_rarefied": {
+          "median": 0.9954,
+          "ci95": [
+            0.9937,
+            0.9976
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        }
+      },
+      "technical_unrarefied_all_pairs": {
+        "bc_asv_unrarefied": {
+          "median": 0.0637,
+          "ci95": [
+            0.0454,
+            0.0852
+          ],
+          "n_pairs": 29,
+          "n_units": 29
+        },
+        "bc_asv_rarefied": {
+          "median": 0.1134,
+          "ci95": [
+            0.0649,
+            0.1872
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_asv_unrarefied": {
+          "median": 0.3187,
+          "ci95": [
+            0.2647,
+            0.48
+          ],
+          "n_pairs": 29,
+          "n_units": 29
+        },
+        "jac_asv_rarefied": {
+          "median": 0.3826,
+          "ci95": [
+            0.2918,
+            0.4349
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "bc_genus_unrarefied": {
+          "median": 0.0402,
+          "ci95": [
+            0.0284,
+            0.052
+          ],
+          "n_pairs": 29,
+          "n_units": 29
+        },
+        "bc_genus_rarefied": {
+          "median": 0.0675,
+          "ci95": [
+            0.0442,
+            0.0786
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "jac_genus_unrarefied": {
+          "median": 0.2045,
+          "ci95": [
+            0.1441,
+            0.3902
+          ],
+          "n_pairs": 29,
+          "n_units": 29
+        },
+        "jac_genus_rarefied": {
+          "median": 0.2443,
+          "ci95": [
+            0.1943,
+            0.3057
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        },
+        "genus_shared_read_share_unrarefied": {
+          "median": 0.9981,
+          "ci95": [
+            0.9968,
+            0.9991
+          ],
+          "n_pairs": 29,
+          "n_units": 29
+        },
+        "genus_shared_read_share_rarefied": {
+          "median": 0.9954,
+          "ci95": [
+            0.9937,
+            0.9976
+          ],
+          "n_pairs": 25,
+          "n_units": 25
+        }
+      },
+      "reference": {
+        "i_field_replicate": {
+          "bc_asv_unrarefied": {
+            "median": 0.3878,
+            "ci95": [
+              0.3573,
+              0.4164
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "bc_asv_rarefied": {
+            "median": 0.4262,
+            "ci95": [
+              0.3992,
+              0.4595
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.6526,
+            "ci95": [
+              0.6303,
+              0.6727
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "jac_asv_rarefied": {
+            "median": 0.6572,
+            "ci95": [
+              0.6336,
+              0.681
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.2322,
+            "ci95": [
+              0.2074,
+              0.268
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "bc_genus_rarefied": {
+            "median": 0.2454,
+            "ci95": [
+              0.2198,
+              0.2777
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.355,
+            "ci95": [
+              0.342,
+              0.3705
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "jac_genus_rarefied": {
+            "median": 0.3901,
+            "ci95": [
+              0.3695,
+              0.4091
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.989,
+            "ci95": [
+              0.9869,
+              0.991
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.978,
+            "ci95": [
+              0.9751,
+              0.9806
+            ],
+            "n_pairs": 410,
+            "n_units": 57
+          }
+        },
+        "ii_same_site_other_compartment": {
+          "bc_asv_unrarefied": {
+            "median": 0.7574,
+            "ci95": [
+              0.7144,
+              0.7858
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "bc_asv_rarefied": {
+            "median": 0.7684,
+            "ci95": [
+              0.7248,
+              0.7927
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.8176,
+            "ci95": [
+              0.7978,
+              0.8359
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "jac_asv_rarefied": {
+            "median": 0.8273,
+            "ci95": [
+              0.8073,
+              0.8418
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.5507,
+            "ci95": [
+              0.5172,
+              0.5861
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "bc_genus_rarefied": {
+            "median": 0.5551,
+            "ci95": [
+              0.5209,
+              0.5914
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.4715,
+            "ci95": [
+              0.4477,
+              0.5
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5148,
+            "ci95": [
+              0.4894,
+              0.5392
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9563,
+            "ci95": [
+              0.9458,
+              0.9649
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.9253,
+            "ci95": [
+              0.9111,
+              0.9371
+            ],
+            "n_pairs": 1192,
+            "n_units": 56
+          }
+        },
+        "iii_same_site_compartment_other_campaign": {
+          "bc_asv_unrarefied": {
+            "median": 0.7988,
+            "ci95": [
+              0.7727,
+              0.8294
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "bc_asv_rarefied": {
+            "median": 0.8086,
+            "ci95": [
+              0.7845,
+              0.8377
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.8648,
+            "ci95": [
+              0.8526,
+              0.8759
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "jac_asv_rarefied": {
+            "median": 0.8578,
+            "ci95": [
+              0.8451,
+              0.8733
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.5947,
+            "ci95": [
+              0.567,
+              0.6202
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "bc_genus_rarefied": {
+            "median": 0.5991,
+            "ci95": [
+              0.5686,
+              0.6245
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.5148,
+            "ci95": [
+              0.4987,
+              0.5351
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5394,
+            "ci95": [
+              0.5219,
+              0.5538
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9386,
+            "ci95": [
+              0.9305,
+              0.9463
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.9081,
+            "ci95": [
+              0.8947,
+              0.9175
+            ],
+            "n_pairs": 1869,
+            "n_units": 59
+          }
+        },
+        "iv_other_site_same_compartment": {
+          "bc_asv_unrarefied": {
+            "median": 0.878,
+            "ci95": [
+              0.8278,
+              0.9191
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "bc_asv_rarefied": {
+            "median": 0.8837,
+            "ci95": [
+              0.8385,
+              0.927
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.9035,
+            "ci95": [
+              0.8769,
+              0.9349
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "jac_asv_rarefied": {
+            "median": 0.9077,
+            "ci95": [
+              0.8796,
+              0.9367
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.6629,
+            "ci95": [
+              0.6115,
+              0.71
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "bc_genus_rarefied": {
+            "median": 0.6665,
+            "ci95": [
+              0.618,
+              0.7168
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.5558,
+            "ci95": [
+              0.5234,
+              0.6
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5873,
+            "ci95": [
+              0.5574,
+              0.6335
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9111,
+            "ci95": [
+              0.8763,
+              0.9346
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.8705,
+            "ci95": [
+              0.8291,
+              0.8986
+            ],
+            "n_pairs": 32882,
+            "n_units": 59
+          }
+        }
+      },
+      "paired_technical_vs_field_replicate": {
+        "specimens_with_field_replicates": 19,
+        "definition": "per specimen: technical distance (mean over its technical pairs) versus mean distance of the same specimen's reference profile to the other tubes of its site, campaign and compartment; Wilcoxon signed-rank (two-sided); effect size = matched-pairs rank-biserial correlation (positive = technical larger)",
+        "bc_genus_rarefied": {
+          "median_technical": 0.0712,
+          "median_field_replicate": 0.411,
+          "median_difference": -0.2968,
+          "technical_below_field_replicate": 19,
+          "technical_above_field_replicate": 0,
+          "wilcoxon_statistic": 0.0,
+          "wilcoxon_p": 3.814697265625e-06,
+          "rank_biserial": -1.0
+        },
+        "bc_asv_rarefied": {
+          "median_technical": 0.1785,
+          "median_field_replicate": 0.6649,
+          "median_difference": -0.4821,
+          "technical_below_field_replicate": 19,
+          "technical_above_field_replicate": 0,
+          "wilcoxon_statistic": 0.0,
+          "wilcoxon_p": 3.814697265625e-06,
+          "rank_biserial": -1.0
+        },
+        "jac_genus_rarefied": {
+          "median_technical": 0.244,
+          "median_field_replicate": 0.5996,
+          "median_difference": -0.1805,
+          "technical_below_field_replicate": 19,
+          "technical_above_field_replicate": 0,
+          "wilcoxon_statistic": 0.0,
+          "wilcoxon_p": 3.814697265625e-06,
+          "rank_biserial": -1.0
+        },
+        "bc_genus_unrarefied": {
+          "median_technical": 0.0339,
+          "median_field_replicate": 0.4053,
+          "median_difference": -0.322,
+          "technical_below_field_replicate": 19,
+          "technical_above_field_replicate": 0,
+          "wilcoxon_statistic": 0.0,
+          "wilcoxon_p": 3.814697265625e-06,
+          "rank_biserial": -1.0
+        }
+      },
+      "alpha_differences": {
+        "definition": "variant richness and Shannon (natural log) at the rarefaction depth, mean over rarefactions; difference = profile_b - profile_a (prep_run: 2025 minus 2023-2024; trip5_aliquot: aliquot minus base in sort order)",
+        "d_richness": {
+          "median_signed": 30.15,
+          "median_absolute": 30.15,
+          "wilcoxon_p_signed": 5.960464477539063e-08,
+          "field_replicate_median_absolute": 161.225
+        },
+        "d_shannon": {
+          "median_signed": 0.0526,
+          "median_absolute": 0.0526,
+          "wilcoxon_p_signed": 1.4901161193847656e-06,
+          "field_replicate_median_absolute": 0.2242
+        },
+        "median_richness_reference_profiles": 1223.23
+      },
+      "nearest_neighbour": {
+        "definition": "for each 2025-prepared profile, the nearest (genus-level rarefied Bray-Curtis) among all Trip 3 reference profiles of the 2023-2024 preparation",
+        "queries": 25,
+        "classes": {
+          "own_duplicate": 25
+        },
+        "median_rank_of_own_specimen": 1.0
+      }
+    },
+    "trip5_aliquot": {
+      "pairs": 17,
+      "specimens": 11,
+      "pairs_both_at_depth": 15,
+      "specimens_both_at_depth": 11,
+      "pairs_below_depth": [
+        {
+          "specimen": "V5PRr1",
+          "profile_a": "V5PRr1",
+          "reads_a": 1009579,
+          "profile_b": "V5PRr1O",
+          "reads_b": 0
+        },
+        {
+          "specimen": "V5PRr1",
+          "profile_a": "V5PRr1O",
+          "reads_a": 0,
+          "profile_b": "V5PRr1T",
+          "reads_b": 621133
+        }
+      ],
+      "technical": {
+        "bc_asv_unrarefied": {
+          "median": 0.4539,
+          "ci95": [
+            0.2981,
+            0.5631
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "bc_asv_rarefied": {
+          "median": 0.4807,
+          "ci95": [
+            0.3535,
+            0.5839
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "jac_asv_unrarefied": {
+          "median": 0.7812,
+          "ci95": [
+            0.6563,
+            0.8105
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "jac_asv_rarefied": {
+          "median": 0.7222,
+          "ci95": [
+            0.6071,
+            0.7846
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "bc_genus_unrarefied": {
+          "median": 0.2573,
+          "ci95": [
+            0.1791,
+            0.4048
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "bc_genus_rarefied": {
+          "median": 0.271,
+          "ci95": [
+            0.2021,
+            0.402
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "jac_genus_unrarefied": {
+          "median": 0.3421,
+          "ci95": [
+            0.2817,
+            0.4173
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "jac_genus_rarefied": {
+          "median": 0.3727,
+          "ci95": [
+            0.3272,
+            0.4387
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "genus_shared_read_share_unrarefied": {
+          "median": 0.9934,
+          "ci95": [
+            0.9751,
+            0.9955
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        },
+        "genus_shared_read_share_rarefied": {
+          "median": 0.9789,
+          "ci95": [
+            0.9623,
+            0.9857
+          ],
+          "n_pairs": 15,
+          "n_units": 11
+        }
+      },
+      "reference": {
+        "i_field_replicate": {
+          "bc_asv_unrarefied": {
+            "median": 0.4141,
+            "ci95": [
+              0.3628,
+              0.4576
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "bc_asv_rarefied": {
+            "median": 0.4582,
+            "ci95": [
+              0.4199,
+              0.4991
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.7509,
+            "ci95": [
+              0.7399,
+              0.7644
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "jac_asv_rarefied": {
+            "median": 0.7029,
+            "ci95": [
+              0.6819,
+              0.7217
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.2757,
+            "ci95": [
+              0.2358,
+              0.293
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "bc_genus_rarefied": {
+            "median": 0.2849,
+            "ci95": [
+              0.2545,
+              0.302
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.3447,
+            "ci95": [
+              0.3338,
+              0.3669
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "jac_genus_rarefied": {
+            "median": 0.3924,
+            "ci95": [
+              0.3666,
+              0.4123
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9921,
+            "ci95": [
+              0.9902,
+              0.9942
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.9779,
+            "ci95": [
+              0.9749,
+              0.9808
+            ],
+            "n_pairs": 149,
+            "n_units": 48
+          }
+        },
+        "ii_same_site_other_compartment": {
+          "bc_asv_unrarefied": {
+            "median": 0.8092,
+            "ci95": [
+              0.7514,
+              0.8466
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "bc_asv_rarefied": {
+            "median": 0.8178,
+            "ci95": [
+              0.7752,
+              0.8575
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.8774,
+            "ci95": [
+              0.8602,
+              0.8983
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "jac_asv_rarefied": {
+            "median": 0.8722,
+            "ci95": [
+              0.8472,
+              0.888
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.5909,
+            "ci95": [
+              0.5372,
+              0.6435
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "bc_genus_rarefied": {
+            "median": 0.5975,
+            "ci95": [
+              0.5446,
+              0.6519
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.4699,
+            "ci95": [
+              0.4426,
+              0.5
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5225,
+            "ci95": [
+              0.497,
+              0.5461
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9653,
+            "ci95": [
+              0.9375,
+              0.9729
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.9197,
+            "ci95": [
+              0.8793,
+              0.9377
+            ],
+            "n_pairs": 269,
+            "n_units": 37
+          }
+        },
+        "iii_same_site_compartment_other_campaign": {
+          "bc_asv_unrarefied": {
+            "median": 0.8361,
+            "ci95": [
+              0.8117,
+              0.8557
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "bc_asv_rarefied": {
+            "median": 0.8468,
+            "ci95": [
+              0.8222,
+              0.8636
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.8955,
+            "ci95": [
+              0.8833,
+              0.9086
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "jac_asv_rarefied": {
+            "median": 0.882,
+            "ci95": [
+              0.8691,
+              0.8985
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.6321,
+            "ci95": [
+              0.6061,
+              0.6655
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "bc_genus_rarefied": {
+            "median": 0.6387,
+            "ci95": [
+              0.6102,
+              0.6698
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.5407,
+            "ci95": [
+              0.5235,
+              0.563
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5566,
+            "ci95": [
+              0.543,
+              0.5825
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.9254,
+            "ci95": [
+              0.9098,
+              0.9363
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.8859,
+            "ci95": [
+              0.8645,
+              0.8983
+            ],
+            "n_pairs": 1237,
+            "n_units": 56
+          }
+        },
+        "iv_other_site_same_compartment": {
+          "bc_asv_unrarefied": {
+            "median": 0.9111,
+            "ci95": [
+              0.8879,
+              0.9341
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "bc_asv_rarefied": {
+            "median": 0.918,
+            "ci95": [
+              0.8969,
+              0.9399
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "jac_asv_unrarefied": {
+            "median": 0.9403,
+            "ci95": [
+              0.9255,
+              0.9549
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "jac_asv_rarefied": {
+            "median": 0.9343,
+            "ci95": [
+              0.9181,
+              0.9504
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "bc_genus_unrarefied": {
+            "median": 0.7,
+            "ci95": [
+              0.6512,
+              0.7509
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "bc_genus_rarefied": {
+            "median": 0.7051,
+            "ci95": [
+              0.6542,
+              0.7582
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "jac_genus_unrarefied": {
+            "median": 0.5364,
+            "ci95": [
+              0.5026,
+              0.5835
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "jac_genus_rarefied": {
+            "median": 0.5939,
+            "ci95": [
+              0.5575,
+              0.648
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "genus_shared_read_share_unrarefied": {
+            "median": 0.8983,
+            "ci95": [
+              0.8595,
+              0.9275
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          },
+          "genus_shared_read_share_rarefied": {
+            "median": 0.8254,
+            "ci95": [
+              0.7688,
+              0.8678
+            ],
+            "n_pairs": 10660,
+            "n_units": 56
+          }
+        }
+      },
+      "paired_technical_vs_field_replicate": {
+        "specimens_with_field_replicates": 10,
+        "definition": "per specimen: technical distance (mean over its technical pairs) versus mean distance of the same specimen's reference profile to the other tubes of its site, campaign and compartment; Wilcoxon signed-rank (two-sided); effect size = matched-pairs rank-biserial correlation (positive = technical larger)",
+        "bc_genus_rarefied": {
+          "median_technical": 0.2399,
+          "median_field_replicate": 0.302,
+          "median_difference": -0.0322,
+          "technical_below_field_replicate": 8,
+          "technical_above_field_replicate": 2,
+          "wilcoxon_statistic": 11.0,
+          "wilcoxon_p": 0.10546875,
+          "rank_biserial": -0.6
+        },
+        "bc_asv_rarefied": {
+          "median_technical": 0.4935,
+          "median_field_replicate": 0.5163,
+          "median_difference": -0.0551,
+          "technical_below_field_replicate": 7,
+          "technical_above_field_replicate": 3,
+          "wilcoxon_statistic": 15.0,
+          "wilcoxon_p": 0.232421875,
+          "rank_biserial": -0.4545
+        },
+        "jac_genus_rarefied": {
+          "median_technical": 0.357,
+          "median_field_replicate": 0.406,
+          "median_difference": -0.0129,
+          "technical_below_field_replicate": 8,
+          "technical_above_field_replicate": 2,
+          "wilcoxon_statistic": 11.0,
+          "wilcoxon_p": 0.10546875,
+          "rank_biserial": -0.6
+        },
+        "bc_genus_unrarefied": {
+          "median_technical": 0.2254,
+          "median_field_replicate": 0.2935,
+          "median_difference": -0.0335,
+          "technical_below_field_replicate": 8,
+          "technical_above_field_replicate": 2,
+          "wilcoxon_statistic": 11.0,
+          "wilcoxon_p": 0.10546875,
+          "rank_biserial": -0.6
+        }
+      },
+      "alpha_differences": {
+        "definition": "variant richness and Shannon (natural log) at the rarefaction depth, mean over rarefactions; difference = profile_b - profile_a (prep_run: 2025 minus 2023-2024; trip5_aliquot: aliquot minus base in sort order)",
+        "d_richness": {
+          "median_signed": -129.47,
+          "median_absolute": 179.12,
+          "wilcoxon_p_signed": 0.27685546875,
+          "field_replicate_median_absolute": 237.62
+        },
+        "d_shannon": {
+          "median_signed": -0.0956,
+          "median_absolute": 0.2381,
+          "wilcoxon_p_signed": 0.7197265625,
+          "field_replicate_median_absolute": 0.2655
+        },
+        "median_richness_reference_profiles": 1749.89
+      },
+      "nearest_neighbour": {
+        "definition": "for each reprocessed-aliquot profile, the nearest among all Trip 5 reference profiles plus the other profiles of its own specimen",
+        "queries": 14,
+        "classes": {
+          "own_specimen": 9,
+          "same_site_same_compartment": 3,
+          "other_site_same_compartment": 2
+        },
+        "median_rank_of_own_specimen": 1.0
+      }
+    }
+  },
+  "B_blank_benchmark": {
+    "definitions": {
+      "candidate_list": "351 variants called candidate_contaminant by the Trip 5 prevalence screen (evidence/control-audit/trip5_primary_contaminant_calls.tsv; 17 extraction blanks EB1-EB17 vs 217 linked biological profiles)",
+      "contaminant_read_share": "reads of a profile in the 351 candidate variants / all reads of the profile (unfiltered canonical table)",
+      "matching": "by variant identifier, which is the MD5 of the exact sequence in a table produced by one ampliseq run, so identifier match = sequence match",
+      "extrapolation": "profiles outside Trip 5 were never compared with these blanks; their share measures only how much of their reads fall in variants that Trip 5 blanks carry"
+    },
+    "candidate_variants": 351,
+    "candidate_variants_missing_from_table": 0,
+    "max_abs_difference_vs_control_audit_fraction": 4.980195195038867e-09,
+    "trip5_linked_profiles": 217,
+    "share_concordance_between_technical_pairs": {
+      "prep_run": {
+        "pairs": 29,
+        "spearman_rho": 0.9803,
+        "spearman_p": 1.5082484723768177e-20,
+        "median_absolute_difference": 0.00146,
+        "pairs_both_above_5pct": 13,
+        "pairs_one_above_5pct": 0
+      },
+      "trip5_aliquot": {
+        "pairs": 15,
+        "spearman_rho": 0.871,
+        "spearman_p": 2.3755688227438864e-05,
+        "median_absolute_difference": 0.00805,
+        "pairs_both_above_5pct": 5,
+        "pairs_one_above_5pct": 1
+      }
+    },
+    "share_concordance_definition": "contaminant read share of the two profiles of one specimen (prep_run: 2023-2024 vs 2025 preparation; trip5_aliquot: reprocessed aliquots); a share that is reproduced across independent preparations points to specimen DNA rather than to reagent DNA of one batch",
+    "top_profiles": [
+      {
+        "profile_id": "e8287_F1Dr1",
+        "campaign": "Trip3",
+        "compartment": "Deep",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 1.0
+      },
+      {
+        "profile_id": "e8675_F59Sr1",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 0.6136
+      },
+      {
+        "profile_id": "V14PRr1",
+        "campaign": "Trip5",
+        "compartment": "Rhizosphere",
+        "batch": "trip5_extraction_EB3",
+        "contaminant_read_share": 0.566
+      },
+      {
+        "profile_id": "e8674_F58Sr2",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 0.5621
+      },
+      {
+        "profile_id": "e0795_F57Sr3",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "July 2025 preparation (H2JLYDRX7)",
+        "contaminant_read_share": 0.4914
+      },
+      {
+        "profile_id": "e8673_F57Sr3",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 0.4843
+      },
+      {
+        "profile_id": "V14PRr3",
+        "campaign": "Trip5",
+        "compartment": "Rhizosphere",
+        "batch": "trip5_extraction_EB14",
+        "contaminant_read_share": 0.4679
+      },
+      {
+        "profile_id": "e8644_F56Sr2",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 0.4491
+      },
+      {
+        "profile_id": "e0792_F56Sr2",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "July 2025 preparation (H2JLYDRX7)",
+        "contaminant_read_share": 0.4377
+      },
+      {
+        "profile_id": "e8647_F59Sr2",
+        "campaign": "Trip3",
+        "compartment": "Surface",
+        "batch": "2023-2024 preparation (HVJY5DRX3)",
+        "contaminant_read_share": 0.401
+      }
+    ],
+    "summary_trip5_linked_all": {
+      "profiles": 217.0,
+      "median": 0.00403,
+      "q1": 0.00155,
+      "q3": 0.00987,
+      "max": 0.56595,
+      "above_1pct": 54.0,
+      "above_5pct": 22.0,
+      "above_10pct": 13.0
+    },
+    "summary_all_campaigns": {
+      "Trip1": {
+        "profiles": 330.0,
+        "median": 0.0017,
+        "q1": 0.00038,
+        "q3": 0.00468,
+        "max": 0.10425,
+        "above_1pct": 31.0,
+        "above_5pct": 2.0,
+        "above_10pct": 1.0
+      },
+      "Trip2": {
+        "profiles": 28.0,
+        "median": 0.001,
+        "q1": 0.0,
+        "q3": 0.00246,
+        "max": 0.05616,
+        "above_1pct": 1.0,
+        "above_5pct": 1.0,
+        "above_10pct": 0.0
+      },
+      "Trip3": {
+        "profiles": 478.0,
+        "median": 0.00282,
+        "q1": 0.00077,
+        "q3": 0.00751,
+        "max": 1.0,
+        "above_1pct": 96.0,
+        "above_5pct": 50.0,
+        "above_10pct": 41.0
+      },
+      "Trip4": {
+        "profiles": 177.0,
+        "median": 0.00228,
+        "q1": 0.00045,
+        "q3": 0.00565,
+        "max": 0.14167,
+        "above_1pct": 24.0,
+        "above_5pct": 4.0,
+        "above_10pct": 1.0
+      },
+      "Trip5": {
+        "profiles": 233.0,
+        "median": 0.00456,
+        "q1": 0.00166,
+        "q3": 0.01192,
+        "max": 0.56595,
+        "above_1pct": 65.0,
+        "above_5pct": 27.0,
+        "above_10pct": 16.0
+      }
+    },
+    "controls": {
+      "extraction_blanks_share_reads_in_batch_variants_median": 0.4248,
+      "extraction_blanks_share_reads_in_batch_variants_range": [
+        0.1108,
+        0.5263
+      ],
+      "extraction_blanks_bc_nearest_biological_median": 0.8171,
+      "extraction_blanks_bc_nearest_biological_range": [
+        0.7902,
+        0.9118
+      ],
+      "ntc_share_reads_in_batch_variants_median": 0.4121,
+      "ntc_bc_nearest_biological_range": [
+        0.7837,
+        0.9266
+      ],
+      "table": "results/control_profiles.tsv"
+    }
+  }
+}

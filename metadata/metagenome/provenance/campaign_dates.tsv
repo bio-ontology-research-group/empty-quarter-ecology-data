@@ -1,0 +1,6 @@
+campaign	first_collection_date	last_collection_date	distinct_dates	primary_site_rows	primary_site_rows_without_date	auxiliary_rows_excluded	source
+Trip 1	2023-03-17	2023-03-20	4	60	0	4	trip1-2023.tsv
+Trip 2	2023-07-14	2023-07-14	1	8	0	0	trip2-2023.tsv
+Trip 3	2024-02-17	2024-02-21	5	60	0	20	trip3-2024.tsv
+Trip 4	2024-08-29	2024-08-31	3	60	0	0	trip4-2024.tsv
+Trip 5	2025-10-12	2025-10-15	4	60	0	2	trip5-2025.tsv

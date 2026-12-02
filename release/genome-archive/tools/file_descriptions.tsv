@@ -1,0 +1,37 @@
+path	description	licence	product	companions	source
+refined_mags.tar.gz	5,438 refined dRep representative genome FASTAs	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data;ecology;proteome	base
+genome_manifest.tsv	archive member path, size, SHA-256, contig and base count per genome FASTA	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+refined_representatives.tsv	source library, binning strategy, CheckM2 quality and GTDB R232 lineage per representative	CC-BY-4.0 (GTDB lineages: GTDB terms)	EQ-MAG-REFINED-v1.0.0	data;ecology;proteome	base
+ena_genome_accessions.tsv	ENA accessions of the 12,434 refined bins and 5,437 MAGs	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+genome_quality_flags.tsv	GUNC status, probable laboratory contaminant and MIMAG boundary flags per representative	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+gunc_progenomes3.tsv	GUNC v1.1.1 scores against proGenomes 3 for all 12,434 refined bins	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+refined_functional_tables.tar.gz	Bakta v1.12.0 / eggNOG-mapper v2.1.13 per-genome KO, CAZy, Pfam, preferred-name counts and gene counts	CC-BY-4.0 (KEGG, CAZy, Pfam, eggNOG identifiers: own terms)	EQ-PROT-BAKTA-v1.0.0	data;ecology	base
+annotation_provenance.corrected.tsv	replaces functional/annotation_provenance.tsv of refined_functional_tables.tar.gz; tool and database versions written out	CC-BY-4.0	EQ-PROT-BAKTA-v1.0.0	data;ecology	base
+refined_coverm_profiles.tar.gz	Bowtie2 v2.5.1 + CoverM v0.6.1 depth and breadth of every genome in each of the 551 libraries	CC-BY-4.0	EQ-COVERM-REFINED-v1.0.0	data	base
+gene_crosswalk.tar	every Pyrodigal gene of the representatives with its Bakta and eggNOG counterpart, one file per source library	CC-BY-4.0 (functional identifiers: own terms)	EQ-PROT-CROSSWALK-v1.0.0	data;proteome	base
+crosswalk_by_genome.tsv	per-genome counts of Pyrodigal genes, Bakta coding sequences, matched pairs and eggNOG records	CC-BY-4.0	EQ-PROT-CROSSWALK-v1.0.0	data;proteome	base
+crosswalk_summary.txt	overall crosswalk counts	CC-BY-4.0	EQ-PROT-CROSSWALK-v1.0.0	data;proteome	base
+xwalk.py	script that built the gene crosswalk	CC-BY-4.0	EQ-PROT-CROSSWALK-v1.0.0	data	base
+library_metadata.tsv	campaign, site, compartment, replicate and ENA accessions per shotgun library	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+library_batches.tsv	per sequenced library: extraction kit and batch, library kit, instrument, run, flow cell, lane	CC-BY-4.0	specimen ledger	data	base
+sample_ledger.tsv	every collected specimen entry with site, compartment, campaign role, DNA and sequencing status	CC-BY-4.0	specimen ledger	data;ecology	base
+specimen_assay_outcomes.tsv	per primary-site specimen: extract, 16S PCR result, 16S profile outcome, shotgun library	CC-BY-4.0	specimen ledger	data	base
+amplicon_missingness_by_cause.tsv	amplicon missingness counts by campaign and cause	CC-BY-4.0	specimen ledger	data	base
+combined_samplesheet_accessions.tsv	16S profiles with ENA accessions (PRJEB106069)	CC-BY-4.0	16S profiles	data;ecology	base
+alpha.tsv	read depth and alpha diversity of the 16S profiles	CC-BY-4.0	16S profiles	data;ecology	base
+shotgun_cohort_accounting.tsv	membership of each shotgun library in the analysis sets (551, 550, 546, 545, 442, 441)	CC-BY-4.0	cohort manifest	data;ecology;proteome	base
+shotgun_mapping_qc_source.tsv	per-library recruitment of the relative-abundance product (CoverM v0.7.0)	CC-BY-4.0	EQ-COVERM-REL-ABUND-v1.0.0	data;ecology;proteome	base
+ph_accepted_measurements.tsv	accepted soil pH measurements with calibration checks	CC-BY-4.0	EQ-PH-SHARED-v1.0.1	data;ecology	base
+mixs_fill_counts.tsv	specimens with a value per MIxS soil term	CC-BY-4.0	specimen ledger	data	base
+worked_example_10Dr2.py	worked example: specimen 10Dr2 to an annotated gene using only deposit files	CC-BY-4.0	worked example	data	base
+worked_example_10Dr2.expected.txt	expected output of the worked example	CC-BY-4.0	worked example	data	base
+DATA_DICTIONARY.tsv	field definitions, units and missing-value conventions	CC-BY-4.0	documentation	data	base
+packaging_receipt.json	integrity receipt of the genome archive	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+analysis_receipt.json	integrity receipt of the functional and coverage archives	CC-BY-4.0	EQ-MAG-REFINED-v1.0.0	data	base
+README.md	contents, methods, known issues, licence (v1.1.0: lists the added files)	CC-BY-4.0	documentation	data	extra
+genome_relative_abundance_coverm070.tsv.gz	library-by-genome relative abundance (fraction of reads; rows sum to the mapped fraction) from CoverM v0.7.0, 573 profiles x 5,438 genomes, plain table converted from sample_by_mag_coverm_relative_abundance.npz	CC-BY-4.0	EQ-COVERM-REL-ABUND-v1.0.0	data;ecology;proteome	extra
+genome_relative_abundance_coverm070.samples.tsv	row index of the relative-abundance table (sample_index.tsv of the product)	CC-BY-4.0	EQ-COVERM-REL-ABUND-v1.0.0	data;ecology;proteome	extra
+pyrodigal_rep_proteins.faa.gz	20,451,986 Pyrodigal v3.7.1 proteins of the 5,438 representatives (all_rep_proteins.faa, gzip)	CC-BY-4.0	EQ-PROT-PYRODIGAL-REP-v1.0.0	ecology;proteome	extra
+genome_ko_legacy_v0.tsv.gz	earlier genome-by-KO copy-number matrix used by the companion analyses (mag_by_ko_copy.npz as genome, KO, copies)	CC-BY-4.0 (KEGG identifiers: KEGG terms)	EQ-KO-LEGACY-ANALYTICAL-v0	data;ecology;proteome	extra
+genome_ko_legacy_v0.method.txt	method note of the earlier KO matrix (method.txt of the product)	CC-BY-4.0	EQ-KO-LEGACY-ANALYTICAL-v0	data;ecology;proteome	extra
+SHA256SUMS	SHA-256 of every file in this deposit	CC-BY-4.0	documentation	data	extra

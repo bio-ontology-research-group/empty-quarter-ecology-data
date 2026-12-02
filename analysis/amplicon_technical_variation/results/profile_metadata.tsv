@@ -1,0 +1,1272 @@
+profile_id	reads	role	specimen	campaign	site	compartment	tube	aliquot_suffix	lib_series	extraction_blank	registry_role	preparation	preparation_source	variants	top_variant_share
+e0325_10Dr2	503679	biological	10Dr2	1	10.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2457	0.02507946529436407
+e0326_10PRr2	234734	biological	10PRr2	1	10.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1379	0.02567587141189602
+e0327_10Sr2	1634081	biological	10Sr2	1	10.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3897	0.01891766687208284
+e0328_10Sr3	1049003	biological	10Sr3	1	10.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2914	0.03171487593457788
+e0329_11Dr3	152441	biological	11Dr3	1	11.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1374	0.06180095905957059
+e0330_11PRr3	847369	biological	11PRr3	1	11.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3095	0.0759610040017985
+e0331_11Sr2	125604	biological	11Sr2	1	11.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	934	0.05322282729849368
+e0332_12PRr1	43484	biological	12PRr1	1	12.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	621	0.03530034035507313
+e0333_12PRr3	311186	biological	12PRr3	1	12.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2294	0.058955094380852606
+e0334_12Sr1	182291	biological	12Sr1	1	12.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1489	0.04771491735741205
+e0335_12Sr3	145306	biological	12Sr3	1	12.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1360	0.05344583155547603
+e0336_13Dr1	473455	biological	13Dr1	1	13.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2649	0.016430283765088552
+e0337_13Dr3	1852185	biological	13Dr3	1	13.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3299	0.06884949397603371
+e0338_13Sr2	357173	biological	13Sr2	1	13.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1528	0.04898186593051546
+e0339_14Dr1	655184	biological	14Dr1	1	14.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2306	0.021780141151188065
+e0340_14Dr3	1195294	biological	14Dr3	1	14.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3604	0.05832874589849861
+e0341_14PRr1	529395	biological	14PRr1	1	14.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	848	0.05833829182368553
+e0342_14PRr2	458988	biological	14PRr2	1	14.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	642	0.07911535813572468
+e0343_14Sr2	1079644	biological	14Sr2	1	14.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2826	0.054066896125018984
+e0344_15Dr1	943660	biological	15Dr1	1	15.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4437	0.01160269588623021
+e0345_15Dr3	1181250	biological	15Dr3	1	15.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4279	0.032112592592592595
+e0346_15PRr1	532453	biological	15PRr1	1	15.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1663	0.048225852798275154
+e0347_15PRr2	909284	biological	15PRr2	1	15.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1999	0.0271290377923729
+e0348_15PRr3	594206	biological	15PRr3	1	15.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1989	0.03364321464273333
+e0349_15Sr1	900509	biological	15Sr1	1	15.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2282	0.024555001671277023
+e0350_15Sr3	71452	biological	15Sr3	1	15.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	959	0.0869674746683088
+e0351_16Dr1	416803	biological	16Dr1	1	16.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2073	0.019587191071081544
+e0352_16Dr3	120288	biological	16Dr3	1	16.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1203	0.02224660814046289
+e0353_16PRr2	869078	biological	16PRr2	1	16.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2607	0.06582608235394291
+e0354_16PRr3	822232	biological	16PRr3	1	16.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2000	0.09415469113340273
+e0355_16Sr1	214146	biological	16Sr1	1	16.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	861	0.09376313356308313
+e0356_17Dr1	133041	biological	17Dr1	1	17.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1799	0.01663396997917935
+e0357_17Dr3	145553	biological	17Dr3	1	17.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1943	0.016736171703778006
+e0358_17PRr2	218408	biological	17PRr2	1	17.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	753	0.07229588659756053
+e0359_18PRr1	701029	biological	18PRr1	1	18.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1316	0.043243574802183646
+e0360_18PRr2	554215	biological	18PRr2	1	18.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	551	0.2021399637324865
+e0361_18Sr1	41294	biological	18Sr1	1	18.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	450	0.05482636702668669
+e0362_18Sr2	188918	biological	18Sr2	1	18.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	537	0.06002604304513069
+e0363_19Dr2	141570	biological	19Dr2	1	19.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1441	0.051967224694497424
+e0364_1Dr1	80130	biological	1Dr1	1	1.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1651	0.020604018469986274
+e0365_1Dr2	127644	biological	1Dr2	1	1.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1706	0.02080003760458776
+e0366_1PRr2	234664	biological	1PRr2	1	1.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2335	0.02536818600211366
+e0367_1PRr3	186884	biological	1PRr3	1	1.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2377	0.03443312429100404
+e0368_1Sr1	466832	biological	1Sr1	1	1.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1822	0.028147170716660383
+e0369_1Sr3	448797	biological	1Sr3	1	1.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2479	0.02706346076288389
+e0370_20Dr2	227053	biological	20Dr2	1	20.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1421	0.06940229814184354
+e0371_20PRr1	431003	biological	20PRr1	1	20.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1965	0.14907552847659994
+e0372_20PRr2	403872	biological	20PRr2	1	20.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2551	0.05292270818477141
+e0373_21Dr1	355097	biological	21Dr1	1	21.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2038	0.05947670636473978
+e0374_21Sr1	365318	biological	21Sr1	1	21.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2114	0.03138909114798614
+e0375_21Sr2	423925	biological	21Sr2	1	21.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2215	0.022966326590788465
+e0376_22Dr1	520766	biological	22Dr1	1	22.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1886	0.033779086960362234
+e0377_22Dr2	645847	biological	22Dr2	1	22.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2470	0.042432650457461286
+e0378_22PRr1	182436	biological	22PRr1	1	22.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1197	0.04004692056392379
+e0379_22PRr3	473079	biological	22PRr3	1	22.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1511	0.06569304492484342
+e0380_23Dr1	221753	biological	23Dr1	1	23.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1559	0.056815465856155274
+e0381_23Sr2	621961	biological	23Sr2	1	23.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1528	0.13977082164315768
+e0382_24Dr1	488598	biological	24Dr1	1	24.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1999	0.028989066676490694
+e0383_24Dr2	510802	biological	24Dr2	1	24.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1950	0.028617742295449118
+e0384_24PRr2	4	biological	24PRr2	1	24.0	Rhizosphere	2.0					prep_2025_july	inferred_from_library_number	2	0.5
+e0385_25Dr1	798052	biological	25Dr1	1	25.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3202	0.05486484589976593
+e0386_25Dr3	499676	biological	25Dr3	1	25.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2708	0.023979538741104235
+e0387_25PRr2	375595	biological	25PRr2	1	25.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1351	0.07107389608487866
+e0388_25Sr1	376969	biological	25Sr1	1	25.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1526	0.06719915961259414
+e0389_25Sr2	817704	biological	25Sr2	1	25.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2073	0.05539779675775097
+e0390_26Dr1	446320	biological	26Dr1	1	26.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1869	0.0370250044810898
+e0391_26Dr2	498989	biological	26Dr2	1	26.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1805	0.03915316770509971
+e0392_26Dr3	574611	biological	26Dr3	1	26.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2410	0.04469458468424726
+e0393_26PRr2	248983	biological	26PRr2	1	26.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1112	0.05441736986059289
+e0394_26PRr3	100296	biological	26PRr3	1	26.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	768	0.04768884103054957
+e0395_26Sr2	650203	biological	26Sr2	1	26.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1559	0.05983208321093566
+e0396_26Sr3	588644	biological	26Sr3	1	26.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1556	0.04855566352498284
+e0397_27Dr1	740948	biological	27Dr1	1	27.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3688	0.025152912215162197
+e0398_27Dr3	564013	biological	27Dr3	1	27.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3196	0.02138603188224385
+e0399_27PRr1	423526	biological	27PRr1	1	27.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2034	0.10414000557226712
+e0400_27PRr2	443610	biological	27PRr2	1	27.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1882	0.10578661436847682
+e0401_27Sr2	630451	biological	27Sr2	1	27.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2175	0.0670599301135219
+e0402_27Sr3	768933	biological	27Sr3	1	27.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2874	0.05682029513624724
+e0403_28Dr1	258543	biological	28Dr1	1	28.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1393	0.03749086225502141
+e0404_28Dr3	202314	biological	28Dr3	1	28.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1144	0.04676888401198138
+e0405_28PRr3	495049	biological	28PRr3	1	28.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3181	0.038830499607109596
+e0406_28Sr2	514475	biological	28Sr2	1	28.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1936	0.041177899800767775
+e0407_28Sr3	1158070	biological	28Sr3	1	28.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3243	0.04027908502940237
+e0408_29Dr1	163295	biological	29Dr1	1	29.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	992	0.052934872470069505
+e0409_29Dr2	572404	biological	29Dr2	1	29.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1677	0.06091327104632392
+e0410_29Dr3	433370	biological	29Dr3	1	29.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2099	0.036564598380137064
+e0411_29PRr1	368860	biological	29PRr1	1	29.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2098	0.03568833703844277
+e0412_29PRr3	174179	biological	29PRr3	1	29.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1501	0.050964812061155475
+e0413_29Sr1	421606	biological	29Sr1	1	29.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1042	0.05762726336911714
+e0414_2Dr1	526775	biological	2Dr1	1	2.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4888	0.030056475724929997
+e0415_2Dr3	925540	biological	2Dr3	1	2.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	6357	0.02670657129891739
+e0416_2PRr2	227586	biological	2PRr2	1	2.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1657	0.04533231393846722
+e0417_2Sr3	666636	biological	2Sr3	1	2.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4171	0.034890104944827464
+e0418_30Dr1	139558	biological	30Dr1	1	30.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1069	0.031477951819315265
+e0419_30PRr1	880174	biological	30PRr1	1	30.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3566	0.03256401575143097
+e0420_30PRr3	245489	biological	30PRr3	1	30.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1538	0.039590368611220866
+e0421_30Sr1	470055	biological	30Sr1	1	30.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1371	0.06866217783025391
+e0422_30Sr3	448049	biological	30Sr3	1	30.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2023	0.04430095815413047
+e0423_31Dr2	462115	biological	31Dr2	1	31.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	903	0.03042532702898629
+e0424_31PRr2	300114	biological	31PRr2	1	31.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	811	0.09310128817715935
+e0425_31PRr3	227752	biological	31PRr3	1	31.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1144	0.04963293406863606
+e0426_31Sr2	489913	biological	31Sr2	1	31.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1726	0.031183087609432694
+e0427_32PRr2	657703	biological	32PRr2	1	32.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2029	0.06173759280404681
+e0428_33Dr2	567168	biological	33Dr2	1	33.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1811	0.061784162717219586
+e0429_33PRr1	328498	biological	33PRr1	1	33.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1781	0.053671559644198744
+e0430_33PRr2	396883	biological	33PRr2	1	33.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1838	0.06305384710355445
+e0431_33Sr1	140311	biological	33Sr1	1	33.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	991	0.032891220217944425
+e0432_34Dr2	543711	biological	34Dr2	1	34.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1603	0.13508830978221886
+e0433_34PRr1	274524	biological	34PRr1	1	34.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1257	0.04774081683204383
+e0434_34PRr3	435953	biological	34PRr3	1	34.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1343	0.048801132232144294
+e0435_34Sr1	429096	biological	34Sr1	1	34.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2149	0.025928929656766783
+e0436_34Sr3	830488	biological	34Sr3	1	34.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2134	0.026118378591864062
+e0437_35Dr2	405578	biological	35Dr2	1	35.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1749	0.046839325604446
+e0438_35Dr3	1708225	biological	35Dr3	1	35.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3121	0.04640606477483938
+e0439_35Sr2	768244	biological	35Sr2	1	35.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2651	0.03477410822603236
+e0440_36Dr2	270651	biological	36Dr2	1	36.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	832	0.03645654366693639
+e0441_36Dr3	622304	biological	36Dr3	1	36.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1423	0.03427585231655268
+e0442_36Sr3	48989	biological	36Sr3	1	36.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	914	0.02020861826124232
+e0443_37Dr2	357294	biological	37Dr2	1	37.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2202	0.02737521480909279
+e0444_37Dr3	210787	biological	37Dr3	1	37.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1825	0.027354628131715904
+e0445_37PRr2	376528	biological	37PRr2	1	37.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1745	0.04460491650023372
+e0446_37PRr3	529869	biological	37PRr3	1	37.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1319	0.05218837108794815
+e0447_37Sr1	472516	biological	37Sr1	1	37.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2634	0.02381506657975603
+e0448_37Sr2	70128	biological	37Sr2	1	37.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1079	0.025924024640657083
+e0449_38Dr2	382952	biological	38Dr2	1	38.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2678	0.021261150222482192
+e0450_38Dr3	232842	biological	38Dr3	1	38.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1642	0.020713616959139675
+e0451_38PRr2	625188	biological	38PRr2	1	38.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2182	0.02747493553938975
+e0452_38Sr2	316594	biological	38Sr2	1	38.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2816	0.033838291313164494
+e0453_39Dr2	20268	biological	39Dr2	1	39.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	94	0.4770574304322084
+e0454_39PRr1	724952	biological	39PRr1	1	39.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1555	0.07293448393824695
+e0455_39PRr3	201061	biological	39PRr3	1	39.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	785	0.04217625496739796
+e0456_39Sr3	132265	biological	39Sr3	1	39.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	913	0.05136657467962046
+e0457_3Dr2	569675	biological	3Dr2	1	3.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4602	0.013126782814762804
+e0458_3PRr1	295697	biological	3PRr1	1	3.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2792	0.05478919299147438
+e0459_3PRr3	232915	biological	3PRr3	1	3.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	787	0.23330399501964236
+e0460_40Dr1	522507	biological	40Dr1	1	40.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2661	0.05345574317664644
+e0461_40Dr2	39355	biological	40Dr2	1	40.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	525	0.059433362978020585
+e0462_40PRr2	227277	biological	40PRr2	1	40.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1027	0.07025787915187194
+e0463_41PRr2	330261	biological	41PRr2	1	41.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1102	0.031184426862390653
+e0464_42Dr1	148967	biological	42Dr1	1	42.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1424	0.022139131485496788
+e0466_42PRr1	164059	biological	42PRr1	1	42.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	881	0.030275693500508963
+e0467_42PRr2	453138	biological	42PRr2	1	42.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1398	0.033038500412677814
+e0468_42Sr1	113641	biological	42Sr1	1	42.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	758	0.15333374398324548
+e0469_42Sr2	405120	biological	42Sr2	1	42.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2372	0.04436710110584518
+e0470_43Dr1	484466	biological	43Dr1	1	43.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2974	0.02372509113126618
+e0471_43Dr2	152625	biological	43Dr2	1	43.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1862	0.03588533988533989
+e0472_43PRr2	301967	biological	43PRr2	1	43.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1862	0.024462938003159285
+e0473_43Sr2	110391	biological	43Sr2	1	43.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1007	0.03188665742678298
+e0474_44Dr2	737956	biological	44Dr2	1	44.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3078	0.08327190238984439
+e0475_44PRr3	68024	biological	44PRr3	1	44.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	796	0.04302893096554157
+e0476_45Dr3	449178	biological	45Dr3	1	45.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1767	0.04554096594223225
+e0477_45PRr2	258006	biological	45PRr2	1	45.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1138	0.058847468663519455
+e0478_46PRr1	2046	biological	46PRr1	1	46.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	94	0.07331378299120235
+e0480_47Dr2	259795	biological	47Dr2	1	47.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2153	0.023795685059373736
+e0481_47Dr3	49982	biological	47Dr3	1	47.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	947	0.01684606458324997
+e0482_47PRr1	21560	biological	47PRr1	1	47.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	376	0.056076066790352506
+e0483_47Sr1	382238	biological	47Sr1	1	47.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2646	0.02378099508683072
+e0484_48Dr2	175317	biological	48Dr2	1	48.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1155	0.029415287735929774
+e0486_48Sr2	300759	biological	48Sr2	1	48.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1111	0.04623635535428699
+e0487_49Dr2	191915	biological	49Dr2	1	49.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	882	0.08012401323502592
+e0488_49Sr2	63756	biological	49Sr2	1	49.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	633	0.06099818056339795
+e0489_49Sr3	35349	biological	49Sr3	1	49.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	462	0.08967721859175648
+e0490_4Dr3	700555	biological	4Dr3	1	4.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3195	0.030874092683657955
+e0491_4PRr1	961183	biological	4PRr1	1	4.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2789	0.07275409573411099
+e0492_4PRr2	763429	biological	4PRr2	1	4.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3894	0.0552271396554231
+e0493_4PRr3	1143608	biological	4PRr3	1	4.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4531	0.04848951738707669
+e0494_4Sr1	641748	biological	4Sr1	1	4.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2563	0.033019191333669914
+e0495_50Dr1	43434	biological	50Dr1	1	50.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	613	0.030598148915596077
+e0496_50Dr2	90101	biological	50Dr2	1	50.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1164	0.0226745541114971
+e0497_50PRr2	534861	biological	50PRr2	1	50.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1851	0.05394672634572347
+e0498_50Sr1	103148	biological	50Sr1	1	50.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1154	0.026621941288246017
+e0499_50Sr3	23333	biological	50Sr3	1	50.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	424	0.12360176573951057
+e0500_51Dr1	1278036	biological	51Dr1	1	51.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2719	0.08431139654908
+e0501_51Dr3	688726	biological	51Dr3	1	51.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1052	0.04550140404166533
+e0502_51PRr3	333425	biological	51PRr3	1	51.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	431	0.10412236634925395
+e0503_52Dr1	405299	biological	52Dr1	1	52.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	604	0.10221589493188979
+e0504_53Dr2	525288	biological	53Dr2	1	53.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1002	0.11049938319550417
+e0505_53Dr3	24518	biological	53Dr3	1	53.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	90	0.11750550615874052
+e0506_53PRr2	486506	biological	53PRr2	1	53.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1751	0.07925082116150674
+e0507_54PRr1	140880	biological	54PRr1	1	54.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	298	0.1017106757524134
+e0508_54PRr2	126880	biological	54PRr2	1	54.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	614	0.037413303909205546
+e0509_54PRr3	2235	biological	54PRr3	1	54.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	52	0.11364653243847875
+e0510_54Sr1	1230	biological	54Sr1	1	54.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	43	0.11138211382113822
+e0511_54Sr2	7943	biological	54Sr2	1	54.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	109	0.06710310965630115
+e0512_54Sr3	63080	biological	54Sr3	1	54.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	326	0.07409638554216867
+e0513_55Dr2	106266	biological	55Dr2	1	55.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	262	0.1609639960100126
+e0514_55PRr3	63950	biological	55PRr3	1	55.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	219	0.15083659108678654
+e0515_55Sr3	38195	biological	55Sr3	1	55.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	181	0.22586726011258018
+e0516_56Dr1	21885	biological	56Dr1	1	56.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	201	0.15352981494174092
+e0517_56Dr3	33492	biological	56Dr3	1	56.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	208	0.13044906246267765
+e0518_56Sr1	21640	biological	56Sr1	1	56.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	140	0.24108133086876155
+e0519_56Sr3	254964	biological	56Sr3	1	56.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1427	0.042837420184810404
+e0520_57Dr3	31250	biological	57Dr3	1	57.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	322	0.040576
+e0521_57PRr3	426086	biological	57PRr3	1	57.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	714	0.1537295287805748
+e0522_58PRr1	197756	biological	58PRr1	1	58.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	651	0.06005380367725884
+e0523_58Sr2	14313	biological	58Sr2	1	58.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	151	0.09257318521623699
+e0524_58Sr3	3415	biological	58Sr3	1	58.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	100	0.08316251830161055
+e0525_59PRr3	8737	biological	59PRr3	1	59.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	64	0.09728739842051047
+e0526_5Dr1	156969	biological	5Dr1	1	5.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1148	0.028598003427428347
+e0527_5Sr1	244857	biological	5Sr1	1	5.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1288	0.06687576830558244
+e0528_5Sr3	753668	biological	5Sr3	1	5.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3311	0.03869608368671617
+e0529_60Sr3	142260	biological	60Sr3	1	60.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	425	0.07970617179811612
+e0530_62PRr2	116619	biological	62PRr2	1	62.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	514	0.10357660415541207
+e0531_62Sr3	7769	biological	62Sr3	1	62.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	91	0.08855708585403527
+e0532_63PRr3	8574	biological	63PRr3	1	63.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	77	0.25087473757872636
+e0533_63Sr3	349	biological	63Sr3	1	63.0	Surface	3.0					prep_2025_july	inferred_from_library_number	24	0.10888252148997135
+e0534_64Dr3	104449	biological	64Dr3	1	64.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1041	0.04177158230332507
+e0535_64PRr2	2823	biological	64PRr2	1	64.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	61	0.3028692879914984
+e0536_64PRr3	21605	biological	64PRr3	1	64.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	228	0.3183059476972923
+e0537_64Sr1	124927	biological	64Sr1	1	64.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1795	0.034396087314991955
+e0538_64Sr2	268375	biological	64Sr2	1	64.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2653	0.026183511877037727
+e0539_64Sr3	224078	biological	64Sr3	1	64.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1788	0.2328162514838583
+e0540_6Dr1	963407	biological	6Dr1	1	6.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4284	0.014316898257953285
+e0541_6PRr2	852292	biological	6PRr2	1	6.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2780	0.10338358215259559
+e0542_6Sr2	519335	biological	6Sr2	1	6.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2047	0.03991450605100754
+e0543_7Sr1	148007	biological	7Sr1	1	7.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1276	0.3571385137189457
+e0544_7Sr2	53896	biological	7Sr2	1	7.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	552	0.36891420513581713
+e0545_8Sr3	31544	biological	8Sr3	1	8.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	619	0.04279736241440527
+e0546_9Dr1	318005	biological	9Dr1	1	9.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1547	0.022461910976242512
+e0547_9Dr3	254617	biological	9Dr3	1	9.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2264	0.05769057054320803
+e0548_9PRr2	462436	biological	9PRr2	1	9.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1090	0.03202605333494797
+e0549_9PRr3	19514	biological	9PRr3	1	9.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	597	0.03612790816849441
+e0550_9Sr1	366332	biological	9Sr1	1	9.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2247	0.03606564537086577
+e0551_9Sr2	282631	biological	9Sr2	1	9.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2478	0.034047928217357616
+e0552_9Sr3	129533	biological	9Sr3	1	9.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1424	0.03921780550130083
+e0592_S22PRr1	527445	biological	S22PRr1	4	22.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2061	0.06269658447800244
+e0593_S22Sr1	412497	biological	S22Sr1	4	22.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3294	0.018659529645064087
+e0594_S22Dr1	478018	biological	S22Dr1	4	22.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2227	0.0764155324694886
+e0595_S28PRr1	381757	biological	S28PRr1	4	28.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2336	0.017741652412398463
+e0596_S28Sr1	475638	biological	S28Sr1	4	28.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2849	0.022664295115192648
+e0597_S28Dr2	446785	biological	S28Dr2	4	28.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1884	0.018901708875633694
+e0598_S35PRr1	349063	biological	S35PRr1	4	35.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2442	0.028060837155470503
+e0599_S35Sr1	702152	biological	S35Sr1	4	35.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2784	0.014202053116704076
+e0600_S35Dr1	400056	biological	S35Dr1	4	35.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2034	0.01993720879076929
+e0601_S43PRr1	223024	biological	S43PRr1	4	43.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	282	0.21297259487768133
+e0602_S43Sr1	460770	biological	S43Sr1	4	43.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	759	0.012357575362979361
+e0603_S43Dr1	437288	biological	S43Dr1	4	43.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1281	0.034823731728288905
+e0604_S53PRr1	63649	biological	S53PRr1	4	53.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	58	0.13934233059435341
+e0605_S53Sr1	44735	biological	S53Sr1	4	53.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4	0.8457583547557841
+e0606_S53Dr1	15697	biological	S53Dr1	4	53.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	5	0.6830604574122444
+e0607_S46PRr1	97674	biological	S46PRr1	4	46.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	778	0.0322603763539939
+e0608_S46Sr1	53792	biological	S46Sr1	4	46.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	108	0.09997769185008923
+e0609_S46Dr1	321601	biological	S46Dr1	4	46.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1897	0.07065898426932753
+e0610_S47PRr1	468453	biological	S47PRr1	4	47.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1586	0.027089163694116594
+e0611_S47Sr1	467362	biological	S47Sr1	4	47.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	888	0.11603639149096417
+e0612_S47Dr1	181613	biological	S47Dr1	4	47.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	206	0.08112304735894457
+e0613_S58PRr1	85984	biological	S58PRr1	4	58.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	78	0.28565779679940456
+e0614_S58Sr1	90160	biological	S58Sr1	4	58.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	73	0.13270851818988466
+e0615_S58Dr1	28112	biological	S58Dr1	4	58.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4	0.4739257256687536
+e0616_S13PRr1	519732	biological	S13PRr1	4	13.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3250	0.020304695496909945
+e0617_S13Sr1	569978	biological	S13Sr1	4	13.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1190	0.014654951594622951
+e0618_S13Dr1	602152	biological	S13Dr1	4	13.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1710	0.019254274668190092
+e0619_S25PRr1	242997	biological	S25PRr1	4	25.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1768	0.09433449795676489
+e0620_S25Sr1	719569	biological	S25Sr1	4	25.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2513	0.02985537175726025
+e0621_S25Dr1	388881	biological	S25Dr1	4	25.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2454	0.0453172050061587
+e0622_S54PRr1	221041	biological	S54PRr1	4	54.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	549	0.06691518768011365
+e0623_S54Sr1	15266	biological	S54Sr1	4	54.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	7	0.6732608410847635
+e0624_S54Dr1	159416	biological	S54Dr1	4	54.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	62	0.15665930646861043
+e0625_S55PRr1	119617	biological	S55PRr1	4	55.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	165	0.28653953869433274
+e0626_S55Sr1	93822	biological	S55Sr1	4	55.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	199	0.2278250303766707
+e0627_S55Dr1	114126	biological	S55Dr1	4	55.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	63	0.21180099188616092
+e0628_S44PRr1	236291	biological	S44PRr1	4	44.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1651	0.05099644082931639
+e0629_S44Sr1	554370	biological	S44Sr1	4	44.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1365	0.07085881270631528
+e0630_S44Dr1	560521	biological	S44Dr1	4	44.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2153	0.02392952271190553
+e0631_S38PRr1	212973	biological	S38PRr1	4	38.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1195	0.1122207979415231
+e0632_S38Sr1	450747	biological	S38Sr1	4	38.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2289	0.06422893552258806
+e0633_S38Dr1	518648	biological	S38Dr1	4	38.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2487	0.037028967623513445
+e0634_S41PRr1	219888	biological	S41PRr1	4	41.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1148	0.12524557956777996
+e0635_S41Sr1	464378	biological	S41Sr1	4	41.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	832	0.023216000758003178
+e0636_S41Dr1	441537	biological	S41Dr1	4	41.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2033	0.02768963869392599
+e0637_S33PRr1	634824	biological	S33PRr1	4	33.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1983	0.02922069739014278
+e0638_S33Sr1	253904	biological	S33Sr1	4	33.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2047	0.14940292393975677
+e0639_S33Dr1	598794	biological	S33Dr1	4	33.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1860	0.028929815596014655
+e0640_S2Sr1	430872	biological	S2Sr1	4	2.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3275	0.026759687331736573
+e0641_S2Dr1	211591	biological	S2Dr1	4	2.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	840	0.05456281221791097
+e0642_S27PRr1	361496	biological	S27PRr1	4	27.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2279	0.10709938699183394
+e0643_S27Sr1	434304	biological	S27Sr1	4	27.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3238	0.013543508694370763
+e0644_S27Dr1	509270	biological	S27Dr1	4	27.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2685	0.02593516209476309
+e0645_S51PRr1	450329	biological	S51PRr1	4	51.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1220	0.12907452107237152
+e0646_S51Sr1	63682	biological	S51Sr1	4	51.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	490	0.08294337489400458
+e0647_S51Dr1	509352	biological	S51Dr1	4	51.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1017	0.028155381739936234
+e0648_S16PRr1	357655	biological	S16PRr1	4	16.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1932	0.028647719170709202
+e0649_S16Sr1	618043	biological	S16Sr1	4	16.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2682	0.014075072446415541
+e0650_S16Dr1	475095	biological	S16Dr1	4	16.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3264	0.024929750891926877
+e0651_S56PRr1	37594	biological	S56PRr1	4	56.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	358	0.3220726711709315
+e0652_S56Sr1	34250	biological	S56Sr1	4	56.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	444	0.47763503649635036
+e0653_S56Dr1	25214	biological	S56Dr1	4	56.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	39	0.46184659316252874
+e0654_S57PRr1	115623	biological	S57PRr1	4	57.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	560	0.10452937564325437
+e0655_S57Sr1	302229	biological	S57Sr1	4	57.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	256	0.024339160040896143
+e0656_S57Dr1	134129	biological	S57Dr1	4	57.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	53	0.18752842412901014
+e0657_S60PRr1	269463	biological	S60PRr1	4	60.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	976	0.07851912878577022
+e0658_S60Sr1	37387	biological	S60Sr1	4	60.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	17	0.3371760237515714
+e0659_S60Dr1	476823	biological	S60Dr1	4	60.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	274	0.183908913789813
+e0660_S37PRr1	436420	biological	S37PRr1	4	37.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2243	0.0804202373860043
+e0661_S37Sr1	351005	biological	S37Sr1	4	37.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2271	0.06871127191920343
+e0662_S37Dr1	489679	biological	S37Dr1	4	37.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1928	0.05693729974125907
+e0663_S49PRr1	46683	biological	S49PRr1	4	49.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	293	0.20365015101857206
+e0664_S49Sr1	140943	biological	S49Sr1	4	49.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1868	0.014892545213313183
+e0665_S49Dr1	178016	biological	S49Dr1	4	49.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	265	0.04837767391695129
+e0666_S45PRr1	449184	biological	S45PRr1	4	45.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1851	0.04208742965021016
+e0667_S45Sr1	599288	biological	S45Sr1	4	45.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1894	0.04549732349054211
+e0668_S45Dr1	549047	biological	S45Dr1	4	45.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1613	0.011736700136782461
+e0669_S59PRr1	87477	biological	S59PRr1	4	59.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	441	0.10950306937823656
+e0670_S59Sr1	194102	biological	S59Sr1	4	59.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1040	0.08923143501870151
+e0671_S59Dr1	17783	biological	S59Dr1	4	59.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	108	0.31243322274081986
+e0672_S4PRr1	194618	biological	S4PRr1	4	4.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2014	0.05609450307782425
+e0673_S4Sr1	391895	biological	S4Sr1	4	4.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2880	0.05610176195154314
+e0674_S4Dr1	416306	biological	S4Dr1	4	4.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3272	0.014717539502193098
+e0675_S8PRr1	563748	biological	S8PRr1	4	8.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2704	0.032516301609939194
+e0676_S8Sr1	543835	biological	S8Sr1	4	8.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	919	0.05267590353691837
+e0677_S8Dr1	583897	biological	S8Dr1	4	8.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1372	0.06307276797106338
+e0678_S11PRr1	259816	biological	S11PRr1	4	11.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1876	0.0452551036117868
+e0679_S11Sr1	490941	biological	S11Sr1	4	11.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	632	0.0236280938035324
+e0680_S11Dr1	443602	biological	S11Dr1	4	11.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1769	0.029506178962222893
+e0681_S36Sr1	422374	biological	S36Sr1	4	36.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2370	0.02306249911216126
+e0682_S36PRr1	198470	biological	S36PRr1	4	36.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1497	0.09231118053106263
+e0683_S36Dr1	471473	biological	S36Dr1	4	36.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1933	0.03211848822732161
+e0685_S6PRr1	507052	biological	S6PRr1	4	6.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3122	0.04064277431111602
+e0686_S6Sr1	795417	biological	S6Sr1	4	6.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3364	0.03956918195110238
+e0687_S6Dr1	367860	biological	S6Dr1	4	6.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2811	0.026216495405860924
+e0688_S9PRr1	99086	biological	S9PRr1	4	9.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	706	0.05140988636134267
+e0689_S9Sr1	518496	biological	S9Sr1	4	9.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1835	0.03582091279392705
+e0690_S9Dr1	339715	biological	S9Dr1	4	9.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1848	0.05603520598148448
+e0691_S12PRr1	290486	biological	S12PRr1	4	12.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2542	0.07701231728895713
+e0692_S12Sr1	883286	biological	S12Sr1	4	12.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1214	0.037697869093362736
+e0693_S12Dr1	637514	biological	S12Dr1	4	12.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2213	0.025470813189984846
+e0694_S15PRr1	355904	biological	S15PRr1	4	15.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4112	0.016996156266858478
+e0695_S15Sr1	594496	biological	S15Sr1	4	15.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3547	0.017335692754871353
+e0696_S15Dr1	477736	biological	S15Dr1	4	15.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	4007	0.014076812298005593
+e0697_S17PRr1	195282	biological	S17PRr1	4	17.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1640	0.018957200356407657
+e0698_S17Sr1	481857	biological	S17Sr1	4	17.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2446	0.07057488009928256
+e0699_S17Dr1	522026	biological	S17Dr1	4	17.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2576	0.11985993034829683
+e0700_S23PRr1	296625	biological	S23PRr1	4	23.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	407	0.02884450063211125
+e0701_S23Sr1	541334	biological	S23Sr1	4	23.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1655	0.03028444546250559
+e0702_S23Dr1	160888	biological	S23Dr1	4	23.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	244	0.03903336482522003
+e0703_S29PRr1	443026	biological	S29PRr1	4	29.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3160	0.009547972353767047
+e0704_S29Sr1	444766	biological	S29Sr1	4	29.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2713	0.03987490050948139
+e0705_S29Dr1	575172	biological	S29Dr1	4	29.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1890	0.012650129004888972
+e0706_S30PRr1	148689	biological	S30PRr1	4	30.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1126	0.050427402161558686
+e0707_S30Sr1	481269	biological	S30Sr1	4	30.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2698	0.1148089737755808
+e0708_S30Dr1	541835	biological	S30Dr1	4	30.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1677	0.02302730536048797
+e0709_S3PRr1	322317	biological	S3PRr1	4	3.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1763	0.1313334388195472
+e0710_S3Sr1	504288	biological	S3Sr1	4	3.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	863	0.015257154641791991
+e0711_S3Dr1	550224	biological	S3Dr1	4	3.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1570	0.017349297740556574
+e0712_S7PRr1	221959	biological	S7PRr1	4	7.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2028	0.044769529507701876
+e0713_S7Sr1	529525	biological	S7Sr1	4	7.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1845	0.017030357395779235
+e0714_S7Dr1	556882	biological	S7Dr1	4	7.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2556	0.02091286843532382
+e0715_S14PRr1	209711	biological	S14PRr1	4	14.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	261	0.20082875957865826
+e0716_S14Sr1	403700	biological	S14Sr1	4	14.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2252	0.08189744860044587
+e0717_S14Dr1	652895	biological	S14Dr1	4	14.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2645	0.04107092258326377
+e0718_S21PRr1	137986	biological	S21PRr1	4	21.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1165	0.09916223384981085
+e0719_S21Sr1	379049	biological	S21Sr1	4	21.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2754	0.044350466562370565
+e0720_S21Dr1	483111	biological	S21Dr1	4	21.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2280	0.02812397150965306
+e0721_S31PRr1	36064	biological	S31PRr1	4	31.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	691	0.1371173469387755
+e0722_S31Sr1	615421	biological	S31Sr1	4	31.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1155	0.019272985484733215
+e0723_S31Dr1	490807	biological	S31Dr1	4	31.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2095	0.01795817908057546
+e0724_S48PRr1	325754	biological	S48PRr1	4	48.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2722	0.017869312425941048
+e0725_S48Sr1	552873	biological	S48Sr1	4	48.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2082	0.026810858913348997
+e0726_S48Dr1	29529	biological	S48Dr1	4	48.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	7	0.4360120559450032
+e0727_S32PRr1	168044	biological	S32PRr1	4	32.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1015	0.11447001975673038
+e0728_S32Sr1	630929	biological	S32Sr1	4	32.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1627	0.03317647469049608
+e0729_S32Dr1	485503	biological	S32Dr1	4	32.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1445	0.02885049114011654
+e0730_S39PRr1	88140	biological	S39PRr1	4	39.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	526	0.13831404583616974
+e0731_S39Sr1	392885	biological	S39Sr1	4	39.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1958	0.04963793476462578
+e0732_S39Dr1	453888	biological	S39Dr1	4	39.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1203	0.04969507896221094
+e0733_S50PRr1	248627	biological	S50PRr1	4	50.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	925	0.4508078366388204
+e0734_S50Sr1	601146	biological	S50Sr1	4	50.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1218	0.0654117302618665
+e0735_S50Dr1	663527	biological	S50Dr1	4	50.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1467	0.05940677621257311
+e0736_S1PRr1	136718	biological	S1PRr1	4	1.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	677	0.10035255050541991
+e0737_S1Sr1	244296	biological	S1Sr1	4	1.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2074	0.032767626158430756
+e0738_S1Dr1	368561	biological	S1Dr1	4	1.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2473	0.03680530495630303
+e0739_S5PRr1	362651	biological	S5PRr1	4	5.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1428	0.03771670283550852
+e0740_S5Sr1	112226	biological	S5Sr1	4	5.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1500	0.06786306203553544
+e0741_S5Dr1	380915	biological	S5Dr1	4	5.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	949	0.11479988973918066
+e0742_S10PRr1	175679	biological	S10PRr1	4	10.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	423	0.23129685392107197
+e0743_S10Sr1	448414	biological	S10Sr1	4	10.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2458	0.03591770105304473
+e0744_S10Dr1	427301	biological	S10Dr1	4	10.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2157	0.07166844917283133
+e0745_S20PRr1	198502	biological	S20PRr1	4	20.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1313	0.043798047374837536
+e0746_S20Sr1	484245	biological	S20Sr1	4	20.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	3383	0.01319786471724024
+e0747_S20Dr1	488075	biological	S20Dr1	4	20.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2111	0.03363827280643344
+e0748_S24PRr1	490020	biological	S24PRr1	4	24.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2181	0.019715521815436104
+e0749_S24Sr1	565700	biological	S24Sr1	4	24.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1771	0.018094396323139472
+e0750_S24Dr1	528256	biological	S24Dr1	4	24.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1944	0.10425059062272837
+e0751_S34PRr1	95569	biological	S34PRr1	4	34.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	943	0.10150781111029727
+e0752_S34Sr1	545675	biological	S34Sr1	4	34.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	863	0.19709534063316075
+e0754_S40Sr1	633853	biological	S40Sr1	4	40.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1199	0.0368776356663138
+e0755_S40Dr1	183318	biological	S40Dr1	4	40.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1234	0.04640024438407576
+e0756_S52PRr1	95285	biological	S52PRr1	4	52.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	657	0.06619090098126673
+e0757_S52Sr1	54874	biological	S52Sr1	4	52.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	6	0.5006924955352261
+e0758_S52Dr1	76639	biological	S52Dr1	4	52.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	12	0.18490585733112383
+e0759_S19PRr1	294742	biological	S19PRr1	4	19.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2843	0.025106703489831784
+e0760_S19Sr1	533436	biological	S19Sr1	4	19.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2605	0.020682893542992974
+e0761_S19Dr1	167221	biological	S19Dr1	4	19.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1587	0.015584167060357252
+e0762_S26PRr1	52990	biological	S26PRr1	4	26.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	466	0.06535195319871674
+e0763_S26Sr1	491484	biological	S26Sr1	4	26.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2462	0.01827729895581545
+e0764_S26Dr1	512137	biological	S26Dr1	4	26.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2655	0.0271724167556728
+e0765_S42PRr1	89400	biological	S42PRr1	4	42.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	852	0.07266219239373602
+e0766_S42Sr1	491030	biological	S42Sr1	4	42.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1179	0.03625644054334766
+e0767_S42Dr1	202429	biological	S42Dr1	4	42.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	46	0.191721541873941
+e0775_F15PRr1	44056	biological	F15PRr1	3	15.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	622	0.08339386235700018
+e0776_F20Sr3	519118	biological	F20Sr3	3	20.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1864	0.03441221456393344
+e0777_F24PRr3	135900	biological	F24PRr3	3	24.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1167	0.05988962472406181
+e0778_F31Sr2	346747	biological	F31Sr2	3	31.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2191	0.023097532206479074
+e0779_F31Sr3	330334	biological	F31Sr3	3	31.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2116	0.036484285601845405
+e0780_F33Dr1	638705	biological	F33Dr1	3	33.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2591	0.03615440618125739
+e0781_F34Sr1	640860	biological	F34Sr1	3	34.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2556	0.04748463002839934
+e0782_F40Dr3	527271	biological	F40Dr3	3	40.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2069	0.05865105420172928
+e0784_F41Dr3	453018	biological	F41Dr3	3	41.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	514	0.21533802188875498
+e0785_F43Dr1	631922	biological	F43Dr1	3	43.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1556	0.058936071223980174
+e0786_F43Sr2	514441	biological	F43Sr2	3	43.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1813	0.12566650014287353
+e0787_F47PRr1	164406	biological	F47PRr1	3	47.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	67	0.19134946413147938
+e0788_F48PRr3	171036	biological	F48PRr3	3	48.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	250	0.062466381346617084
+e0789_F51Sr3	283169	biological	F51Sr3	3	51.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	659	0.06302949828547616
+e0790_F52Sr2	97694	biological	F52Sr2	3	52.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	150	0.13126701742174546
+e0791_F55Sr1	1060384	biological	F55Sr1	3	55.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	506	0.09584075202945348
+e0792_F56Sr2	100406	biological	F56Sr2	3	56.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	65	0.43765312829910563
+e0793_F56Sr3	40862	biological	F56Sr3	3	56.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	93	0.21533454064901375
+e0794_F57Dr1	141218	biological	F57Dr1	3	57.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	107	0.31438626803948505
+e0795_F57Sr3	122158	biological	F57Sr3	3	57.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	122	0.48070531606607836
+e0796_F58Dr1	3571	biological	F58Dr1	3	58.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	51	0.1514981797815738
+e0797_F58Sr3	340345	biological	F58Sr3	3	58.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1927	0.02683159734974805
+e0798_F59Dr2	32260	biological	F59Dr2	3	59.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	114	0.1847179169249845
+e0799_F59PRr1	54837	biological	F59PRr1	3	59.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	107	0.3581341065339096
+e0800_F59Sr3	32805	biological	F59Sr3	3	59.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	84	0.30986130163084896
+e0801_F60PRr1	88416	biological	F60PRr1	3	60.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	262	0.12478510676800579
+e0802_F60PRr2	98782	biological	F60PRr2	3	60.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	156	0.11336073373691563
+e0803_F60Sr3	74139	biological	F60Sr3	3	60.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	217	0.11265325941812002
+e0804_T1Dr1	1485	biological	T1Dr1	2	1.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	64	0.11784511784511785
+e0805_1Dr3	585	biological	1Dr3	1	1.0	Deep	3.0					prep_2025_july	inferred_from_library_number	21	0.09743589743589744
+e0806_1Sr2	79374	biological	1Sr2	1	1.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1282	0.04885730843853151
+e0807_2Dr2	20729	biological	2Dr2	1	2.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	761	0.032707800665734
+e0808_2Sr1	18569	biological	2Sr1	1	2.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	498	0.045936776347676234
+e0809_2PRr1	6345	biological	2PRr1	1	2.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	196	0.11520882584712372
+e0810_3Dr3	48105	biological	3Dr3	1	3.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	881	0.03879014655441222
+e0811_3Sr1	68097	biological	3Sr1	1	3.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1646	0.020852607310160507
+e0812_3PRr2	11513	biological	3PRr2	1	3.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	225	0.057587075479892294
+e0813_4Dr1	12168	biological	4Dr1	1	4.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	466	0.04906311637080868
+e0814_5Dr2	10785	biological	5Dr2	1	5.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	341	0.03579044969865554
+e0815_5Sr2	14283	biological	5Sr2	1	5.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	306	0.08058531120912973
+e0816_6Dr3	15584	biological	6Dr3	1	6.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	624	0.05165554414784394
+e0817_6Sr1	53354	biological	6Sr1	1	6.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1072	0.05058664767402631
+e0818_6PRr1	16591	biological	6PRr1	1	6.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	424	0.07238864444578386
+e0819_7Dr1	68741	biological	7Dr1	1	7.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1402	0.05308331272457485
+e0821_7PRr2	14554	biological	7PRr2	1	7.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	430	0.03414868764600797
+e0822_8Sr2	166155	biological	8Sr2	1	8.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2034	0.012939724955613734
+e0823_8PRr1	9811	biological	8PRr1	1	8.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	380	0.03944552033431862
+e0824_8PRr2	336935	biological	8PRr2	1	8.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	912	0.07053289210085031
+e0825_11PRr1	14098	biological	11PRr1	1	11.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	336	0.12895446162576252
+e0826_12Sr2	154766	biological	12Sr2	1	12.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1310	0.43571585490353176
+e0827_14Dr2	89414	biological	14Dr2	1	14.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	780	0.19430961594381194
+e0828_16PRr1	16917	biological	16PRr1	1	16.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	394	0.09883549092628717
+e0829_17Dr2	99156	biological	17Dr2	1	17.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1872	0.02546492395820727
+e0830_17Sr1	23551	biological	17Sr1	1	17.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	608	0.03868200925650715
+e0831_17Sr2	403191	biological	17Sr2	1	17.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1376	0.02564045328392747
+e0832_17Sr3	303928	biological	17Sr3	1	17.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1708	0.024857861072359242
+e0833_17PRr3	36376	biological	17PRr3	1	17.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1097	0.03232900813723334
+e0834_18Dr2	299805	biological	18Dr2	1	18.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	963	0.04516602458264539
+e0835_21Sr3	77341	biological	21Sr3	1	21.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1280	0.029725501351159152
+e0836_22Dr3	149063	biological	22Dr3	1	22.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1323	0.043317255120318254
+e0837_23Dr3	92422	biological	23Dr3	1	23.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1474	0.10780982882863388
+e0838_23Sr3	316406	biological	23Sr3	1	23.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1427	0.07035896917251885
+e0839_23PRr1	55872	biological	23PRr1	1	23.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	662	0.08512313860252005
+e0840_24Sr2	90168	biological	24Sr2	1	24.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	687	0.18783825747493568
+e0841_26Sr1	296583	biological	26Sr1	1	26.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1710	0.040956494472036496
+e0842_27Dr2	180892	biological	27Dr2	1	27.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1595	0.06134046834575327
+e0843_28Sr1	49818	biological	28Sr1	1	28.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	966	0.03374282387891927
+e0844_28PRr1	71385	biological	28PRr1	1	28.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1290	0.06392099180500105
+e0845_30Sr2	416195	biological	30Sr2	1	30.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1156	0.036752003267699035
+e0846_31Sr3	71347	biological	31Sr3	1	31.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1083	0.0421601468877458
+e0847_32Dr3	253	biological	32Dr3	1	32.0	Deep	3.0					prep_2025_july	inferred_from_library_number	9	0.2924901185770751
+e0848_33Dr3	270235	biological	33Dr3	1	33.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1569	0.06478065387533073
+e0849_35PRr3	12324	biological	35PRr3	1	35.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	497	0.03951639078221357
+e0850_36Sr2	112627	biological	36Sr2	1	36.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1374	0.03177746011169613
+e0851_38PRr3	13906	biological	38PRr3	1	38.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	255	0.12037969221918596
+e0852_39Dr3	229779	biological	39Dr3	1	39.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1327	0.08713154813973427
+e0853_39PRr2	24646	biological	39PRr2	1	39.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	569	0.0863831859125213
+e0854_41Dr1	24318	biological	41Dr1	1	41.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	144	0.42955835183814456
+e0855_42Sr3	194361	biological	42Sr3	1	42.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1596	0.03301588281599704
+e0856_48PRr3	2	biological	48PRr3	1	48.0	Rhizosphere	3.0					prep_2025_july	inferred_from_library_number	1	1.0
+e0857_50Sr2	245134	biological	50Sr2	1	50.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1808	0.03598847977024811
+e0858_53Sr3	67648	biological	53Sr3	1	53.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	95	0.5048634105960265
+e0859_53PRr1	34154	biological	53PRr1	1	53.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	546	0.08722258007846811
+e0860_55Sr1	24663	biological	55Sr1	1	55.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	52	0.3628917812107205
+e0861_61Sr2	8125	biological	61Sr2	1	61.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	197	0.24332307692307692
+e0862_T2Dr2	12566	biological	T2Dr2	2	2.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	353	0.1418112366703804
+e0863_T2PRr1	3658	biological	T2PRr1	2	2.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	115	0.1626571897211591
+e0864_T3Dr2	6881	biological	T3Dr2	2	3.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	221	0.03967446592065107
+e0865_T5Sr3	318680	biological	T5Sr3	2	5.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1751	0.033265344546253295
+e0866_T6PRr2	22057	biological	T6PRr2	2	6.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	274	0.23081108038264497
+e0867_T7PRr2	37427	biological	T7PRr2	2	7.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	722	0.0338792850081492
+e0868_T8Dr1	13407	biological	T8Dr1	2	8.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	177	0.14350712314462594
+e0869_T8PRr1	6670	biological	T8PRr1	2	8.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	247	0.05892053973013493
+e0873_F1PRr2	4027	biological	F1PRr2	3	1.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	59	0.0931214303451701
+e0876_S18PRr1	13267	biological	S18PRr1	4	18.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	206	0.41305494836813145
+e0877_S18Sr1	300562	biological	S18Sr1	4	18.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1839	0.02751179457150272
+e0878_S18Dr1	342752	biological	S18Dr1	4	18.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	937	0.03414422089440762
+e0880_3Sr3	25999	biological	3Sr3	1	3.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	437	0.04407861840840032
+e0881_4Dr2	409201	biological	4Dr2	1	4.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2853	0.025236986224373842
+e0882_7Dr2	470585	biological	7Dr2	1	7.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2055	0.020119638322513466
+e0883_8PRr3	416315	biological	8PRr3	1	8.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1566	0.0228096513457358
+e0884_10PRr3	507390	biological	10PRr3	1	10.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1223	0.02417469796409074
+e0885_11Dr1	487056	biological	11Dr1	1	11.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	927	0.024740481587332875
+e0886_11PRr2	683083	biological	11PRr2	1	11.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2968	0.0709869810842899
+e0887_12Dr2	362379	biological	12Dr2	1	12.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	2401	0.06910168635599745
+e0888_12Dr3	372934	biological	12Dr3	1	12.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1113	0.05550311851426794
+e0889_19Dr3	46223	biological	19Dr3	1	19.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	562	0.10730588667979145
+e0890_19Sr1	416258	biological	19Sr1	1	19.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1003	0.24398329881948214
+e0891_19Sr3	480124	biological	19Sr3	1	19.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1380	0.19452266497821397
+e0892_20Dr1	594658	biological	20Dr1	1	20.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1643	0.06579748359561294
+e0893_20Sr1	395135	biological	20Sr1	1	20.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	802	0.16038062940514
+e0894_20Sr3	486142	biological	20Sr3	1	20.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	886	0.16176754939914675
+e0895_22Sr1	32727	biological	22Sr1	1	22.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	486	0.03495584685427934
+e0896_22Sr3	301456	biological	22Sr3	1	22.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	673	0.019352741361923463
+e0897_23PRr2	61807	biological	23PRr2	1	23.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	505	0.3055479152846765
+e0898_23PRr3	168736	biological	23PRr3	1	23.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1068	0.02982765977621847
+e0899_23Sr1	603514	biological	23Sr1	1	23.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1646	0.06121978943321944
+e0900_24Sr1	55712	biological	24Sr1	1	24.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	607	0.02162909247558874
+e0901_29PRr2	431788	biological	29PRr2	1	29.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1043	0.042122523090034926
+e0902_29Sr2	410151	biological	29Sr2	1	29.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	607	0.04555639264563539
+e0903_32PRr1	314296	biological	32PRr1	1	32.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1084	0.04680619543360399
+e0904_32PRr3	156644	biological	32PRr3	1	32.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	682	0.05529097826919639
+e0905_33Dr1	523517	biological	33Dr1	1	33.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1592	0.061115493861708406
+e0906_33Sr2	271531	biological	33Sr2	1	33.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	983	0.025923375231557355
+e0907_34Dr3	431609	biological	34Dr3	1	34.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1446	0.08059609507679404
+e0908_35PRr1	205859	biological	35PRr1	1	35.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	269	0.03003512112659636
+e0909_35Sr1	489712	biological	35Sr1	1	35.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1377	0.02974809684059202
+e0910_36Sr1	20015	biological	36Sr1	1	36.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	68	0.08723457406944791
+e0911_38Sr3	460036	biological	38Sr3	1	38.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1922	0.045955099166152216
+e0912_40PRr3	379688	biological	40PRr3	1	40.0	Rhizosphere	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1257	0.04680685194159415
+e0913_43Sr1	193191	biological	43Sr1	1	43.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	503	0.045405841887044426
+e0914_44PRr2	216052	biological	44PRr2	1	44.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	505	0.04462351656082795
+e0915_45Dr1	339044	biological	45Dr1	1	45.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	901	0.03675629121883885
+e0916_45Sr1	512753	biological	45Sr1	1	45.0	Surface	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1657	0.028413290609708767
+e0917_46Dr1	129263	biological	46Dr1	1	46.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	423	0.06286408330303335
+e0918_46Sr3	107990	biological	46Sr3	1	46.0	Surface	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	354	0.05230113899435133
+e0919_49PRr2	109413	biological	49PRr2	1	49.0	Rhizosphere	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	725	0.026057232687157834
+e0920_51Sr2	159042	biological	51Sr2	1	51.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	746	0.07496133096917795
+e0921_50PRr1	506213	biological	50PRr1	1	50.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1578	0.028875196804507192
+e0922_54Dr1	406279	biological	54Dr1	1	54.0	Deep	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	839	0.047302469485255204
+e0923_54Dr2	404123	biological	54Dr2	1	54.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	1275	0.0357638639721075
+e0924_55PRr1	71865	biological	55PRr1	1	55.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	119	0.18566757114033255
+e0925_57PRr1	249953	biological	57PRr1	1	57.0	Rhizosphere	1.0		JUL_M25			prep_2025_july	batch_meta.lib_series	575	0.039603445447744176
+e0926_57Sr2	94954	biological	57Sr2	1	57.0	Surface	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	119	0.17841270509931126
+e0927_60Dr2	147421	biological	60Dr2	1	60.0	Deep	2.0		JUL_M25			prep_2025_july	batch_meta.lib_series	222	0.059943969990706884
+e0928_60Dr3	267243	biological	60Dr3	1	60.0	Deep	3.0		JUL_M25			prep_2025_july	batch_meta.lib_series	312	0.10105035492042823
+e681_T1Dr1	934	biological	T1Dr1	2	1.0	Deep	1.0					prep_2023_2024	inferred_from_library_number	60	0.11563169164882227
+e683_T4PRr1	545420	biological	T4PRr1	2	4.0	Rhizosphere	1.0					prep_2023_2024	inferred_from_library_number	3264	0.07306112720472296
+e695_T6Dr2	299544	biological	T6Dr2	2	6.0	Deep	2.0					prep_2023_2024	inferred_from_library_number	2571	0.03569759367572043
+e705_T5PRr1	301075	biological	T5PRr1	2	5.0	Rhizosphere	1.0					prep_2023_2024	inferred_from_library_number	3069	0.05537822801627502
+e707_T7Dr3	570327	biological	T7Dr3	2	7.0	Deep	3.0					prep_2023_2024	inferred_from_library_number	1780	0.03857786848597384
+e717_T6PRr3	1068	biological	T6PRr3	2	6.0	Rhizosphere	3.0					prep_2023_2024	inferred_from_library_number	60	0.1198501872659176
+e719_T8Sr3	603513	biological	T8Sr3	2	8.0	Surface	3.0					prep_2023_2024	inferred_from_library_number	3255	0.04498826040201288
+e729_T8Dr3	510	biological	T8Dr3	2	8.0	Deep	3.0					prep_2023_2024	inferred_from_library_number	35	0.17254901960784313
+e730_T6Dr1	500407	biological	T6Dr1	2	6.0	Deep	1.0					prep_2023_2024	inferred_from_library_number	2716	0.04402816107688342
+e734_T5Sr2	2054565	biological	T5Sr2	2	5.0	Surface	2.0					prep_2023_2024	inferred_from_library_number	4918	0.019490257061713794
+e740_T6Sr3	1406593	biological	T6Sr3	2	6.0	Surface	3.0					prep_2023_2024	inferred_from_library_number	2232	0.07786687407089328
+e743_T4PRr2	80	biological	T4PRr2	2	4.0	Rhizosphere	2.0					prep_2023_2024	inferred_from_library_number	12	0.225
+e744_T8PRr3	619986	biological	T8PRr3	2	8.0	Rhizosphere	3.0					prep_2023_2024	inferred_from_library_number	3341	0.02248437867951857
+e752_T7PRr1	3	biological	T7PRr1	2	7.0	Rhizosphere	1.0					prep_2023_2024	inferred_from_library_number	1	1.0
+e753_T4Sr1	226775	biological	T4Sr1	2	4.0	Surface	1.0					prep_2023_2024	inferred_from_library_number	1810	0.03449233822070334
+e756_T2PRr3	662013	biological	T2PRr3	2	2.0	Rhizosphere	3.0					prep_2023_2024	inferred_from_library_number	2837	0.03579688012168945
+e758_T7PRr3	573620	biological	T7PRr3	2	7.0	Rhizosphere	3.0					prep_2023_2024	inferred_from_library_number	3086	0.03354136885045849
+e767_T1PRr3	470193	biological	T1PRr3	2	1.0	Rhizosphere	3.0					prep_2023_2024	inferred_from_library_number	1982	0.039804931166563515
+e768_T5Sr1	1082336	biological	T5Sr1	2	5.0	Surface	1.0					prep_2023_2024	inferred_from_library_number	3354	0.038328208615439195
+e8287_F1Dr1	65186	biological	F1Dr1	3	1.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1	1.0
+e8288_F1Dr2	245876	biological	F1Dr2	3	1.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2340	0.039812751142852494
+e8289_F1Dr3	292153	biological	F1Dr3	3	1.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2493	0.042436668457965517
+e8290_F1Sr1	359728	biological	F1Sr1	3	1.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1930	0.019192278610505716
+e8291_F1Sr2	225120	biological	F1Sr2	3	1.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2005	0.036704868514570006
+e8292_F1Sr3	20899	biological	F1Sr3	3	1.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	621	0.026986937174027465
+e8293_F1PRr1	25526	biological	F1PRr1	3	1.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	730	0.024249784533416908
+e8295_F1PRr3	106346	biological	F1PRr3	3	1.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1198	0.11123126398736201
+e8296_F2Dr1	100426	biological	F2Dr1	3	2.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2252	0.03147591261227172
+e8297_F2Dr2	181585	biological	F2Dr2	3	2.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2800	0.018867197180383842
+e8298_F2Dr3	115610	biological	F2Dr3	3	2.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2455	0.01934088746648214
+e8299_F2Sr1	126413	biological	F2Sr1	3	2.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2237	0.026903878556794
+e8300_F2Sr2	117996	biological	F2Sr2	3	2.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2179	0.059696938879284046
+e8301_F2Sr3	84084	biological	F2Sr3	3	2.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1983	0.02069359212216355
+e8302_F2PRr1	71876	biological	F2PRr1	3	2.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	528	0.3274806611386276
+e8303_F2PRr2	82212	biological	F2PRr2	3	2.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1460	0.03369337809565513
+e8304_F2PRr3	92968	biological	F2PRr3	3	2.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1565	0.045521039497461495
+e8305_F3Dr1	947140	biological	F3Dr1	3	3.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3474	0.02680596321557531
+e8306_F3Dr2	604120	biological	F3Dr2	3	3.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	4049	0.025006621201085877
+e8307_F3Dr3	559759	biological	F3Dr3	3	3.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3538	0.02924115556873583
+e8308_F3Sr1	442560	biological	F3Sr1	3	3.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2692	0.016813539407086044
+e8309_F3Sr2	411830	biological	F3Sr2	3	3.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3648	0.033421557438749
+e8310_F3Sr3	596714	biological	F3Sr3	3	3.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2873	0.022602117597374956
+e8311_F3PRr1	242775	biological	F3PRr1	3	3.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2938	0.035061270723921324
+e8312_F3PRr2	245510	biological	F3PRr2	3	3.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1963	0.0777524337094212
+e8313_F4Dr1	88184	biological	F4Dr1	3	4.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1676	0.043749433003719494
+e8314_F4Dr2	142014	biological	F4Dr2	3	4.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2106	0.03824270846536257
+e8315_F4Sr1	99243	biological	F4Sr1	3	4.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2068	0.013351067581592657
+e8316_F4Sr2	39522	biological	F4Sr2	3	4.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1191	0.017256211730175598
+e8317_F4Sr3	134267	biological	F4Sr3	3	4.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2449	0.014761631674201406
+e8318_F4PRr1	130184	biological	F4PRr1	3	4.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1803	0.01826645363485528
+e8319_F4PRr2	54274	biological	F4PRr2	3	4.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1122	0.027269042267015514
+e8320_F5Dr2	86938	biological	F5Dr2	3	5.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1424	0.011283903471439417
+e8321_F5Dr3	70801	biological	F5Dr3	3	5.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1200	0.020578805384104743
+e8322_F5Sr1	157478	biological	F5Sr1	3	5.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2301	0.02921042939331208
+e8323_F5Sr2	165773	biological	F5Sr2	3	5.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2030	0.04574327544292496
+e8324_F5Sr3	174865	biological	F5Sr3	3	5.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2213	0.06804106024647585
+e8325_F5PRr2	70036	biological	F5PRr2	3	5.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1341	0.055157347649780114
+e8326_F6Dr1	418339	biological	F6Dr1	3	6.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3270	0.030872091772462047
+e8327_F6Sr1	523646	biological	F6Sr1	3	6.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	852	0.023664842278944172
+e8328_F6Sr2	533756	biological	F6Sr2	3	6.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2225	0.05030201065655468
+e8329_F6Sr3	790945	biological	F6Sr3	3	6.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1924	0.04576297972678252
+e8330_F6PRr1	310850	biological	F6PRr1	3	6.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2513	0.031066430754383142
+e8331_F6PRr2	293785	biological	F6PRr2	3	6.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2907	0.018612250455264906
+e8332_F6PRr3	383731	biological	F6PRr3	3	6.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2117	0.04342625432920457
+e8333_F7Dr1	416799	biological	F7Dr1	3	7.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2268	0.033562940410125745
+e8334_F7Dr2	278908	biological	F7Dr2	3	7.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2343	0.021300930772871342
+e8335_F7Dr3	429300	biological	F7Dr3	3	7.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2688	0.03155602143023527
+e8336_F7Sr1	320810	biological	F7Sr1	3	7.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2238	0.037816776285028525
+e8337_F7Sr2	299452	biological	F7Sr2	3	7.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2179	0.02942040794517986
+e8338_F7Sr3	386671	biological	F7Sr3	3	7.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2463	0.033478073090560195
+e8339_F7PRr1	465559	biological	F7PRr1	3	7.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3043	0.04917744045330452
+e8340_F7PRr2	302418	biological	F7PRr2	3	7.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2290	0.05804879339192773
+e8341_F7PRr3	274655	biological	F7PRr3	3	7.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2660	0.07171178387431505
+e8342_F8Dr1	582742	biological	F8Dr1	3	8.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1167	0.09165805793987734
+e8343_F8Dr2	562919	biological	F8Dr2	3	8.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1685	0.04096326469705233
+e8344_F8Dr3	862464	biological	F8Dr3	3	8.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1109	0.032256418818640546
+e8345_F8Sr1	970816	biological	F8Sr1	3	8.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1862	0.04921014898806777
+e8346_F8Sr2	557980	biological	F8Sr2	3	8.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1364	0.044485465428868415
+e8347_F8Sr3	525361	biological	F8Sr3	3	8.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1943	0.045918901479173366
+e8348_F8PRr1	195828	biological	F8PRr1	3	8.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2803	0.04705149416835182
+e8349_F8PRr2	194259	biological	F8PRr2	3	8.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2313	0.01765169181350671
+e8350_F8PRr3	385437	biological	F8PRr3	3	8.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3385	0.02321520767336815
+e8351_F9Dr1	293173	biological	F9Dr1	3	9.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2031	0.11228864868183633
+e8352_F9Dr2	570537	biological	F9Dr2	3	9.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2476	0.06151748265230826
+e8353_F9Dr3	808904	biological	F9Dr3	3	9.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1668	0.11523246269025743
+e8354_F9Sr1	337605	biological	F9Sr1	3	9.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2302	0.1046933546600317
+e8355_F9Sr2	366893	biological	F9Sr2	3	9.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2508	0.10389950203465316
+e8356_F9Sr3	344643	biological	F9Sr3	3	9.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2127	0.09693508935333084
+e8357_F9PRr1	235844	biological	F9PRr1	3	9.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1029	0.23445582673292514
+e8358_F9PRr2	118884	biological	F9PRr2	3	9.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	830	0.26581373439655465
+e8359_F9PRr3	140418	biological	F9PRr3	3	9.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1053	0.10569869959691777
+e8360_F10Dr1	395144	biological	F10Dr1	3	10.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1836	0.14172807887757374
+e8361_F10Dr2	392740	biological	F10Dr2	3	10.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1785	0.1091892855324133
+e8362_F10Dr3	895184	biological	F10Dr3	3	10.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1494	0.11167313088705785
+e8363_F10Sr1	468163	biological	F10Sr1	3	10.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2054	0.07204542007804973
+e8364_F10Sr2	502953	biological	F10Sr2	3	10.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3266	0.061896439627559634
+e8365_F10Sr3	377127	biological	F10Sr3	3	10.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2672	0.09178340452950863
+e8366_F10PRr1	163550	biological	F10PRr1	3	10.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	974	0.074955671048609
+e8367_F10PRr2	304503	biological	F10PRr2	3	10.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1821	0.061914004131322184
+e8368_F11Dr1	491207	biological	F11Dr1	3	11.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3353	0.02328957038478686
+e8369_F11Dr2	567856	biological	F11Dr2	3	11.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3129	0.04680411935420247
+e8370_F11Dr3	662151	biological	F11Dr3	3	11.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3287	0.02486290891352577
+e8371_F11Sr1	217217	biological	F11Sr1	3	11.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	631	0.2547636695102133
+e8372_F11Sr2	1590916	biological	F11Sr2	3	11.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1637	0.025159090737663082
+e8373_F11Sr3	618608	biological	F11Sr3	3	11.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1652	0.040279142849752994
+e8374_F1PRr2	68130	biological	F1PRr2	3	1.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	914	0.1180390430060179
+e8375_F11PRr1	295163	biological	F11PRr1	3	11.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2417	0.027672845173683694
+e8376_F12Sr3	341036	biological	F12Sr3	3	12.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2375	0.03228104950796983
+e8377_F13Sr2	432646	biological	F13Sr2	3	13.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1809	0.039991124383445126
+e8378_F14Sr1	348877	biological	F14Sr1	3	14.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1798	0.05697710081203404
+e8379_F15Dr3	199851	biological	F15Dr3	3	15.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1604	0.04261674947836138
+e8380_F16Dr2	199855	biological	F16Dr2	3	16.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2086	0.0732130794826249
+e8381_F17Dr1	1009475	biological	F17Dr1	3	17.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2678	0.12912256370885858
+e8382_F17PRr3	116812	biological	F17PRr3	3	17.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1277	0.02830188679245283
+e8383_F18PRr2	659928	biological	F18PRr2	3	18.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2306	0.3844267859524069
+e8384_F19PRr1	149999	biological	F19PRr1	3	19.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	858	0.05700038000253335
+e8385_F20Sr3	335302	biological	F20Sr3	3	20.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1741	0.030572439174236958
+e8386_F21Sr2	297009	biological	F21Sr2	3	21.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	877	0.09732701702642008
+e8387_F11PRr2	367593	biological	F11PRr2	3	11.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2839	0.031932055289409754
+e8388_F12PRr1	175452	biological	F12PRr1	3	12.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1715	0.04620636983334473
+e8389_F13Sr3	437309	biological	F13Sr3	3	13.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2369	0.02930422195747172
+e8390_F14Sr2	134620	biological	F14Sr2	3	14.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1626	0.032536027336205614
+e8391_F15Sr1	69531	biological	F15Sr1	3	15.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1084	0.023730422401518746
+e8392_F16Dr3	423880	biological	F16Dr3	3	16.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2618	0.06273709540435972
+e8393_F17Dr2	349658	biological	F17Dr2	3	17.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2746	0.027993067511682845
+e8394_F18Dr1	602210	biological	F18Dr1	3	18.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1958	0.02016572292057588
+e8395_F18PRr3	609880	biological	F18PRr3	3	18.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1303	0.4340755558470519
+e8396_F19PRr2	240223	biological	F19PRr2	3	19.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1135	0.07693268338169118
+e8397_F20PRr1	426599	biological	F20PRr1	3	20.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2404	0.0320957151798293
+e8398_F21Sr3	292019	biological	F21Sr3	3	21.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1679	0.10000034244347114
+e8399_F11PRr3	563387	biological	F11PRr3	3	11.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2122	0.033208078993658
+e8400_F12PRr2	113346	biological	F12PRr2	3	12.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1535	0.04136008328480934
+e8401_F13PRr1	131374	biological	F13PRr1	3	13.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1537	0.16405072540989846
+e8402_F14Sr3	240291	biological	F14Sr3	3	14.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2022	0.033351228302350065
+e8403_F15Sr2	112093	biological	F15Sr2	3	15.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1068	0.045792333151936336
+e8404_F16Sr1	310310	biological	F16Sr1	3	16.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2873	0.023918017466404564
+e8405_F17Dr3	524932	biological	F17Dr3	3	17.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2425	0.01972636455769509
+e8406_F18Dr2	591644	biological	F18Dr2	3	18.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1393	0.019327500997221303
+e8407_F19Dr1	959051	biological	F19Dr1	3	19.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1950	0.027990169448757155
+e8408_F19PRr3	133484	biological	F19PRr3	3	19.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	894	0.05274040334422103
+e8409_F20PRr2	665373	biological	F20PRr2	3	20.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2711	0.050247004311867176
+e8410_F21PRr1	68085	biological	F21PRr1	3	21.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	629	0.16483807005948448
+e8411_F12Dr1	337470	biological	F12Dr1	3	12.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3822	0.01764897620529232
+e8412_F12PRr3	160699	biological	F12PRr3	3	12.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	900	0.07696376455360643
+e8413_F13PRr2	143880	biological	F13PRr2	3	13.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1271	0.05959132610508757
+e8414_F14PRr1	51655	biological	F14PRr1	3	14.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	649	0.05734198044719775
+e8415_F15Sr3	243728	biological	F15Sr3	3	15.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1631	0.05693642092824788
+e8416_F16Sr2	329610	biological	F16Sr2	3	16.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3128	0.014714359394435848
+e8417_F17Sr1	560472	biological	F17Sr1	3	17.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1989	0.026170798898071626
+e8418_F18Dr3	446705	biological	F18Dr3	3	18.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3519	0.020895221678736527
+e8419_F19Dr2	923962	biological	F19Dr2	3	19.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2371	0.033635582415727054
+e8420_F20Dr1	577705	biological	F20Dr1	3	20.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1379	0.016340519815476757
+e8421_F20PRr3	471970	biological	F20PRr3	3	20.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2739	0.04359811004936755
+e8422_F21PRr2	575564	biological	F21PRr2	3	21.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3424	0.07707396571015561
+e8423_F12Dr2	404342	biological	F12Dr2	3	12.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3837	0.01632528898803488
+e8424_F13Dr1	325171	biological	F13Dr1	3	13.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2724	0.06443686552613856
+e8425_F13PRr3	177534	biological	F13PRr3	3	13.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1997	0.08362905133664537
+e8426_F14PRr2	86902	biological	F14PRr2	3	14.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	595	0.08607396837817312
+e8427_F15PRr1	54675	biological	F15PRr1	3	15.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	604	0.08316415180612712
+e8428_F16Sr3	164128	biological	F16Sr3	3	16.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2209	0.015682881653343732
+e8429_F17Sr2	402647	biological	F17Sr2	3	17.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2685	0.017126664299001358
+e8430_F18Sr1	781948	biological	F18Sr1	3	18.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2228	0.03088312777831774
+e8431_F19Dr3	647619	biological	F19Dr3	3	19.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3191	0.03569073791843661
+e8432_F20Dr2	553393	biological	F20Dr2	3	20.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1364	0.016669889210741733
+e8433_F21Dr1	269446	biological	F21Dr1	3	21.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2227	0.02177430728234971
+e8434_F21PRr3	405949	biological	F21PRr3	3	21.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2964	0.06474212277896978
+e8435_F13Dr2	530623	biological	F13Dr2	3	13.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3604	0.05802424697007103
+e8436_F14Dr1	519873	biological	F14Dr1	3	14.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2750	0.19018491054546013
+e8437_F14PRr3	136444	biological	F14PRr3	3	14.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	846	0.13438480255636012
+e8438_F15PRr2	99873	biological	F15PRr2	3	15.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1046	0.061938662100868104
+e8439_F16PRr1	311261	biological	F16PRr1	3	16.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2760	0.045890747636228114
+e8440_F17Sr3	838920	biological	F17Sr3	3	17.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2766	0.01970390502074095
+e8441_F18Sr2	753731	biological	F18Sr2	3	18.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1793	0.10352101744521587
+e8442_F19Sr1	637908	biological	F19Sr1	3	19.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2992	0.0413539256444503
+e8443_F20Dr3	585222	biological	F20Dr3	3	20.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1970	0.02039055264497917
+e8444_F21Dr2	404073	biological	F21Dr2	3	21.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2526	0.027329220215159142
+e8445_F22Dr1	504875	biological	F22Dr1	3	22.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1862	0.04000198068828918
+e8446_F13Dr3	497692	biological	F13Dr3	3	13.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3693	0.09838615047057216
+e8447_F14Dr2	631428	biological	F14Dr2	3	14.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3976	0.1418989971936626
+e8448_F15Dr1	185203	biological	F15Dr1	3	15.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1609	0.050004589558484476
+e8449_F15PRr3	83317	biological	F15PRr3	3	15.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	838	0.0825281755224024
+e8450_F16PRr2	220294	biological	F16PRr2	3	16.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2166	0.07261205479949522
+e8451_F17PRr1	173549	biological	F17PRr1	3	17.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1390	0.06611389290632616
+e8452_F18Sr3	1078208	biological	F18Sr3	3	18.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2446	0.03344438178904256
+e8453_F19Sr2	683217	biological	F19Sr2	3	19.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3086	0.05131605331834541
+e8454_F21Dr3	527574	biological	F21Dr3	3	21.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2729	0.028972238965529005
+e8455_F22Dr2	421545	biological	F22Dr2	3	22.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1667	0.026054157919083373
+e8456_F12Sr2	403346	biological	F12Sr2	3	12.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3097	0.02852141833562252
+e8457_F13Sr1	1008371	biological	F13Sr1	3	13.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1243	0.05599030515554295
+e8458_F14Dr3	670883	biological	F14Dr3	3	14.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2592	0.07925525017029796
+e8459_F15Dr2	85453	biological	F15Dr2	3	15.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1428	0.030753747674160066
+e8460_F16Dr1	169939	biological	F16Dr1	3	16.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1790	0.08215300784399109
+e8461_F16PRr3	160856	biological	F16PRr3	3	16.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1952	0.03043094444720744
+e8462_F17PRr2	223165	biological	F17PRr2	3	17.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1759	0.05190330024869491
+e8463_F18PRr1	522502	biological	F18PRr1	3	18.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1125	0.527819989205783
+e8464_F19Sr3	536547	biological	F19Sr3	3	19.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2819	0.03835824261434693
+e8465_F20Sr2	418757	biological	F20Sr2	3	20.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2136	0.025045551477348438
+e8466_F21Sr1	240708	biological	F21Sr1	3	21.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1344	0.08829370025092644
+e8467_F22Dr3	894997	biological	F22Dr3	3	22.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	803	0.05601136093193609
+e8468_F22Sr1	174786	biological	F22Sr1	3	22.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	312	0.10735985719680066
+e8469_F23Dr3	686489	biological	F23Dr3	3	23.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	4081	0.014310498784394214
+e8470_F24Dr2	374032	biological	F24Dr2	3	24.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2441	0.07536253582581169
+e8471_F25Dr1	380004	biological	F25Dr1	3	25.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1872	0.11584088588541173
+e8472_F25PRr3	149984	biological	F25PRr3	3	25.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	737	0.2638414764241519
+e8473_F26PRr2	242864	biological	F26PRr2	3	26.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1791	0.07101505369260162
+e8474_F27PRr1	177847	biological	F27PRr1	3	27.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	661	0.18996665673303456
+e8475_F28Sr3	713014	biological	F28Sr3	3	28.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3676	0.04654326563012788
+e8476_F29Sr2	233382	biological	F29Sr2	3	29.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1341	0.0649193168282044
+e8477_F30Sr1	250273	biological	F30Sr1	3	30.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2227	0.0510322727581481
+e8478_F32Dr2	740745	biological	F32Dr2	3	32.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1804	0.02838223680213839
+e8479_F22Sr2	308116	biological	F22Sr2	3	22.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1873	0.04086772514247881
+e8480_F23Sr1	437269	biological	F23Sr1	3	23.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3049	0.019507442786934358
+e8481_F25Dr2	390311	biological	F25Dr2	3	25.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2058	0.03056024554778113
+e8482_F26Dr1	294032	biological	F26Dr1	3	26.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2673	0.024276269249605485
+e8483_F26PRr3	243206	biological	F26PRr3	3	26.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1796	0.07675386298035411
+e8484_F27PRr2	337508	biological	F27PRr2	3	27.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	600	0.2609389999644453
+e8485_F28PRr1	311684	biological	F28PRr1	3	28.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1796	0.06298045456295479
+e8486_F29Sr3	212847	biological	F29Sr3	3	29.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1255	0.07195779127730248
+e8487_F30Sr2	522280	biological	F30Sr2	3	30.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2312	0.040627632687447346
+e8488_F32Dr3	592796	biological	F32Dr3	3	32.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1869	0.03524146586684121
+e8489_F22Sr3	407409	biological	F22Sr3	3	22.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1890	0.03817048715173205
+e8490_F23Sr2	492295	biological	F23Sr2	3	23.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3251	0.02049584090839842
+e8491_F24Sr1	158028	biological	F24Sr1	3	24.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1501	0.07553091857139241
+e8492_F25Dr3	178916	biological	F25Dr3	3	25.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1372	0.048939166983388856
+e8493_F27Dr1	401130	biological	F27Dr1	3	27.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2698	0.014199885323959813
+e8494_F27PRr3	393153	biological	F27PRr3	3	27.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	838	0.2074230643032102
+e8495_F28PRr2	131275	biological	F28PRr2	3	28.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	633	0.19808036564463913
+e8496_F29PRr1	84038	biological	F29PRr1	3	29.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	327	0.12738285061519788
+e8497_F30Sr3	220226	biological	F30Sr3	3	30.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2504	0.02695412894027045
+e8498_F31Sr2	134337	biological	F31Sr2	3	31.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1531	0.024914952693598932
+e8499_F32Sr1	742902	biological	F32Sr1	3	32.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2409	0.033624892650713015
+e8500_F22PRr1	328520	biological	F22PRr1	3	22.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2083	0.04608243029343723
+e8501_F23Sr3	448322	biological	F23Sr3	3	23.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3319	0.023882388104978117
+e8502_F24Sr2	178574	biological	F24Sr2	3	24.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1608	0.0758285080694838
+e8503_F25Sr1	266228	biological	F25Sr1	3	25.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1064	0.32398169989632947
+e8504_F26Dr3	254216	biological	F26Dr3	3	26.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2595	0.02395600591622872
+e8505_F27Dr2	216503	biological	F27Dr2	3	27.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1023	0.1200121938264135
+e8506_F28Dr1	1437718	biological	F28Dr1	3	28.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	5242	0.0335427392576291
+e8507_F28PRr3	210708	biological	F28PRr3	3	28.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1766	0.06341002714657251
+e8508_F29PRr2	85520	biological	F29PRr2	3	29.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	256	0.14471468662301215
+e8509_F30PRr1	284720	biological	F30PRr1	3	30.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1790	0.03574037651025569
+e8510_F31Sr3	201462	biological	F31Sr3	3	31.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1821	0.03902969294457516
+e8511_F32Sr2	600235	biological	F32Sr2	3	32.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2254	0.021654851849692205
+e8512_F22PRr2	208547	biological	F22PRr2	3	22.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1714	0.06837787165483081
+e8513_F23PRr1	227917	biological	F23PRr1	3	23.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1535	0.03835168065567729
+e8514_F24Sr3	347308	biological	F24Sr3	3	24.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2294	0.0506524468195377
+e8515_F25Sr2	260170	biological	F25Sr2	3	25.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1033	0.30502748203097974
+e8516_F26Sr1	292811	biological	F26Sr1	3	26.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1943	0.06508635263019491
+e8518_F28Dr2	649278	biological	F28Dr2	3	28.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	4266	0.019540166153789285
+e8519_F29Dr1	249839	biological	F29Dr1	3	29.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2194	0.03194457230456414
+e8520_F29PRr3	116976	biological	F29PRr3	3	29.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	279	0.1714539734646423
+e8521_F30PRr2	172981	biological	F30PRr2	3	30.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1673	0.01805400593128725
+e8522_F31PRr1	157247	biological	F31PRr1	3	31.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	748	0.11435512283223209
+e8523_F32Sr3	829011	biological	F32Sr3	3	32.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2881	0.02813111044364912
+e8524_F22PRr3	432646	biological	F22PRr3	3	22.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2429	0.03817208526139153
+e8525_F23PRr2	134329	biological	F23PRr2	3	23.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1210	0.03961914404186736
+e8526_F24PRr1	127009	biological	F24PRr1	3	24.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1104	0.11224401420371785
+e8527_F25Sr3	309854	biological	F25Sr3	3	25.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1389	0.28555384148663565
+e8528_F27Sr1	215300	biological	F27Sr1	3	27.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1208	0.20049233627496515
+e8529_F28Dr3	372938	biological	F28Dr3	3	28.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3362	0.016935790935758758
+e8530_F29Dr2	326258	biological	F29Dr2	3	29.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2603	0.05051217134905504
+e8531_F30Dr1	428124	biological	F30Dr1	3	30.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1685	0.04113527856415431
+e8532_F30PRr3	148662	biological	F30PRr3	3	30.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1532	0.04645437300722444
+e8533_F31PRr2	156026	biological	F31PRr2	3	31.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	797	0.10178431799828233
+e8534_F32PRr1	474513	biological	F32PRr1	3	32.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1507	0.10175274439267207
+e8535_F23Dr1	350095	biological	F23Dr1	3	23.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3181	0.019857467258886874
+e8536_F23PRr3	153645	biological	F23PRr3	3	23.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1423	0.042376907806957596
+e8537_F24PRr2	248430	biological	F24PRr2	3	24.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1704	0.06278227267238257
+e8538_F25PRr1	302188	biological	F25PRr1	3	25.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	841	0.21878102373356983
+e8539_F26Sr3	336998	biological	F26Sr3	3	26.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2177	0.04175692437343842
+e8540_F27Sr2	153030	biological	F27Sr2	3	27.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1307	0.14235770763902503
+e8541_F28Sr1	1098133	biological	F28Sr1	3	28.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	4979	0.03927848448229859
+e8542_F29Dr3	282605	biological	F29Dr3	3	29.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2147	0.02899453300543161
+e8543_F30Dr2	814785	biological	F30Dr2	3	30.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2614	0.04434421350417595
+e8544_F31Dr1	234547	biological	F31Dr1	3	31.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1466	0.09940012023176592
+e8545_F31PRr3	122467	biological	F31PRr3	3	31.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	728	0.10089248532257669
+e8546_F32PRr2	392265	biological	F32PRr2	3	32.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1565	0.06315373535747518
+e8547_F23Dr2	286765	biological	F23Dr2	3	23.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3003	0.01648736770526389
+e8548_F24Dr1	318186	biological	F24Dr1	3	24.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2214	0.09109451704349028
+e8549_F24PRr3	143523	biological	F24PRr3	3	24.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1212	0.06936867261693248
+e8550_F25PRr2	335937	biological	F25PRr2	3	25.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	900	0.21152477994385852
+e8551_F26PRr1	233612	biological	F26PRr1	3	26.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1720	0.10505025426776021
+e8552_F27Sr3	210142	biological	F27Sr3	3	27.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1509	0.15980622626604868
+e8553_F28Sr2	259233	biological	F28Sr2	3	28.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2418	0.04371357041734656
+e8554_F29Sr1	245503	biological	F29Sr1	3	29.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1284	0.06572628440385657
+e8555_F30Dr3	578935	biological	F30Dr3	3	30.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2646	0.07090951488509073
+e8556_F31Dr2	458348	biological	F31Dr2	3	31.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1702	0.12969839510590206
+e8557_F32Dr1	481265	biological	F32Dr1	3	32.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1892	0.0294910288510488
+e8558_F32PRr3	686925	biological	F32PRr3	3	32.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1690	0.09277577610365033
+e8559_F33Dr1	269610	biological	F33Dr1	3	33.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2067	0.03839991098253032
+e8560_F33PRr3	292025	biological	F33PRr3	3	33.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1359	0.04473247153497132
+e8561_F34PRr2	289314	biological	F34PRr2	3	34.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1991	0.053492053616485895
+e8562_F35PRr1	267913	biological	F35PRr1	3	35.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1549	0.04317073079693781
+e8563_F37Sr2	426334	biological	F37Sr2	3	37.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1815	0.029134434504402652
+e8564_F38Sr1	577345	biological	F38Sr1	3	38.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3083	0.07968199256943422
+e8565_F39Dr3	796719	biological	F39Dr3	3	39.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1934	0.06967575770127234
+e8566_F40Dr2	630082	biological	F40Dr2	3	40.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2352	0.07503943931107379
+e8567_F42PRr2	180721	biological	F42PRr2	3	42.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1116	0.11066782498990156
+e8568_F33Dr2	496076	biological	F33Dr2	3	33.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3088	0.024080987590611117
+e8569_F34Dr1	620398	biological	F34Dr1	3	34.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2628	0.044848629428205763
+e8570_F34PRr3	232799	biological	F34PRr3	3	34.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1652	0.08399520616497494
+e8571_F35PRr2	363329	biological	F35PRr2	3	35.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2483	0.01414971004241335
+e8572_F36PRr1	391715	biological	F36PRr1	3	36.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1603	0.06931570146662752
+e8573_F37Sr3	1029512	biological	F37Sr3	3	37.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2027	0.026630092704116124
+e8574_F38Sr2	934452	biological	F38Sr2	3	38.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3601	0.0646507257729664
+e8575_F39Sr1	346530	biological	F39Sr1	3	39.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1878	0.09091853519175828
+e8576_F40Dr3	258240	biological	F40Dr3	3	40.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1721	0.059375
+e8577_F42Dr1	487641	biological	F42Dr1	3	42.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2857	0.04797176611482627
+e8578_F42PRr3	353204	biological	F42PRr3	3	42.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1889	0.04456065050225932
+e8579_F33Dr3	344205	biological	F33Dr3	3	33.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2305	0.08471114597405616
+e8580_F34Dr2	745486	biological	F34Dr2	3	34.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3138	0.048145773361270364
+e8581_F35Dr1	522563	biological	F35Dr1	3	35.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3564	0.02455971815838473
+e8582_F35PRr3	206826	biological	F35PRr3	3	35.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1986	0.022062023149894115
+e8583_F36PRr2	273645	biological	F36PRr2	3	36.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1285	0.07764804765298106
+e8584_F37PRr1	565445	biological	F37PRr1	3	37.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1110	0.20371035202362742
+e8585_F38Sr3	719011	biological	F38Sr3	3	38.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2784	0.06259153197934385
+e8586_F39Sr2	422809	biological	F39Sr2	3	39.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2130	0.05313746869153684
+e8587_F40Sr1	200089	biological	F40Sr1	3	40.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1752	0.06466122575453923
+e8588_F41Dr3	322894	biological	F41Dr3	3	41.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	490	0.21476707526308944
+e8589_F42Dr2	641165	biological	F42Dr2	3	42.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3909	0.01830106134926267
+e8590_F43Dr1	358973	biological	F43Dr1	3	43.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1418	0.0577397185860775
+e8591_F33Sr1	643126	biological	F33Sr1	3	33.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2272	0.03353464173427913
+e8592_F34Dr3	551722	biological	F34Dr3	3	34.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2784	0.05488996269860546
+e8593_F35Dr2	671438	biological	F35Dr2	3	35.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3612	0.030817439584890936
+e8594_F36Dr1	281621	biological	F36Dr1	3	36.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2359	0.01813785193575763
+e8595_F36PRr3	208897	biological	F36PRr3	3	36.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1428	0.06326562851548849
+e8596_F37PRr2	605492	biological	F37PRr2	3	37.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1217	0.24886868860364794
+e8597_F38PRr1	760982	biological	F38PRr1	3	38.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1963	0.06957720419142634
+e8598_F39Sr3	386390	biological	F39Sr3	3	39.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1731	0.05856518025828826
+e8599_F40Sr2	289905	biological	F40Sr2	3	40.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2081	0.061437367413463034
+e8600_F42Dr3	404889	biological	F42Dr3	3	42.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2503	0.02676536038272218
+e8601_F43Dr2	530310	biological	F43Dr2	3	43.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1850	0.07406045520544587
+e8602_F33Sr2	530263	biological	F33Sr2	3	33.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2260	0.0279314227091085
+e8603_F34Sr1	383223	biological	F34Sr1	3	34.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2270	0.04859311680144459
+e8604_F35Dr3	528913	biological	F35Dr3	3	35.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3236	0.04389001593834903
+e8605_F36Dr2	408933	biological	F36Dr2	3	36.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2848	0.015899915145023757
+e8606_F37Dr1	292269	biological	F37Dr1	3	37.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2496	0.0684882762112985
+e8607_F37PRr3	986470	biological	F37PRr3	3	37.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1875	0.15490080793131064
+e8608_F38PRr2	577462	biological	F38PRr2	3	38.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1813	0.152882787092484
+e8609_F39PRr1	287978	biological	F39PRr1	3	39.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1434	0.07951649084305051
+e8610_F40Sr3	300603	biological	F40Sr3	3	40.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2014	0.07366859279514842
+e8611_F42Sr1	574071	biological	F42Sr1	3	42.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1914	0.052287957412933246
+e8612_F43Dr3	403180	biological	F43Dr3	3	43.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1638	0.06729252443077534
+e8613_F33Sr3	722590	biological	F33Sr3	3	33.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2221	0.1003542811276104
+e8614_F34Sr2	624185	biological	F34Sr2	3	34.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3537	0.04407827807460929
+e8615_F35Sr1	1002775	biological	F35Sr1	3	35.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2273	0.0747136695669517
+e8616_F36Dr3	545266	biological	F36Dr3	3	36.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3560	0.03342221961391321
+e8617_F37Dr2	349549	biological	F37Dr2	3	37.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1597	0.10117894772978896
+e8618_F38PRr3	977731	biological	F38PRr3	3	38.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2061	0.049792836680027534
+e8619_F40PRr1	213945	biological	F40PRr1	3	40.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1823	0.05987520157049709
+e8620_F42Sr2	504617	biological	F42Sr2	3	42.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2150	0.04922941557656599
+e8621_F43Sr1	389433	biological	F43Sr1	3	43.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1696	0.13266466889041248
+e8622_F34Sr3	609244	biological	F34Sr3	3	34.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2967	0.025717118264603343
+e8623_F35Sr2	574721	biological	F35Sr2	3	35.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2961	0.04508100452219425
+e8624_F36Sr1	542516	biological	F36Sr1	3	36.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2895	0.16855908397171696
+e8625_F37Dr3	396325	biological	F37Dr3	3	37.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2619	0.07504951744149373
+e8626_F38Dr2	768512	biological	F38Dr2	3	38.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2467	0.04637923675882745
+e8627_F39PRr3	403843	biological	F39PRr3	3	39.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2112	0.07461315412177505
+e8628_F40PRr2	158953	biological	F40PRr2	3	40.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1582	0.06271665209212786
+e8629_F41PRr1	218405	biological	F41PRr1	3	41.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1282	0.029555184176186442
+e8630_F42Sr3	2511514	biological	F42Sr3	3	42.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3222	0.0542190885657018
+e8632_F33PRr2	256212	biological	F33PRr2	3	33.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1698	0.06784615864986808
+e8633_F34PRr1	317120	biological	F34PRr1	3	34.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2069	0.04417570635721493
+e8634_F35Sr3	320311	biological	F35Sr3	3	35.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2133	0.07665674922185002
+e8635_F36Sr2	581456	biological	F36Sr2	3	36.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3107	0.045021463360942184
+e8636_F37Sr1	482119	biological	F37Sr1	3	37.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2565	0.028580080851408056
+e8637_F38Dr3	549363	biological	F38Dr3	3	38.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2230	0.13860962605781604
+e8638_F39Dr2	601910	biological	F39Dr2	3	39.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1566	0.05544682759881046
+e8639_F40Dr1	649811	biological	F40Dr1	3	40.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	3085	0.05193356222039947
+e8640_F40PRr3	615427	biological	F40PRr3	3	40.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2721	0.05469860763339925
+e8641_F41PRr2	468882	biological	F41PRr2	3	41.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1286	0.10039626174602566
+e8642_F42PRr1	395478	biological	F42PRr1	3	42.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1956	0.044973424564703976
+e8643_F43Sr3	421758	biological	F43Sr3	3	43.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2108	0.062182578635141476
+e8644_F56Sr2	72658	biological	F56Sr2	3	56.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	53	0.44911778468991714
+e8645_F57PRr1	29725	biological	F57PRr1	3	57.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	519	0.09443229604709841
+e8646_F58Sr3	188156	biological	F58Sr3	3	58.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1569	0.026159144539637323
+e8647_F59Sr2	37048	biological	F59Sr2	3	59.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	52	0.4009933059814295
+e8648_F60Sr1	37238	biological	F60Sr1	3	60.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	426	0.0855577635748429
+e8650_F54PRr2	309479	biological	F54PRr2	3	54.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	462	0.1016514852380937
+e8651_F56Sr3	10766	biological	F56Sr3	3	56.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	48	0.21317109418539848
+e8652_F57PRr2	406784	biological	F57PRr2	3	57.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1114	0.25604006057268724
+e8653_F58PRr1	159636	biological	F58PRr1	3	58.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	654	0.09049337242226065
+e8654_F59Sr3	19184	biological	F59Sr3	3	59.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	63	0.321778565471226
+e8655_F60Sr2	56070	biological	F60Sr2	3	60.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	381	0.08648118423399322
+e8656_F57Dr1	46631	biological	F57Dr1	3	57.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	54	0.3218888722094744
+e8657_F57PRr3	349804	biological	F57PRr3	3	57.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1181	0.08901556300099485
+e8658_F58PRr2	380590	biological	F58PRr2	3	58.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	739	0.09477653117528048
+e8659_F59PRr1	15335	biological	F59PRr1	3	59.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	51	0.3782197587218781
+e8660_F60Sr3	29637	biological	F60Sr3	3	60.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	196	0.12717211593616087
+e8662_F58Dr1	6319	biological	F58Dr1	3	58.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	85	0.15667035923405603
+e8663_F58PRr3	175347	biological	F58PRr3	3	58.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	595	0.07971051686085305
+e8664_F60PRr1	32618	biological	F60PRr1	3	60.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	219	0.14740327426574285
+e8666_F60PRr2	78596	biological	F60PRr2	3	60.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	141	0.35440734897450255
+e8668_F59Dr2	13425	biological	F59Dr2	3	59.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	76	0.2084171322160149
+e8669_F60PRr3	282985	biological	F60PRr3	3	60.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	363	0.17304804141562274
+e8670_F55Sr1	1171	biological	F55Sr1	3	55.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	59	0.13151152860802734
+e8671_F58Sr1	102606	biological	F58Sr1	3	58.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	536	0.06841705163440734
+e8673_F57Sr3	74802	biological	F57Sr3	3	57.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	82	0.4736638057805941
+e8674_F58Sr2	107835	biological	F58Sr2	3	58.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	73	0.5355125886771457
+e8675_F59Sr1	85978	biological	F59Sr1	3	59.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	73	0.5928842261973993
+e8677_F43PRr1	275336	biological	F43PRr1	3	43.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1690	0.032680070895197144
+e8678_F44Sr3	555124	biological	F44Sr3	3	44.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1589	0.04919801701962084
+e8679_F45Sr2	316490	biological	F45Sr2	3	45.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	618	0.20576005560997188
+e8680_F47Dr3	82873	biological	F47Dr3	3	47.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	581	0.16444439081486129
+e8681_F48Dr2	166013	biological	F48Dr2	3	48.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1541	0.04995391927138236
+e8682_F49Dr1	240170	biological	F49Dr1	3	49.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1099	0.04107923554149144
+e8683_F49PRr3	639280	biological	F49PRr3	3	49.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1201	0.05305969215367288
+e8684_F50PRr2	154298	biological	F50PRr2	3	50.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1825	0.04604725919973039
+e8685_F51PRr1	433747	biological	F51PRr1	3	51.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1028	0.03437257202931663
+e8686_F52Sr3	83012	biological	F52Sr3	3	52.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	52	0.0929865561605551
+e8687_F43PRr2	262580	biological	F43PRr2	3	43.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1586	0.045608957270165285
+e8688_F44PRr1	226793	biological	F44PRr1	3	44.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	696	0.14236330045459958
+e8689_F45Sr3	118003	biological	F45Sr3	3	45.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1509	0.046829317898697494
+e8690_F46Sr2	58312	biological	F46Sr2	3	46.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	73	0.24025929482782274
+e8691_F48Dr3	200289	biological	F48Dr3	3	48.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	536	0.154167228355027
+e8692_F49Dr2	541378	biological	F49Dr2	3	49.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1549	0.17687087395498155
+e8693_F50Dr1	515008	biological	F50Dr1	3	50.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1232	0.05372732074064869
+e8694_F50PRr3	298579	biological	F50PRr3	3	50.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1417	0.03687466298701516
+e8695_F51PRr2	378239	biological	F51PRr2	3	51.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	662	0.07437096650530485
+e8696_F53Dr1	96844	biological	F53Dr1	3	53.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	46	0.2516934451282475
+e8697_F43PRr3	280427	biological	F43PRr3	3	43.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1334	0.030364408562656237
+e8698_F44PRr2	248027	biological	F44PRr2	3	44.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1220	0.07760445435375987
+e8699_F45PRr1	216284	biological	F45PRr1	3	45.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2359	0.03130143699950066
+e8700_F48Sr1	213281	biological	F48Sr1	3	48.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1079	0.12200805510101696
+e8701_F49Dr3	191010	biological	F49Dr3	3	49.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	942	0.3991257002251191
+e8702_F50Dr2	560651	biological	F50Dr2	3	50.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	973	0.08025670158440812
+e8703_F51PRr3	382432	biological	F51PRr3	3	51.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1329	0.030078549912141244
+e8704_F53Dr2	101188	biological	F53Dr2	3	53.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	62	0.23360477526979484
+e8705_F44Dr1	488710	biological	F44Dr1	3	44.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1047	0.029313908043625055
+e8706_F44PRr3	231073	biological	F44PRr3	3	44.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	654	0.10776248198621215
+e8707_F45PRr2	200138	biological	F45PRr2	3	45.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2285	0.02323896511407129
+e8708_F47Sr3	40903	biological	F47Sr3	3	47.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	25	0.23167004865168814
+e8709_F48Sr2	104631	biological	F48Sr2	3	48.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	792	0.04867582265294224
+e8710_F49Sr1	326946	biological	F49Sr1	3	49.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1005	0.08933585362720449
+e8711_F50Dr3	645115	biological	F50Dr3	3	50.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1431	0.12747804654983996
+e8712_F53Dr3	302726	biological	F53Dr3	3	53.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	280	0.06645613525101908
+e8713_F44Dr2	507202	biological	F44Dr2	3	44.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	986	0.029617391098615543
+e8714_F45Dr1	403814	biological	F45Dr1	3	45.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2121	0.08623772330825578
+e8715_F45PRr3	231644	biological	F45PRr3	3	45.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2652	0.04384313860924522
+e8716_F47PRr1	79406	biological	F47PRr1	3	47.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	66	0.1898848953479586
+e8717_F48Sr3	213663	biological	F48Sr3	3	48.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	977	0.08701553380791247
+e8718_F49Sr2	498524	biological	F49Sr2	3	49.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	861	0.06975190763132767
+e8719_F50Sr1	349574	biological	F50Sr1	3	50.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2609	0.023076659019263448
+e8720_F51Dr3	304280	biological	F51Dr3	3	51.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	609	0.06206125936637308
+e8721_F44Dr3	529574	biological	F44Dr3	3	44.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2421	0.032203242606321306
+e8722_F45Dr2	371060	biological	F45Dr2	3	45.0	Deep	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	2144	0.07793618282757506
+e8723_F46Dr1	202959	biological	F46Dr1	3	46.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1423	0.08606171689848689
+e8724_F47PRr2	177909	biological	F47PRr2	3	47.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	121	0.11318707878747
+e8725_F48PRr1	307491	biological	F48PRr1	3	48.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	346	0.31041233727166
+e8726_F49Sr3	256264	biological	F49Sr3	3	49.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	191	0.1018754097337121
+e8729_F44Sr1	525993	biological	F44Sr1	3	44.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1450	0.12832680282817452
+e8730_F45Dr3	250343	biological	F45Dr3	3	45.0	Deep	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1746	0.06779897979971479
+e8731_F47Dr1	169811	biological	F47Dr1	3	47.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	649	0.13393714188126798
+e8732_F47PRr3	126608	biological	F47PRr3	3	47.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	103	0.1370134588651586
+e8733_F48PRr2	356181	biological	F48PRr2	3	48.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	604	0.04437912185096903
+e8734_F49PRr1	271109	biological	F49PRr1	3	49.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	918	0.030006381197230633
+e8735_F50Sr3	261672	biological	F50Sr3	3	50.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1237	0.0967088568895411
+e8736_F52Sr1	113146	biological	F52Sr1	3	52.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	145	0.26837890866667846
+e8737_F53Sr3	208040	biological	F53Sr3	3	53.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	219	0.10861372812920592
+e8738_F44Sr2	555581	biological	F44Sr2	3	44.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1989	0.039670183105613765
+e8739_F45Sr1	393793	biological	F45Sr1	3	45.0	Surface	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	712	0.20366029868484203
+e8740_F48Dr1	172934	biological	F48Dr1	3	48.0	Deep	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1467	0.06742456659766154
+e8741_F48PRr3	116046	biological	F48PRr3	3	48.0	Rhizosphere	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	246	0.06843837788463196
+e8742_F49PRr2	169558	biological	F49PRr2	3	49.0	Rhizosphere	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	174	0.055001828282947425
+e8743_F50PRr1	210458	biological	F50PRr1	3	50.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1708	0.053526119225688736
+e8744_F51Sr3	234138	biological	F51Sr3	3	51.0	Surface	3.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	656	0.06524784528782171
+e8745_F52Sr2	68412	biological	F52Sr2	3	52.0	Surface	2.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	125	0.13751973338010876
+e8746_F53PRr1	459016	biological	F53PRr1	3	53.0	Rhizosphere	1.0		JUL_M23			prep_2023_2024	batch_meta.lib_series	1722	0.05740322777419524
+EB10	216668	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1120	0.019186035778241364
+EB11	495356	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1519	0.025218226891367018
+EB12	360779	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1414	0.016054149493180035
+EB13	332474	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1834	0.020010587294044046
+EB14	222312	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1052	0.018869876569865773
+EB15	264450	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1188	0.02384949896010588
+EB16	332021	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1175	0.027326584764216722
+EB17	603911	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	2181	0.014338205464050166
+EB18	491118	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1833	0.017999747514853864
+EB1	140243	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	570	0.018753164150795407
+EB2	670322	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	2317	0.015341880469386355
+EB3	37978	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	182	0.02909579230080573
+EB4	17388	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	148	0.11099608925695882
+EB5	294641	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1271	0.023700028169874526
+EB6	11130	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	122	0.1270440251572327
+EB7	16822	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	145	0.03400309119010819
+EB8	238761	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1041	0.020430472313317502
+EB9	722664	extraction_blank		5							extraction_blank	trip5_run	inferred_from_library_number	1540	0.023594644260679927
+Negative1	6206	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	44	0.09684176603287141
+Negative2	78645	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	262	0.04474537478542819
+Negative4	9437	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	100	0.1463388788810003
+Negative5	5657	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	50	0.10942195509987626
+Negative6	109605	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	576	0.018438939829387345
+Negative7	156754	no_template_control		5							pcr_blank	trip5_run	inferred_from_library_number	581	0.021492274519310513
+V10Dr1	853897	biological	V10Dr1	5	10.0	Deep	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3983	0.18355258303987484
+V10PRr2	615357	biological	V10PRr2	5	10.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	4921	0.09728661573688119
+V11Dr3	739633	biological	V11Dr3	5	11.0	Deep	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	5220	0.01827392774524663
+V11PRr2	778089	biological	V11PRr2	5	11.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	6063	0.06055091384147572
+V11PRr3	534851	biological	V11PRr3	5	11.0	Rhizosphere	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	6465	0.11977354440769486
+V11Sr2	1668156	biological	V11Sr2	5	11.0	Surface	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	4034	0.0774178194365515
+V12Dr3	568995	biological	V12Dr3	5	12.0	Deep	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	7743	0.012367419748855439
+V12PRr1	600621	biological	V12PRr1	5	12.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	5608	0.028060956909598565
+V12PRr2	416744	biological	V12PRr2	5	12.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	5452	0.039352696139596494
+V12PRr3	630776	biological	V12PRr3	5	12.0	Rhizosphere	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	4736	0.04309612287087651
+V12Sr1	470457	biological	V12Sr1	5	12.0	Surface	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	5268	0.055614009356859395
+V12Sr3	911857	biological	V12Sr3	5	12.0	Surface	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3908	0.026723488441718384
+V13PRr1	1227634	biological	V13PRr1	5	13.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	6496	0.03719919780651237
+V13PRr2	727940	biological	V13PRr2	5	13.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	2671	0.05776025496606863
+V13Sr3	702965	biological	V13Sr3	5	13.0	Surface	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	3282	0.051420767748038665
+V14Dr3	873663	biological	V14Dr3	5	14.0	Deep	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	2081	0.17065275741332755
+V14PRr1	744229	biological	V14PRr1	5	14.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	1273	0.10648201024147137
+V14PRr2	442347	biological	V14PRr2	5	14.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	1715	0.10770955833316379
+V14PRr3	517214	biological	V14PRr3	5	14.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	1313	0.16295382568917316
+V14Sr1	589062	biological	V14Sr1	5	14.0	Surface	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	3203	0.0629560216072332
+V15Dr1	808917	biological	V15Dr1	5	15.0	Deep	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	4300	0.02403584051268548
+V15Dr2	993412	biological	V15Dr2	5	15.0	Deep	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	4486	0.024942320004187588
+V15Dr3	861255	biological	V15Dr3	5	15.0	Deep	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	5626	0.01671630353379661
+V15PRr1	661392	biological	V15PRr1	5	15.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3275	0.0775606599414568
+V15PRr2	853682	biological	V15PRr2	5	15.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3690	0.03792161484018639
+V15PRr3	500074	biological	V15PRr3	5	15.0	Rhizosphere	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3339	0.05773745485668121
+V15Sr1	679119	biological	V15Sr1	5	15.0	Surface	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	5092	0.017384287584355614
+V15Sr2	868439	biological	V15Sr2	5	15.0	Surface	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	7159	0.028532804261439202
+V16Dr1O	895209	biological	V16Dr1	5	16.0	Deep	1.0	O	T5_M25			trip5_run	batch_meta.lib_series	3391	0.10963696745676149
+V16Dr1T	648974	biological	V16Dr1	5	16.0	Deep	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	2722	0.07846539306659435
+V16Dr3	826731	biological	V16Dr3	5	16.0	Deep	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3750	0.16597780898502656
+V16PRr1O	304935	biological	V16PRr1	5	16.0	Rhizosphere	1.0	O	T5_M25			trip5_run	batch_meta.lib_series	2005	0.04600324659353633
+V16PRr1T	364501	biological	V16PRr1	5	16.0	Rhizosphere	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	3375	0.03103146493425258
+V16PRr1	691016	biological	V16PRr1	5	16.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	4063	0.04438392164580849
+V16PRr2	388509	biological	V16PRr2	5	16.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3214	0.015435935847046015
+V16PRr3	467393	biological	V16PRr3	5	16.0	Rhizosphere	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3886	0.025257117671852167
+V16Sr1O	583216	biological	V16Sr1	5	16.0	Surface	1.0	O	T5_M25			trip5_run	batch_meta.lib_series	1861	0.16061802145345808
+V17Dr1	617693	biological	V17Dr1	5	17.0	Deep	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	6573	0.02799610809900711
+V17Dr2	739031	biological	V17Dr2	5	17.0	Deep	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	6106	0.03809177152243952
+V17PRr1	919445	biological	V17PRr1	5	17.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	3367	0.03168215608328938
+V17PRr2	671805	biological	V17PRr2	5	17.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	2781	0.03868830985181712
+V17PRr3	567532	biological	V17PRr3	5	17.0	Rhizosphere	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3733	0.029485562047602602
+V18PRr2	688527	biological	V18PRr2	5	18.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3878	0.07948272181047367
+V18PRr3	490978	biological	V18PRr3	5	18.0	Rhizosphere	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3700	0.06758551299650901
+V19Dr2	4341054	biological	V19Dr2	5	19.0	Deep	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	16563	0.015848455236907904
+V19Dr3	691081	biological	V19Dr3	5	19.0	Deep	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	6232	0.012751037866762361
+V19PRr1	907515	biological	V19PRr1	5	19.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3922	0.06196151027806703
+V19PRr2	452234	biological	V19PRr2	5	19.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3492	0.07115785190852524
+V19PRr3	480790	biological	V19PRr3	5	19.0	Rhizosphere	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3148	0.07919465879074024
+V19Sr3	1116547	biological	V19Sr3	5	19.0	Surface	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	4444	0.023760755257055906
+V1Dr1	149046	biological	V1Dr1	5	1.0	Deep	1.0		T5_M25	EB6		trip5_run	batch_meta.lib_series	603	0.16519732163224776
+V1Dr3	625355	biological	V1Dr3	5	1.0	Deep	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	2992	0.03868042951603489
+V1PRr1	535684	biological	V1PRr1	5	1.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	2899	0.07955063059564968
+V1PRr2	397005	biological	V1PRr2	5	1.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	1881	0.1884409516252944
+V1PRr3	742979	biological	V1PRr3	5	1.0	Rhizosphere	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	1729	0.12391871102682579
+V20PRr1	2217058	biological	V20PRr1	5	20.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	8570	0.1016238636968451
+V20PRr2	602263	biological	V20PRr2	5	20.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	3397	0.053279049186152894
+V20PRr3	1256846	biological	V20PRr3	5	20.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	4638	0.03197686908340401
+V20Sr2	668287	biological	V20Sr2	5	20.0	Surface	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	2632	0.038844089440614585
+V21Dr1	399410	biological	V21Dr1	5	21.0	Deep	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	3401	0.029255652086828073
+V21Dr2	387092	biological	V21Dr2	5	21.0	Deep	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	5218	0.025699316958242485
+V21PRr1RE	602178	biological	V21PRr1	5	21.0	Rhizosphere	1.0	RE	T5_M25			trip5_run	batch_meta.lib_series	4933	0.03217155060463849
+V21PRr1	367389	biological	V21PRr1	5	21.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	4684	0.03282351948479677
+V21PRr2RE	812539	biological	V21PRr2	5	21.0	Rhizosphere	2.0	RE	T5_M25			trip5_run	batch_meta.lib_series	5878	0.044828617457131285
+V21PRr2	750436	biological	V21PRr2	5	21.0	Rhizosphere	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	8347	0.0484744868316552
+V21PRr3RE	456084	biological	V21PRr3	5	21.0	Rhizosphere	3.0	RE	T5_M25			trip5_run	batch_meta.lib_series	4611	0.06681006130449654
+V21PRr3	499748	biological	V21PRr3	5	21.0	Rhizosphere	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	5406	0.053156791022675426
+V21Sr3	1112675	biological	V21Sr3	5	21.0	Surface	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	6365	0.01814366279461658
+V22PRr2	630179	biological	V22PRr2	5	22.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	4294	0.02277765523763883
+V23Dr1	709739	biological	V23Dr1	5	23.0	Deep	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	6417	0.017551522461073717
+V23PRr1	605279	biological	V23PRr1	5	23.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	8026	0.015384640802010312
+V23PRr2	493078	biological	V23PRr2	5	23.0	Rhizosphere	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	8142	0.008911368992329813
+V24Dr1	433988	biological	V24Dr1	5	24.0	Deep	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3919	0.16989179424315878
+V24PRr1	551729	biological	V24PRr1	5	24.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	7475	0.01264932602781438
+V24PRr3	377824	biological	V24PRr3	5	24.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	3450	0.016830587786906073
+V25Dr3	409452	biological	V25Dr3	5	25.0	Deep	3.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	4447	0.01822680069947149
+V25PRr1	565561	biological	V25PRr1	5	25.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	3054	0.08762626843081471
+V25PRr2	500897	biological	V25PRr2	5	25.0	Rhizosphere	2.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	3182	0.0939534475151578
+V25PRr3	540459	biological	V25PRr3	5	25.0	Rhizosphere	3.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	2983	0.05800995080107834
+V25Sr2	864456	biological	V25Sr2	5	25.0	Surface	2.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	5019	0.05150985128219366
+V25Sr3	838440	biological	V25Sr3	5	25.0	Surface	3.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	4747	0.043862411144506466
+V26Dr2	227594	biological	V26Dr2	5	26.0	Deep	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	2654	0.012539873634630086
+V26Dr3	599509	biological	V26Dr3	5	26.0	Deep	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	3642	0.06742350823757441
+V26PRr1	524183	biological	V26PRr1	5	26.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	4030	0.02105753143463256
+V26PRr2	804585	biological	V26PRr2	5	26.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	4921	0.015128295953814699
+V26Sr2	676130	biological	V26Sr2	5	26.0	Surface	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	4464	0.028445713102509873
+V27Dr2	690327	biological	V27Dr2	5	27.0	Deep	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	5967	0.03872078015201492
+V27Dr3	759591	biological	V27Dr3	5	27.0	Deep	3.0		T5_M25	EB16		trip5_run	batch_meta.lib_series	6514	0.033944583334978955
+V27PRr1	415925	biological	V27PRr1	5	27.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	2343	0.042199915850213376
+V27PRr2	555336	biological	V27PRr2	5	27.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2818	0.0224854862641716
+V27PRr3	545853	biological	V27PRr3	5	27.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2251	0.054551316929649554
+V28Dr1	892760	biological	V28Dr1	5	28.0	Deep	1.0		T5_M25	EB6		trip5_run	batch_meta.lib_series	5487	0.01838568036202339
+V28Dr3	419697	biological	V28Dr3	5	28.0	Deep	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3149	0.0137337174199482
+V28PRr1	716456	biological	V28PRr1	5	28.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	4661	0.342991055975524
+V28PRr2	701711	biological	V28PRr2	5	28.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	5162	0.29667056665778363
+V28PRr3	528041	biological	V28PRr3	5	28.0	Rhizosphere	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	4405	0.1214810971117773
+V29PRr2	829930	biological	V29PRr2	5	29.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	4259	0.02352126082922656
+V29PRr3	890128	biological	V29PRr3	5	29.0	Rhizosphere	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3444	0.028407150432297378
+V2Dr1	438638	biological	V2Dr1	5	2.0	Deep	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3855	0.08236404506677487
+V2Dr2	599571	biological	V2Dr2	5	2.0	Deep	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	5567	0.07941344728147293
+V2PRr1	684082	biological	V2PRr1	5	2.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	5749	0.047203405439698747
+V2PRr2	255464	biological	V2PRr2	5	2.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3397	0.01805733880311903
+V2PRr3	627102	biological	V2PRr3	5	2.0	Rhizosphere	3.0		T5_M25	EB16		trip5_run	batch_meta.lib_series	6111	0.026721330820185553
+V2Sr1	691496	biological	V2Sr1	5	2.0	Surface	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	4686	0.022245971054062497
+V2Sr2	435506	biological	V2Sr2	5	2.0	Surface	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	4617	0.02645887771925071
+V30PRr1	384827	biological	V30PRr1	5	30.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	3440	0.043476679131142046
+V30PRr2	316791	biological	V30PRr2	5	30.0	Rhizosphere	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	3191	0.03117512808129019
+V30PRr3	625055	biological	V30PRr3	5	30.0	Rhizosphere	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	2992	0.1681532025181784
+V30Sr2	955117	biological	V30Sr2	5	30.0	Surface	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	4326	0.014266315016903688
+V31Dr1	816505	biological	V31Dr1	5	31.0	Deep	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3021	0.05236832597473377
+V31Dr3	721172	biological	V31Dr3	5	31.0	Deep	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	3445	0.035998347134941454
+V32PRr1	783652	biological	V32PRr1	5	32.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	3503	0.048415623261345596
+V32PRr2	514694	biological	V32PRr2	5	32.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	4919	0.026948050686427274
+V32PRr3	760983	biological	V32PRr3	5	32.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	9378	0.014750658030468487
+V33PRr1	607595	biological	V33PRr1	5	33.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	2380	0.05700343156214255
+V33PRr2	733370	biological	V33PRr2	5	33.0	Rhizosphere	2.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	3503	0.02569235174604906
+V33PRr3	593156	biological	V33PRr3	5	33.0	Rhizosphere	3.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	3401	0.03811476238965803
+V34Dr2	877855	biological	V34Dr2	5	34.0	Deep	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3789	0.031125869306434434
+V34PRr1	507706	biological	V34PRr1	5	34.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	3655	0.14343931330336848
+V34PRr2	643446	biological	V34PRr2	5	34.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	4075	0.0703540001802793
+V34PRr3	626593	biological	V34PRr3	5	34.0	Rhizosphere	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3076	0.08847210230564338
+V35Dr1	1450613	biological	V35Dr1	5	35.0	Deep	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	5538	0.05590326296538084
+V35PRr1	334895	biological	V35PRr1	5	35.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	2351	0.04905119515071888
+V35PRr2	302467	biological	V35PRr2	5	35.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	1661	0.06646014275937541
+V35PRr3R	540945	biological	V35PRr3	5	35.0	Rhizosphere	3.0	R	T5_M25			trip5_run	batch_meta.lib_series	2249	0.046607326068269415
+V35PRr3	160039	biological	V35PRr3	5	35.0	Rhizosphere	3.0		T5_M25	EB17		trip5_run	batch_meta.lib_series	1159	0.03445410181268316
+V37Dr1	236686	biological	V37Dr1	5	37.0	Deep	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	1204	0.017229578428804408
+V37PRr2	346454	biological	V37PRr2	5	37.0	Rhizosphere	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	4581	0.06183504880878847
+V37PRr3	449850	biological	V37PRr3	5	37.0	Rhizosphere	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	2439	0.062180726908969655
+V38PRr3	48510	biological	V38PRr3	5	38.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	1036	0.041764584621727475
+V38Sr2	865020	biological	V38Sr2	5	38.0	Surface	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2186	0.07795426695336524
+V39Dr1	949051	biological	V39Dr1	5	39.0	Deep	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	4087	0.018856731619270196
+V39Dr3	813823	biological	V39Dr3	5	39.0	Deep	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	3789	0.03332911456176589
+V39PRr1	433656	biological	V39PRr1	5	39.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	3233	0.029687125279023004
+V39PRr2	994413	biological	V39PRr2	5	39.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	4348	0.015258247830629729
+V39PRr3	380123	biological	V39PRr3	5	39.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	4975	0.029024815651775872
+V39Sr2	333612	biological	V39Sr2	5	39.0	Surface	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	1471	0.01663009723870844
+V3PRr1	245792	biological	V3PRr1	5	3.0	Rhizosphere	1.0		T5_M25	EB2		trip5_run	batch_meta.lib_series	3765	0.04044476630647051
+V3PRr2	85966	biological	V3PRr2	5	3.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	1478	0.04108601074843543
+V3PRr3	406970	biological	V3PRr3	5	3.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	4112	0.03457503010049881
+V40Dr1	703200	biological	V40Dr1	5	40.0	Deep	1.0		T5_M25	EB6		trip5_run	batch_meta.lib_series	3731	0.028454209328782707
+V40PRr1	387146	biological	V40PRr1	5	40.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	3398	0.02648354884203892
+V40PRr2	653812	biological	V40PRr2	5	40.0	Rhizosphere	2.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	4092	0.022616593149100965
+V40PRr3	993307	biological	V40PRr3	5	40.0	Rhizosphere	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	6308	0.016203449688766917
+V40Sr3	1318128	biological	V40Sr3	5	40.0	Surface	3.0		T5_M25	EB12		trip5_run	batch_meta.lib_series	5741	0.022690512605756042
+V41Dr3	382552	biological	V41Dr3	5	41.0	Deep	3.0		T5_M25	EB16		trip5_run	batch_meta.lib_series	555	0.07382787176645267
+V42PRr2	785972	biological	V42PRr2	5	42.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2570	0.025806262818522798
+V42Sr2	1028589	biological	V42Sr2	5	42.0	Surface	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2589	0.02153046552121401
+V43Dr1	581664	biological	V43Dr1	5	43.0	Deep	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	4932	0.06656592121912307
+V43Dr2	529697	biological	V43Dr2	5	43.0	Deep	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	5063	0.06117459604264325
+V43Dr3	699177	biological	V43Dr3	5	43.0	Deep	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	6646	0.05410647089363638
+V43PRr1	723396	biological	V43PRr1	5	43.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	3677	0.021253919015311117
+V43PRr2	787772	biological	V43PRr2	5	43.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	3818	0.0597545990464246
+V43PRr3	943624	biological	V43PRr3	5	43.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	5602	0.040562766525650044
+V44Dr1	688641	biological	V44Dr1	5	44.0	Deep	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	1751	0.055253753407072774
+V44PRr1	823933	biological	V44PRr1	5	44.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	9333	0.01713610208597058
+V44PRr2	820768	biological	V44PRr2	5	44.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	4801	0.05906175679363718
+V45Dr1	672000	biological	V45Dr1	5	45.0	Deep	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	998	0.17621726190476192
+V45Dr2	632897	biological	V45Dr2	5	45.0	Deep	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	1517	0.27710354133452997
+V45Dr3	425049	biological	V45Dr3	5	45.0	Deep	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	1641	0.23710442796007047
+V45PRr1	357216	biological	V45PRr1	5	45.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	735	0.13553144316044075
+V45PRr2	416030	biological	V45PRr2	5	45.0	Rhizosphere	2.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	1174	0.14130952094800855
+V45PRr3	908916	biological	V45PRr3	5	45.0	Rhizosphere	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	2073	0.1223853469407514
+V45Sr3	603083	biological	V45Sr3	5	45.0	Surface	3.0		T5_M25	EB15		trip5_run	batch_meta.lib_series	3280	0.04475835001152412
+V46PRr1	305383	biological	V46PRr1	5	46.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	2625	0.07724725999810074
+V46PRr2	444029	biological	V46PRr2	5	46.0	Rhizosphere	2.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	3447	0.06536284792209518
+V46PRr3	592143	biological	V46PRr3	5	46.0	Rhizosphere	3.0		T5_M25	EB10		trip5_run	batch_meta.lib_series	2124	0.07597995754403919
+V47PRr1	631747	biological	V47PRr1	5	47.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	3769	0.07961889807153813
+V47PRr2	489175	biological	V47PRr2	5	47.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	3912	0.06585168906832933
+V47PRr3	602884	biological	V47PRr3	5	47.0	Rhizosphere	3.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	4502	0.05624133332448696
+V48Dr1	640336	biological	V48Dr1	5	48.0	Deep	1.0		T5_M25	EB6		trip5_run	batch_meta.lib_series	1411	0.060104382699082984
+V48Dr2	582278	biological	V48Dr2	5	48.0	Deep	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1983	0.04106801218661876
+V48Dr3	683205	biological	V48Dr3	5	48.0	Deep	3.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1529	0.038369157134388654
+V48PRr1	951132	biological	V48PRr1	5	48.0	Rhizosphere	1.0		T5_M25	EB4		trip5_run	batch_meta.lib_series	1581	0.06340865410899854
+V49Dr2	734681	biological	V49Dr2	5	49.0	Deep	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	2434	0.21307206801319212
+V4Dr1	709278	biological	V4Dr1	5	4.0	Deep	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	6228	0.03973900219659992
+V4Dr2	1204226	biological	V4Dr2	5	4.0	Deep	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	9637	0.03967112485530125
+V4Dr3	771595	biological	V4Dr3	5	4.0	Deep	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	5892	0.10015746602816245
+V4PRr1	1022303	biological	V4PRr1	5	4.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	3978	0.10665918030173051
+V4PRr2	895149	biological	V4PRr2	5	4.0	Rhizosphere	2.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	4960	0.04047929450851199
+V4PRr3	629011	biological	V4PRr3	5	4.0	Rhizosphere	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	3917	0.04798008301921588
+V4Sr1	1776802	biological	V4Sr1	5	4.0	Surface	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	6583	0.019684241688156585
+V4Sr3	1002454	biological	V4Sr3	5	4.0	Surface	3.0		T5_M25	EB8		trip5_run	batch_meta.lib_series	4838	0.018453714584409857
+V50PRr2	549271	biological	V50PRr2	5	50.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	2424	0.06349506891862122
+V51PRr2	365455	biological	V51PRr2	5	51.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	2400	0.06469195933835903
+V51PRr3	329373	biological	V51PRr3	5	51.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	1039	0.08341910235508071
+V53PRr2	552895	biological	V53PRr2	5	53.0	Rhizosphere	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	609	0.29466896969587353
+V54PRr1	360035	biological	V54PRr1	5	54.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	1818	0.06249392420181371
+V54PRr2	688597	biological	V54PRr2	5	54.0	Rhizosphere	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	2009	0.049923249738235864
+V54PRr3	448796	biological	V54PRr3	5	54.0	Rhizosphere	3.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	2308	0.05467071899036533
+V55Dr1	697209	biological	V55Dr1	5	55.0	Deep	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	1138	0.12906173041369232
+V55PRr1	1747691	biological	V55PRr1	5	55.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	2253	0.06330123574476267
+V55PRr2	549108	biological	V55PRr2	5	55.0	Rhizosphere	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1813	0.06326988497709012
+V55PRr3	807870	biological	V55PRr3	5	55.0	Rhizosphere	3.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	2405	0.04776758636909404
+V55Sr2	389009	biological	V55Sr2	5	55.0	Surface	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	911	0.08447876527278289
+V55Sr3	388034	biological	V55Sr3	5	55.0	Surface	3.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1095	0.07977651442914796
+V57PRr2	263826	biological	V57PRr2	5	57.0	Rhizosphere	2.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1904	0.11657304435499155
+V57PRr3	748550	biological	V57PRr3	5	57.0	Rhizosphere	3.0		T5_M25	EB13		trip5_run	batch_meta.lib_series	1826	0.25355286887983436
+V58PRr1	375791	biological	V58PRr1	5	58.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	2002	0.050701054575548646
+V58PRr2	348421	biological	V58PRr2	5	58.0	Rhizosphere	2.0		T5_M25	EB16		trip5_run	batch_meta.lib_series	1501	0.11505908082463456
+V58PRr3	648764	biological	V58PRr3	5	58.0	Rhizosphere	3.0		T5_M25	EB16		trip5_run	batch_meta.lib_series	1901	0.06845940896843844
+V5Dr1T	598155	biological	V5Dr1	5	5.0	Deep	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	1487	0.01839991306601132
+V5Dr1	1024357	biological	V5Dr1	5	5.0	Deep	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	8024	0.021218188580738942
+V5PRr1O	0	biological	V5PRr1	5	5.0	Rhizosphere	1.0	O				trip5_run	inferred_from_library_number	0	
+V5PRr1T	621133	biological	V5PRr1	5	5.0	Rhizosphere	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	5893	0.015468506744932244
+V5PRr1	1009579	biological	V5PRr1	5	5.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	8132	0.01741418947898084
+V5PRr2	667044	biological	V5PRr2	5	5.0	Rhizosphere	2.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	5008	0.029858600032381673
+V5PRr3	428929	biological	V5PRr3	5	5.0	Rhizosphere	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	5006	0.06526254927971763
+V5Sr1	839544	biological	V5Sr1	5	5.0	Surface	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	4248	0.02634644521311569
+V5Sr3	767122	biological	V5Sr3	5	5.0	Surface	3.0		T5_M25	EB14		trip5_run	batch_meta.lib_series	8225	0.02811026147079604
+V60PRr1O	621381	biological	V60PRr1	5	60.0	Rhizosphere	1.0	O	T5_M25			trip5_run	batch_meta.lib_series	2801	0.03258387366205275
+V60PRr1	913004	biological	V60PRr1	5	60.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	1743	0.1812565990948561
+V60PRr2	517113	biological	V60PRr2	5	60.0	Rhizosphere	2.0		T5_M25	EB11		trip5_run	batch_meta.lib_series	2651	0.037415419840537756
+V6Dr1	937702	biological	V6Dr1	5	6.0	Deep	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	5771	0.010068230631906512
+V6PRr1	471496	biological	V6PRr1	5	6.0	Rhizosphere	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	4981	0.053582639089196936
+V6PRr2	614832	biological	V6PRr2	5	6.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	5553	0.047115309547974084
+V6PRr3	372065	biological	V6PRr3	5	6.0	Rhizosphere	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3113	0.09425772378482254
+V6Sr1	868758	biological	V6Sr1	5	6.0	Surface	1.0		T5_M25	EB5		trip5_run	batch_meta.lib_series	4403	0.04553051597798236
+V6Sr3	935390	biological	V6Sr3	5	6.0	Surface	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3025	0.032849399715626636
+V7Dr1T	708086	biological	V7Dr1	5	7.0	Deep	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	3417	0.15755995740630374
+V7Dr3R	1966379	biological	V7Dr3	5	7.0	Deep	3.0	R	T5_M25			trip5_run	batch_meta.lib_series	3140	0.1463415750473332
+V7Dr3	139645	biological	V7Dr3	5	7.0	Deep	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	1199	0.10204446990583264
+V7PRr1O	653192	biological	V7PRr1	5	7.0	Rhizosphere	1.0	O	T5_M25			trip5_run	batch_meta.lib_series	3576	0.023241252189249103
+V7PRr1T	461212	biological	V7PRr1	5	7.0	Rhizosphere	1.0	T	T5_M25			trip5_run	batch_meta.lib_series	2911	0.04402964363459754
+V7PRr1	639871	biological	V7PRr1	5	7.0	Rhizosphere	1.0		T5_M25	EB1		trip5_run	batch_meta.lib_series	2585	0.02751335816125438
+V7PRr2	396490	biological	V7PRr2	5	7.0	Rhizosphere	2.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3172	0.12139776539130874
+V7PRr3	1054326	biological	V7PRr3	5	7.0	Rhizosphere	3.0		T5_M25	EB7		trip5_run	batch_meta.lib_series	3323	0.09822768289883774
+V8Dr3	687547	biological	V8Dr3	5	8.0	Deep	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	4731	0.01957393458192676
+V8PRr1	1108103	biological	V8PRr1	5	8.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	6790	0.03054950667943323
+V8PRr2	795344	biological	V8PRr2	5	8.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	5258	0.04626174334627532
+V8PRr3	484110	biological	V8PRr3	5	8.0	Rhizosphere	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	3733	0.033682427547458225
+V9PRr1	421307	biological	V9PRr1	5	9.0	Rhizosphere	1.0		T5_M25	EB3		trip5_run	batch_meta.lib_series	4249	0.024151034756127954
+V9PRr2	452332	biological	V9PRr2	5	9.0	Rhizosphere	2.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	3665	0.052695807504222564
+V9PRr3	662418	biological	V9PRr3	5	9.0	Rhizosphere	3.0		T5_M25	EB9		trip5_run	batch_meta.lib_series	5329	0.02142453858439837

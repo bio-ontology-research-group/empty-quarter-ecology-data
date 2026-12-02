@@ -1,0 +1,25 @@
+control_id	role	reads	variants	top_variant_share	batch_definition	batch_biological_profiles	share_reads_in_variants_seen_in_batch_biological	share_variants_seen_in_batch_biological	contaminant_read_share	nearest_biological_profile	bray_curtis_nearest_biological	nearest_biological_in_batch	bray_curtis_nearest_in_batch
+EB10	extraction_blank	216668	1120	0.019186	biological profiles linked to EB10	9	0.346752	0.224107	0.131085	V7PRr2	0.827657	V25Sr3	0.912358
+EB11	extraction_blank	495356	1519	0.0252182	biological profiles linked to EB11	16	0.470528	0.294931	0.155411	V7PRr2	0.812422	V10PRr2	0.818561
+EB12	extraction_blank	360779	1414	0.0160541	biological profiles linked to EB12	14	0.365717	0.241867	0.122039	V7PRr2	0.837363	V31Dr3	0.876155
+EB13	extraction_blank	332474	1834	0.0200106	biological profiles linked to EB13	12	0.29328	0.15867	0.165487	V16Dr1T	0.823276	V54PRr3	0.95141
+EB14	extraction_blank	222312	1052	0.0188699	biological profiles linked to EB14	19	0.436953	0.296578	0.158341	V7PRr2	0.821048	V14PRr3	0.83156
+EB15	extraction_blank	264450	1188	0.0238495	biological profiles linked to EB15	22	0.436514	0.292929	0.168308	V7PRr2	0.816266	V27Dr2	0.863739
+EB16	extraction_blank	332021	1175	0.0273266	biological profiles linked to EB16	5	0.351119	0.212766	0.134266	V7PRr2	0.817145	V27Dr3	0.863722
+EB17	extraction_blank	603911	2181	0.0143382	biological profiles linked to EB17	1	0.110831	0.041724	0.143215	V10PRr2	0.816963	V35PRr3	0.943486
+EB18	extraction_blank	491118	1833	0.0179997	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.526348	0.35952	0.123445	V10PRr2	0.812074	V10PRr2	0.812074
+EB1	extraction_blank	140243	570	0.0187532	biological profiles linked to EB1	12	0.458747	0.361404	0.0193664	V17PRr3	0.790233	V23Dr1	0.887165
+EB2	extraction_blank	670322	2317	0.0153419	biological profiles linked to EB2	15	0.42433	0.242555	0.142673	V16Dr1T	0.821914	V31Dr1	0.852194
+EB3	extraction_blank	37978	182	0.0290958	biological profiles linked to EB3	12	0.423298	0.335165	0	V24Dr1	0.885302	V44PRr1	0.931603
+EB4	extraction_blank	17388	148	0.110996	biological profiles linked to EB4	12	0.439959	0.283784	0.0214516	V24Dr1	0.816158	V43PRr1	0.931352
+EB5	extraction_blank	294641	1271	0.0237	biological profiles linked to EB5	15	0.425698	0.288749	0.148241	V10PRr2	0.79382	V26PRr1	0.871646
+EB6	extraction_blank	11130	122	0.127044	biological profiles linked to EB6	4	0.410602	0.295082	0.00943396	V24Dr1	0.911846	V28Dr1	0.956089
+EB7	extraction_blank	16822	145	0.0340031	biological profiles linked to EB7	19	0.413209	0.365517	0.0443467	V24Dr1	0.896295	V19PRr3	0.945018
+EB8	extraction_blank	238761	1041	0.0204305	biological profiles linked to EB8	17	0.457705	0.314121	0.148265	V7PRr2	0.809616	V4Dr2	0.860125
+EB9	extraction_blank	722664	1540	0.0235946	biological profiles linked to EB9	13	0.425257	0.249351	0.141164	V7PRr2	0.811629	V11PRr2	0.887619
+Negative1	no_template_control	6206	44	0.0968418	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.359007	0.590909	0.0219143	V17Dr2	0.926552	V17Dr2	0.926552
+Negative2	no_template_control	78645	262	0.0447454	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.373908	0.137405	0.00019073	e0757_S52Sr1	0.926391	V41Dr3	0.973055
+Negative4	no_template_control	9437	100	0.146339	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.450355	0.42	0.0537247	V44PRr1	0.917247	V44PRr1	0.917247
+Negative5	no_template_control	5657	50	0.109422	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.361322	0.46	0.00777797	e0523_58Sr2	0.911256	V45Dr1	0.925828
+Negative6	no_template_control	109605	576	0.0184389	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.532047	0.416667	0.00739017	V17PRr3	0.78366	V17PRr3	0.78366
+Negative7	no_template_control	156754	581	0.0214923	all Trip 5 biological profiles (no extraction-day link; same Trip 5 run)	234	0.463401	0.363167	0.0651977	V10PRr2	0.856701	V10PRr2	0.856701
