@@ -1,8 +1,10 @@
 import glob, os, re, sys
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr, pearsonr
-R='/home/leechuck/Documents/papers/empty-quarter-data-repo-r5'
-os.chdir(os.path.expanduser('~/tmp/r5d/coverm'))
+# Repository root from the script location; argument 1: the folder with mapping_logs/ and the
+# coverage tables of the round-5 comparison (no default).
+R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+os.chdir(sys.argv[1])
 # bowtie2 logs
 rows=[]
 for f in sorted(glob.glob('mapping_logs/*.log')):

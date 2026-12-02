@@ -7,6 +7,7 @@ import csv
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import subprocess
 
@@ -85,8 +86,10 @@ def annotation_receipt(work, mag, directory):
             raise ValueError(f"eggNOG query absent from source proteome: {mag}/{row['query']}")
     receipt = {"mag": mag, "source_sha256": genomes[mag]["sha256"],
                "files": {str(p.relative_to(directory)): sha256(p) for p in files},
-               "bakta_db": "/ibex/reference/KSL/bakta/6.0/db",
-               "eggnog_db": "/ibex/reference/KSL/eggnog-mapper/2.1.12"}
+               # Database locations of this run, taken from the environment set by
+               # rebuild_refined_mag_analyses.sbatch (recorded as provenance only).
+               "bakta_db": os.environ.get("EQ_BAKTA_DB", "unrecorded"),
+               "eggnog_db": os.environ.get("EQ_EGGNOG_DATA_DIR", "unrecorded")}
     existing = directory / "DONE.json"
     if existing.exists() and json.loads(existing.read_text()) != receipt:
         raise ValueError(f"completed annotation changed: {mag}")

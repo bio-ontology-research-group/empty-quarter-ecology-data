@@ -7,21 +7,31 @@ root=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 asset_dir=$(mktemp -d)
 trap 'rm -rf "$asset_dir"' EXIT
 
-command -v gh >/dev/null 2>&1 || {
-  echo "gh is required to download the private pre-release" >&2
-  exit 69
-}
+assets=(
+  feature-table-trips1-5.tsv.gz
+  ASV_seqs-trips1-5.fasta.gz
+  feature-table.tsv.gz
+  feature_table_filtered_normalized.tsv.gz
+  feature_table_filtered_raw_w_reps.tsv.gz
+  eq.emapper.annotations.gz
+  measured_function_inputs.tar.gz
+  chebi.owl.gz
+  ncbitaxon.owl.gz
+)
 
-gh release download "$tag" --repo "$repo" --dir "$asset_dir" \
-  --pattern 'feature-table-trips1-5.tsv.gz' \
-  --pattern 'ASV_seqs-trips1-5.fasta.gz' \
-  --pattern 'feature-table.tsv.gz' \
-  --pattern 'feature_table_filtered_normalized.tsv.gz' \
-  --pattern 'feature_table_filtered_raw_w_reps.tsv.gz' \
-  --pattern 'eq.emapper.annotations.gz' \
-  --pattern 'measured_function_inputs.tar.gz' \
-  --pattern 'chebi.owl.gz' \
-  --pattern 'ncbitaxon.owl.gz'
+# The pre-release is public: gh is used when installed, otherwise the assets
+# are fetched anonymously over HTTPS. Every installed file is verified below.
+if command -v gh >/dev/null 2>&1; then
+  patterns=()
+  for asset in "${assets[@]}"; do patterns+=(--pattern "$asset"); done
+  gh release download "$tag" --repo "$repo" --dir "$asset_dir" "${patterns[@]}"
+else
+  command -v curl >/dev/null 2>&1 || { echo "gh or curl is required" >&2; exit 69; }
+  for asset in "${assets[@]}"; do
+    curl -fsSL --retry 3 -o "$asset_dir/$asset" \
+      "https://github.com/$repo/releases/download/$tag/$asset"
+  done
+fi
 
 install_gzip() {
   local asset=$1

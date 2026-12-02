@@ -1,14 +1,16 @@
 #!/bin/bash
+# Record of a round-5 check run (Shaheen III, Nov 2026). Site-specific locations are
+# environment variables without defaults; submit from the folder that should receive the log.
 #SBATCH --job-name=r5d-example
 #SBATCH --account=k10018
 #SBATCH --partition=debug
 #SBATCH --nodes=1
 #SBATCH --time=00:30:00
-#SBATCH --output=/scratch/project/k10018/work/eq-round5-20261124/data/example/%x-%j.log
+#SBATCH --output=%x-%j.log
 # Clean-environment test of the worked example: a fresh virtual environment without any packages,
 # python -I (isolated: no user site, no PYTHONPATH), an empty working directory, and only released files.
 set -euo pipefail
-W=/scratch/project/k10018/work/eq-round5-20261124/data/example
+W=${R5_EXAMPLE_WORK:?working folder with release/ and worked_example_10Dr2.py}
 cd $W/release
 echo "== deposit checksums"; grep -E "refined_coverm_profiles|library_metadata|refined_representatives|ena_genome_accessions" SHA256SUMS | sha256sum -c -
 RUN=$W/run-$SLURM_JOB_ID; rm -rf $RUN; mkdir -p $RUN; cd $RUN
@@ -29,7 +31,7 @@ for r in rows:
     v = re.sub(r"\x1b\[[0-9;]*m", "", r["eggnog_version"])
     em = re.search(r"emapper-([\d.]+)", v); dm = re.search(r"diamond version ([\d.]+)", v)
     mm = re.search(r"MMseqs2 version found: (\S+)", v); nf = re.search(r"novel families DB version: ([\d.]+)", v)
-    new = (f"emapper-{em.group(1)}; eggNOG DB 5.0.2 (data_dir /ibex/reference/KSL/eggnog-mapper/2.1.12, version table read 2026-11-24); "
+    new = (f"emapper-{em.group(1)}; eggNOG DB 5.0.2 (data_dir {os.environ['EQ_EGGNOG_DATA_DIR']}, version table read 2026-11-24); "
            f"DIAMOND {dm.group(1)}; MMseqs2 {mm.group(1)}; novel families DB {nf.group(1)}")
     n += r["eggnog_version"] != new
     r["eggnog_version"] = new

@@ -24,19 +24,27 @@ hash-locked Python environment, and the Nextflow workflow.
 
 Start with [REPRODUCE.md](REPRODUCE.md). Files too large for ordinary Git are
 identified in [BULK_ARTIFACTS.tsv](BULK_ARTIFACTS.tsv) and are retrieved from a
-checksum-pinned pre-release. `make verify`, `make test` and
-`make paper` provide the short verification path.
+public, checksum-pinned GitHub pre-release. The short verification path is
+`make env` (the hash-locked Python environment, needed by every later step),
+then `make verify`, `make test` (tests that need only tracked files),
+`make numbers` (numbers of the manuscript against the package), `make figures`
+and `make paper` (article and supplement); `make all` runs them in that order.
+`make test-bulk` runs the tests that need the bulk downloads and skips, naming
+the file, any whose input is not installed.
 
 For the exact Linux/x86-64 runtime used to render the reviewed figures and run
 the final workflow, use `make env-linux-exact`. The explicit package URLs and
 archive digests are in `environment/conda-linux-64.lock`; the editable
 cross-platform recipe remains in `environment/environment.yml`.
 
-Run every real knowledge-graph build on `ws` or Ontolinator. Local machines may
-run regression tests, manuscript builds, and the explicitly stubbed workflow,
-but are not a supported execution target for KG generation. The remote workflow
-records the source state, environment, commands, checksums, and validation
-results needed to audit the build.
+Knowledge-graph builds run through the Nextflow workflow on a Linux/x86-64
+host. The workflow configuration requests up to 4 CPUs, 24 GB of memory and
+6 hours for the core-module task; the optional full taxonomy ABox step
+requests 48 GB of memory with a 32-GB Java heap and needs scratch space for
+the 6.7-GB ABox. The regression tests, the manuscript build and the stubbed
+workflow need only the Python environment and a TeX installation. The workflow records the source state,
+environment, commands, checksums and validation results needed to audit the
+build.
 
 ## Broader dataset pre-release status
 
@@ -218,9 +226,16 @@ coincidence. The module contains no out-of-range field humidity assertion.
 
 ## Archived-soil pH
 
-The pH data used by both manuscripts are frozen as
-`EQ-PH-SHARED-v1.0.0`. The source workbook, version manifest, registry and
-immutable predecessor are under `metadata/samples/ph/`; normalized admitted,
+The pH data used by both manuscripts are released as `EQ-PH-SHARED-v1.0.1`,
+which keeps the values and measurement identifiers of `EQ-PH-SHARED-v1.0.0`
+and corrects the specimen link of the 156 Trip 4 values: the released table
+`metadata/ph/ph_accepted_measurements.tsv` names the confirmed physical
+specimen (field replicate 2) in `sample_id`, and the workbook identifier in the
+separate `workbook_sample_id` column (see `metadata/ph/README.md`). In Trip 4
+the pH tube is therefore not the profiled or sequenced tube; relate Trip 4 pH
+to the sequence data by site, campaign and compartment;
+`scripts/metadata/ph_profile_overlap.py` counts the overlap per campaign. The
+source workbook, version manifest, registry and immutable predecessor are under `metadata/samples/ph/`; normalized admitted,
 session, entity-registry and complete row-audit tables are under
 `metadata/ph/`. The audit accounts for all 1,168 source rows: 712 admitted
 measurements, 356 rows without a measurement, 45 depleted
@@ -248,10 +263,9 @@ predecessor are unchanged, and this shared version adds 59 admitted
 observations. The measurement campaign is complete as available, but pH
 coverage remains incomplete and non-random across trips and specimens.
 
-After running `scripts/release/bootstrap_package_layout.sh` on `ws` or
-Ontolinator, the complete pH normalization, ecology analysis, predecessor
-comparison, shape validation and canonical-module byte comparison can be
-replayed there with:
+After running `scripts/release/bootstrap_package_layout.sh`, the complete pH
+normalization, ecology analysis, predecessor comparison, shape validation and
+canonical-module byte comparison can be replayed with:
 
 ```bash
 PH_PYTHON=/path/to/that/environment/bin/python \
@@ -267,11 +281,15 @@ The shotgun metagenomes of 551 libraries yield 5,438 refined species-representat
 MAGs with CheckM2 quality, MIMAG tiers, GTDB R232 taxonomy, Bakta/eggNOG-mapper
 gene annotations and CoverM coverage in every library. Reads, primary assemblies,
 12,434 binned metagenomes and 5,437 MAGs are deposited at ENA under PRJEB125153
-(public from 25 November 2026). The metadata and accession tables are in
+(public release pending). The metadata and accession tables are in
 `metadata/metagenome/canonical/` (see its README); the sequence, annotation and
 coverage archives form the Zenodo deposit staged by
 `scripts/release/stage_mag_zenodo.py` and linked from https://rubalkhali.science/.
 Provenance and validation records are in `evidence/mag-catalogue-20261024/`.
+The deposit set of the genome archive (file list, checksums, record metadata
+and upload helper) is in `release/genome-archive/`. Read quality control,
+tool versions, campaign dates and the shotgun protocol per flow cell are
+tabulated in `metadata/metagenome/provenance/`.
 
 ## Companion ecology and proteome cohort provenance
 
@@ -434,6 +452,20 @@ manifest and reproducibility bundle.
   source-path ledger
 - `evidence/competency-query/`: bounded field-XRF query result, validation
   record, and checksums
+- `metadata/samples/specimen_assay_outcomes.tsv`: one row per catalogued
+  specimen with its outcome in each assay (extract, 16S profile, shotgun
+  library, pH, laboratory XRF); `scripts/manuscript/generate_assay_tables.py`
+  builds the assay-coverage and 16S-outcome tables of the manuscript from it
+- `metadata/samples/compartment_vocabulary.tsv`: the one code and label per
+  compartment used across the released tables, with the source spellings it
+  replaces
+- `analysis/descriptor_checks/`: recounts of the numbers of the data
+  descriptor and its data figures (`make numbers`, `make figures`)
+- `analysis/amplicon_technical_variation/`: technical against field-replicate
+  variation of the 16S profiles and the extraction-blank contaminant benchmark
+- `release/genome-archive/`: deposit set of the genome catalogue
+- `release/genome-bridge/`: supplementary RDF module that links shotgun
+  libraries and genomes to the specimens of the graph (not part of KG v3.0.1)
 
 The intended generation order is base ontology, sites, samples,
 measurements, XRF, DNA, SRA, QC, taxonomy, controls, pH, and ecosystem mapping.

@@ -22,7 +22,6 @@ DEST = "metadata/metagenome/canonical"
 TABLES = ("refined_representatives.tsv", "genome_manifest.tsv", "library_metadata.tsv",
           "ena_genome_accessions.tsv")
 RECEIPTS = ("packaging_receipt.json", "analysis_receipt.json")
-IBEX_RELEASE = "/ibex/project/c2014/rob/data-paper-mag-tier1-20261024/release"
 TITLE = "Metagenome-assembled genome catalogue of Rub' al-Khali (Empty Quarter) desert soils"
 
 # Paper author order; affiliations and ORCIDs follow the KG v3.0.1 Zenodo record.
@@ -158,10 +157,11 @@ echo "uploaded; review and publish the draft at https://zenodo.org/deposit"
 """
 
 FINISH = f"""#!/usr/bin/env bash
-# Run on IBEX inside this directory: link the release archives, write and check SHA256SUMS.
+# Run inside this directory on the host that holds the release archives: link them,
+# write and check SHA256SUMS. Argument: the folder with the three release archives.
 set -euo pipefail
 cd "$(dirname "$0")"
-release=${{1:-{IBEX_RELEASE}}}
+release=${{1:?usage: finish_on_ibex.sh <folder with the release archives>}}
 for name in refined_mags.tar.gz refined_functional_tables.tar.gz refined_coverm_profiles.tar.gz; do
     ln -f "$release/$name" "$name"
 done

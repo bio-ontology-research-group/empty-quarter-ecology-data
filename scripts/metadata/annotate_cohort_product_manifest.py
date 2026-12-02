@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Post-process metadata/cohorts/cohort_product_manifest.json (revision of 2 Dec 2026).
 
-Run after scripts/release/build_cohort_product_manifest.py. It
+scripts/release/build_cohort_product_manifest.py calls annotate_manifest() after
+every rebuild; run this script alone only to re-annotate the manifest on disk
+(for example with --manuscripts). It
 1. registers the gene-level protein crosswalk EQ-PROT-CROSSWALK-v1.0.0 (executed
    23 Nov 2026) as a product, with counts read from
    metadata/cohorts/source/protein_crosswalk/, and marks the former open item
@@ -32,6 +34,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = "metadata/cohorts/cohort_product_manifest.json"
 XWALK_DIR = "metadata/cohorts/source/protein_crosswalk"
+# Provenance record, not a default input: where the full per-gene crosswalk table was
+# written when the crosswalk was executed. It is stored under internal_location.
 XWALK_INTERNAL = "shaheen:///project/k10018/empty-quarter/data/catalog/gene-crosswalk-20261123/"
 PUBLIC_PENDING = "genome archive deposit (DOI pending)"
 INTERNAL_RE = re.compile(r"^(ibex|shaheen)://|^/(ibex|project|scratch)/")
@@ -135,22 +139,19 @@ def find_use(patterns: dict[str, str], papers: dict[str, list[str]]) -> dict[str
     return out
 
 
-def main() -> None:
-    p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    p.add_argument("--root", type=Path, default=ROOT)
-    p.add_argument("--manuscripts", type=Path, help="JSON {paper: [tex files]}")
-    a = p.parse_args()
-    path = a.root / MANIFEST
-    m = json.loads(path.read_text(encoding="utf-8"))
+def annotate_manifest(m: dict, root: Path, papers: dict[str, list[str]] | None = None) -> dict:
+    """Apply steps 1-3 of the module docstring to manifest `m` in place and return it.
 
-    product, resolved = crosswalk_product(a.root)
+    Called by scripts/release/build_cohort_product_manifest.py after every rebuild,
+    and by main() below for a manifest already on disk.
+    """
+    product, resolved = crosswalk_product(root)
     m["products"]["EQ-PROT-CROSSWALK-v1.0.0"] = {**m["products"].get("EQ-PROT-CROSSWALK-v1.0.0", {}), **product}
     m["unresolved_and_pending_items"] = [resolved if i["id"] == resolved["id"] else i
                                          for i in m["unresolved_and_pending_items"]]
     for pid in ("EQ-PROT-PYRODIGAL-REP-v1.0.0", "EQ-PROT-BAKTA-v1.0.0"):
         m["products"][pid]["gene_level_crosswalk"] = "EQ-PROT-CROSSWALK-v1.0.0"
 
-    papers = json.loads(a.manuscripts.read_text()) if a.manuscripts else None
     for pid, prod in m["products"].items():
         internal = dict(prod.get("internal_location", {}))
         for key in [k for k, v in prod.items() if isinstance(v, str) and INTERNAL_RE.search(v)]:
@@ -166,8 +167,18 @@ def main() -> None:
                                     "papers not listed do not cite this product in the manuscript files checked")
         m["products"][pid] = dict(sorted(prod.items()))
     m["products"] = dict(sorted(m["products"].items()))
-    leftover = [s for s in re.findall(r'"([^"]*)"', json.dumps(m["products"]))
-                if INTERNAL_RE.search(s) and "internal_location" not in s]
+    return m
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    p.add_argument("--root", type=Path, default=ROOT)
+    p.add_argument("--manuscripts", type=Path, help="JSON {paper: [tex files]}")
+    a = p.parse_args()
+    path = a.root / MANIFEST
+    m = json.loads(path.read_text(encoding="utf-8"))
+    papers = json.loads(a.manuscripts.read_text()) if a.manuscripts else None
+    annotate_manifest(m, a.root, papers)
     path.write_text(json.dumps(m, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps({pid: {"used_by": pr.get("used_by"), "public_location": pr["public_location"],
                             "internal_location": pr.get("internal_location")}

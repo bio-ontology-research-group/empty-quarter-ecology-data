@@ -15,10 +15,11 @@ complete upstream processing records.
 
 ## 1. Checkout and install the bulk inputs
 
-The GitHub repository and release assets are public. Using `gh`, run:
+The GitHub repository and release assets are public; the downloader uses `gh`
+when it is installed and anonymous HTTPS otherwise:
 
 ```bash
-git clone git@github.com:bio-ontology-research-group/empty-quarter-ecology-data.git
+git clone https://github.com/bio-ontology-research-group/empty-quarter-ecology-data.git
 cd empty-quarter-ecology-data
 bash scripts/release/download_bulk_artifacts.sh
 bash scripts/release/bootstrap_package_layout.sh .
@@ -69,39 +70,54 @@ export PATH="$PWD/workflow/.raptor-bin/bin:$PATH"
 An executed workflow records the actual tool versions and container identity;
 the environment files alone are not treated as proof of execution.
 
-## 3. Run fast regression tests
+## 3. Run the regression tests, number checks and paper build
 
 ```bash
-make bootstrap
-uv run python scripts/release/build_cohort_product_manifest.py
-PYTHONPATH=. uv run pytest -q tests/test_cohort_product_manifest.py tests/test_mag_metadata.py tests/test_kg301_paper_release.py scripts/manuscript/test_manuscript_consistency.py
-make test
-make paper
+make env          # hash-locked Python environment in .venv (needs uv); first step
+make test         # tests that need only files tracked in Git
+make test-bulk    # tests that need the bulk downloads of step 1
+make numbers      # numbers of the manuscript in paper/ against the package
+make figures      # data figures of the descriptor from the released tables
+make paper        # paper/sn-article.pdf and paper/sn-supplement.pdf
+make all          # environment check, verify, test, numbers, figures, paper
 ```
 
-`make paper` builds `paper/sn-article.tex`.
-The manuscript root is explicit; retired drafts and local TeX products are
-not inputs. The build fixes `SOURCE_DATE_EPOCH` and `FORCE_SOURCE_DATE` so its
-PDF bytes repeat in the pinned TeX environment. `make test` runs manuscript,
-cohort/product manifest, package, and workflow-wiring checks
-that do not generate a KG. The complete generator and semantic-validation suite
-runs on `ws` or Ontolinator in the next step.
+Every target after `make env` stops with an instruction if `.venv` is missing
+(another environment built from `environment/requirements.lock.txt` can be
+given with `VENV=...`). `make test` runs the manuscript consistency checks and
+the cohort/product manifest, metadata, package and workflow-wiring tests; it
+also checks that `scripts/release/build_cohort_product_manifest.py` reproduces
+the committed cohort tables and product manifest. A test that needs a bulk
+input is marked as such, is left out of `make test`, and under `make test-bulk`
+is reported as skipped, with the missing file named, when the input is not
+installed. `make numbers` reruns the descriptor recounts
+(`analysis/descriptor_checks/`), regenerates the assay tables and the pH
+overlap counts, prints every number it locates in `paper/*.tex` next to the
+package value with file and line, and exits non-zero on a mismatch.
 
-## 4. Rebuild the broader scientific workflow remotely
+`paper/` holds a copy of the authoritative manuscript sources;
+`make sync-paper MANUSCRIPT_DIR=<manuscript checkout>` refreshes it
+(`scripts/manuscript/sync_paper_sources.py`). The build fixes
+`SOURCE_DATE_EPOCH` and `FORCE_SOURCE_DATE` so its PDF bytes repeat in the
+pinned TeX environment. None of these targets generates a KG; the generator
+and semantic-validation suite run in the next step.
+
+## 4. Rebuild the broader scientific workflow
 
 For the exact published v3.0.1 asserted union, use its release kit above.
 The producer workflow below covers the broader scientific sources and retains
 its own historical output manifests.
 
-Every real knowledge-graph build must run on `ws` or Ontolinator, not on a local
-workstation. Clone the exact repository revision on the selected host, install
-the checksum-pinned bulk inputs, recreate the environment, and run the workflow
-there. The evidence stage regenerates the environmental table, figure,
-tractable RDF modules, release ledger, XRF audit and archived competency query:
+A knowledge-graph build needs a Linux/x86-64 host with the resources that
+`workflow/nextflow.config` requests: up to 4 CPUs, 24 GB of memory and 6 hours
+for the core-module task, and 16 GB and 4 hours for the XRF audit. Clone the
+exact repository revision on that host, install the checksum-pinned bulk
+inputs, recreate the environment, and run the workflow there. The evidence
+stage regenerates the environmental table, figure, tractable RDF modules,
+release ledger, XRF audit and archived competency query:
 
 ```bash
-# Run this complete block in a shell on ws or Ontolinator.
-git clone git@github.com:bio-ontology-research-group/empty-quarter-data-paper.git
+git clone https://github.com/bio-ontology-research-group/empty-quarter-data-paper.git
 cd empty-quarter-data-paper
 bash scripts/release/download_bulk_artifacts.sh
 bash scripts/release/bootstrap_package_layout.sh .
@@ -116,10 +132,10 @@ workflow/bin/bootstrap_nextflow.sh run workflow/main.nf \
   --outdir "$PWD/results/data-evidence-$(date -u +%Y%m%dT%H%M%SZ)"
 ```
 
-Add `--run_kg true` on the same remote host to rebuild the corrected taxonomy mapping and the full
+Add `--run_kg true` on the same host to rebuild the corrected taxonomy mapping and the full
 taxonomy ABox and to run the non-live validation suite. That path requires the
-bulk feature table and NCBI Taxonomy snapshot and is designed for a machine
-with at least 32 GB of Java heap plus scratch space for the multi-gigabyte ABox:
+bulk feature table and NCBI Taxonomy snapshot; the ABox step requests 48 GB of
+memory with a 32-GB Java heap and needs scratch space for the 6.7-GB ABox:
 
 ```bash
 workflow/bin/bootstrap_nextflow.sh run workflow/main.nf \
@@ -140,7 +156,7 @@ The workflow writes isolated outputs, checksums, source snapshots, execution
 records, Nextflow trace/report/timeline files and validation reports. Do not use
 `-resume` after changing any source, input or manuscript byte stream.
 
-Copy the completed remote report directory back without changing it, then
+Copy the completed report directory back without changing it, then
 verify its manifest before archiving it as release evidence. A local
 `-stub-run` is permitted only to check workflow wiring; it is not KG validation.
 

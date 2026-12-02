@@ -16,6 +16,7 @@ Exit status is 0 when no contradiction is found in the inspected scope, 1 otherw
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import re
 import sys
@@ -137,10 +138,13 @@ def main() -> int:
     parser.add_argument(
         "--ecology-root",
         type=Path,
-        default=Path("/home/leechuck/Documents/papers/empty-quarter-amplicon"),
+        default=Path(os.environ["EQ_ECOLOGY_ROOT"]) if os.environ.get("EQ_ECOLOGY_ROOT") else None,
+        help="checkout of the ecology companion paper (or set EQ_ECOLOGY_ROOT)",
     )
     parser.add_argument("--report", type=Path, default=None)
     args = parser.parse_args()
+    if args.ecology_root is None:
+        parser.error("--ecology-root (or EQ_ECOLOGY_ROOT) is required")
 
     data = load(args.data_root, DATA_SOURCES)
     if not data:

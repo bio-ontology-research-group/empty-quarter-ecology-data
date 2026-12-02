@@ -1,14 +1,24 @@
 #!/usr/bin/env bash
 # Submit with resource limits and dependencies recorded in the run receipt.
+# Site-specific locations come from the environment (no defaults):
+#   EQ_MAG_WORK         working directory (receipts, coverage, annotations)
+#   EQ_REFINED_GENOMES  folder of the dereplicated genome FASTAs (<mag>.fa)
+#   EQ_CONDA_SH         conda.sh of the installation that has the bakta and eggnog environments
+#   EQ_BAKTA_DB         Bakta database (v6.0)
+#   EQ_EGGNOG_DATA_DIR  eggNOG-mapper data directory (eggNOG DB 5.0.2 for emapper 2.1.12)
+# Provenance: the locations used by the release run are recorded in each
+# annotation receipt (annotations/<mag>/DONE.json: bakta_db, eggnog_db).
 set -euo pipefail
-work=${EQ_MAG_WORK:-/ibex/project/c2014/rob/data-paper-mag-tier1-20261024}
-genomes=/ibex/scratch/projects/c2014/rob/metagenomics/05_refine/_drep/out/dereplicated_genomes
+work=${EQ_MAG_WORK:?set EQ_MAG_WORK to the working directory}
+genomes=${EQ_REFINED_GENOMES:-}
+need_genomes() { : "${genomes:?set EQ_REFINED_GENOMES to the folder of dereplicated genome FASTAs}"; }
 threads=${SLURM_CPUS_PER_TASK:-8}
 mode=${1:?reference, map, annotate or finish}
 cd "$work"
 
 case "$mode" in
 reference)
+    need_genomes
     module load bowtie2/2.5.1 samtools/1.16.1
     python3 rebuild_refined_mag_analyses.py reference --work "$work" --genomes "$genomes"
     bowtie2-build --threads "$threads" reference/refined.fa reference/refined
@@ -37,7 +47,10 @@ map)
     mv "coverage/${sample}.tsv.partial" "coverage/${sample}.tsv"
     ;;
 annotate)
-    source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+    need_genomes
+    source "${EQ_CONDA_SH:?set EQ_CONDA_SH to conda.sh of the installation with the bakta and eggnog environments}"
+    export EQ_BAKTA_DB=${EQ_BAKTA_DB:?set EQ_BAKTA_DB to the Bakta database}
+    export EQ_EGGNOG_DATA_DIR=${EQ_EGGNOG_DATA_DIR:?set EQ_EGGNOG_DATA_DIR to the eggNOG-mapper data directory}
     mag=$(sed -n "$((SLURM_ARRAY_TASK_ID + 1))p" release/genome_manifest.tsv | cut -f1)
     test -n "$mag"
     expected=$(awk -F '\t' -v m="$mag" '$1==m {print $4}' release/genome_manifest.tsv)
@@ -51,13 +64,13 @@ annotate)
     scratch=$(mktemp -d "$work/annotations/.${mag}.XXXXXX")
     conda activate bakta
     bakta --version > "$scratch/bakta.version.txt"
-    bakta --db /ibex/reference/KSL/bakta/6.0/db --output "$scratch/bakta" \
+    bakta --db "$EQ_BAKTA_DB" --output "$scratch/bakta" \
         --prefix "$mag" --threads "$threads" --skip-plot "$genomes/$mag.fa"
     conda activate eggnog
     emapper.py --version > "$scratch/eggnog.version.txt"
     mkdir -p "$scratch/eggnog"
     emapper.py -i "$scratch/bakta/$mag.faa" --output "$mag" --output_dir "$scratch/eggnog" \
-        --data_dir /ibex/reference/KSL/eggnog-mapper/2.1.12 --cpu "$threads" --itype proteins
+        --data_dir "$EQ_EGGNOG_DATA_DIR" --cpu "$threads" --itype proteins
     python3 rebuild_refined_mag_analyses.py annotation-receipt --work "$work" --mag "$mag" --directory "$scratch"
     mv "$scratch" "annotations/$mag"
     ;;

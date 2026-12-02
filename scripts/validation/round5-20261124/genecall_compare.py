@@ -6,9 +6,13 @@ Pyrodigal 3.7.1 meta; compare coordinates with the released Pyrodigal calls."""
 import gzip, hashlib, os, subprocess, sys, collections, multiprocessing as mp
 import pyrodigal
 
-MAGS = "/project/k10018/empty-quarter/data/catalog/mags/dereplicated"
-FAA = "/project/k10018/empty-quarter/data/catalog/proteins/orthogroups/all_rep_proteins.faa"
-PRODIGAL = "/project/k10018/sw/envs/mapping/bin/prodigal"
+# Site-specific inputs come from the environment (no defaults):
+#   EQ_REFINED_GENOMES  folder of the 5,438 representative FASTAs
+#   EQ_PYRODIGAL_FAA    released Pyrodigal proteins (all_rep_proteins.faa)
+#   EQ_PRODIGAL         Prodigal v2.6.3 executable
+MAGS = os.environ["EQ_REFINED_GENOMES"]
+FAA = os.environ["EQ_PYRODIGAL_FAA"]
+PRODIGAL = os.environ["EQ_PRODIGAL"]
 OUT = sys.argv[1]
 LIMIT = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 REP = {}

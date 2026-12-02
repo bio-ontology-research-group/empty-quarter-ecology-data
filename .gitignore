@@ -1,5 +1,16 @@
-# Local compatibility layout created by the package bootstrap.
-/analysis/
+# Local compatibility layout created by the package bootstrap. The bootstrap
+# links analysis/<name> into the staged evidence tree; those links stay
+# ignored. The analysis folders that hold tracked scripts and results are
+# re-included explicitly; their caches and local inputs stay ignored.
+/analysis/*
+!/analysis/descriptor_checks/
+!/analysis/amplicon_technical_variation/
+!/analysis/catalogue_novelty/
+!/analysis/microtrait_20261110/
+/analysis/catalogue_novelty/novelty.env
+/analysis/*/work/
+/analysis/*/bulk/
+/analysis/**/*.npz
 /data/
 /data-paper/
 /paper/zenodo

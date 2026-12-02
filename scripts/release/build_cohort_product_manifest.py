@@ -45,6 +45,32 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+def bulk_input_sha256(root: Path, relative: str) -> str:
+    """SHA-256 of a bulk input listed in BULK_ARTIFACTS.tsv.
+
+    Bulk inputs are not tracked in Git; scripts/release/download_bulk_artifacts.sh
+    installs them. When the file is installed, its digest is computed and must
+    equal the pin in BULK_ARTIFACTS.tsv. When it is absent, the pinned digest is
+    returned, so the manifest can be rebuilt from tracked files alone; the bytes
+    themselves are checked by `make test-bulk` and
+    `scripts/release/verify_repository.py --require-bulk`.
+    """
+    pins = {row["path"]: row for row in read_tsv(root / "BULK_ARTIFACTS.tsv")}
+    if relative not in pins:
+        raise KeyError(f"{relative} is not registered in BULK_ARTIFACTS.tsv")
+    pinned = pins[relative]["sha256"]
+    path = root / relative
+    if path.is_file():
+        observed = sha256_file(path)
+        if observed != pinned:
+            raise ValueError(
+                f"installed bulk input {relative} has sha256 {observed}, "
+                f"BULK_ARTIFACTS.tsv pins {pinned}"
+            )
+        return observed
+    return pinned
+
+
 def read_tsv(path: Path) -> list[dict[str, str]]:
     if not path.is_file():
         raise FileNotFoundError(f"required staged input table is missing: {path}")
@@ -1189,12 +1215,12 @@ def build_cohorts(root: Path) -> tuple[list[dict[str, str]], list[dict[str, str]
                 "archive_path": "metadata/metagenome/coverm_profiles.tar.gz",
                 "archive_sha256": sha256_file(root / "metadata/metagenome/coverm_profiles.tar.gz"),
                 "annotations_path": "metadata/metagenome/eq.emapper.annotations.gz",
-                "annotations_sha256": sha256_file(
-                    root / "metadata/metagenome/eq.emapper.annotations.gz"
+                "annotations_sha256": bulk_input_sha256(
+                    root, "metadata/metagenome/eq.emapper.annotations.gz"
                 ),
                 "measured_function_inputs_path": "metadata/metagenome/measured_function_inputs.tar.gz",
-                "measured_function_inputs_sha256": sha256_file(
-                    root / "metadata/metagenome/measured_function_inputs.tar.gz"
+                "measured_function_inputs_sha256": bulk_input_sha256(
+                    root, "metadata/metagenome/measured_function_inputs.tar.gz"
                 ),
                 "provenance_note": "Historical Trips 1-3 subset against the superseded 991-genome pre-release catalogue; never combine with the 5,438-representative catalogue.",
                 "used_by_papers": ["data"],
@@ -1364,12 +1390,54 @@ def build_cohorts(root: Path) -> tuple[list[dict[str, str]], list[dict[str, str]
     return shotgun_rows, mimag_rows, manifest
 
 
+def load_annotation_step():
+    """Import scripts/metadata/annotate_cohort_product_manifest.py as a module."""
+    import importlib.util
+
+    path = Path(__file__).resolve().parents[1] / "metadata" / "annotate_cohort_product_manifest.py"
+    spec = importlib.util.spec_from_file_location("annotate_cohort_product_manifest", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def carry_over_usage(manifest: dict, previous: dict | None) -> None:
+    """Keep the per-paper `used_by` evidence of the manifest being replaced.
+
+    `used_by` records manuscript lines (scripts/metadata/annotate_cohort_product_manifest.py
+    --manuscripts); a rebuild without the manuscripts keeps the recorded evidence.
+    """
+    if not previous:
+        return
+    for pid, old in previous.get("products", {}).items():
+        new = manifest["products"].get(pid)
+        if new is None:
+            continue
+        for key in ("used_by", "used_by_note"):
+            if key in old and key not in new:
+                new[key] = old[key]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--root",
         type=Path,
         default=Path(__file__).resolve().parents[2],
+    )
+    parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=None,
+        help="Write the three cohort tables and the manifest here instead of "
+        "<root>/metadata/cohorts (use for a dry run; compare with the committed files)",
+    )
+    parser.add_argument(
+        "--manuscripts",
+        type=Path,
+        default=None,
+        help="JSON {paper: [tex files]}; recompute the per-paper used_by evidence "
+        "(otherwise the evidence of the existing manifest is kept)",
     )
     parser.add_argument(
         "--sync-submission-evidence",
@@ -1382,13 +1450,19 @@ def main() -> int:
 
     shotgun_rows, mimag_rows, manifest = build_cohorts(root)
     tax_reconcile_rows = manifest.pop("_taxonomy_reconciliation_rows")
-    cohorts_dir = root / "metadata/cohorts"
+    cohorts_dir = (args.out_dir or root / "metadata/cohorts").resolve()
     cohorts_dir.mkdir(parents=True, exist_ok=True)
 
     shotgun_path = cohorts_dir / "shotgun_cohort_accounting.tsv"
     mimag_path = cohorts_dir / "mimag_quality_boundary.tsv"
     tax_rec_path = cohorts_dir / "taxonomy_snapshot_reconciliation.tsv"
     manifest_path = cohorts_dir / "cohort_product_manifest.json"
+    committed_manifest = root / "metadata/cohorts/cohort_product_manifest.json"
+    previous = (
+        json.loads(committed_manifest.read_text(encoding="utf-8"))
+        if committed_manifest.is_file()
+        else None
+    )
 
     write_tsv(shotgun_path, shotgun_rows)
     write_tsv(mimag_path, mimag_rows)
@@ -1401,6 +1475,16 @@ def main() -> int:
         "metadata/cohorts/mimag_quality_boundary.tsv": sha256_file(mimag_path),
         "metadata/cohorts/taxonomy_snapshot_reconciliation.tsv": sha256_file(tax_rec_path),
     }
+    # Product annotations: crosswalk product, internal/public locations, used_by.
+    papers = (
+        json.loads(args.manuscripts.read_text(encoding="utf-8"))
+        if args.manuscripts
+        else None
+    )
+    load_annotation_step().annotate_manifest(manifest, root, papers)
+    if papers is None:
+        # After annotation, so that products added by it (the crosswalk) keep theirs too.
+        carry_over_usage(manifest, previous)
     manifest_path.write_text(
         json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
     )

@@ -1,17 +1,19 @@
 #!/bin/bash
+# Record of a round-5 check run (Shaheen III, Nov 2026). Site-specific locations are
+# environment variables without defaults; submit from the folder that should receive the log.
 #SBATCH --job-name=r5d-controls
 #SBATCH --account=k10018
 #SBATCH --partition=workq
 #SBATCH --nodes=1
 #SBATCH --time=04:00:00
-#SBATCH --output=/scratch/project/k10018/work/eq-round5-20261124/data/controls/%x-%j.log
+#SBATCH --output=%x-%j.log
 # Shotgun positive and negative controls: map 2 million read pairs (all reads for SNTC) competitively to the
 # ZymoBIOMICS D6300 reference genomes and, separately, to the 5,438 catalogue representatives.
 set -eu
-E=/project/k10018/sw/envs/mapping/bin
-W=/scratch/project/k10018/work/eq-round5-20261124/data/controls
-F=/project/k10018/empty-quarter/data/reads/fastq
-REPS=/project/k10018/empty-quarter/analyses/hypotheses-20261017/H2/ref/reps
+E=${EQ_MAPPING_BIN:?folder with bowtie2, samtools and coverm}
+W=${R5_CONTROLS_WORK:?working folder with zymo_refs.fa and T5pos_R[12].fq.gz}
+F=${EQ_READS_FASTQ:?folder with the control FASTQ files}
+REPS=${EQ_REPS_INDEX:?Bowtie2 index prefix of the 5,438 representatives (with <prefix>.coverm_def.tsv)}
 T=${SLURM_CPUS_ON_NODE:-64}
 cd $W
 mkdir -p idx reads bam out

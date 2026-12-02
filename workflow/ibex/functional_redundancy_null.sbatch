@@ -11,11 +11,11 @@ set -euo pipefail
 : "${EQ_FUNCTION_SCRIPT:?Set EQ_FUNCTION_SCRIPT to functional_redundancy_null.py}"
 : "${EQ_FUNCTION_OUTPUT:?Set EQ_FUNCTION_OUTPUT to a new output directory}"
 
-coverm_dir=${EQ_COVERM_DIR:-/ibex/scratch/projects/c2014/EmptyQuarter_Data/soil/eq_regen/coverm}
-eggnog_annotations=${EQ_EGGNOG_ANNOTATIONS:-/ibex/scratch/projects/c2014/EmptyQuarter_Data/soil/eq_regen/eggnog/eq.emapper.annotations}
+coverm_dir=${EQ_COVERM_DIR:?Set EQ_COVERM_DIR to the folder of the 150 legacy CoverM tables}
+eggnog_annotations=${EQ_EGGNOG_ANNOTATIONS:?Set EQ_EGGNOG_ANNOTATIONS to eq.emapper.annotations (bulk input, BULK_ARTIFACTS.tsv)}
 permutations=${EQ_FUNCTION_PERMUTATIONS:-999}
 max_kos=${EQ_FUNCTION_MAX_KOS:-2000}
-uv_bin=${EQ_UV_BIN:-/home/hohndor/.local/bin/uv}
+uv_bin=${EQ_UV_BIN:-uv}
 
 test -f "$EQ_FUNCTION_SCRIPT"
 test -d "$coverm_dir"

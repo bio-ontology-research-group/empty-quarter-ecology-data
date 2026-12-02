@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import subprocess
 import sys
 import tarfile
@@ -86,6 +87,14 @@ def write_fixture(root: Path) -> tuple[Path, Path]:
 
 
 def run_snapshot(root: Path, ecology: Path, output: Path) -> None:
+    # The fixture trees are exported copies, not Git checkouts. Stop Git from
+    # walking up into an enclosing repository (for example a clone that sits
+    # inside another working tree), which would otherwise make the snapshot
+    # script treat the fixture as part of that repository.
+    env = dict(os.environ)
+    env["GIT_CEILING_DIRECTORIES"] = os.pathsep.join(
+        filter(None, [str(root.parent), env.get("GIT_CEILING_DIRECTORIES", "")])
+    )
     subprocess.run(
         [
             sys.executable,
@@ -98,6 +107,7 @@ def run_snapshot(root: Path, ecology: Path, output: Path) -> None:
             str(output),
         ],
         check=True,
+        env=env,
     )
 
 

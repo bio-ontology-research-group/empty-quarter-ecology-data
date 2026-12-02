@@ -1,15 +1,28 @@
 # Manuscript sources: Rub' al-Khali Data Descriptor
 
-`sn-article.tex` and `supplement.tex` are the manuscript roots. The other
-TeX files are included from those roots. `sn-article.pdf` and `supplement.pdf`
-are the validated builds corresponding to the sources.
+`sn-article.tex` (article) and `sn-supplement.tex` (Supplementary Information)
+are the manuscript roots; the other TeX files, tables under `updated_tables/`
+and figures under `figures/` are included from those roots.
+`AUTHORITATIVE_MANUSCRIPT.md` describes the sources.
 
-Build both documents from this directory with:
+This folder is a copy of the authoritative manuscript checkout. Refresh it from
+the repository root with
+
+```bash
+make sync-paper MANUSCRIPT_DIR=/path/to/manuscript-checkout
+```
+
+(`scripts/manuscript/sync_paper_sources.py` copies the roots, every file they
+input or include, the bibliography, class and style files, `figures/` and
+`updated_tables/`, and prints the manuscript commit it copied.) Build both
+documents from the repository root with `make paper`, or from this directory with:
 
 ```bash
 latexmk -pdf -interaction=nonstopmode -halt-on-error sn-article.tex
-latexmk -pdf -interaction=nonstopmode -halt-on-error supplement.tex
+latexmk -pdf -interaction=nonstopmode -halt-on-error sn-supplement.tex
 ```
+
+`make numbers` checks the numbers of these sources against the package.
 
 The Springer Nature class and bibliography styles are included unmodified for
 compilation convenience and retain their original terms.

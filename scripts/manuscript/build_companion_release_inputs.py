@@ -18,7 +18,7 @@ yields identical bytes.
 Usage::
 
     python3 data-paper/scripts/build_companion_release_inputs.py \
-        --project-root /home/leechuck/Public/software/empty-quarter
+        --project-root /path/to/source-tree
 
 ``--verify-only`` recomputes and reports digests without rewriting anything.
 """

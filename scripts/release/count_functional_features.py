@@ -6,8 +6,7 @@ counts and input checksums as JSON. build_cohort_product_manifest.py reads this
 JSON instead of typed-in numbers and checks the archive checksum against
 analysis_receipt.json.
 
-Run where the inputs are (on Shaheen:
-/project/k10018/empty-quarter/data/refined-annotations):
+Run in the folder that holds the three inputs (SRC_DIR):
 
     python3 -I count_functional_features.py SRC_DIR > functional_feature_counts.json
 """
