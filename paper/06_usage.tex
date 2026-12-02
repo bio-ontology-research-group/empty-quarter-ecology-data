@@ -66,9 +66,7 @@ only to repeat earlier companion analyses (Supplementary Section~S5).
 
 The genome catalogue is inclusive, and its quality and chimerism tables
 allow three selections. The 5,438 representatives form the
-most complete reference for read recruitment and abundance profiling. The
-837 flagged representatives receive a median of 15\% of the genome
-abundance of a library, and the reads recruited by a flagged
+most complete reference for read recruitment and abundance profiling. The reads recruited by a flagged
 representative can originate from more than one organism. The 4,319 representatives that pass the chimerism screen suit
 analyses of gene content across genomes, in which a genome assembled from
 more than one organism would create false co-occurrences. The 2,003
@@ -99,10 +97,9 @@ and thresholds; they rank libraries consistently and agree on the abundance of g
 that both detect, name the same most abundant genome in 324 of 550
 libraries, and detect different numbers of low-coverage genomes
 (Section~\ref{methods:coverm_comparison}). One analysis should therefore
-use one of them. Viral and plasmid
-sequences recovered from the same assemblies are not part of this resource;
-their catalogues are described in the companion study of viruses and their
-hosts \cite{virome_companion}.
+use one of them. The catalogues of viral and plasmid
+sequences recovered from the same assemblies are described in the companion
+study of viruses and their hosts \cite{virome_companion}.
 
 The control registry distinguishes assay, processing stage,
 extraction group and identity evidence. The Trip~5 candidate screen
@@ -123,7 +120,7 @@ admission rules of Section~\ref{methods:ph}. Coverage varies by
 campaign and compartment. In Trips~1--3 and~5, pH and sequence data of the same tube exist for
 many specimens, and 212 specimens have an amplicon profile, a shotgun
 library and a pH value. All Trip~4 pH assays used archived field
-replicate~2, whereas the Trip~4 profiles and libraries come from the other
+replicate~2, and the Trip~4 profiles and libraries come from the other
 replicates; Trip~4 pH is therefore compared with community profiles at the
 level of campaign, site and compartment. The pH table gives the confirmed
 specimen of every measurement.
@@ -131,11 +128,9 @@ specimen of every measurement.
 
 
 Field and laboratory XRF observations have separate acquisition
-provenance, and their values are instrument signals without a documented
-unit (Section~\ref{methods:xrf}). They support comparisons of one analyte
+provenance, and their values are instrument signals (Section~\ref{methods:xrf}). They support comparisons of one analyte
 among samples of the same workflow. Field and laboratory values of the
-same analyte agree weakly in rank (median Spearman correlation 0.21;
-Technical Validation).
+same analyte agree weakly in rank (Table~\ref{tab:xrf_agreement}).
 Cross-workflow calibration requires documented units, paired aliquots and
 reference materials. Site~4 field readings include different substrates, so a
 site-level summary combines that local heterogeneity with instrument
@@ -149,6 +144,27 @@ matched dark and light exposure.
 
 
 Further RDF examples for sampling, laboratory protocols, taxonomic abundance, XRF measurements, the sequencing workflow and read-quality metrics, together with the namespace prefixes, are given in the Supplementary Information.
+
+\subsection{Limitations}
+
+The field and laboratory records leave some details open. Tube diameters,
+the collection depth of surface specimens, the individual depths of
+subsurface specimens and the distance from roots were not recorded. The
+laboratory records hold no written rule for the choice of specimens for
+shotgun sequencing, and neither the input DNA amount nor the number of PCR
+cycles of the shotgun libraries. The binning strategy of 44 representatives
+of library \texttt{48PRr1}, the container digest and parameter file of the
+amplicon runs, and the unit of the XRF values were not kept. Sample size,
+organic carbon, water content and texture were not measured. Libraries
+\texttt{F45PRr3} and \texttt{F5Dr1} have no quality-control report, and
+libraries \texttt{F5Dr1} and \texttt{51Sr1} have no assembly in the
+release. The extraction blanks of three of the nine Trip~4 batches were not
+sequenced, and blank \texttt{EB18} has no recorded extraction batch. The
+profiled specimens are not a random sample of the collected specimens. KG
+v3.0.1 does not contain the shotgun libraries, assemblies and genomes, and
+the genome bridge module is not part of the archived graph or the public
+endpoint. Viral and plasmid sequences are not part of this resource. On
+2~December 2026 the ENA records were not yet publicly retrievable.
 
 \subsection{Retrieving measurements and community profiles}
 Listing~\ref{lst:sparql_xrf} retrieves XRF measurements for a specific site, requiring traversal of
@@ -322,8 +338,7 @@ assemblies, the 12,434 refined bins as binned metagenomes, and 5,437 of the
 5,438 representatives as MAGs with GCA accessions. ENA admits a genome as a
 MAG only below 10\% contamination, so \texttt{48Dr2\_\_self\_SemiBin\_25} is
 deposited as a binned metagenome. Both studies have assigned accessions and
-are held under embargo at ENA until 3~December 2026; on 2~December 2026 their
-records were not yet publicly retrievable.
+are held under embargo at ENA until 3~December 2026.
 \todo[inline]{Robert: when ENA has released the two studies, replace the last sentence by ``Both studies are public.'' and check one run, one assembly and one genome accession anonymously. Decide which umbrella study to cite: the proteome and virus revisions report that the umbrella is PRJEB107792 (children PRJEB106069, PRJEB111735 and PRJEB125153) and that PRJEB104209 is an empty study; only the submission account shows this, so no umbrella is named here.}
  The data repository lists the
 BioSample, run, assembly and genome accessions of every amplicon profile,

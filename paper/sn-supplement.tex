@@ -107,7 +107,7 @@ produced by a bioinformatic workflow from a sequence dataset.
 \end{align}
 \end{small}
 
-Laboratory XRF measurements take a soil sample as input, whereas field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is an instrument signal without a documented unit.
+Laboratory XRF measurements take a soil sample as input, field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is an instrument signal.
 
 \begin{small}
 \begin{align}
@@ -407,7 +407,7 @@ explicitly; for example, a sample of a subclass of soil sample is also a
 soil sample. A separate workflow derives such facts with a rule program v1.5.0 of positive RDF rules and stores them in a separate graph, so that recorded statements can be distinguished from those that are derived. The rules cover equivalent classes and properties, subclass and subproperty hierarchies, instance types, property domains and resource-valued ranges, and inverse, symmetric, and transitive properties. For property chains, one rule is generated for each non-empty finite chain in the loaded schema, including chains with inverse properties. Further rules handle value restrictions, existential restrictions (classified from
 existing links and typed targets), universal restrictions (applied to
 existing targets), intersections, union membership and enumerated classes.
-The rules do not create new RDF terms. The schema audit lists the imported
+The rules derive statements over the existing RDF terms. The schema audit lists the imported
 ontologies and the OWL constructs not covered by the rules.
 
 The implementation computes the least fixed point of these rules, with a complete pass adding no triples as the stopping criterion. Its run metadata and clash diagnostics define the scope of the inferred output. The Usage Notes of the article describe execution and completion checks separately from the asserted release.
@@ -449,8 +449,7 @@ process, dataset, quality and value.
 Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}
 through OWL API v4.5.26, after merging the modules that ELK can process
 into a single ontology. ELK supports only part of the OWL language, and
-the modules also contain universal restrictions, inverse properties and
-other constructs that ELK does not handle. The ELK run is therefore a
+the modules also contain universal restrictions, inverse properties and other constructs outside the fragment that ELK supports. The ELK run is therefore a
 diagnostic of the axioms that ELK supports, and the validation of the
 release rests on the structural checks described above. The taxonomy data and large reference modules were excluded.
 

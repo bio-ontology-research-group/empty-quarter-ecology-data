@@ -72,7 +72,7 @@ the pinned ChEBI release 247 and the checksummed PubChem snapshot of
 23 July 2026 (Section~\ref{methods:xrf}); all
 rows passed the declared rules, with explicit nulls for the aggregate
 LE channel and unsupported oxides. The pH validation accounts for 1,168 specimen-assay entries: 767 were
-measured, 356 were listed and not measured, and 45 had no soil left. Of
+measured, 356 were listed only, and for 45 the soil was used up. Of
 the 767 measurements, 36 were excluded for date provenance and 19 for
 quality control, which leaves the 712 admitted measurements.
 It checks specimen identity for every admitted measurement, including
@@ -110,7 +110,7 @@ table unfiltered (Usage Notes).
 
 \begin{table}[!htbp]
 \centering
-\caption{Outcomes of the sequenced laboratory controls. Expected genera are the bacterial members of the ZymoBIOMICS standards (seven in D6322, eight in D6300); yeasts are not targeted by the 16S primers. Shotgun counts refer to two million read pairs (all pairs for the no-template control) aligned with at least 95\% identity. Trip~1 standards are assigned to D6322 from their labels and the campaign protocol.}
+\caption{Outcomes of the sequenced laboratory controls. Expected genera are the bacterial members of the ZymoBIOMICS standards (seven in D6322, eight in D6300); the 16S primers target bacteria. Shotgun counts refer to two million read pairs (all pairs for the no-template control) aligned with at least 95\% identity. Trip~1 standards are assigned to D6322 from their labels and the campaign protocol.}
 \label{tab:control_outcomes}
 \small
 \begin{tabular}{p{0.22\textwidth} p{0.16\textwidth} p{0.14\textwidth} p{0.38\textwidth}}
@@ -332,7 +332,7 @@ GUNC passed 9,597 of the 12,434 bins, flagged 2,300 as chimeric and left
 537 unscored. Among the 5,438 representatives, 4,319 passed, 837 were
 flagged and 282 were unscored. The chimerism table of the catalogue lists the GUNC scores and status of every bin.
 Flagged and unscored representatives are therefore 20.6\% of the catalogue. They
-are not confined to incomplete genomes: of the 2,675 representatives with
+occur among complete genomes as well: of the 2,675 representatives with
 at least 90\% completeness, 196 are flagged and 129 unscored (Figure~\ref{fig:genome_quality}).
 Flagged representatives are more fragmented than passing ones (median 637
 against 283 contigs). In the 546
@@ -370,9 +370,8 @@ read counts are integers, and the reported length of each genome equals its
 total sequence length in the catalogue. Bowtie2 aligned a median of 45.9\%
 of the reads of a library to the catalogue (range 3.9--83.8\%), and 37.0\%
 of the reads aligned with at least 95\% identity (range 2.4--78.7\%). Seven
-libraries reached the limit of 200 million read pairs. Library F5Dr1, which
-yielded no assembly, contributed 616 read pairs and had zero mapped reads in
-the relative-abundance product.
+libraries reached the limit of 200 million read pairs. Library F5Dr1 contributed 616 read pairs and zero mapped reads to the
+relative-abundance product.
 
 Cohort reconciliation verified the specimen, site, campaign and compartment
 of every library in each cohort of Table~\ref{tab:shotgun_cohorts}, and that
@@ -384,7 +383,7 @@ All 5,438 genomes completed gene calling, profile searches, rule evaluation and 
 \subsection{Position of the catalogue among other genome collections}\label{valid:novelty}
 
 To place the catalogue among existing collections, we compared the 5,438
-representatives with 68,391 genomes of ten collections using skani
+representatives with 68,391 genomes of ten collections using skani v0.3.1
 \cite{shaw2023skani}: the genomes of a global desert survey
 \cite{leung2025aridity}, of the Tengger Desert, of Negev biological soil
 crusts, of the Qaidam Basin \cite{liu2025qaidam} and of the deserts of
@@ -401,8 +400,8 @@ lowered to the 10\% used for the species clusters of the catalogue
 representatives that pass the chimerism screen (97.8\%) and among those
 with at least 90\% completeness and less than 5\% contamination (97.7\%),
 and it is 98.0\% for bacteria and 94.9\% for archaea. Of the 5,438
-representatives, 5,158 (94.9\%) have neither a counterpart in these
-collections nor a species name in GTDB R232.
+representatives, 5,158 (94.9\%) are new both to these collections and to the
+species names of GTDB R232.
 \todo[inline]{Analysis: a test of what the catalogue adds for other deserts is still running on the cluster. Eleven public shotgun read sets from the Sinai and Kuwait deserts are mapped to desert genomes of other collections with and without the catalogue; when it has finished, add the share of reads recruited in both cases here. A first partial value was 0.93\% without and 1.39\% with the catalogue. The quality of the external genomes and the overlap between the SPIRE and SMAG collections were not checked.}
 
 

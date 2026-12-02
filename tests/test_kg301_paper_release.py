@@ -56,7 +56,9 @@ def test_corrected_companion_climate_files_are_selected_by_digest():
 def test_paper_describes_nominal_depth_and_confirmed_funding():
     methods = ' '.join((ROOT/'paper/02_methods.tex').read_text().split())
     assert 'nominal 5--10 cm' in methods
-    assert 'individual bulk subsurface depths' in methods
+    # The unrecorded depths are stated once, in the Limitations of the Usage Notes.
+    usage = ' '.join((ROOT/'paper/06_usage.tex').read_text().split())
+    assert 'individual depths of subsurface specimens' in usage
     main = ' '.join((ROOT/'paper/sn-article.tex').read_text().split())
     funding = main[main.index(r'\section*{Funding}'):]
     # One named grant (FNR, Luxembourg) and no other specific funding.

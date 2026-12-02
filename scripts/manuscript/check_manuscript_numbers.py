@@ -467,7 +467,7 @@ CHECKS += [
      {"b": novelty(lambda nov, m: 100 * int(nov["domains"]["Bacteria"]["unmatched_af30"]) / int(nov["domains"]["Bacteria"]["genomes"])),
       "a": novelty(lambda nov, m: 100 * int(nov["domains"]["Archaea"]["unmatched_af30"]) / int(nov["domains"]["Archaea"]["genomes"]))}),
     ("Novelty: neither counterpart nor species name",
-     rf"Of the (?P<n>{NUM}) representatives, (?P<m>{NUM}) \((?P<p>{NUM})\\%\) have neither a counterpart",
+     rf"Of the (?P<n>{NUM}) representatives, (?P<m>{NUM}) \((?P<p>{NUM})\\%\) (?:have neither a counterpart|are new both to these collections)",
      {"n": novelty(lambda nov, m: _overall(nov, "all")["genomes"]),
       "m": novelty(lambda nov, m: _overall(nov, "all")["unmatched_af30_and_no_gtdb_species"]),
       "p": novelty(lambda nov, m: 100 * _overall(nov, "all")["unmatched_af30_and_no_gtdb_species"] / _overall(nov, "all")["genomes"])}),
