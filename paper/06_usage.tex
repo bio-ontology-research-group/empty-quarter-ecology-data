@@ -163,8 +163,7 @@ sequenced, and blank \texttt{EB18} has no recorded extraction batch. The
 profiled specimens are not a random sample of the collected specimens. KG
 v3.0.1 does not contain the shotgun libraries, assemblies and genomes, and
 the genome bridge module is not part of the archived graph or the public
-endpoint. Viral and plasmid sequences are not part of this resource. On
-2~December 2026 the ENA records were not yet publicly retrievable.
+endpoint. Viral and plasmid sequences are not part of this resource.
 
 \subsection{Retrieving measurements and community profiles}
 Listing~\ref{lst:sparql_xrf} retrieves XRF measurements for a specific site, requiring traversal of
@@ -337,9 +336,14 @@ shotgun data: 554 read runs from 551 soil BioSamples, 549 primary metagenome
 assemblies, the 12,434 refined bins as binned metagenomes, and 5,437 of the
 5,438 representatives as MAGs with GCA accessions. ENA admits a genome as a
 MAG only below 10\% contamination, so \texttt{48Dr2\_\_self\_SemiBin\_25} is
-deposited as a binned metagenome. Both studies have assigned accessions and
-are held under embargo at ENA until 3~December 2026.
-\todo[inline]{Robert: when ENA has released the two studies, replace the last sentence by ``Both studies are public.'' and check one run, one assembly and one genome accession anonymously. Decide which umbrella study to cite: the proteome and virus revisions report that the umbrella is PRJEB107792 (children PRJEB106069, PRJEB111735 and PRJEB125153) and that PRJEB104209 is an empty study; only the submission account shows this, so no umbrella is named here.}
+deposited as a binned metagenome. Both studies were released on
+3~December 2026 and belong to the umbrella study \texttt{PRJEB107792},
+which also links the study of the companion pangenome reference
+(\texttt{PRJEB111735}). On the day of release the public records showed the
+554 shotgun runs of 551 BioSamples, the 549 primary assemblies, the 12,434
+binned metagenomes and 1,268 amplicon runs, and read files were retrievable
+without an account.
+\todo[inline]{Robert: on 3 December the 5,437 genome (GCA) accessions were not yet returned by the public ENA search for study PRJEB125153; ENA states that the release can take a few days to appear. Check again and confirm one genome accession anonymously. The umbrella study also lists PRJEB104209 as a child, a public study without runs, samples or analyses; decide whether it is removed from the umbrella.}
  The data repository lists the
 BioSample, run, assembly and genome accessions of every amplicon profile,
 shotgun library, bin and MAG.

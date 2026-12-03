@@ -301,9 +301,15 @@ specimens the crosswalk, which follows the order in which the libraries were
 submitted, assigns the two profiles to the opposite runs, and for specimen
 \texttt{T2Dr2} the graph attaches one profile to both runs. The crosswalk
 table of the data repository gives the run of every profile and the basis
-of each assignment; for these 30 specimens the file names of the ENA run
-records decide between the two pairings.
-\todo[inline]{Analysis: when the ENA run records are public, rebuild the crosswalk from the ENA file names and state here which run each of the two profiles of the 30 specimens belongs to; the records were private on 2 December 2026. Robert: the graph then needs a corrected release in which every profile has exactly one run; the same check found that the sequence-quality module attaches the raw files of a specimen to each of its runs, and two malformed term identifiers.}
+of each assignment. The file names of the public ENA run records, read on
+3~December 2026, decide between the two pairings: each of the 59 raw files
+of these 30 specimens matches the submitted file name of exactly one run,
+and in all 59 cases it is the run that the crosswalk assigns. The public
+amplicon study holds 1,268 runs (1,242 of specimens and 26 of controls); 1,260 of them carry a profile of the
+canonical table (1,236 specimen profiles and 24 controls). The remaining
+eleven profiles, all from the auxiliary sites 61--64, have no run in the
+study.
+\todo[inline]{Robert: the graph needs a corrected release in which every profile has exactly one run; the same check found that the sequence-quality module attaches the raw files of a specimen to each of its runs, and two malformed term identifiers. Robert: decide whether the reads of the eleven profiles of sites 61--64 that have no ENA run are deposited or the profiles are marked as without public reads.}
 
 
 Regression fixtures execute the taxonomic and environmental queries in Usage Notes on deliberately confusable
