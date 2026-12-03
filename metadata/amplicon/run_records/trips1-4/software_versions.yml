@@ -1,0 +1,15 @@
+CUTADAPT_BASIC:
+  cutadapt: 4.6
+FASTQC:
+  fastqc: 0.12.1
+FORMAT_TAXONOMY:
+  bash: 5.0.16
+METADATA_ALL:
+  R: 4.3.2
+METADATA_PAIRWISE:
+  R: 4.3.2
+RENAME_RAW_DATA_FILES:
+  sed: 4.7
+Workflow:
+    nf-core/ampliseq: v2.14.0-ge7bcfda
+    Nextflow: 25.04.6

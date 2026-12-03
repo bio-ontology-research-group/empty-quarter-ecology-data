@@ -107,7 +107,7 @@ produced by a bioinformatic workflow from a sequence dataset.
 \end{align}
 \end{small}
 
-Laboratory XRF measurements take a soil sample as input, field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is an instrument signal.
+Laboratory XRF measurements take a soil sample as input, field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is the mass percentage reported by the instrument.
 
 \begin{small}
 \begin{align}
@@ -277,7 +277,7 @@ rak:P300072 a rak:0000025 ; # XRF Measuring Process
   sio:000339 rak:L_Surface_Lab ; # laboratory protocol
   sio:000229 rak:4302121 . # hasOutput
 
-rak:4302121 a rak:0000507 ; # Al value (instrument signal)
+rak:4302121 a rak:0000507 ; # Al value (mass percent)
   sio:000215 rak:5302121 ; # isMeasurementValueOf
   rak:2000012 "0.78"^^xsd:double . # instrument-reported value
 
@@ -396,7 +396,7 @@ MIxS term & Released field or value & Specimens \\
 \texttt{samp\_store\_temp} & $-80$\degree C & 2,232 \\
 \texttt{link\_climate\_info} & Annual and monthly climate tables per site and campaign & 2,232 \\
 \texttt{tot\_org\_carb, water\_content, texture, soil\_type} & Not measured & 0 \\
-\texttt{(extension)} & XRF instrument signals of laboratory samples & 725 records \\
+\texttt{(extension)} & XRF values of laboratory samples & 725 records \\
 \end{longtable}
 
 \section{Graph implementation and validation}\label{supp:kgimpl}

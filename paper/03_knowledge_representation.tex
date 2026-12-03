@@ -47,7 +47,7 @@ ChEBI \cite{chebi}, PubChem \cite{pubchem} & Elements and oxides reported
 
 Measurements are represented separately from the biological or environmental qualities they describe. For example, the temperature of a site is a property (quality) of that site (Listing~\ref{lst:ttl_temp}). A measurement process carried out during a particular site visit produces a value for that property. The graph links the value to the quality, the quality to the site, and the measurement process to the visit. Because SIO provides relations in both directions between a value and its quality, queries can start from either and retrieve each measurement together with its sampling context. This separates what was measured from how, where, and when it was measured, and allows the same quality to be measured repeatedly across visits without ambiguity.
 
-Each value holds its numerical reading and, where documented, its unit. The ShEx shape assigned to each type of value specifies its datatype and unit requirements, which differ for counts, measurements with units and instrument signals.
+Each value holds its numerical reading and, where documented, its unit. The ShEx shape assigned to each type of value specifies its datatype and unit requirements, which differ for counts and measurements with units.
 
 Listing~\ref{lst:ttl_temp} shows this representation for a field temperature measurement. The measurement process is part of a site visit, the visit targets the site, and the process produces a value of 20.7~\degree C, which quantifies the temperature of that site. Because SIO provides relations in both directions between a value and its quality, users can start a query from either and retrieve each measurement together with its sampling context.
 

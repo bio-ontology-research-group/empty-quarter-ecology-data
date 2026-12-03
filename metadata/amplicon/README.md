@@ -3,9 +3,45 @@
 This directory carries what a reuser needs to re-run the amplicon step, and
 states plainly what is still missing.
 
-## Canonical command
+## How the released table was made
 
-The canonical Trips 1-5 feature table was produced by nf-core/ampliseq 2.14.0:
+The released Trips 1-5 feature table (sha256 `129f47d8...0cb12`, 351,472 ASVs,
+1,271 profiles) is a QIIME 2 2024.10 merge, made on 9 March 2026, of two
+nf-core/ampliseq 2.14.0 executions. The merged file on the cluster has the
+same checksum as the released table (checked 3 December 2026).
+
+| Part | Execution | Table that entered the merge |
+|---|---|---|
+| Trips 1-4 | August 2025, Nextflow 25.04.6, `-profile kaust` | after QIIME 2 filtering: mitochondria and chloroplast removed, decontam prevalence contaminants removed (threshold 0.52), ASVs with fewer than 5 reads or in fewer than 2 profiles removed, control profiles removed |
+| Trip 5 | March 2026, Nextflow 25.04.2, `-profile kaust`, 258 libraries | the denoised table as imported by the pipeline (`qiime2/input`), unfiltered, with its 24 control profiles |
+
+Both executions used `--FW_primer CCTACGGGNGGCWGCAG --RV_primer
+GGACTACNVGGGTWTCTAAT --illumina_novaseq`, DADA2 1.30.0, cutadapt 4.6,
+truncation at median quality 25 keeping 75% of reads, at most 2 expected
+errors, minimum length 50, independent sample inference, and SILVA 138.2.
+The reverse sequence given to cutadapt differs from the amplification primer
+Bakt_785R (`GACTACHVGGGTATCTAATCC`).
+
+The Trip 5 part therefore still contains organelle sequences, candidate
+contaminants and single-profile ASVs (200 of 200 sampled Trip 5 chloroplast
+ASVs are present in the released table). Apply the Trips 1-4 filters to the
+Trip 5 profiles before comparing richness between campaigns.
+
+`run_records/` holds the records copied from the cluster:
+
+- `trips1-4/`: launch script, resource configuration, parameter record and
+  software versions of the August 2025 execution, and the three QIIME 2
+  filtering scripts. The launch script is the last edited copy and names a
+  later sample sheet; the parameter record names the one that was used.
+- `trip5/`: launch script, resource configuration, parameter record and
+  software versions of the March 2026 execution.
+- `merge/merge_qiime2.sh`: the merge and export commands.
+- `combined_rerun_2026-04/`: parameter record of a later single execution
+  over all five trips (the command below). Its last launch stopped at the
+  time limit and it wrote no feature table; it is not the source of the
+  released table.
+
+## Command for a single execution over all trips
 
 ```bash
 nextflow run nf-core/ampliseq \
@@ -21,13 +57,9 @@ nextflow run nf-core/ampliseq \
     -c ampliseq_resources.config
 ```
 
-The reverse primer in this command is `GACTACHVGGGTATCTAATCC` (Bakt_785R),
-which is what the raw reads support and what the corrected protocol record
-states. Taxonomy is assigned by DADA2 against SILVA 138.2; `--skip_qiime`
-means the QIIME 2 steps under `analysis/scripts/` are a separate branch and
-did not produce the canonical table.
-
-`ampliseq_resources.config` is the resource configuration used for the run.
+This command re-processes all deposited runs in one execution with the
+Bakt_785R reverse primer. Its output differs from the released table, which
+was made as described above.
 
 ## Portable samplesheet
 
@@ -48,24 +80,13 @@ names.
 
 ## What is not reproducible from this directory
 
-- The run accessions are registered under BioProject `PRJEB106069` (umbrella
-  `PRJEB104209`). At the time of writing `PRJEB106069` returns no public record
-  and none of the runs resolve publicly, so the samplesheet is portable in
-  structure but cannot yet be resolved from the archive alone. See
-  `evidence/accessions/accession_reconciliation.json` in the extracted
-  candidate package.
+- The runs are public since 3 December 2026 under BioProject `PRJEB106069`
+  (umbrella `PRJEB107792`); `ena_public_runs_20261203.tsv` lists them.
 - The exact `combined_samplesheet.csv` used on the cluster is not archived; it
   carried absolute IBEX scratch paths. The sheet here is an equivalent rebuilt
   from the submission records, not a byte copy.
-- What the repository holds for the run: the pipeline release (nf-core/ampliseq
-  2.14.0), the full command line above (primers, `--illumina_novaseq`, SILVA
-  138.2 taxonomy, `--skip_qiime`) and the resource configuration. All other
-  parameters, including the DADA2 truncation and filtering settings, are the
-  defaults of that release; the values the pipeline chose at run time are not
-  recorded here. The run's own `pipeline_info` records (parameter file,
-  software versions, execution trace) were not archived, and no container
-  image digest was recorded for the `-profile singularity` run, so the image
-  versions are pinned only through the pipeline release.
+- No container image digest was recorded; the image versions are pinned
+  through the pipeline release and listed in the software-version records.
 
 ## Deposited runs and canonical profiles
 
@@ -87,12 +108,9 @@ of the portable sheet with the 1,271 profiles of the canonical feature table
 
 ## Downstream filtering
 
-The canonical table is unfiltered: it contains all 351,472 ASVs and still
-includes the 24 negative-control profiles. Contaminant screening on the
-canonical table is `scripts/controls/contaminant_prevalence.py`. The QIIME 2
-filtering branch under `analysis/scripts/` used a minimum feature frequency of
-5 and a minimum of 2 samples, and it operated on a different, smaller table.
+The Trip 5 part of the released table is unfiltered and includes the 24
+negative-control profiles; the Trips 1-4 part was filtered before the merge
+(see above). Contaminant screening of the Trip 5 profiles is
+`scripts/controls/contaminant_prevalence.py`.
 
-## Run records recovered on 3 December 2026
-
-`run_records/` holds the parameter record (`params_2026-04-14_10-57-20.json`) and the resource configuration of the combined run with the command above (Nextflow 25.10.4, Singularity 3.9.7; images bioconductor-dada2 1.30.0, cutadapt 4.6, fastqc 0.12.1, pulled by tag, no digest). The last launch of that run folder stopped at its time limit and the folder holds no feature table; the run that wrote the released table is not identified.
+User names in the copied records are replaced by `USER`.

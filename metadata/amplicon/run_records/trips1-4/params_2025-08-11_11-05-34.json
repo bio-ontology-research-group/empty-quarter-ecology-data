@@ -1,5 +1,5 @@
 {
-    "input": "combined_samplesheet.csv",
+    "input": "samplesheet_e.tsv",
     "input_fasta": null,
     "input_folder": null,
     "multiregion": null,
@@ -8,9 +8,9 @@
     "iontorrent": false,
     "quality_type": "Auto",
     "FW_primer": "CCTACGGGNGGCWGCAG",
-    "RV_primer": "GACTACHVGGGTATCTAATCC",
+    "RV_primer": "GGACTACNVGGGTWTCTAAT",
     "classifier": null,
-    "metadata": null,
+    "metadata": "metadata_e.tsv",
     "save_intermediates": false,
     "trunc_qmin": 25,
     "trunc_rmin": 0.75,
@@ -77,15 +77,15 @@
     "ancombc_significance": 0.05,
     "ancombc_formula": null,
     "ancombc_formula_reflvl": null,
-    "report_template": "/home/hohndor/.nextflow/assets/nf-core/ampliseq/assets/report_template.Rmd",
-    "report_css": "/home/hohndor/.nextflow/assets/nf-core/ampliseq/assets/nf-core_style.css",
-    "report_logo": "/home/hohndor/.nextflow/assets/nf-core/ampliseq/assets/nf-core-ampliseq_logo_light_long.png",
+    "report_template": "/home/USER/.nextflow/assets/nf-core/ampliseq/assets/report_template.Rmd",
+    "report_css": "/home/USER/.nextflow/assets/nf-core/ampliseq/assets/nf-core_style.css",
+    "report_logo": "/home/USER/.nextflow/assets/nf-core/ampliseq/assets/nf-core-ampliseq_logo_light_long.png",
     "report_title": "Summary of analysis results",
     "report_abstract": null,
     "skip_cutadapt": false,
     "skip_dada_quality": false,
     "skip_barrnap": false,
-    "skip_qiime": true,
+    "skip_qiime": false,
     "skip_qiime_downstream": false,
     "skip_fastqc": false,
     "skip_alpha_rarefaction": false,
@@ -126,7 +126,7 @@
     "multiqc_logo": null,
     "max_multiqc_email_size": "25.MB",
     "multiqc_methods_description": null,
-    "outdir": "./results",
+    "outdir": "results",
     "publish_dir_mode": "copy",
     "email": null,
     "email_on_fail": null,
@@ -138,15 +138,410 @@
     "show_hidden": false,
     "version": false,
     "pipelines_testdata_base_path": "https://raw.githubusercontent.com/nf-core/test-datasets/",
-    "trace_report_suffix": "2026-04-14_10-57-08",
-    "config_profile_name": null,
-    "config_profile_description": null,
+    "trace_report_suffix": "2025-08-11_11-05-20",
+    "config_profile_name": "KAUST",
+    "config_profile_description": "Profile for use on King Abdullah Univesity of Science and Technology (KAUST) Ibex Cluster.",
     "custom_config_version": "master",
-    "dada2_ref_taxonomy": "silva=138.2",
     "custom_config_base": "https://raw.githubusercontent.com/nf-core/configs/master",
-    "config_profile_contact": null,
-    "config_profile_url": null,
+    "config_profile_contact": "Husen Umer (@kaust.edu.sa)",
+    "config_profile_url": "https://docs.hpc.kaust.edu.sa/quickstart/ibex.html",
     "validate_params": true,
+    "igenomes_ignore": true,
+    "genomes": {
+        "Arabidopsis_thaliana": {
+            "fasta": "/biocorelab/BIX/resources/genomes/arabidopsis_thaliana/release-60/Arabidopsis_thaliana.TAIR10.dna_sm.toplevel.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/arabidopsis_thaliana/release-60/Arabidopsis_thaliana.TAIR10.60.gtf",
+            "star": "/biocorelab/BIX/resources/genomes/arabidopsis_thaliana/release-60/STARIndex"
+        },
+        "X_maculatus-5.0-male": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/X_maculatus-5.0-male/X_maculatus-5.0-male.fa"
+        },
+        "R64-1-1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/R64-1-1/R64-1-1.fa"
+        },
+        "ASM334442v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM334442v1/ASM334442v1.fa"
+        },
+        "MusPutFur1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/MusPutFur1.0/MusPutFur1.0.fa"
+        },
+        "fMasArm1.2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fMasArm1.2/fMasArm1.2.fa"
+        },
+        "Sedor1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Sedor1/Sedor1.fa"
+        },
+        "TENREC": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/TENREC/TENREC.fa"
+        },
+        "Chrysolophus_pictus_GenomeV1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Chrysolophus_pictus_GenomeV1.0/Chrysolophus_pictus_GenomeV1.0.fa"
+        },
+        "Soccid_v01": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Soccid_v01/Soccid_v01.fa"
+        },
+        "SCA1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/SCA1/SCA1.fa"
+        },
+        "CriGri-PICRH-1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/CriGri-PICRH-1.0/CriGri-PICRH-1.0.fa"
+        },
+        "Astyanax_mexicanus-1.0.2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Astyanax_mexicanus-1.0.2/Astyanax_mexicanus-1.0.2.fa"
+        },
+        "ASB_HGAPassembly_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASB_HGAPassembly_v1/ASB_HGAPassembly_v1.fa"
+        },
+        "turTru1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/turTru1/turTru1.fa"
+        },
+        "Coturnix_japonica_2.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Coturnix_japonica_2.0/Coturnix_japonica_2.0.fa"
+        },
+        "PodMur_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/PodMur_1.0/PodMur_1.0.fa"
+        },
+        "CaiMos1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/CaiMos1.0/CaiMos1.0.fa"
+        },
+        "panpan1.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/panpan1.1/panpan1.1.fa"
+        },
+        "gadMor3.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/gadMor3.0/gadMor3.0.fa"
+        },
+        "ARS1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ARS1/ARS1.fa"
+        },
+        "GAculeatus_UGA_version5": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GAculeatus_UGA_version5/GAculeatus_UGA_version5.fa"
+        },
+        "Cse_v1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Cse_v1.0/Cse_v1.0.fa"
+        },
+        "Meishan_pig_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Meishan_pig_v1/Meishan_pig_v1.fa"
+        },
+        "NOD_ShiLtJ_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/NOD_ShiLtJ_v1/NOD_ShiLtJ_v1.fa"
+        },
+        "Turkey_5.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Turkey_5.1/Turkey_5.1.fa"
+        },
+        "GRCm39": {
+            "fasta": "/biocorelab/BIX/resources/genomes/mus_musculus/release-113/Mus_musculus.GRCm39.dna_sm.toplevel.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/mus_musculus/release-113/Mus_musculus.GRCm39.113.chr.gtf",
+            "star": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCm39/index/star"
+        },
+        "NeoBri1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/NeoBri1.0/NeoBri1.0.fa"
+        },
+        "CatWag_v2_BIUU_UCD": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/CatWag_v2_BIUU_UCD/CatWag_v2_BIUU_UCD.fa"
+        },
+        "Zonotrichia_albicollis-1.0.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Zonotrichia_albicollis-1.0.1/Zonotrichia_albicollis-1.0.1.fa"
+        },
+        "pteVam1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/pteVam1/pteVam1.fa"
+        },
+        "KH": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/KH/KH.fa"
+        },
+        "ASM2471841v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM2471841v1/ASM2471841v1.fa"
+        },
+        "CAU_duck1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/CAU_duck1.0/CAU_duck1.0.fa"
+        },
+        "LonStrDom1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/LonStrDom1/LonStrDom1.fa"
+        },
+        "ASM2243283v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM2243283v1/ASM2243283v1.fa"
+        },
+        "Hampshire_pig_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Hampshire_pig_v1/Hampshire_pig_v1.fa"
+        },
+        "GeoFor_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GeoFor_1.0/GeoFor_1.0.fa"
+        },
+        "ASM222487v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM222487v1/ASM222487v1.fa"
+        },
+        "ChiLan1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ChiLan1.0/ChiLan1.0.fa"
+        },
+        "ASM2056790v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM2056790v1/ASM2056790v1.fa"
+        },
+        "Saanen_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Saanen_v1/Saanen_v1.fa"
+        },
+        "PM.fa": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/PM.fa/PM.fa.fa"
+        },
+        "Accipiter_nisus_ver1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Accipiter_nisus_ver1.0/Accipiter_nisus_ver1.0.fa"
+        },
+        "OchPri2.0-Ens": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/OchPri2.0-Ens/OchPri2.0-Ens.fa"
+        },
+        "MesAur1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/MesAur1.0/MesAur1.0.fa"
+        },
+        "FalTin1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/FalTin1.0/FalTin1.0.fa"
+        },
+        "bTaeGut1_v1.p": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/bTaeGut1_v1.p/bTaeGut1_v1.p.fa"
+        },
+        "ASM869450v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM869450v1/ASM869450v1.fa"
+        },
+        "BubBub1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/BubBub1.0/BubBub1.0.fa"
+        },
+        "Pelusios_castaneus-1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Pelusios_castaneus-1.0/Pelusios_castaneus-1.0.fa"
+        },
+        "CriGri_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/CriGri_1.0/CriGri_1.0.fa"
+        },
+        "FVB_NJ_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/FVB_NJ_v1/FVB_NJ_v1.fa"
+        },
+        "ASM359739v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM359739v1/ASM359739v1.fa"
+        },
+        "OtoGar3": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/OtoGar3/OtoGar3.fa"
+        },
+        "Tgel_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Tgel_1.0/Tgel_1.0.fa"
+        },
+        "ASM169857v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM169857v1/ASM169857v1.fa"
+        },
+        "SaiBol1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/SaiBol1.0/SaiBol1.0.fa"
+        },
+        "Ch_v2.0.2v2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Ch_v2.0.2v2/Ch_v2.0.2v2.fa"
+        },
+        "ASM259213v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM259213v1/ASM259213v1.fa"
+        },
+        "Callorhinchus_milii-6.1.3": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Callorhinchus_milii-6.1.3/Callorhinchus_milii-6.1.3.fa"
+        },
+        "rGopEvg1_v1.p": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/rGopEvg1_v1.p/rGopEvg1_v1.p.fa"
+        },
+        "RGoby_Basel_V2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/RGoby_Basel_V2/RGoby_Basel_V2.fa"
+        },
+        "UOA_Angus_1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/UOA_Angus_1/UOA_Angus_1.fa"
+        },
+        "LP_J_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/LP_J_v1/LP_J_v1.fa"
+        },
+        "choHof1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/choHof1/choHof1.fa"
+        },
+        "GooseV1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GooseV1.0/GooseV1.0.fa"
+        },
+        "P_latipinna-1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/P_latipinna-1.0/P_latipinna-1.0.fa"
+        },
+        "BDGP6.46": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/BDGP6.46/BDGP6.46.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/BDGP6.46/BDGP6.46.annotation.gtf",
+            "star": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/BDGP6.46/index/star"
+        },
+        "M_zebra_UMD2a": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/M_zebra_UMD2a/M_zebra_UMD2a.fa"
+        },
+        "ZZ_aureus": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ZZ_aureus/ZZ_aureus.fa"
+        },
+        "aptOwe1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/aptOwe1/aptOwe1.fa"
+        },
+        "fPygNat1.pri": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fPygNat1.pri/fPygNat1.pri.fa"
+        },
+        "mCalJac1.pat.X": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/mCalJac1.pat.X/mCalJac1.pat.X.fa"
+        },
+        "cyaCae2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/cyaCae2/cyaCae2.fa"
+        },
+        "Tarsius_syrichta-2.0.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Tarsius_syrichta-2.0.1/Tarsius_syrichta-2.0.1.fa"
+        },
+        "fSclFor1.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fSclFor1.1/fSclFor1.1.fa"
+        },
+        "bMelUnd1.mat.Z": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/bMelUnd1.mat.Z/bMelUnd1.mat.Z.fa"
+        },
+        "ASM874695v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM874695v1/ASM874695v1.fa"
+        },
+        "Hunaghe_carp_2.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Hunaghe_carp_2.0/Hunaghe_carp_2.0.fa"
+        },
+        "SYL": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/SYL/SYL.fa"
+        },
+        "fSpaAur1.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fSpaAur1.1/fSpaAur1.1.fa"
+        },
+        "Pan_tro_3.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Pan_tro_3.0/Pan_tro_3.0.fa"
+        },
+        "NGI_Narwhal_1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/NGI_Narwhal_1/NGI_Narwhal_1.fa"
+        },
+        "ASM223469v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM223469v1/ASM223469v1.fa"
+        },
+        "fGouWil2.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fGouWil2.1/fGouWil2.1.fa"
+        },
+        "Om_v0.7.RACA": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Om_v0.7.RACA/Om_v0.7.RACA.fa"
+        },
+        "PanTig1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/PanTig1.0/PanTig1.0.fa"
+        },
+        "fMyrMur1.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fMyrMur1.1/fMyrMur1.1.fa"
+        },
+        "ASM311381v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM311381v1/ASM311381v1.fa"
+        },
+        "ASM223467v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM223467v1/ASM223467v1.fa"
+        },
+        "NNQGG.v01": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/NNQGG.v01/NNQGG.v01.fa"
+        },
+        "ARS-UCD1.3": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ARS-UCD1.3/ARS-UCD1.3.fa"
+        },
+        "fEleEle1.pri": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fEleEle1.pri/fEleEle1.pri.fa"
+        },
+        "Chrysemys_picta_bellii-3.0.3": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Chrysemys_picta_bellii-3.0.3/Chrysemys_picta_bellii-3.0.3.fa"
+        },
+        "GRCz11": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCz11/GRCz11.fa"
+        },
+        "ASM325472v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM325472v1/ASM325472v1.fa"
+        },
+        "mBalMus1.v2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/mBalMus1.v2/mBalMus1.v2.fa"
+        },
+        "ASM764409v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM764409v1/ASM764409v1.fa"
+        },
+        "C57BL_6NJ_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/C57BL_6NJ_v1/C57BL_6NJ_v1.fa"
+        },
+        "German_Mirror_carp_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/German_Mirror_carp_1.0/German_Mirror_carp_1.0.fa"
+        },
+        "SLUC_FBN_1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/SLUC_FBN_1/SLUC_FBN_1.fa"
+        },
+        "athCun1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/athCun1/athCun1.fa"
+        },
+        "ASM200744v2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM200744v2/ASM200744v2.fa"
+        },
+        "Tibetan_Pig_v2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Tibetan_Pig_v2/Tibetan_Pig_v2.fa"
+        },
+        "MUSP714": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/MUSP714/MUSP714.fa"
+        },
+        "ASM2241669v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM2241669v1/ASM2241669v1.fa"
+        },
+        "ASM171598v2": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM171598v2/ASM171598v2.fa"
+        },
+        "ARS-UI_Ramb_v2.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ARS-UI_Ramb_v2.0/ARS-UI_Ramb_v2.0.fa"
+        },
+        "GRCh38.p14": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/GRCh38.p14.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/GRCh38.p14.annotation.gtf",
+            "star": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/index/star"
+        },
+        "Human": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/GRCh38.p14.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/GRCh38.p14.annotation.gtf",
+            "star": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/GRCh38.p14/index/star"
+        },
+        "WBcel235": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/WBcel235/WBcel235.fa"
+        },
+        "Naked_mole-rat_paternal": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Naked_mole-rat_paternal/Naked_mole-rat_paternal.fa"
+        },
+        "fCycLum1.pri": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fCycLum1.pri/fCycLum1.pri.fa"
+        },
+        "UU_Cfam_GSD_1.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/UU_Cfam_GSD_1.0/UU_Cfam_GSD_1.0.fa"
+        },
+        "Dord_2.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Dord_2.0/Dord_2.0.fa"
+        },
+        "notPer1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/notPer1/notPer1.fa"
+        },
+        "fSphaOr1.1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/fSphaOr1.1/fSphaOr1.1.fa"
+        },
+        "Landrace_pig_v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Landrace_pig_v1/Landrace_pig_v1.fa"
+        },
+        "mLynCan4_v1.p": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/mLynCan4_v1.p/mLynCan4_v1.p.fa"
+        },
+        "Anan_2.0": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/Anan_2.0/Anan_2.0.fa"
+        },
+        "S.cerevisiae-subsample": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/S.cerevisiae-subsample/genome.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/S.cerevisiae-subsample/genes.gtf"
+        },
+        "ASM164957v1": {
+            "fasta": "/biocorelab/BIX/resources/genomes/Ensembl-release-113/ASM164957v1/ASM164957v1.fa"
+        },
+        "Mus_musculus": {
+            "fasta": "/biocorelab/BIX/resources/genomes/mus_musculus/release-113/Mus_musculus.GRCm39.dna_sm.toplevel.fa",
+            "gtf": "/biocorelab/BIX/resources/genomes/mus_musculus/release-113/Mus_musculus.GRCm39.113.chr.gtf"
+        },
+        "Mus_musculus_ncbi": {
+            "fasta": "/biocorelab/BIX/resources/genomes/mus_musculus/GCF_000001635.27/GCF_000001635.27_GRCm39_genomic.fna",
+            "gtf": "/biocorelab/BIX/resources/genomes/mus_musculus/GCF_000001635.27/genomic.gtf"
+        },
+        "Caenorhabditis_elegans": {
+            "gtf": "/biocorelab/BIX/resources/genomes/caenorhabditis_elegans/release-113/Caenorhabditis_elegans.WBcel235.113.gtf",
+            "fasta": "/biocorelab/BIX/resources/genomes/caenorhabditis_elegans/release-113/Caenorhabditis_elegans.WBcel235.dna_sm.toplevel.fa",
+            "star": "/biocorelab/BIX/resources/genomes/caenorhabditis_elegans/release-113/Sequence/STARIndex/version2.7.11b/"
+        }
+    },
     "dada_ref_databases": {
         "coidb": {
             "title": "COIDB - CO1 Taxonomy Database - Release 221216",
