@@ -36,8 +36,8 @@ actual refined dRep representatives and the 551 read-bearing libraries.
   rebuild, with the size and SHA-256 of `refined_functional_tables.tar.gz` and
   `refined_coverm_profiles.tar.gz`.
 
-The private archive is on IBEX at
-`/ibex/project/c2014/rob/data-paper-mag-tier1-20261024/release/refined_mags.tar.gz`.
+The archive is kept on the project storage of the compute cluster until it is deposited
+(`release/refined_mags.tar.gz` of the catalogue build).
 It contains 2,485,945 contigs and 20,490,828,267 bases; its compressed size is
 7,215,750,013 bytes and SHA-256 is
 `e7f46a9faee01ad7a723fe2fc4ad2310d19e0d2f1dbc832a787d8749a1303d6c`.
@@ -53,7 +53,7 @@ its metadata tables, scoped data dictionary, README, Zenodo record metadata and
 upload helper; `DIR/finish_on_ibex.sh` then hard-links the three archives from the
 IBEX `release/` directory, checks them against the receipts and writes
 `SHA256SUMS`. The staged upload set is
-`/ibex/project/c2014/rob/data-paper-mag-tier1-20261024/zenodo-v1.0.0/`;
+the folder `zenodo-v1.0.0/` of the catalogue build;
 `upload_to_zenodo.sh` creates an unpublished draft with a reserved DOI and
 uploads every file in `SHA256SUMS`. Record the DOI in `BULK_ARTIFACTS.tsv`, the
 manuscript bibliography (`rubalkhali_mags_v1`) and the portal after publication.

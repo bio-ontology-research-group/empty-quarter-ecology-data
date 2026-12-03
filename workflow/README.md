@@ -197,7 +197,7 @@ profile:
 
 ```bash
 module load nextflow/25.10.4 singularity/3.9.7 groovy/4.0.7
-sbatch --account=c2014 --partition=debug workflow/ibex/launch_debug.sbatch
+sbatch --account=<account> --partition=debug workflow/ibex/launch_debug.sbatch
 ```
 
 After the debug workflow passes, submit `workflow/ibex/launch_full.sbatch`.

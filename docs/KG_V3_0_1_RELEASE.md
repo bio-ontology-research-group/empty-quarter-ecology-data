@@ -22,7 +22,7 @@ artifact sizes and SHA-256 digests. Extract the published kit and module archive
 into an empty directory. Follow the kit README: use the pinned engine, coordinate-
 preserving WKT loader adapter and isolated empty database, then load the sixteen
 modules, export the asserted graph and validate its contexts/counts. Run every
-real graph build on ws or Ontolinator. The kit contains module load/export code
+real graph build on a workstation or server that runs the triple store. The kit contains module load/export code
 and evidence; it does not itself regenerate upstream scientific observations.
 
 Fifteen scientific/reference module hashes are identical to v3.0.0. Their original
