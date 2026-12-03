@@ -92,3 +92,7 @@ includes the 24 negative-control profiles. Contaminant screening on the
 canonical table is `scripts/controls/contaminant_prevalence.py`. The QIIME 2
 filtering branch under `analysis/scripts/` used a minimum feature frequency of
 5 and a minimum of 2 samples, and it operated on a different, smaller table.
+
+## Run records recovered on 3 December 2026
+
+`run_records/` holds the parameter record (`params_2026-04-14_10-57-20.json`) and the resource configuration of the combined run with the command above (Nextflow 25.10.4, Singularity 3.9.7; images bioconductor-dada2 1.30.0, cutadapt 4.6, fastqc 0.12.1, pulled by tag, no digest). The last launch of that run folder stopped at its time limit and the folder holds no feature table; the run that wrote the released table is not identified.
