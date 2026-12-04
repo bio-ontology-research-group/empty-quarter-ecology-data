@@ -114,3 +114,7 @@ negative-control profiles; the Trips 1-4 part was filtered before the merge
 `scripts/controls/contaminant_prevalence.py`.
 
 User names in the copied records are replaced by `USER`.
+
+## Runs of sites 61-64 (submitted 4 December 2026)
+
+The eleven profiles of the four Trip 1-only locations (source sites 61-64) have runs in `PRJEB106069` since 4 December 2026: `ena_runs_sites61-64_20261204.tsv` lists specimen, profile, sample, experiment and run accessions. Seven specimens were registered as new samples on that day; the sample records and run manifests are in `metadata/sra-submissions/sites61-64_20261204/`. With these, the study holds 1,279 runs and every profile of the released table has one.

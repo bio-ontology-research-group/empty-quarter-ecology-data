@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="receipt.xsl"?>
+<RECEIPT receiptDate="2026-12-04T07:15:49.268Z" submissionFile="submission_add.xml" success="true">
+     <SAMPLE accession="ERS33178945" alias="61Sr2" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260222" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178946" alias="62Sr3" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260223" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178947" alias="63PRr3" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260224" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178948" alias="63Sr3" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260225" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178949" alias="64PRr3" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260226" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178950" alias="64Sr1" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260227" type="biosample"/>
+     </SAMPLE>
+     <SAMPLE accession="ERS33178951" alias="64Sr3" status="PRIVATE">
+          <EXT_ID accession="SAMEA125260228" type="biosample"/>
+     </SAMPLE>
+     <SUBMISSION accession="ERA37871332" alias="SUBMISSION-04-12-2026-07:15:48:121"/>
+     <MESSAGES/>
+     <ACTIONS>ADD</ACTIONS>
+</RECEIPT>

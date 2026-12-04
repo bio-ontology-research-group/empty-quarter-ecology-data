@@ -1,0 +1,10 @@
+STUDY	PRJEB106069
+SAMPLE	64Sr1
+NAME	64Sr1_amp_lib1
+LIBRARY_NAME	64Sr1_amp_lib1
+INSTRUMENT	Illumina NovaSeq 6000
+LIBRARY_STRATEGY	AMPLICON
+LIBRARY_SOURCE	METAGENOMIC
+LIBRARY_SELECTION	PCR
+FASTQ	/ibex/scratch/projects/c2014/EmptyQuarter_Data/soil/amplicon_16S/novaseq_14_07_25/raw_reads/M-25-0537_64Sr1_UDP0365-UDP0365_L002_R1_001.fastq.gz
+FASTQ	/ibex/scratch/projects/c2014/EmptyQuarter_Data/soil/amplicon_16S/novaseq_14_07_25/raw_reads/M-25-0537_64Sr1_UDP0365-UDP0365_L002_R2_001.fastq.gz
