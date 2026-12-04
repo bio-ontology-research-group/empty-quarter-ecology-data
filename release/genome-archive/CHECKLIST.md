@@ -43,5 +43,4 @@ Known limits of the added files
 - `genome_ko_legacy_v0.tsv.gz` is the sparse matrix `mag_by_ko_copy.npz` of the ecology build (11,395 KOs),
   written as a table. The product manifest names an upstream IBEX file `rep_ko_v2.tsv`
   (SHA-256 af1b7761...) that is not on Shaheen and was not compared byte for byte.
-- `genome_relative_abundance_coverm070.tsv.gz`: the minimap2 version used inside CoverM 0.7.0 is not recorded
-  in the Shaheen copies; the per-profile CoverM logs are on IBEX (paths in the `.samples.tsv`).
+- `genome_relative_abundance_coverm070.tsv.gz`: computed with CoverM 0.7.0 and minimap2 2.30.

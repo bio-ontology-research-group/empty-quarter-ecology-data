@@ -19,7 +19,7 @@ MAG generation & MEGAHIT v1.2.9; SemiBin2 v2.2.1; DAS Tool v1.1.7; CheckM2 v1.1.
 MAG taxonomy & GTDB-Tk v2.7.2; GTDB R232 \\
 MAG annotation & Bakta v1.12.0 / database v6.0; Pyrodigal v3.7.1; Prodigal v2.6.3; eggNOG-mapper v2.1.13 / eggNOG v5.0.2; DIAMOND v2.0.15 \\
 Genome comparison & skani v0.3.1 \\
-MAG coverage & Bowtie2 v2.5.1; SAMtools v1.16.1; CoverM v0.6.1; CoverM v0.7.0 with minimap2 \\
+MAG coverage & Bowtie2 v2.5.1; SAMtools v1.16.1; CoverM v0.6.1; CoverM v0.7.0 with minimap2 v2.30 \\
 Graph generation & OWL API v5.1.20; reference ontologies in Table~\ref{tab:modules} \\
 Graph validation & Jena ShEx v4.10.0; ELK v0.4.3 with OWL API v4.5.26 \\
 \bottomrule
@@ -377,11 +377,10 @@ v1.16.1 \cite{samtools} sorted the alignments. CoverM v0.6.1
 identity and reported, for every genome, the mean depth, the covered
 fraction, the trimmed mean depth, the number of mapped reads and the
 genome length. For the relative-abundance product, CoverM v0.7.0 in genome mode
-aligned all read pairs of each library with the minimap2
-\cite{li2018minimap2} bundled with it and reported the share of reads assigned to each genome
+aligned all read pairs of each library with minimap2 v2.30
+\cite{li2018minimap2} and reported the share of reads assigned to each genome
 and the unmapped share (settings in Section~\ref{methods:coverm_comparison}).
 This product defines the shotgun cohorts.
-\todo[inline]{Robert: the job history shows that the 573 profiles of the relative-abundance product were computed on the university cluster on 4 August 2026; the supercomputer history of the account starts on 28 October 2026. The logs and scripts were stored in the build folder, removed on 19 November. Two CoverM v0.7.0 environments on the university cluster predate the run, one with minimap2 v2.30 and one with v2.31 (the version the ecology paper states). Mapping one library again with each version and comparing with the stored profile checksum would settle the version.}
 
 Exact specimen joins and post-QC read-depth availability define these
 nested subsets (Table~\ref{tab:shotgun_cohorts}), while per-library

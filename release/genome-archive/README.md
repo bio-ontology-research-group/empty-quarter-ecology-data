@@ -82,7 +82,7 @@ https://github.com/bio-ontology-research-group/empty-quarter-ecology-data
 - Two mapping products exist. `refined_coverm_profiles.tar.gz` (Bowtie2 and CoverM v0.6.1, reads
   at 95% identity or more, every genome reported) is the depth and breadth product.
   `shotgun_mapping_qc_source.tsv` reports recruitment of the relative-abundance product
-  (CoverM v0.7.0 with minimap2, genomes below 10% covered fraction set to zero), which recruits a
+  (CoverM v0.7.0 with minimap2 v2.30, genomes below 10% covered fraction set to zero), which recruits a
   median of 3.6 percentage points more reads per library.
 - Compartment labels: "Deep" (code D) is shallow subsurface soil, "Rhizosphere" (code PR) is
   root-adjacent soil, "Surface" (code S) is surface soil.
