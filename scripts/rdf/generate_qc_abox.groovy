@@ -101,6 +101,39 @@ subParser.each { record ->
 }
 println "Mapped ${sampleToRunMap.size()} unique samples to runs."
 
+// Samples of the first submission sheet keep the identifier sequence of
+// releases 3.0.x; runs submitted later follow after it.
+def baseSamples = new HashSet(sampleToRunMap.keySet())
+def laterSubmissionFile = new File("data/metadata/sra-submissions/submission-sheet-sites61-64.tsv")
+if (laterSubmissionFile.exists()) {
+    CSVFormat.TDF.withFirstRecordAsHeader().parse(new FileReader(laterSubmissionFile)).each { record ->
+        String sample = record.get("sample_name")
+        String run = record.get("run_accession")
+        if (sample && run) {
+            if (!sampleToRunMap.containsKey(sample)) {
+                sampleToRunMap[sample] = []
+            }
+            sampleToRunMap[sample].add(run)
+        }
+    }
+}
+
+// Read file -> run, from the file names recorded by ENA for each run.
+def fileToRun = [:]
+def runFilesTable = new File("data/metadata/amplicon/ena_run_files.tsv")
+if (runFilesTable.exists()) {
+    CSVFormat.TDF.withFirstRecordAsHeader().parse(new FileReader(runFilesTable)).each { record ->
+        ["submitted_file_r1", "submitted_file_r2"].each { column ->
+            String name = record.get(column).replaceAll(/\.fastq\.gz$/, "")
+            if (fileToRun.containsKey(name)) {
+                throw new IllegalStateException("Read file ${name} is listed for two runs")
+            }
+            fileToRun[name] = record.get("run_accession")
+        }
+    }
+    println "Mapped ${fileToRun.size()} read files to runs."
+}
+
 
 // 2. Process MultiQC Data
 def multiQcFile = new File("data/metadata/QC_reads/multiqc_general_stats.txt")
@@ -203,6 +236,7 @@ if (sraFile.exists()) {
 }
 
 // --- Resume QC Processing with Map ---
+[false, true].each { boolean laterPass ->
 qcParser = CSVFormat.TDF.withFirstRecordAsHeader().parse(new FileReader(multiQcFile)) // Reset parser
 
 qcParser.each { record ->
@@ -221,6 +255,9 @@ qcParser.each { record ->
     }
     
     coreSampleName = candidates.max { it.length() }
+    if (baseSamples.contains(coreSampleName) == laterPass) {
+        return
+    }
 
     boolean isFwd = rawSampleName.contains("_R1_")
     
@@ -231,6 +268,24 @@ qcParser.each { record ->
     runs.each { runAccession ->
         IRI datasetIri = errToRakMap[runAccession]
         if (!datasetIri) return 
+
+        // A read file is attached to the run that holds it.
+        if (!fileToRun.isEmpty()) {
+            String fileRun = fileToRun[rawSampleName]
+            if (fileRun == null && runs.size() > 1) {
+                throw new IllegalStateException(
+                    "Read file ${rawSampleName} of sample ${coreSampleName} is in none of its runs ${runs}")
+            }
+            if (fileRun != null && fileRun != runAccession) {
+                // The identifiers of this file-run pair stay reserved.
+                processCounter++
+                int setFields = ["fastqc-percent_gc", "fastqc-total_sequences",
+                    "fastqc-percent_duplicates", "fastqc-avg_sequence_length"].count { record.isSet(it) }
+                qualityCounter += setFields + 4
+                valueCounter += setFields + 4
+                return
+            }
+        }
 
         // 1. Process
         // Unique ID: Base + P35 + (Hash of rawSampleName + runAccession abs) ? 
@@ -301,6 +356,7 @@ qcParser.each { record ->
         qualityCounter += 4 
         valueCounter += 4
     }
+}
 }
 
 // Save

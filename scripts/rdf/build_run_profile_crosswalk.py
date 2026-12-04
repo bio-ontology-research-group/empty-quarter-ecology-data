@@ -15,8 +15,8 @@ Inputs (all released package tables, paths relative to the repository root unles
 Optional:
   --graph TSV   snapshot of the run -> workflow association in KG v3.0.1 (written by the companion
                 fetch script; columns run_accession, workflow, workflow_label, domain_total)
-  --ena TSV     ENA filereport with run_accession and submitted_ftp (once the runs are public); when
-                given, the raw file names recorded by ENA override every inferred assignment.
+  --ena TSV     run-to-file table (metadata/amplicon/ena_run_files.tsv, or an ENA filereport with
+                run_accession and submitted_ftp); the file names recorded by ENA decide the assignment.
 
 Assignment of a profile to a run, in decreasing strength:
   ena_submitted_file      raw file name of the profile equals a submitted file of the run (only with --ena)
@@ -78,8 +78,12 @@ def build(repo: Path, graph: Path | None = None, ena: Path | None = None,
         (repo / "evidence/controls/source_snapshots/ibex_20250714_16s_samplesheet.tsv", "trips1-4"),
         (repo / "evidence/controls/source_snapshots/ibex_trip5_16s_samplesheet.tsv", "trip5"),
     ]
-    submissions = submissions or [repo / "metadata/sra-submissions/submission-sheet.tsv",
-                                  repo / "metadata/sra-submissions/submission-sheet-trip5.tsv"]
+    if not submissions:
+        submissions = [repo / "metadata/sra-submissions/submission-sheet.tsv",
+                       repo / "metadata/sra-submissions/submission-sheet-trip5.tsv"]
+        later = repo / "metadata/sra-submissions/submission-sheet-sites61-64.tsv"
+        if later.exists():
+            submissions.append(later)
     canonical = canonical or repo / "evidence/contaminant-screen/removal_fraction_by_sample.tsv"
 
     canon = {r["profile"]: r for r in read_tsv(canonical)}
@@ -126,7 +130,9 @@ def build(repo: Path, graph: Path | None = None, ena: Path | None = None,
     ena_file_run = {}
     if ena:
         for r in read_tsv(ena):
-            for f in (r.get("submitted_ftp") or "").split(";"):
+            files = (r.get("submitted_ftp") or "").split(";")
+            files += [r.get("submitted_file_r1") or "", r.get("submitted_file_r2") or ""]
+            for f in files:
                 if f:
                     ena_file_run[basename(f)] = r["run_accession"]
 

@@ -1,4 +1,4 @@
-# Rub' al-Khali genome bridge module v1.0.0. Generated; do not edit.
+# Rub' al-Khali genome bridge module v1.1.0. Generated; do not edit.
 @prefix rak: <https://rubalkhali.science/kb/RAK_> .
 @prefix rak_kb: <https://rubalkhali.science/kb/> .
 @prefix sio: <http://semanticscience.org/resource/SIO_> .
@@ -12,10 +12,10 @@
 @prefix edam: <http://edamontology.org/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-<https://rubalkhali.science/kb/rubalkhali_genome_bridge/1.0.0> a owl:Ontology ;
-    rdfs:comment "Supplementary RDF module generated from the released package tables by scripts/rdf/generate_genome_bridge.py. It is not part of the archived KG v3.0.1 (doi:10.5281/zenodo.23134168) and is not loaded in the public endpoint; load it next to the 16 KG v3.0.1 modules." ;
-    rdfs:label "Rub' al-Khali genome bridge module v1.0.0" ;
-    owl:versionInfo "1.0.0" .
+<https://rubalkhali.science/kb/rubalkhali_genome_bridge/1.1.0> a owl:Ontology ;
+    rdfs:comment "RDF module of the Rub' al-Khali knowledge graph from release 3.1.0, generated from the released package tables by scripts/rdf/generate_genome_bridge.py. It links specimens to shotgun libraries, runs, assemblies and genomes." ;
+    rdfs:label "Rub' al-Khali genome bridge module v1.1.0" ;
+    owl:versionInfo "1.1.0" .
 rak:0000600 a owl:Class ;
     obo:IAO_0000115 "A double-stranded DNA library prepared from the total DNA of a soil specimen by fragmentation and adapter ligation, for untargeted (shotgun) metagenomic sequencing."@en ;
     rdfs:label "shotgun metagenomic library" ;

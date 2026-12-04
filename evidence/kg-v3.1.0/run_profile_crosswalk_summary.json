@@ -1,0 +1,24 @@
+{
+  "canonical_profiles": 1271,
+  "graph_runs_by_status": {
+    "agree": 1177,
+    "disagree": 59,
+    "no_workflow_in_graph": 6
+  },
+  "graph_runs_compared": 1242,
+  "lib2_run_order_follows_2025_profile_order_within_each_series": true,
+  "lib2_run_series": 2,
+  "lib2_runs_checked_against_2025_profile_order": 30,
+  "profile_name_vs_raw_file_sample_mismatches": 0,
+  "profiles_by_assignment_basis": {
+    "ena_submitted_file": 1271
+  },
+  "profiles_by_kg301_status": {
+    "agree": 1176,
+    "disagree": 58,
+    "graph_adds_extra_run": 1,
+    "run_not_in_graph": 35,
+    "run_without_workflow_in_graph": 1
+  },
+  "samples_with_two_runs": 30
+}

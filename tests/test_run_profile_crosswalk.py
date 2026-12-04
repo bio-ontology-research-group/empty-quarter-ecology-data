@@ -1,7 +1,8 @@
 """Tests of the explicit raw-file -> run -> profile crosswalk of the 16S amplicon profiles.
 
-1. The released crosswalk is reproduced byte for byte from the package tables and the cached
-   KG v3.0.1 snapshot (tests/fixtures/run_profile_crosswalk/, retrieval query and date in its header).
+1. The released crosswalk is reproduced byte for byte from the package tables, the read-file names
+   recorded at ENA for each run (metadata/amplicon/ena_run_files.tsv) and the cached KG v3.0.1
+   snapshot (tests/fixtures/run_profile_crosswalk/, retrieval query and date in its header).
 2. Synthetic cases that the ordinal pairing of generate_taxonomy_abox.groovy gets wrong:
    permuted profile names (the profile name says one sample, the raw files another) and a sample
    with two runs whose profile names sort in the opposite order of the libraries.
@@ -17,6 +18,7 @@ REPO = Path(__file__).resolve().parents[1]
 SCRIPT = REPO / "scripts" / "rdf" / "build_run_profile_crosswalk.py"
 FIXTURE = REPO / "tests" / "fixtures" / "run_profile_crosswalk" / "kg301_amplicon_run_workflow.tsv"
 RELEASED = REPO / "metadata" / "amplicon" / "run_profile_crosswalk.tsv"
+RUN_FILES = REPO / "metadata" / "amplicon" / "ena_run_files.tsv"
 
 
 def load():
@@ -36,18 +38,16 @@ def render(rows):
 
 def test_released_crosswalk_is_reproduced():
     xw = load()
-    rows, summary = xw.build(REPO, FIXTURE)
+    rows, summary = xw.build(REPO, FIXTURE, RUN_FILES)
     assert render(rows) == RELEASED.read_text()
     assert summary["canonical_profiles"] == 1271
     assert summary["profile_name_vs_raw_file_sample_mismatches"] == 0
     assert summary["graph_runs_compared"] == 1242
     runs = summary["graph_runs_by_status"]
     assert sum(runs.values()) == 1242
-    # every run that a unique sample name settles agrees with the graph
-    by_basis = {}
-    for r in rows:
-        by_basis.setdefault(r["assignment_basis"], []).append(r["kg301_status"])
-    assert set(by_basis["unique_sample_name"]) <= {"agree", "run_not_in_graph", "run_without_workflow_in_graph"}
+    # the read-file names recorded at ENA assign every profile, each to a run of its own
+    assert {r["assignment_basis"] for r in rows} == {"ena_submitted_file"}
+    assert len({r["run_accession"] for r in rows}) == 1271
     # the lib2 runs of the 30 two-library samples follow the order of the 2025 profiles
     assert summary["lib2_run_order_follows_2025_profile_order_within_each_series"] is True
 

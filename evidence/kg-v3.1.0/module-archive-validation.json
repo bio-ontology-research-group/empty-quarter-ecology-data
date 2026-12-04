@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "modules": 17,
+  "hashes": {
+    "ecosystem_module.ttl": "5c4cc5bb85d0bcf46fbe94959eb89062ced28575cfa4c37f01a86f60f70b51bc",
+    "envo.owl": "dc624f58cd98dc6d95dfb2c9746f15301b97e6be1dbc6fb8e39db817f000f24c",
+    "pato.owl": "73a80487130a81a3696f1e03c551288f741ed1be5a07639e69e7ecd8b6f0371c",
+    "rubalkhali.owl": "7ce48406b0d6adaeef43e26793604a5baa2d95a0a56acc40a57ff08186b79ead",
+    "rubalkhali_controls.ttl": "465c23f1f536527dda5e19598d86e94cccc4d0c9edbacd0cbe9df8f728d322cf",
+    "rubalkhali_dna.owl": "44a5c549800299e5de1ea4cf725a92224624068210391693c54a3376ea82a608",
+    "rubalkhali_genome_bridge_v1.1.0.ttl": "aac14bb7c1fa413343538a4bc1d0fb464a76e03a87fc7a149ef5b81ca7090c4c",
+    "rubalkhali_measurements.owl": "804ecd5e500a9537219b4a86dc12155103146ce3573ba09fbb6cb4ab9323dd65",
+    "rubalkhali_ph_eq_ph_shared_v1_0_1.ttl": "93964ff50afc80fa9de7ac81cb79b792d7a486645cf8eac1ffc23d2b9fb00329",
+    "rubalkhali_qc.owl": "7bfe61864e9a0654e21cbb512fc8d098914b0d0febf3b3854c4aa231bfd9b27e",
+    "rubalkhali_samples.owl": "ab9339969a861920ca8d734294d2a61f1e60e5f291314066f7f6b995987e937f",
+    "rubalkhali_sites.owl": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+    "rubalkhali_sra.owl": "8f577989725655b469c416c9b6c3a062226f164157a5211f78977d2da1d44d5c",
+    "rubalkhali_taxonomy_abox.ttl": "9f12e5448931cb4d11e96040ebe8c75068d0525f47fa2d926b84d99e9efc0cd7",
+    "rubalkhali_xrf.owl": "5c9a7df5fdc53ed221d4a55c005ded8776d6615523a5546de910c7d9415fae5f",
+    "sio.owl": "f868e0601635e1aa20a9407f07a2c671c0cd00331962ee1004ac652a9c4ee925",
+    "uo.owl": "2fbbe9cf8c8c5edd492957ca0ba9754cc6364537209707788a6fbaa28b5fcbeb"
+  }
+}

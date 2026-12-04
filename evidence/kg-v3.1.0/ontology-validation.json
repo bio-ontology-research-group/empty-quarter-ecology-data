@@ -1,0 +1,15 @@
+{
+  "version": "3.1.0",
+  "source_sha256": "188d43d86d3cf236298ac11eb1d763998165531e368d612d1f44924d2ee1ed71",
+  "genome_terms_sha256": "f2bacfd80b2ff29556284cf9f4e5bb7d279e2dae1cb6168a7bd90af30be8f4d3",
+  "source_triples": 1931,
+  "triples": 2094,
+  "project_terms": 374,
+  "terms_from_previous_release": 342,
+  "terms_of_genome_module": 32,
+  "defined_terms": 374,
+  "term_axioms_preserved": true,
+  "reference_imports": 4,
+  "sha256": "7ce48406b0d6adaeef43e26793604a5baa2d95a0a56acc40a57ff08186b79ead",
+  "passed": true
+}

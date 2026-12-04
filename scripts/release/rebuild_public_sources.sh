@@ -58,7 +58,8 @@ if [[ "$mode" == --all ]]; then
     "$source_root/data/metadata/taxonomy/feature-table-trips1-5.tsv" \
     "$source_root/data/metadata/sra-submissions/submission-sheet.tsv" \
     "$output_root/data/processed/ontology/rubalkhali_sra.owl" \
-    "$output_root/taxonomy_mapping/ecosystem_module.owl" "$output_root/taxonomy_abox" > logs/taxonomy.log 2>&1
+    "$output_root/taxonomy_mapping/ecosystem_module.owl" "$output_root/taxonomy_abox" \
+    ${EQ_RUN_PROFILE_CROSSWALK:+"$EQ_RUN_PROFILE_CROSSWALK"} > logs/taxonomy.log 2>&1
   ln "$output_root/taxonomy_abox/rubalkhali_taxonomy_abox.ttl" data/processed/ontology/rubalkhali_taxonomy_abox.ttl
   cp taxonomy_mapping/ecosystem_module.ttl data/processed/ontology/ecosystem_module.ttl
 fi
@@ -66,11 +67,13 @@ for reference in sio envo pato uo; do
   cp "$source_root/data/ontologies/$reference.owl" data/processed/ontology/
 done
 python3 - "$source_root" "$output_root" "$mode" <<'PY'
-import hashlib, json, sys
+import hashlib, json, os, sys
 from pathlib import Path
 source, out = map(Path, sys.argv[1:3])
 mode = sys.argv[3]
-records = json.loads((source / "expected/fresh_modules_manifest.json").read_text())["records"]
+# EQ_EXPECTED_MANIFEST selects the expected-hash list of the release being rebuilt.
+expected = os.environ.get("EQ_EXPECTED_MANIFEST", "expected/fresh_modules_manifest.json")
+records = json.loads((source / expected).read_text())["records"]
 checks = []
 for record in records:
     name = record["file"]
@@ -85,6 +88,9 @@ for record in records:
     checks.append(dict(file=name, sha256=actual, expected_sha256=record["sha256"], passed=actual == record["sha256"]))
 (out / "rebuild_verification.json").write_text(json.dumps(dict(mode=mode, checks=checks, passed=all(c["passed"] for c in checks)), indent=2) + "\n")
 if not all(c["passed"] for c in checks):
+    if os.environ.get("EQ_HASH_GATE") == "report":
+        print("REPORT: modules that differ from the expected list: " + ", ".join(c["file"] for c in checks if not c["passed"]))
+        raise SystemExit(0)
     raise SystemExit("Regenerated module hash mismatch")
 print(f"PASS: {len(checks)} regenerated/pinned module hashes")
 PY

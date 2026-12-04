@@ -1,4 +1,4 @@
-"""Tests of the genome bridge module (release/genome-bridge, version 1.0.0).
+"""Tests of the genome bridge module (release/genome-bridge, version 1.1.0).
 
 Fast by default (seconds): the module is regenerated in memory from the package tables and compared byte
 for byte with the released file, and the entity counts are checked. The competency queries in

@@ -1,0 +1,25 @@
+{
+  "version": "3.1.0",
+  "started_utc": "2026-12-04T09:05:18.783839+00:00",
+  "completed_utc": "2026-12-04T09:10:17.130182+00:00",
+  "graph": "https://rubalkhali.science/graph/asserted/3.1.0",
+  "module_count": 17,
+  "triples": 46134023,
+  "input_manifest_sha256": "ce39458cc108c14db7369025bebd9f73c69c16d8cb327be569feb649b32de777",
+  "import_adaptations": [
+    {
+      "source": "/data/empty-quarter-releases/kg-3.1.0-rc1/inputs/scientific/rubalkhali_sites.owl",
+      "source_sha256": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+      "source_decoded_sha256": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+      "output": "/data/empty-quarter-releases/kg-3.1.0-rc1/inputs/loader/rubalkhali_sites.owl",
+      "output_sha256": "6ec2394bd71cb927ccb53ed23a3e335fe4f3157544e15987a85d65d4ceb859e5",
+      "output_bytes": 86944,
+      "rdf_format": "xml",
+      "typed_point_whitespace_changes": 70,
+      "coordinate_digits_changed": false,
+      "datatype_changed": false,
+      "original_source_preserved": true
+    }
+  ],
+  "passed": true
+}

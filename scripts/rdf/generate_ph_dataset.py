@@ -601,7 +601,7 @@ def build_graph(
         graph.add((process_iri, SIO.SIO_000772, dataset_iri))
         graph.add((dataset_iri, SIO.SIO_000773, process_iri))
 
-        graph.add((quality_iri, RDF.type, PATO.PATO_0001842))
+        graph.add((quality_iri, RDF.type, PATO['0001842']))
         graph.add((quality_iri, RDFS.label, Literal(f"Acidity quality of {quality_specimen_label} under CaCl2 protocol")))
         graph.add((quality_iri, SIO.SIO_000011, specimen_iri))
         graph.add((quality_iri, SIO.SIO_000216, value_iri))
@@ -612,7 +612,7 @@ def build_graph(
         graph.add((value_iri, RDFS.label, Literal(f"pH value for {label_tail}")))
         graph.add((value_iri, DCTERMS.identifier, Literal(base_key)))
         graph.add((value_iri, SIO.SIO_000300, Literal(float(row["ph_value"]), datatype=XSD.double)))
-        graph.add((value_iri, SIO.SIO_000221, UO.UO_0000196))
+        graph.add((value_iri, SIO.SIO_000221, UO['0000196']))
         graph.add((value_iri, SIO.SIO_000215, quality_iri))
         graph.add((value_iri, SIO.SIO_000232, process_iri))
 

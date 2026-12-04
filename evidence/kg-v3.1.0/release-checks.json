@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "conditions": {
+    "every_profile_has_one_run": true,
+    "no_run_shared_by_profiles": true,
+    "every_quality_process_has_one_run": true,
+    "obo_identifiers_well_formed": true,
+    "ph_unit_present": true,
+    "umbrella": true,
+    "genomes": true,
+    "profile_runs": true,
+    "profile_runs_by_read_total": true,
+    "loader_count": true
+  },
+  "results": {
+    "amplicon_profiles": 1246,
+    "amplicon_profiles_with_exactly_one_run": 1246,
+    "runs_with_more_than_one_profile": 0,
+    "amplicon_runs": 1253,
+    "quality_processes_with_exactly_one_run": 1094,
+    "quality_processes": 1094,
+    "malformed_obo_identifiers": 0,
+    "ph_values_with_unit": 712,
+    "umbrella_links": [
+      "https://identifiers.org/bioproject/PRJEB107792"
+    ],
+    "genomes": 5438,
+    "profile_runs_equal_profile_to_run_table": true,
+    "profile_run_links_checked_by_read_total": 1246,
+    "profile_run_links_equal_table_by_read_total": true,
+    "triples": 46134023
+  }
+}

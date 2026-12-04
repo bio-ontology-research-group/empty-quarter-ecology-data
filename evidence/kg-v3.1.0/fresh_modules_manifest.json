@@ -1,0 +1,103 @@
+{
+  "version": "3.1.0",
+  "scope": "Sixteen modules written by scripts/release/rebuild_public_sources.sh with EQ_RUN_PROFILE_CROSSWALK set; the release adds the root ontology 3.1.0 and the genome module.",
+  "module_count": 16,
+  "records": [
+    {
+      "file": "rubalkhali.owl",
+      "bytes": 129358,
+      "sha256": "46ca6cb6994eada44e936f19ba12f25dbc131fc31f76b4e2a46d61af3dfdf3b6",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_sites.owl",
+      "bytes": 86874,
+      "sha256": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_samples.owl",
+      "bytes": 2701346,
+      "sha256": "ab9339969a861920ca8d734294d2a61f1e60e5f291314066f7f6b995987e937f",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_measurements.owl",
+      "bytes": 27522825,
+      "sha256": "804ecd5e500a9537219b4a86dc12155103146ce3573ba09fbb6cb4ab9323dd65",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_dna.owl",
+      "bytes": 3988180,
+      "sha256": "44a5c549800299e5de1ea4cf725a92224624068210391693c54a3376ea82a608",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_sra.owl",
+      "bytes": 4006276,
+      "sha256": "8f577989725655b469c416c9b6c3a062226f164157a5211f78977d2da1d44d5c",
+      "status": "regenerated for 3.1.0"
+    },
+    {
+      "file": "rubalkhali_xrf.owl",
+      "bytes": 25966489,
+      "sha256": "5c9a7df5fdc53ed221d4a55c005ded8776d6615523a5546de910c7d9415fae5f",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_qc.owl",
+      "bytes": 7317123,
+      "sha256": "7bfe61864e9a0654e21cbb512fc8d098914b0d0febf3b3854c4aa231bfd9b27e",
+      "status": "regenerated for 3.1.0"
+    },
+    {
+      "file": "rubalkhali_controls.ttl",
+      "bytes": 282800,
+      "sha256": "465c23f1f536527dda5e19598d86e94cccc4d0c9edbacd0cbe9df8f728d322cf",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "rubalkhali_ph_eq_ph_shared_v1_0_1.ttl",
+      "bytes": 4228112,
+      "sha256": "93964ff50afc80fa9de7ac81cb79b792d7a486645cf8eac1ffc23d2b9fb00329",
+      "status": "regenerated for 3.1.0"
+    },
+    {
+      "file": "rubalkhali_taxonomy_abox.ttl",
+      "bytes": 6755640356,
+      "sha256": "9f12e5448931cb4d11e96040ebe8c75068d0525f47fa2d926b84d99e9efc0cd7",
+      "status": "regenerated for 3.1.0"
+    },
+    {
+      "file": "ecosystem_module.ttl",
+      "bytes": 4605839,
+      "sha256": "5c4cc5bb85d0bcf46fbe94959eb89062ced28575cfa4c37f01a86f60f70b51bc",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "sio.owl",
+      "bytes": 1470936,
+      "sha256": "f868e0601635e1aa20a9407f07a2c671c0cd00331962ee1004ac652a9c4ee925",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "envo.owl",
+      "bytes": 9596256,
+      "sha256": "dc624f58cd98dc6d95dfb2c9746f15301b97e6be1dbc6fb8e39db817f000f24c",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "pato.owl",
+      "bytes": 21082041,
+      "sha256": "73a80487130a81a3696f1e03c551288f741ed1be5a07639e69e7ecd8b6f0371c",
+      "status": "identical to 3.0.x"
+    },
+    {
+      "file": "uo.owl",
+      "bytes": 559907,
+      "sha256": "2fbbe9cf8c8c5edd492957ca0ba9754cc6364537209707788a6fbaa28b5fcbeb",
+      "status": "identical to 3.0.x"
+    }
+  ]
+}

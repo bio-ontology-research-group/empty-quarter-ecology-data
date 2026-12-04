@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate the genome bridge module (version 1.0.0): shotgun libraries, runs, primary assemblies and
+"""Generate the genome bridge module (version 1.1.0): shotgun libraries, runs, primary assemblies and
 the 5,438 representative genomes of the Rub' al-Khali resource, linked to the specimen and DNA extract
-individuals of KG v3.0.1. The module is supplementary: it is NOT part of the archived KG v3.0.1.
+individuals of the knowledge graph. The module is part of the graph from release 3.1.0.
 
 Inputs (released package tables only; paths relative to the repository root):
   metadata/metagenome/canonical/library_metadata.tsv        551 libraries, runs, BioSamples, assemblies
@@ -37,7 +37,7 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 MODULE_FILE = f"rubalkhali_genome_bridge_v{VERSION}.ttl"
 
 KB = "https://rubalkhali.science/kb/"
@@ -527,10 +527,9 @@ def render_module(terms, T):
     header = [
         (onto, RDFS + "label", lit(f"Rub' al-Khali genome bridge module v{VERSION}")),
         (onto, OWL + "versionInfo", lit(VERSION)),
-        (onto, RDFS + "comment", lit("Supplementary RDF module generated from the released package tables by "
-                                     "scripts/rdf/generate_genome_bridge.py. It is not part of the archived KG v3.0.1 "
-                                     "(doi:10.5281/zenodo.23134168) and is not loaded in the public endpoint; load it "
-                                     "next to the 16 KG v3.0.1 modules.")),
+        (onto, RDFS + "comment", lit("RDF module of the Rub' al-Khali knowledge graph from release 3.1.0, generated from "
+                                     "the released package tables by scripts/rdf/generate_genome_bridge.py. It links "
+                                     "specimens to shotgun libraries, runs, assemblies and genomes.")),
     ]
     text = turtle(terms + T, f"Rub' al-Khali genome bridge module v{VERSION}. Generated; do not edit.", onto, header)
     return text, count_unique(terms + T) + 1 + len(header)

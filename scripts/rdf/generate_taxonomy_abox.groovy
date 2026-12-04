@@ -41,6 +41,9 @@ options.addOption(Option.builder("s").longOpt("small").desc(
     options.addOption(Option.builder().longOpt(spec[0]).hasArg().required()
         .desc(spec[1]).build())
 }
+options.addOption(Option.builder().longOpt("run-profile-crosswalk").hasArg()
+    .desc("Profile-to-run table (columns profile_id, run_accession); each " +
+        "profile takes the run named there and keeps its identifiers").build())
 options.addOption(Option.builder("h").longOpt("help").desc("Show help").build())
 
 def parser = new DefaultParser()
@@ -122,6 +125,8 @@ def taxonomyFile = requiredFile("taxonomy-tsv")
 def featureTableFile = requiredFile("feature-table")
 def sraTsv = requiredFile("sra-sheet")
 def sraOntFile = requiredFile("sra-ontology")
+def crosswalkFile = cli.hasOption("run-profile-crosswalk") ?
+    requiredFile("run-profile-crosswalk") : null
 def importModuleFile = requiredFile("import-module")
 def outputFile = new File(cli.getOptionValue("output")).canonicalFile
 def importIriString = cli.getOptionValue("import-iri")?.trim()
@@ -570,18 +575,33 @@ def columnsPerSample = [:].withDefault { 0 }
 profileRankRecords.keySet().sort().each { profile ->
     columnsPerSample[profile.tokenize("_").last()]++
 }
+def recordCount = { Object profile ->
+    long count = 0L
+    ranks.each { rank ->
+        count += (profileRankRecords[profile][rank] as List).size()
+    }
+    count
+}
+/*
+ * Identifier plan of releases 3.0.x: profiles in sorted order, each sample's
+ * profiles paired by position with its sorted runs. Every profile keeps the
+ * process, dataset, value and quality numbers of this plan in all releases.
+ */
 def sampleUsageCount = [:].withDefault { 0 }
-def processPlans = []
+def basePlans = []
 long nextProcess = 290001L
 long nextDataset = 740001L
+long nextValue = 1L
 profileRankRecords.keySet().sort().each { profile ->
     def sampleName = profile.tokenize("_").last()
     def runs = sampleToRuns[sampleName]
     if (!runs) {
-        System.err.println(
-            "WARNING: no SRA run for profile ${profile} (sample ${sampleName}); " +
-            "profile is not represented in the ABox"
-        )
+        if (crosswalkFile == null) {
+            System.err.println(
+                "WARNING: no SRA run for profile ${profile} (sample ${sampleName}); " +
+                "profile is not represented in the ABox"
+            )
+        }
     } else {
         def targetRuns
         if (columnsPerSample[sampleName] == 1 && runs.size() > 1) {
@@ -596,7 +616,7 @@ profileRankRecords.keySet().sort().each { profile ->
             if (!(total > 0.0d)) {
                 fail("Profile ${profile} has a non-positive mapped-read denominator")
             }
-            processPlans << [
+            basePlans << [
                 profile: profile,
                 sampleName: sampleName,
                 run: runAccession,
@@ -604,10 +624,87 @@ profileRankRecords.keySet().sort().each { profile ->
                 total: total,
                 processNumber: nextProcess++,
                 datasetStart: nextDataset,
+                valueStart: nextValue,
             ]
             nextDataset += 14L
+            nextValue += recordCount(profile) * 2L
         }
     }
+}
+def processPlans = basePlans
+if (crosswalkFile != null) {
+    // One run per profile, read from the profile-to-run table.
+    def profileToRun = [:]
+    def runToProfile = [:]
+    crosswalkFile.withReader("UTF-8") { reader ->
+        CSVFormat.TDF.builder().setHeader().setSkipHeaderRecord(true).build()
+            .parse(reader).each { record ->
+                def profile = record.get("profile_id")?.trim()
+                def run = record.get("run_accession")?.trim()
+                if (!profile || !run) {
+                    fail("${crosswalkFile}: every row needs profile_id and run_accession")
+                }
+                if (profileToRun.containsKey(profile)) {
+                    fail("${crosswalkFile}: profile ${profile} occurs twice")
+                }
+                if (runToProfile.containsKey(run)) {
+                    fail("${crosswalkFile}: run ${run} is given to ${runToProfile[run]} " +
+                        "and ${profile}")
+                }
+                profileToRun[profile] = run
+                runToProfile[run] = profile
+            }
+    }
+    def baseByProfile = basePlans.groupBy { it.profile }
+    processPlans = []
+    profileRankRecords.keySet().sort().each { profile ->
+        def sampleName = profile.tokenize("_").last()
+        def run = profileToRun[profile]
+        if (run == null) {
+            fail("Profile ${profile} has no run in ${crosswalkFile}")
+        }
+        if (!fastqMap.containsKey(run)) {
+            if (recognizedControlSample(sampleName.toString())) {
+                return
+            }
+            fail("Run ${run} of profile ${profile} has no FASTQ individual in ${sraOntFile}")
+        }
+        double total = (double) profileTotals[profile]
+        if (!(total > 0.0d)) {
+            fail("Profile ${profile} has a non-positive mapped-read denominator")
+        }
+        def candidates = baseByProfile[profile]
+        def base = candidates ? (candidates.find { it.run == run } ?: candidates.first()) : null
+        if (base != null) {
+            processPlans << [
+                profile: profile,
+                sampleName: sampleName,
+                run: run,
+                fastqIri: fastqMap[run].toString(),
+                total: total,
+                processNumber: base.processNumber,
+                datasetStart: base.datasetStart,
+                valueStart: base.valueStart,
+            ]
+        } else {
+            processPlans << [
+                profile: profile,
+                sampleName: sampleName,
+                run: run,
+                fastqIri: fastqMap[run].toString(),
+                total: total,
+                processNumber: nextProcess++,
+                datasetStart: nextDataset,
+                valueStart: nextValue,
+            ]
+            nextDataset += 14L
+            nextValue += recordCount(profile) * 2L
+        }
+    }
+    processPlans = processPlans.sort { it.processNumber }
+    println("Profile-to-run table: ${processPlans.size()} profiles, " +
+        "${processPlans.count { plan -> !baseByProfile.containsKey(plan.profile) }} " +
+        "with identifiers after the 3.0.x range")
 }
 if (processPlans.isEmpty()) {
     fail("No SRA-linked positive profiles are available for ABox generation")
@@ -785,6 +882,7 @@ try {
         // Dataset blocks, including membership in absolute/relative parity.
         long datasetValueCursor = 1L
         processPlans.each { plan ->
+            datasetValueCursor = (long) plan.valueStart
             ranks.eachWithIndex { rank, int rankIndex ->
                 def records = profileRankRecords[plan.profile][rank] as List
                 long rankValueStart = datasetValueCursor
@@ -857,6 +955,8 @@ try {
         long qualityCursor = 1L
         long qualityValueCursor = 1L
         processPlans.each { plan ->
+            qualityCursor = (long) plan.valueStart
+            qualityValueCursor = (long) plan.valueStart
             ranks.each { rank ->
                 (profileRankRecords[plan.profile][rank] as List).each {
                     abundance ->
@@ -947,6 +1047,8 @@ try {
         long valueCursor = 1L
         long valueQualityCursor = 1L
         processPlans.each { plan ->
+            valueCursor = (long) plan.valueStart
+            valueQualityCursor = (long) plan.valueStart
             ranks.eachWithIndex { rank, int rankIndex ->
                 def rankLabel = rankLabels[rankIndex]
                 (profileRankRecords[plan.profile][rank] as List).each {

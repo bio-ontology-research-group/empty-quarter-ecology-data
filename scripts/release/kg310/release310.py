@@ -1,0 +1,607 @@
+#!/usr/bin/env python3
+"""Release steps of the Rub' al-Khali knowledge graph 3.1.0 (asserted RDF).
+
+Run on a server with Docker, in this order:
+  ontology  inputs  stage  load  export  checks  archive  [rakpr]  package
+EQ_KG_ROOT names a new, empty release directory. Every step writes its evidence
+under EQ_KG_ROOT/evidence and stops at the first failed condition. The database
+is a new, loopback-only container of its own.
+"""
+import argparse, datetime as dt, gzip, hashlib, html, json, os, re, secrets, shutil, subprocess, sys, tarfile, time
+from pathlib import Path
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+VERSION, PREVIOUS = "3.1.0", "3.0.1"
+RELEASED = os.environ.get("EQ_KG_RELEASED", "2026-12-04")
+ROOT = Path(os.environ.get("EQ_KG_ROOT", "/nonexistent")).resolve()
+CONTAINER = "eq_kg_3_1_0"
+PORT = int(os.environ.get("EQ_KG_PORT", "18897"))
+ENDPOINT = f"http://127.0.0.1:{PORT}/sparql"
+GRAPH = f"https://rubalkhali.science/graph/asserted/{VERSION}"
+BASE = f"https://bio2vec.net/data/empty-quarter/kg/{VERSION}/"
+KB = "https://rubalkhali.science/kb/"
+IMAGE = "openlink/virtuoso-opensource-7@sha256:0dbe1ab4fa0cb7bbafc1f6c0c2b0a5d6f22d918dbd17672f2ddb24580aa6756a"
+PUB = ROOT / "publication" / "kg" / VERSION
+MODULES = ["rubalkhali.owl", "rubalkhali_sites.owl", "rubalkhali_samples.owl", "rubalkhali_measurements.owl",
+           "rubalkhali_dna.owl", "rubalkhali_sra.owl", "rubalkhali_xrf.owl", "rubalkhali_qc.owl",
+           "rubalkhali_controls.ttl", "rubalkhali_ph_eq_ph_shared_v1_0_1.ttl", "rubalkhali_taxonomy_abox.ttl",
+           "ecosystem_module.ttl", "rubalkhali_genome_bridge_v1.1.0.ttl", "sio.owl", "envo.owl", "pato.owl", "uo.owl"]
+RAKPR_GRAPH = "https://rubalkhali.science/graph/rakpr/1.0.0"
+RAKPR_FILES = ["rakpr_tbox.ttl", "rakpr_sites_env_samples.ttl", "rakpr_cultures.ttl", "rakpr_dna_extraction.ttl",
+               "rakpr_assemblies.ttl", "rakpr_drep_clusters.ttl"]
+RAKPR_TRIPLES = 85272
+LICENCE_FILES = ["LICENSE-DATA.md", "LICENSE-SOFTWARE", "THIRD_PARTY_ATTRIBUTIONS.json"]
+CHANGES = [
+    "Each 16S profile is linked to the sequencing run that holds its read files, by the file names recorded at ENA",
+    "Read-quality records are attached to the run that holds the read file",
+    "Runs and profiles of eleven specimens of the auxiliary sites 61-64 (ENA runs of 4 December 2026)",
+    "Genome module: shotgun libraries, runs, assemblies and 5,438 representative genomes linked to specimens",
+    "pH records use PATO_0001842 and UO_0000196",
+    "The umbrella project links to PRJEB107792",
+    "32 terms of the genome module added to the ontology, each with a definition",
+]
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for b in iter(lambda: f.read(8 * 1024 * 1024), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def need_root():
+    if ROOT.parent != Path("/data/empty-quarter-releases") or not ROOT.name.startswith("kg-3.1.0-"):
+        raise SystemExit("EQ_KG_ROOT must be /data/empty-quarter-releases/kg-3.1.0-<label>")
+    (ROOT / "evidence").mkdir(parents=True, exist_ok=True)
+
+
+def evidence(name, payload):
+    (ROOT / "evidence" / name).write_text(json.dumps(payload, indent=2) + "\n")
+    print(json.dumps(payload, indent=2)[:3000], flush=True)
+
+
+def query(q, timeout=900):
+    request = Request(ENDPOINT + "?" + urlencode({"query": q, "format": "application/sparql-results+json"}))
+    with urlopen(request, timeout=timeout) as response:
+        for header in ("X-SQL-State", "X-SQL-Message", "X-SPARQL-MaxRows"):
+            if response.headers.get(header):
+                raise RuntimeError(f"partial or failed query result ({header})")
+        return json.load(response)["results"]["bindings"]
+
+
+def count(graph=GRAPH):
+    return int(query(f"SELECT (COUNT(*) AS ?n) FROM <{graph}> WHERE {{?s ?p ?o}}")[0]["n"]["value"])
+
+
+def sql(text, name, timeout=14400):
+    from kg_admin import execute
+    out, failed = execute(CONTAINER, text, timeout=timeout)
+    (ROOT / "evidence" / name).write_text(out)
+    if failed:
+        raise RuntimeError(name)
+    return out
+
+
+# ------------------------------------------------------------------ ontology
+def ontology(a):
+    """Root ontology 3.1.0 = ontology 3.0.1 + terms of the genome module + release metadata."""
+    from rdflib import Graph, Literal, Namespace, URIRef
+    from rdflib.namespace import RDF, RDFS, OWL, DCTERMS, SKOS, XSD
+    from rdflib.compare import isomorphic
+    need_root()
+    out = ROOT / "ontology"
+    out.mkdir(exist_ok=False)
+    IAO = URIRef("http://purl.obolibrary.org/obo/IAO_0000115")
+    PAV = Namespace("http://purl.org/pav/")
+    g = Graph().parse(a.source, format="xml")
+    old = set(g)
+    terms_graph = Graph().parse(a.genome_terms, format="turtle")
+    root = URIRef(KB)
+    for triple in terms_graph:
+        g.add(triple)
+    types = (OWL.Class, OWL.ObjectProperty, OWL.DatatypeProperty, OWL.AnnotationProperty, RDF.Property)
+    rak = lambda graph: {s for t in types for s in graph.subjects(RDF.type, t) if str(s).startswith(KB + "RAK_")}
+    before, added, after = rak(Graph().parse(a.source, format="xml")), rak(terms_graph), rak(g)
+    if before & added or len(after) != len(before) + len(added):
+        raise SystemExit("genome-module terms overlap the existing ontology terms")
+    undefined = [str(s) for s in after if not list(g.objects(s, IAO))]
+    if undefined:
+        raise SystemExit(f"terms without a definition: {undefined[:5]}")
+    for p in (OWL.versionIRI, OWL.versionInfo, OWL.priorVersion, DCTERMS.modified, PAV.version, PAV.previousVersion,
+              RDFS.isDefinedBy, DCTERMS.provenance, OWL.imports):
+        g.remove((root, p, None))
+    for name in ("sio.owl", "envo.owl", "pato.owl", "uo.owl"):
+        g.add((root, OWL.imports, URIRef(BASE + "modules/" + name)))
+    for p, o in [(PAV.version, Literal("v" + VERSION)), (PAV.previousVersion, Literal("v" + PREVIOUS)),
+                 (OWL.versionIRI, URIRef(f"{KB}v{VERSION}/")), (OWL.versionInfo, Literal(VERSION)),
+                 (OWL.priorVersion, URIRef(f"{KB}v{PREVIOUS}/")),
+                 (DCTERMS.modified, Literal(RELEASED, datatype=XSD.date)),
+                 (DCTERMS.provenance, URIRef(BASE + "definition-provenance.json")),
+                 (RDFS.isDefinedBy, URIRef(f"{KB}v{VERSION}/"))]:
+        g.add((root, p, o))
+    for triple in old:
+        if triple[0] != root and triple not in g:
+            raise SystemExit(f"term axiom lost: {triple}")
+    for ext, fmt in [("owl", "xml"), ("ttl", "turtle"), ("jsonld", "json-ld"), ("nt", "nt")]:
+        path = out / f"rubalkhali.{ext}"
+        g.serialize(path, format=fmt)
+        if not isomorphic(g, Graph().parse(path, format=fmt)):
+            raise SystemExit(f"serialization {ext} differs from the graph")
+    rows = []
+    for s in sorted(after):
+        label = next(iter(g.objects(s, RDFS.label)), s)
+        rows.append((str(s), str(label), str(next(iter(g.objects(s, IAO))))))
+    sections = "".join(f'<section id="{html.escape(i.split("/")[-1])}"><h2>{html.escape(l)}</h2>'
+                       f'<p><a href="{i}">{i}</a></p><p>{html.escape(d)}</p></section>' for i, l, d in rows)
+    (out / f"ontology-{VERSION}.html").write_text(
+        '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
+        f"<title>Rub al-Khali ontology {VERSION}</title><style>body{{font:18px/1.6 system-ui;max-width:900px;"
+        f"margin:3rem auto;padding:1rem;color:#172e32}}section{{border-top:1px solid #ccd;padding:.6rem 0}}</style>"
+        f"<h1>Rub al-Khali ontology {VERSION}</h1>{sections}</html>\n")
+    evidence("ontology-validation.json", dict(
+        version=VERSION, source_sha256=sha(a.source), genome_terms_sha256=sha(a.genome_terms),
+        source_triples=len(old), triples=len(g), project_terms=len(after), terms_from_previous_release=len(before),
+        terms_of_genome_module=len(added), defined_terms=len(after), term_axioms_preserved=True, reference_imports=4,
+        sha256=sha(out / "rubalkhali.owl"), passed=True))
+
+
+# -------------------------------------------------------------------- inputs
+def inputs(a):
+    """Collect the seventeen modules and write the checksum manifest."""
+    need_root()
+    target = ROOT / "inputs" / "scientific"
+    target.mkdir(parents=True, exist_ok=False)
+    previous = {r["file"]: r for r in json.loads(Path(a.previous_manifest).read_text())["records"]}
+    sources = {name: Path(a.modules) / name for name in MODULES}
+    sources["rubalkhali.owl"] = ROOT / "ontology" / "rubalkhali.owl"
+    sources["rubalkhali_genome_bridge_v1.1.0.ttl"] = Path(a.genome_module)
+    records = []
+    for name in MODULES:
+        shutil.copyfile(sources[name], target / name)
+        digest = sha(target / name)
+        record = dict(file=name, bytes=(target / name).stat().st_size, sha256=digest,
+                      type="rdfxml" if name.endswith(".owl") else "turtle", load_graph=GRAPH)
+        if name in previous:
+            record["sha256_in_3.0.1"] = previous[name]["sha256"]
+            record["status"] = "identical to 3.0.1" if digest == previous[name]["sha256"] else "regenerated for 3.1.0"
+        else:
+            record["status"] = "added in 3.1.0"
+        records.append(record)
+    manifest = dict(
+        version=VERSION, version_iri=f"{KB}v{VERSION}/", module_count=len(records),
+        load_contract="Load these 17 RDF modules into one asserted graph. Import declarations name the listed "
+                      "reference ontologies.",
+        identifier_policy="Every identifier of release 3.0.1 keeps its meaning. Records of the eleven later runs and "
+                          "of the genome module take identifiers above the ranges used in 3.0.1.",
+        changes=CHANGES, records=records)
+    (target / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    evidence("inputs.json", dict(passed=True, modules=len(records),
+                                 status={r["file"]: r["status"] for r in records}))
+
+
+# --------------------------------------------------------------------- stage
+def stage(a):
+    need_root()
+    if (ROOT / "database").exists():
+        raise SystemExit("database directory exists; inspect it")
+    names = subprocess.check_output(["docker", "ps", "-a", "--format", "{{.Names}}"], text=True).split()
+    if CONTAINER in names:
+        raise SystemExit("container exists; inspect it")
+    for part in ("database", "exports"):
+        (ROOT / part).mkdir()
+    private = ROOT / "database.private.env"
+    private.touch(mode=0o600, exist_ok=False)
+    private.write_text("DBA_PASSWORD=" + secrets.token_hex(32) + "\nSPARQL_UPDATE=false\n")
+    env = {"Parameters_NumberOfBuffers": "8000000", "Parameters_MaxDirtyBuffers": "6000000",
+           "Parameters_MaxQueryMem": "8G", "Parameters_ThreadsPerQuery": "8", "Parameters_AsyncQueueMaxThreads": "12",
+           "Parameters_TransactionAfterImageLimit": "250000000", "SPARQL_MaxConstructTriples": "100000000",
+           "SPARQL_MaxMemInUse": "17179869184", "Flags_hash_join_enable": "1",
+           "Parameters_DirsAllowed": "., /database, /release-inputs, /release-exports",
+           "SPARQL_ResultSetMaxRows": "1000000", "SPARQL_MaxQueryExecutionTime": "300",
+           "SPARQL_MaxQueryCostEstimationTime": "60", "HTTPServer_MaxClientConnections": "30",
+           "HTTPServer_ServerThreads": "20"}
+    command = ["docker", "run", "-d", "--name", CONTAINER, "--label", f"org.rubalkhali.kg.version={VERSION}",
+               "--label", "org.rubalkhali.kg.role=release-candidate", "--memory", "80g", "--memory-swap", "80g",
+               "--cpus", "12", "--env-file", str(private)]
+    for key, value in env.items():
+        command += ["-e", f"VIRT_{key}={value}"]
+    command += ["-p", f"127.0.0.1:{PORT}:8890", "-v", f"{ROOT / 'database'}:/database",
+                "-v", f"{ROOT / 'inputs'}:/release-inputs:ro", "-v", f"{ROOT / 'exports'}:/release-exports", IMAGE]
+    container = subprocess.check_output(command, text=True).strip()
+    subprocess.run(["docker", "exec", "-u", "0", CONTAINER, "chown", "65532:65532", "/release-exports"], check=True)
+    for _ in range(120):
+        try:
+            count("urn:eq:release-test:startup")
+            break
+        except Exception:
+            time.sleep(2)
+    else:
+        raise TimeoutError("database startup")
+    evidence("stage_database.json", dict(created_utc=dt.datetime.now(dt.timezone.utc).isoformat(), kg_version=VERSION,
+             container=CONTAINER, container_id=container, image=IMAGE, root=str(ROOT), sparql_url=ENDPOINT,
+             public_updates_enabled=False, query_time_inference_configured=False, memory_limit_gib=80, cpu_limit=12))
+
+
+# ---------------------------------------------------------------------- load
+def load(a):
+    from prepare_wkt_import import prepare
+    need_root()
+    out = ROOT / "evidence" / "asserted_load"
+    out.mkdir(exist_ok=False)
+    source_dir = ROOT / "inputs" / "scientific"
+    manifest = json.loads((source_dir / "manifest.json").read_text())
+    records = manifest["records"]
+    if manifest["version"] != VERSION or [r["file"] for r in records] != MODULES:
+        raise SystemExit("unexpected module manifest")
+    if count() != 0:
+        raise SystemExit("target graph holds triples; a new database is required")
+    statements, adaptations = [], []
+    for record in records:
+        name, source = record["file"], source_dir / record["file"]
+        if source.stat().st_size != record["bytes"] or sha(source) != record["sha256"]:
+            raise SystemExit(f"hash or size mismatch: {name}")
+        directory = "/release-inputs/scientific"
+        if name == "rubalkhali_sites.owl":
+            loader = ROOT / "inputs" / "loader"
+            loader.mkdir(exist_ok=False)
+            adaptation = prepare(source, loader / name, "xml")
+            if adaptation["source_sha256"] != record["sha256"] or adaptation["typed_point_whitespace_changes"] != 70:
+                raise SystemExit("site loader copy differs from the 70-point input")
+            adaptations.append(adaptation)
+            directory = "/release-inputs/loader"
+        statements.append(f"ld_dir('{directory}', '{name}', '{GRAPH}');")
+    (out / "import_adaptations.json").write_text(json.dumps(adaptations, indent=2) + "\n")
+    text = "\n".join(statements) + "\nrdf_loader_run();\ncheckpoint;\n"
+    (out / "load.sql").write_text(text)
+    started = dt.datetime.now(dt.timezone.utc).isoformat()
+    sql(text, "asserted_load/load.log")
+    audit = sql("SELECT LL_FILE, LL_STATE, LL_ERROR FROM DB.DBA.LOAD_LIST;\n"
+                "SELECT concat('LOAD_FAILURES=', CAST(COUNT(*) AS VARCHAR)) AS gate "
+                "FROM DB.DBA.LOAD_LIST WHERE LL_STATE <> 2 OR LL_ERROR IS NOT NULL;\n",
+                "asserted_load/loader_inventory.log")
+    if not re.search(r"(?m)^LOAD_FAILURES=0\s*$", audit):
+        raise SystemExit("loader inventory reports failures")
+    triples = count()
+    report = dict(version=VERSION, started_utc=started, completed_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                  graph=GRAPH, module_count=len(records), triples=triples,
+                  input_manifest_sha256=sha(source_dir / "manifest.json"), import_adaptations=adaptations, passed=True)
+    (out / "report.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(json.dumps(report, indent=2), flush=True)
+
+
+# -------------------------------------------------------------------- export
+def export(a):
+    need_root()
+    expected = json.loads((ROOT / "evidence/asserted_load/report.json").read_text())["triples"]
+    sql((HERE / "configure_dataset.sql").read_text(), "configure_dataset.log")
+    sql((HERE / "export_graph.sql").read_text(), "install_exporter.log")
+    shutil.copy2(HERE / "export_fixture.ttl", ROOT / "inputs/export_fixture.ttl")
+    sql((HERE / "export_fixture.sql").read_text(), "export_fixture.log")
+    chmod = lambda names: subprocess.run(["docker", "exec", "-u", "0", CONTAINER, "chmod", "0644",
+                                          *("/release-exports/" + n for n in names)], check=True)
+    chmod(["export-fixture-000001.nq"])
+    subprocess.run([sys.executable, str(HERE / "verify_export_fixture.py"), "--export",
+                    str(ROOT / "exports/export-fixture-000001.nq"), "--output",
+                    str(ROOT / "evidence/export_fixture.json")], check=True)
+    sql("SPARQL CLEAR GRAPH <urn:eq:release-test:export>;\nCHECKPOINT;", "clear_fixture.log")
+    sql(f"DB.DBA.EQ_EXPORT_GRAPH ('{GRAPH}', '/release-exports/asserted-', 250000000);", "export_asserted.log")
+    parts = sorted((ROOT / "exports").glob("asserted-*.nq"))
+    if not parts:
+        raise SystemExit("export wrote no file")
+    chmod([p.name for p in parts])
+    PUB.mkdir(parents=True, exist_ok=True)
+    name = f"rubalkhali-kg-{VERSION}-asserted.nq.gz"
+    target = PUB / name
+    raw, lines = hashlib.sha256(), 0
+    with target.open("xb") as dest, gzip.GzipFile(filename="", mode="wb", fileobj=dest, compresslevel=1, mtime=0) as z:
+        for p in parts:
+            with p.open("rb") as f:
+                for b in iter(lambda: f.read(8 * 1024 * 1024), b""):
+                    raw.update(b)
+                    lines += b.count(b"\n")
+                    z.write(b)
+    if not lines == expected == count():
+        raise SystemExit(f"export holds {lines} quads, loader counted {expected}")
+    # independent parse of every exported part, with the graph context of every quad checked
+    suffix = f" <{GRAPH}> .\n".encode()
+    parsed = {}
+    for p in parts:
+        with (ROOT / "evidence" / f"parse-{p.stem}.log").open("w") as log:
+            process = subprocess.Popen([a.rapper, "-i", "nquads", "-o", "nquads", str(p)],
+                                       stdout=subprocess.PIPE, stderr=log)
+            n = 0
+            for line in process.stdout:
+                if not line.endswith(suffix):
+                    raise SystemExit("unexpected graph context in " + p.name)
+                n += 1
+            if process.wait() != 0:
+                raise SystemExit("parser failed on " + p.name)
+        parsed[p.name] = n
+    if sum(parsed.values()) != expected:
+        raise SystemExit("parsed quad count differs from the loader count")
+    entry = dict(name=name, url=BASE + name, bytes=target.stat().st_size, sha256=sha(target),
+                 uncompressed_sha256=raw.hexdigest(), triples=lines, graph=GRAPH, kind="asserted",
+                 media_type="application/gzip",
+                 description="Asserted union of the seventeen checksum-listed modules, exported as N-Quads.")
+    evidence("parsed-export.json", dict(passed=True, quads=expected, parts=parsed,
+                                        parser="Raptor rapper; graph context of every quad checked"))
+    evidence("asserted_export.json", dict(passed=True, files=[entry]))
+
+
+# -------------------------------------------------------------------- checks
+def checks(a):
+    """Release conditions, asked of the staged database."""
+    need_root()
+    P = "PREFIX rak: <https://rubalkhali.science/kb/RAK_> PREFIX sio: <http://semanticscience.org/resource/SIO_> " \
+        "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX obo: <http://purl.obolibrary.org/obo/> "
+    F = f"FROM <{GRAPH}> "
+    one = lambda q: int(query(P + q)[0]["n"]["value"])
+    results = {}
+    results["amplicon_profiles"] = one(f"SELECT (COUNT(DISTINCT ?w) AS ?n) {F} WHERE {{ ?w a rak:0000071 }}")
+    results["amplicon_profiles_with_exactly_one_run"] = one(
+        f"SELECT (COUNT(*) AS ?n) {F} WHERE {{ {{ SELECT ?w (COUNT(DISTINCT ?d) AS ?k) WHERE "
+        f"{{ ?w a rak:0000071 ; sio:000230 ?d }} GROUP BY ?w }} FILTER(?k = 1) }}")
+    results["runs_with_more_than_one_profile"] = one(
+        f"SELECT (COUNT(*) AS ?n) {F} WHERE {{ {{ SELECT ?d (COUNT(DISTINCT ?w) AS ?k) WHERE "
+        f"{{ ?w a rak:0000071 ; sio:000230 ?d }} GROUP BY ?d }} FILTER(?k > 1) }}")
+    results["amplicon_runs"] = one(f"SELECT (COUNT(DISTINCT ?d) AS ?n) {F} WHERE {{ ?d a rak:0000063 ; "
+                                   f"rdfs:label ?l FILTER(STRSTARTS(?l, 'FASTQ dataset for ')) }}")
+    results["quality_processes_with_exactly_one_run"] = one(
+        f"SELECT (COUNT(*) AS ?n) {F} WHERE {{ {{ SELECT ?q (COUNT(DISTINCT ?d) AS ?k) WHERE "
+        f"{{ ?q rdfs:label ?l ; sio:000230 ?d FILTER(STRSTARTS(?l, 'MultiQC Analysis for ')) }} GROUP BY ?q }} "
+        f"FILTER(?k = 1) }}")
+    results["quality_processes"] = one(f"SELECT (COUNT(DISTINCT ?q) AS ?n) {F} WHERE {{ ?q rdfs:label ?l "
+                                       f"FILTER(STRSTARTS(?l, 'MultiQC Analysis for ')) }}")
+    results["malformed_obo_identifiers"] = one(
+        f"SELECT (COUNT(*) AS ?n) {F} WHERE {{ ?s ?p ?o FILTER(isIRI(?o) && "
+        f"REGEX(STR(?o), '^http://purl.obolibrary.org/obo/(PATO_PATO_|UO_UO_)')) }}")
+    results["ph_values_with_unit"] = one(f"SELECT (COUNT(*) AS ?n) {F} WHERE {{ ?v sio:000221 obo:UO_0000196 }}")
+    results["umbrella_links"] = [b["o"]["value"] for b in query(
+        P + f"SELECT ?o {F} WHERE {{ rak:E000010 rdfs:seeAlso ?o }}")]
+    results["genomes"] = one(f"SELECT (COUNT(DISTINCT ?g) AS ?n) {F} WHERE {{ ?g a rak:0000604 }}")
+    crosswalk, totals = {}, {}
+    with open(a.crosswalk) as f:
+        header = f.readline().rstrip("\n").split("\t")
+        for line in f:
+            row = dict(zip(header, line.rstrip("\n").split("\t")))
+            if int(row["profile_total_reads"] or 0) > 0:  # profiles with reads have records in the graph
+                crosswalk[row["profile_id"]] = row["run_accession"]
+                totals[row["profile_id"]] = int(row["profile_total_reads"])
+    graph_pairs = {(b["l"]["value"]) for b in query(
+        P + f"SELECT ?l {F} WHERE {{ ?w a rak:0000071 ; rdfs:label ?l }}")}
+    expected_runs = sorted(crosswalk.values())
+    graph_runs = sorted(re.search(r"\((ERR\d+)\)$", l).group(1) for l in graph_pairs)
+    controls = re.compile(r"^(?:EB(?:[1-9]|1[0-8])|Negative[1-7]|T_Neg_Ctrl[12])$")
+    expected_specimen_runs = sorted(r for p, r in crosswalk.items() if not controls.match(p.split("_")[-1]))
+    results["profile_runs_equal_profile_to_run_table"] = graph_runs == expected_specimen_runs
+    # each profile, recognised by specimen name and read total, sits on the run of the profile-to-run table
+    graph_links, offset = [], 0
+    while True:
+        page = query(P + f"SELECT ?l (SUM(?v) AS ?t) {F} WHERE {{ ?w a rak:0000071 ; rdfs:label ?l ; sio:000229 ?d . "
+                         f"?d a rak:0000074 ; rdfs:label ?dl . FILTER(STRENDS(?dl, '(Domain)')) "
+                         f"?d sio:000059 ?m . ?m rak:2000026 ?v }} GROUP BY ?w ?l ORDER BY ?w LIMIT 500 OFFSET {offset}")
+        for b in page:
+            m = re.match(r"16S amplicon processing of (\S+) \((ERR\d+)\)$", b["l"]["value"])
+            graph_links.append((m.group(1), m.group(2), int(round(float(b["t"]["value"])))))
+        if len(page) < 500:
+            break
+        offset += 500
+    expected_links = sorted((p.split("_")[-1], crosswalk[p], totals[p]) for p in crosswalk
+                            if not controls.match(p.split("_")[-1]))
+    results["profile_run_links_checked_by_read_total"] = len(graph_links)
+    results["profile_run_links_equal_table_by_read_total"] = sorted(graph_links) == expected_links
+    results["triples"] = count()
+    conditions = dict(
+        every_profile_has_one_run=results["amplicon_profiles"] == results["amplicon_profiles_with_exactly_one_run"],
+        no_run_shared_by_profiles=results["runs_with_more_than_one_profile"] == 0,
+        every_quality_process_has_one_run=results["quality_processes"] == results["quality_processes_with_exactly_one_run"],
+        obo_identifiers_well_formed=results["malformed_obo_identifiers"] == 0,
+        ph_unit_present=results["ph_values_with_unit"] > 0,
+        umbrella=results["umbrella_links"] == ["https://identifiers.org/bioproject/PRJEB107792"],
+        genomes=results["genomes"] == 5438,
+        profile_runs=results["profile_runs_equal_profile_to_run_table"],
+        profile_runs_by_read_total=results["profile_run_links_equal_table_by_read_total"],
+        loader_count=results["triples"] == json.loads((ROOT / "evidence/asserted_load/report.json").read_text())["triples"])
+    evidence("release_checks.json", dict(passed=all(conditions.values()), conditions=conditions, results=results))
+    if not all(conditions.values()):
+        raise SystemExit("release conditions not met")
+
+
+# ------------------------------------------------------------------ pangenome
+def rakpr(a):
+    """Cultured-genome (RAK-PR) knowledge graph of the companion pangenome resource, in its own named graph."""
+    need_root()
+    target = ROOT / "inputs" / "rakpr"
+    target.mkdir(exist_ok=False)
+    records = []
+    for name in RAKPR_FILES:
+        shutil.copyfile(Path(a.source) / name, target / name)
+        records.append(dict(file=name, bytes=(target / name).stat().st_size, sha256=sha(target / name),
+                            type="turtle", load_graph=RAKPR_GRAPH))
+    if count(RAKPR_GRAPH) != 0:
+        raise SystemExit("pangenome graph holds triples")
+    before = count()
+    sql("\n".join(f"ld_dir('/release-inputs/rakpr', '{n}', '{RAKPR_GRAPH}');" for n in RAKPR_FILES)
+        + "\nrdf_loader_run();\ncheckpoint;\n", "rakpr_load.log")
+    audit = sql("SELECT concat('LOAD_FAILURES=', CAST(COUNT(*) AS VARCHAR)) AS gate FROM DB.DBA.LOAD_LIST "
+                "WHERE LL_STATE <> 2 OR LL_ERROR IS NOT NULL;\n", "rakpr_loader_inventory.log")
+    triples = count(RAKPR_GRAPH)
+    if not re.search(r"(?m)^LOAD_FAILURES=0\s*$", audit) or triples != RAKPR_TRIPLES or count() != before:
+        raise SystemExit(f"pangenome graph load: {triples} triples")
+    shared = int(query(f"SELECT (COUNT(DISTINCT ?s) AS ?n) WHERE {{ GRAPH <{RAKPR_GRAPH}> {{ ?s ?p ?o }} "
+                       f"GRAPH <{GRAPH}> {{ ?s ?q ?v }} FILTER(isIRI(?s)) }}")[0]["n"]["value"])
+    sql(f"DB.DBA.EQ_EXPORT_GRAPH ('{RAKPR_GRAPH}', '/release-exports/rakpr-', 250000000);", "export_rakpr.log")
+    parts = sorted((ROOT / "exports").glob("rakpr-*.nq"))
+    subprocess.run(["docker", "exec", "-u", "0", CONTAINER, "chmod", "0644",
+                    *("/release-exports/" + p.name for p in parts)], check=True)
+    out = PUB / "pangenome"
+    out.mkdir(parents=True, exist_ok=False)
+    name = "rakpr-kg-1.0.0.nq.gz"
+    lines, suffix = 0, f" <{RAKPR_GRAPH}> .\n".encode()
+    with (out / name).open("xb") as dest, gzip.GzipFile(filename="", mode="wb", fileobj=dest, compresslevel=1, mtime=0) as z:
+        for p in parts:
+            process = subprocess.Popen([a.rapper, "-i", "nquads", "-o", "nquads", str(p)],
+                                       stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            for line in process.stdout:
+                if not line.endswith(suffix):
+                    raise SystemExit("unexpected graph context in " + p.name)
+                lines += 1
+            if process.wait() != 0:
+                raise SystemExit("parser failed on " + p.name)
+            z.write(p.read_bytes())
+    if lines != RAKPR_TRIPLES:
+        raise SystemExit(f"pangenome export holds {lines} quads")
+    for n in RAKPR_FILES:
+        shutil.copyfile(target / n, out / n)
+    evidence("rakpr.json", dict(passed=True, graph=RAKPR_GRAPH, triples=triples, files=records,
+                                subjects_shared_with_asserted_graph=shared, export=name,
+                                export_sha256=sha(out / name), asserted_graph_triples_unchanged=before))
+
+
+# ------------------------------------------------------------------- archive
+def archive(a):
+    need_root()
+    PUB.mkdir(parents=True, exist_ok=True)
+    path = PUB / f"rubalkhali-kg-{VERSION}-modules.tar.gz"
+    source_dir = ROOT / "inputs" / "scientific"
+    with path.open("xb") as raw, gzip.GzipFile(filename="", fileobj=raw, mode="wb", compresslevel=1, mtime=0) as gz, \
+            tarfile.open(fileobj=gz, mode="w|") as t:
+        for f in sorted(source_dir.iterdir()):
+            if f.suffix in (".ttl", ".owl") or f.name == "manifest.json":
+                t.add(f, arcname="scientific/" + f.name)
+        for n in LICENCE_FILES:
+            t.add(HERE / n, arcname=n)
+    expected = {r["file"]: r for r in json.loads((source_dir / "manifest.json").read_text())["records"]}
+    seen = {}
+    with tarfile.open(path, "r|gz") as t:
+        for member in t:
+            name = member.name.split("/")[-1]
+            if name in expected:
+                h, f = hashlib.sha256(), t.extractfile(member)
+                for b in iter(lambda: f.read(8 * 1024 * 1024), b""):
+                    h.update(b)
+                if member.size != expected[name]["bytes"] or h.hexdigest() != expected[name]["sha256"]:
+                    raise SystemExit("archived module differs: " + name)
+                seen[name] = h.hexdigest()
+    if set(seen) != set(expected):
+        raise SystemExit("module archive is incomplete")
+    evidence("module-archive-validation.json", dict(passed=True, modules=len(seen), hashes=seen))
+
+
+# ------------------------------------------------------------------- package
+def package(a):
+    need_root()
+    for n in ["asserted_export.json", "parsed-export.json", "module-archive-validation.json", "release_checks.json",
+              "ontology-validation.json"]:
+        if not json.loads((ROOT / "evidence" / n).read_text())["passed"]:
+            raise SystemExit(n)
+    for n in LICENCE_FILES:
+        shutil.copy2(HERE / n, PUB / n)
+    shutil.copy2(HERE / "definitions.json", PUB / "definition-provenance.json")
+    for src, dst in [("inputs/scientific/manifest.json", "input-modules-manifest.json"),
+                     ("evidence/asserted_load/report.json", "asserted-loader-report.json"),
+                     ("evidence/export_fixture.json", "export-fixture-validation.json"),
+                     ("evidence/release_checks.json", "release-checks.json"),
+                     ("evidence/ontology-validation.json", "ontology-validation.json")]:
+        shutil.copy2(ROOT / src, PUB / dst)
+    (PUB / "ontology").mkdir(exist_ok=True)
+    for f in (ROOT / "ontology").iterdir():
+        shutil.copy2(f, PUB / "ontology" / f.name)
+    shutil.copy2(ROOT / "ontology/rubalkhali.owl", PUB / "rubalkhali.owl")
+    if a.detection_module:
+        shutil.copy2(a.detection_module, PUB / Path(a.detection_module).name)
+    triples = json.loads((ROOT / "evidence/asserted_load/report.json").read_text())["triples"]
+    files = json.loads((ROOT / "evidence/asserted_export.json").read_text())["files"]
+    kit = ROOT / "rebuild-kit"
+    kit.mkdir(exist_ok=False)
+    shutil.copytree(HERE, kit / "code", ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    for n in LICENCE_FILES + ["input-modules-manifest.json", "asserted-loader-report.json",
+                              "export-fixture-validation.json", "release-checks.json", "ontology-validation.json"]:
+        shutil.copy2(PUB / n, kit / n)
+    for n in ["parsed-export.json", "module-archive-validation.json"]:
+        shutil.copy2(ROOT / "evidence" / n, kit / n)
+    shutil.copy2(HERE / "README.md", kit / "README.md")
+    secret = (ROOT / "database.private.env").read_text().split("DBA_PASSWORD=", 1)[1].splitlines()[0].encode()
+    if any(secret in f.read_bytes() for f in kit.rglob("*") if f.is_file()):
+        raise SystemExit("database credential found in the kit")
+    kit_name = f"rubalkhali-kg-{VERSION}-kit.tar.gz"
+    with tarfile.open(PUB / kit_name, "w:gz", compresslevel=1) as t:
+        t.add(kit, arcname="rebuild-kit")
+    listed = [(kit_name, "source", "Build, load and export code with the validation evidence.", "application/gzip"),
+              (f"rubalkhali-kg-{VERSION}-modules.tar.gz", "modules",
+               "Seventeen RDF modules, checksum manifest and licence notices.", "application/gzip"),
+              ("ontology/rubalkhali.owl", "ontology",
+               "OWL ontology with an English definition for each of its terms.", "application/rdf+xml")]
+    if a.detection_module:
+        listed.append((Path(a.detection_module).name, "optional-module",
+                       "Optional module: detection of each genome in each shotgun library (relative abundance).",
+                       "application/gzip"))
+    for n, kind, description, mime in listed:
+        f = PUB / n
+        files.append(dict(name=n.split("/")[-1], url=BASE + n, bytes=f.stat().st_size, sha256=sha(f), kind=kind,
+                          media_type=mime, description=description))
+    graphs, counts = dict(asserted=GRAPH), dict(asserted=triples)
+    pangenome = ROOT / "evidence" / "rakpr.json"
+    if pangenome.exists():
+        info = json.loads(pangenome.read_text())
+        shutil.copy2(pangenome, PUB / "pangenome" / "pangenome-graph-validation.json")
+        graphs["pangenome"], counts["pangenome"] = info["graph"], info["triples"]
+        for f in sorted((PUB / "pangenome").iterdir()):
+            files.append(dict(name=f.name, url=BASE + "pangenome/" + f.name, bytes=f.stat().st_size, sha256=sha(f),
+                              kind="pangenome-graph", graph=info["graph"],
+                              media_type="application/gzip" if f.suffix == ".gz" else
+                              ("application/json" if f.suffix == ".json" else "text/turtle"),
+                              description="Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), "
+                                          "served in its own named graph."))
+    manifest = dict(
+        version=VERSION, release_mode="asserted-only", released_at=RELEASED, version_iri=f"{KB}v{VERSION}/",
+        license="https://creativecommons.org/licenses/by/4.0/",
+        license_scope="Project-authored RDF, ontology terms and metadata; imported content retains source licences.",
+        third_party_licenses=BASE + "THIRD_PARTY_ATTRIBUTIONS.json", files=files, graphs=graphs,
+        counts=counts, default_graph=GRAPH, available_modes=["asserted"], query_time_inference=False,
+        input_manifest_url=BASE + "input-modules-manifest.json",
+        input_manifest_sha256=sha(PUB / "input-modules-manifest.json"),
+        source_repository="https://github.com/bio-ontology-research-group/empty-quarter-data-paper",
+        previous_release=f"https://bio2vec.net/data/empty-quarter/kg/{PREVIOUS}/manifest.json",
+        previous_release_doi="10.5281/zenodo.23134168", changes=CHANGES,
+        definition_provenance=BASE + "definition-provenance.json")
+    (PUB / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    from build_discovery import build
+    build(PUB / "manifest.json", PUB)
+    (PUB / "service-description.ttl").write_text(f"""@prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+<https://rubalkhali.science/sparql> a sd:Service;
+ sd:endpoint <https://rubalkhali.science/sparql>;
+ sd:supportedLanguage sd:SPARQL11Query;
+ sd:defaultDataset [ a sd:Dataset; sd:defaultGraph [ a sd:Graph; void:triples {triples}; dct:license <https://creativecommons.org/licenses/by/4.0/> ];
+ sd:namedGraph [ a sd:NamedGraph; sd:name <{GRAPH}>; sd:graph [ a sd:Graph; void:triples {triples} ] ] ] .
+""")
+    (PUB / "SHA256SUMS").write_text("".join(
+        sha(f) + "  " + str(f.relative_to(PUB)) + "\n"
+        for f in sorted(PUB.rglob("*")) if f.is_file() and f.name != "SHA256SUMS"))
+    print(json.dumps(manifest, indent=2), flush=True)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    sub = p.add_subparsers(dest="step", required=True)
+    s = sub.add_parser("ontology"); s.add_argument("--source", required=True); s.add_argument("--genome-terms", required=True)
+    s = sub.add_parser("inputs"); s.add_argument("--modules", required=True); s.add_argument("--genome-module", required=True)
+    s.add_argument("--previous-manifest", required=True)
+    sub.add_parser("stage"); sub.add_parser("load")
+    s = sub.add_parser("export"); s.add_argument("--rapper", default="rapper")
+    s = sub.add_parser("checks"); s.add_argument("--crosswalk", required=True)
+    sub.add_parser("archive")
+    s = sub.add_parser("rakpr"); s.add_argument("--source", required=True); s.add_argument("--rapper", default="rapper")
+    s = sub.add_parser("package"); s.add_argument("--detection-module")
+    a = p.parse_args()
+    globals()[a.step](a)
+
+
+if __name__ == "__main__":
+    main()

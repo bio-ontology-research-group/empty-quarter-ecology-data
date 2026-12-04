@@ -66,7 +66,7 @@ def sequencingClass = df.getOWLClass(IRI.create(BASE + "RAK_0000066"))
 def umbrellaProj = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_E000010"))
 manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(studyClass, umbrellaProj))
 addLabel(umbrellaProj.getIRI(), "Rub' al Khali Umbrella Project")
-addSeeAlso(umbrellaProj.getIRI(), "https://identifiers.org/bioproject/PRJEB104209")
+addSeeAlso(umbrellaProj.getIRI(), "https://identifiers.org/bioproject/PRJEB107792")
 
 // 16S Project
 def ampliconProj = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_E000011"))
@@ -108,9 +108,17 @@ if (dnaFile.exists()) {
 
 
 // --- 4. Process SRA Submission Sheet ---
-def tsvFile = new File("data/metadata/sra-submissions/submission-sheet.tsv")
-FileReader reader = new FileReader(tsvFile)
-CSVParser parser = CSVFormat.TDF.withFirstRecordAsHeader().parse(reader)
+// Rows of the first submission sheet come first and keep their identifiers;
+// runs submitted later follow.
+def submissionRows = []
+["data/metadata/sra-submissions/submission-sheet.tsv",
+ "data/metadata/sra-submissions/submission-sheet-sites61-64.tsv"].each { path ->
+    def tsvFile = new File(path)
+    if (tsvFile.exists()) {
+        CSVFormat.TDF.withFirstRecordAsHeader().parse(new FileReader(tsvFile)).each { submissionRows << it }
+    }
+}
+def parser = submissionRows
 
 int libPrepCounter = 250001
 int sequencingCounter = 280001

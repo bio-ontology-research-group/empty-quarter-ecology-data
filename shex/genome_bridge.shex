@@ -1,4 +1,4 @@
-# ShEx shapes of the genome bridge module v1.0.0 (release/genome-bridge).
+# ShEx shapes of the genome bridge module v1.1.0 (release/genome-bridge).
 # Shape map: every rak:0000600 -> @<ShotgunLibrary>, every rak:0000065 with a rak:0000600 output ->
 # @<ShotgunLibraryPreparation>, every rak:0000066 with a rak:0000600 input -> @<ShotgunSequencing>,
 # every rak:0000063 with a rak:2000103 accession -> @<ShotgunRun>, every rak:0000602 -> @<AssemblyProcess>,

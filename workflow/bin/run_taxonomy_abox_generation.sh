@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if [[ $# -ne 9 ]]; then
-  echo "usage: $0 GENERATOR MAPPING_JSON MAPPING_MANIFEST TAXONOMY_TSV FEATURE_TABLE SRA_SHEET SRA_ONTOLOGY IMPORT_MODULE OUTPUT_DIR" >&2
+if [[ $# -ne 9 && $# -ne 10 ]]; then
+  echo "usage: $0 GENERATOR MAPPING_JSON MAPPING_MANIFEST TAXONOMY_TSV FEATURE_TABLE SRA_SHEET SRA_ONTOLOGY IMPORT_MODULE OUTPUT_DIR [RUN_PROFILE_CROSSWALK]" >&2
   exit 64
 fi
 
@@ -15,6 +15,15 @@ sra_sheet=$6
 sra_ontology=$7
 import_module=$8
 output_dir=$9
+crosswalk=${10:-}
+crosswalk_args=()
+if [[ -n "$crosswalk" ]]; then
+  if [[ ! -s "$crosswalk" ]]; then
+    echo "required taxonomy-ABox input is missing or empty: $crosswalk" >&2
+    exit 66
+  fi
+  crosswalk_args=(--run-profile-crosswalk "$crosswalk")
+fi
 workflow_wrapper=$(readlink -f "${BASH_SOURCE[0]}")
 
 for input in \
@@ -50,6 +59,7 @@ groovy "$generator" \
   --sra-ontology "$sra_ontology" \
   --import-module "$import_module" \
   --import-iri "https://rubalkhali.science/kb/ecosystem_module.owl" \
+  "${crosswalk_args[@]}" \
   --output "$output_ttl"
 
 if [[ ! -s "$output_ttl" ]]; then
@@ -68,7 +78,8 @@ python3 - \
   "$sra_sheet" \
   "$sra_ontology" \
   "$import_module" \
-  "$output_ttl" <<'PY'
+  "$output_ttl" \
+  ${crosswalk:+"$crosswalk"} <<'PY'
 import hashlib
 import json
 import sys
@@ -86,7 +97,8 @@ from pathlib import Path
     sra_ontology,
     import_module,
     output_ttl,
-) = map(Path, sys.argv[1:])
+) = map(Path, sys.argv[1:12])
+crosswalk = Path(sys.argv[12]) if len(sys.argv) > 12 else None
 
 
 def evidence(path: Path) -> dict[str, object]:
@@ -114,6 +126,7 @@ manifest = {
         "sra_sheet": evidence(sra_sheet),
         "sra_ontology": evidence(sra_ontology),
         "import_module": evidence(import_module),
+        **({"run_profile_crosswalk": evidence(crosswalk)} if crosswalk else {}),
     },
     "output": evidence(output_ttl),
     "scope": {

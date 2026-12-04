@@ -1,10 +1,9 @@
-# Genome bridge module v1.0.0 (supplementary to KG v3.0.1)
+# Genome bridge module v1.1.0 (module of KG v3.1.0)
 
-`rubalkhali_genome_bridge_v1.0.0.ttl` is a supplementary RDF module, generated from the released
-package tables by `scripts/rdf/generate_genome_bridge.py`. It connects the shotgun metagenomic data and
-the genome catalogue to the specimens of the knowledge graph. **It is not part of the archived KG v3.0.1**
-(doi:10.5281/zenodo.23134168, 16 modules, 45,707,660 triples) **and is not loaded in the public endpoint**
-https://rubalkhali.science/sparql.
+`rubalkhali_genome_bridge_v1.1.0.ttl` is an RDF module of the knowledge graph from release 3.1.0,
+generated from the released package tables by `scripts/rdf/generate_genome_bridge.py`. It connects the
+shotgun metagenomic data and the genome catalogue to the specimens of the knowledge graph. KG v3.1.0
+loads it as its seventeenth module (`docs/KG_V3_1_0_RELEASE.md`).
 
 ## Content
 
@@ -39,8 +38,8 @@ study `RAK_E500001`, detection values `RAK_GV########`/`RAK_GQ########`.
 
 | File | Triples | SHA-256 |
 |---|---|---|
-| `rubalkhali_genome_bridge_v1.0.0.ttl` (7,580,779 bytes) | 210,071 | `85d81e804ba7b52cf8fbb8df620c5d1b9afa5b68ddd4ec868e5cb6c97cfbd5fb` |
-| `rubalkhali_genome_bridge_detection_v1.0.0.ttl.gz` (optional, not in the package) | 3,299,638 | gz `d1cab8ebdc67f0287a2eff21578b156e7208062420946106ace22133108780f6` |
+| `rubalkhali_genome_bridge_v1.1.0.ttl` (7,580,738 bytes) | 210,071 | `aac14bb7c1fa413343538a4bc1d0fb464a76e03a87fc7a149ef5b81ca7090c4c` |
+| `rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz` (optional module, distributed with the KG v3.1.0 release files) | 3,299,638 | gz `f80f39ba060959db4784bfff61de1f54ba352f206deba58fcf448581714f7a2d` |
 
 `generation_report.json` records all counts and the checksum; the triple counts were confirmed by parsing
 both files with rdflib 7.1.4.
@@ -65,12 +64,11 @@ GENOME_BRIDGE_FULL=1 GENOME_BRIDGE_DETECTION=sample_by_genome_relative_abundance
     python -m pytest tests/test_genome_bridge.py                   # all 551 libraries (minutes, cluster)
 ```
 
-## Loading next to KG v3.0.1
+## Loading
 
-Load the 16 KG v3.0.1 modules as described in `docs/KG_V3_0_1_RELEASE.md`, then load
-`rubalkhali_genome_bridge_v1.0.0.ttl` (and, optionally, the detection file) into the same store, ideally
-into a separate named graph such as `https://rubalkhali.science/graph/genome-bridge/1.0.0` so that the
-asserted v3.0.1 graph stays distinguishable. The module uses the KG v3.0.1 namespace
+KG v3.1.0 loads `rubalkhali_genome_bridge_v1.1.0.ttl` with the other sixteen modules into the asserted
+graph `https://rubalkhali.science/graph/asserted/3.1.0` (`scripts/release/kg310/release310.py`). The
+detection file is an optional module for the same graph. The module uses the namespace
 `https://rubalkhali.science/kb/RAK_`.
 
 ## Competency queries (`sparql/genome_bridge/`)

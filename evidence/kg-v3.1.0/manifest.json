@@ -1,0 +1,167 @@
+{
+  "version": "3.1.0",
+  "release_mode": "asserted-only",
+  "released_at": "2026-12-04",
+  "version_iri": "https://rubalkhali.science/kb/v3.1.0/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_scope": "Project-authored RDF, ontology terms and metadata; imported content retains source licences.",
+  "third_party_licenses": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/THIRD_PARTY_ATTRIBUTIONS.json",
+  "files": [
+    {
+      "name": "rubalkhali-kg-3.1.0-asserted.nq.gz",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/rubalkhali-kg-3.1.0-asserted.nq.gz",
+      "bytes": 339433331,
+      "sha256": "40f090b91dd3674c9535f6e12efc82399a9ca628984915cb835695a1998c68c3",
+      "uncompressed_sha256": "461cd2e1eb20ca5e87b11906d8998de424f967dbf5e7880d71bcad1039330550",
+      "triples": 46134023,
+      "graph": "https://rubalkhali.science/graph/asserted/3.1.0",
+      "kind": "asserted",
+      "media_type": "application/gzip",
+      "description": "Asserted union of the seventeen checksum-listed modules, exported as N-Quads."
+    },
+    {
+      "name": "rubalkhali-kg-3.1.0-kit.tar.gz",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/rubalkhali-kg-3.1.0-kit.tar.gz",
+      "bytes": 52455,
+      "sha256": "bfaab420f83e4c42573ff1814f2abdae629e0208184d5fd329e774a7c4232aa0",
+      "kind": "source",
+      "media_type": "application/gzip",
+      "description": "Build, load and export code with the validation evidence."
+    },
+    {
+      "name": "rubalkhali-kg-3.1.0-modules.tar.gz",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/rubalkhali-kg-3.1.0-modules.tar.gz",
+      "bytes": 375095813,
+      "sha256": "cbc4c53135370c49b47ac3f329de33d8f5581da8c8cb85b2ccf970d1907035f6",
+      "kind": "modules",
+      "media_type": "application/gzip",
+      "description": "Seventeen RDF modules, checksum manifest and licence notices."
+    },
+    {
+      "name": "rubalkhali.owl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/ontology/rubalkhali.owl",
+      "bytes": 271832,
+      "sha256": "7ce48406b0d6adaeef43e26793604a5baa2d95a0a56acc40a57ff08186b79ead",
+      "kind": "ontology",
+      "media_type": "application/rdf+xml",
+      "description": "OWL ontology with an English definition for each of its terms."
+    },
+    {
+      "name": "rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "bytes": 9245961,
+      "sha256": "f80f39ba060959db4784bfff61de1f54ba352f206deba58fcf448581714f7a2d",
+      "kind": "optional-module",
+      "media_type": "application/gzip",
+      "description": "Optional module: detection of each genome in each shotgun library (relative abundance)."
+    },
+    {
+      "name": "pangenome-graph-validation.json",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/pangenome-graph-validation.json",
+      "bytes": 1829,
+      "sha256": "dd49a4d370a09f4de1d7a9fea982ef96825ee8c7d65d860c248b0b794f2af46c",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "application/json",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr-kg-1.0.0.nq.gz",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr-kg-1.0.0.nq.gz",
+      "bytes": 526928,
+      "sha256": "c21ca2543b726c13953dd04dc4a0ce15e3401e9bed48eeaaac23d4615e60ee75",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "application/gzip",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_assemblies.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_assemblies.ttl",
+      "bytes": 2621878,
+      "sha256": "ace171bd61c5652a9ba939c2bf5c178c468204584e76696941f35789dfb490a4",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_cultures.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_cultures.ttl",
+      "bytes": 248719,
+      "sha256": "f84a99844fdef4a4f45c77784dccc037a51ca8d3022772e1f4a68d32109e81d5",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_dna_extraction.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_dna_extraction.ttl",
+      "bytes": 393099,
+      "sha256": "815ac97e021e275746ea654c407b400b1e32cca5f0850bcd98b6dd200c8d9253",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_drep_clusters.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_drep_clusters.ttl",
+      "bytes": 60423,
+      "sha256": "d63719fcfd9a1d66f884bbc55d4196bac3fbb62d9accdbd8673640666870a35d",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_sites_env_samples.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_sites_env_samples.ttl",
+      "bytes": 22660,
+      "sha256": "7457a383522f5a44c890e5ffdb8666a4751a07c784c0a19064351fe97f58773f",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    },
+    {
+      "name": "rakpr_tbox.ttl",
+      "url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/pangenome/rakpr_tbox.ttl",
+      "bytes": 9568,
+      "sha256": "b28ebbfef681cdecb899deeca86d944387f1f99b35b11d5a6ea632e3d29f78b5",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.0",
+      "media_type": "text/turtle",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.0), served in its own named graph."
+    }
+  ],
+  "graphs": {
+    "asserted": "https://rubalkhali.science/graph/asserted/3.1.0",
+    "pangenome": "https://rubalkhali.science/graph/rakpr/1.0.0"
+  },
+  "counts": {
+    "asserted": 46134023,
+    "pangenome": 85272
+  },
+  "default_graph": "https://rubalkhali.science/graph/asserted/3.1.0",
+  "available_modes": [
+    "asserted"
+  ],
+  "query_time_inference": false,
+  "input_manifest_url": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/input-modules-manifest.json",
+  "input_manifest_sha256": "ce39458cc108c14db7369025bebd9f73c69c16d8cb327be569feb649b32de777",
+  "source_repository": "https://github.com/bio-ontology-research-group/empty-quarter-data-paper",
+  "previous_release": "https://bio2vec.net/data/empty-quarter/kg/3.0.1/manifest.json",
+  "previous_release_doi": "10.5281/zenodo.23134168",
+  "changes": [
+    "Each 16S profile is linked to the sequencing run that holds its read files, by the file names recorded at ENA",
+    "Read-quality records are attached to the run that holds the read file",
+    "Runs and profiles of eleven specimens of the auxiliary sites 61-64 (ENA runs of 4 December 2026)",
+    "Genome module: shotgun libraries, runs, assemblies and 5,438 representative genomes linked to specimens",
+    "pH records use PATO_0001842 and UO_0000196",
+    "The umbrella project links to PRJEB107792",
+    "32 terms of the genome module added to the ontology, each with a definition"
+  ],
+  "definition_provenance": "https://bio2vec.net/data/empty-quarter/kg/3.1.0/definition-provenance.json"
+}
