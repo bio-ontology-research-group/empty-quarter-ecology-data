@@ -1,0 +1,91 @@
+{
+ "n_variants": 351472,
+ "organelle_variants": 475,
+ "variants_present_trip5_cols": {
+  "released": 331325,
+  "organelles_removed": 330850,
+  "plus_rare_filter": 61536,
+  "plus_contaminants": 61185
+ },
+ "variants_present_trips1_4_cols": 63859,
+ "trips1_4_variants_below_filter": 20,
+ "trips1_4_organelle_variants_present": 0,
+ "n_trip5_cols": 267,
+ "n_trips1_4_cols": 1004,
+ "median_rarefied_richness_by_trip_released": {
+  "1": 1313.4615638606629,
+  "2": 2042.6069777582857,
+  "3": 1526.1270105287408,
+  "4": 1529.8490756847884,
+  "5": 2382.6703712824565
+ },
+ "n_profiles_by_trip_at_depth": {
+  "1": 286,
+  "2": 16,
+  "3": 469,
+  "4": 173,
+  "5": 233
+ },
+ "trip5": {
+  "released": {
+   "median_rarefied_richness": 2382.6703712824565,
+   "median_observed": 3700.0,
+   "median_shannon": 6.408266412661558,
+   "median_read_share_kept": 1.0,
+   "n_at_depth": 233
+  },
+  "organelles_removed": {
+   "median_rarefied_richness": 2382.6703712824565,
+   "median_observed": 3694.0,
+   "median_shannon": 6.408266412661558,
+   "median_read_share_kept": 0.999828025452233,
+   "n_at_depth": 233
+  },
+  "plus_rare_filter": {
+   "median_rarefied_richness": 2046.869530605275,
+   "median_observed": 2671.0,
+   "median_shannon": 6.211836457091433,
+   "median_read_share_kept": 0.9684855240317908,
+   "n_at_depth": 233
+  },
+  "plus_contaminants": {
+   "median_rarefied_richness": 2036.98590447146,
+   "median_observed": 2656.0,
+   "median_shannon": 6.2253511810998745,
+   "median_read_share_kept": 0.9558420135092072,
+   "n_at_depth": 233
+  }
+ },
+ "trip5_change": {
+  "median_percent_change_rarefied_richness": -13.333563653733815,
+  "iqr_percent_change": [
+   -19.182271708840048,
+   -9.94213302363881
+  ],
+  "spearman_released_vs_harmonised": 0.9614730023565305,
+  "median_change_shannon": -0.13019917242771495
+ },
+ "trip5_by_compartment": {
+  "Deep": {
+   "released": 2884.2944765326974,
+   "harmonised": 2211.778892290008
+  },
+  "Rhizosphere": {
+   "released": 2248.0536390168163,
+   "harmonised": 1864.1043417887613
+  },
+  "Surface": {
+   "released": 2793.053868999146,
+   "harmonised": 2362.011954048832
+  }
+ },
+ "paired_site_compartment": {
+  "n_pairs": 110,
+  "trip5_over_trips1_4_ratio_released": 1.8568124405769948,
+  "trip5_over_trips1_4_ratio_harmonised": 1.484585903497624
+ },
+ "spearman_richness_longitude_all_released": NaN,
+ "spearman_richness_longitude_trip5_released": -0.3842068925881679,
+ "spearman_richness_longitude_all_harmonised": NaN,
+ "spearman_richness_longitude_trip5_harmonised": -0.3995050403147087
+}
