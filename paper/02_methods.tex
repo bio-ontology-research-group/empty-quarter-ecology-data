@@ -32,8 +32,7 @@ Graph validation & Jena ShEx v4.10.0; ELK v0.4.3 with OWL API v4.5.26 \\
 
 Five sampling campaigns covered a transect across the Rub' al-Khali starting from the western escarpment (19.15\degree N, 45.17\degree
 E) to the eastern Saudi Arabian border with Oman (20.71\degree N,
-54.73\degree E). The 60 primary sampling sites span 1,015~km in a straight line and 1,043-km along the transect, calculated by summing great-circle distances between successive sites using an Earth radius of 6,371~km.
-Figure~\ref{fig:transect} shows the site coordinates and their altitudes.
+54.73\degree E). The 60 primary sampling sites span 1,015~km in a straight line and 1,043-km along the transect, calculated by summing great-circle distances between successive sites using an Earth radius of 6,371~km. Figure~\ref{fig:transect} shows the site coordinates and their altitudes.
 
 \begin{figure}[!htbp]
   \centering
@@ -43,16 +42,14 @@ Figure~\ref{fig:transect} shows the site coordinates and their altitudes.
   \label{fig:transect}
 \end{figure}
 
-In addition to the 60 primary sites, the survey included 10 named locations such as wells, a hot spring, and an oil-spill site. These locations were sampled in single campaigns. Comparisons across campaigns therefore focus on the 60 primary sites, and metadata links each observation to its sampling site, campaign, and sample.
+In addition to the 60 primary sites, the survey included 10 named locations such as wells, a hot spring, and an oilspill site. These named locations were not repeatedly sampled. Comparisons across campaigns therefore utilize data from the 60 primary sites.
 
 
 The campaigns span 31 months and different seasons: 17--20 March 2023 (Trip~1), 14 July 2023 (Trip~2, truncated to 8 sites due to extreme temperatures), 17--21 February 2024 (Trip~3), 29--31 August 2024 (Trip~4) and 12--15 October 2025 (Trip~5). Table~\ref{tab:env_summary} summarizes sites visited during each campaign.
 
-At each site, we sampled three soil compartments: bulk surface soil (hereafter ``surface''), bulk subsurface soil (nominal 5--10 cm depth, ``shallow subsurface''), and subsurface soil collected near roots (nominal 5--10 cm depth, ``root-adjacent''). In specimen identifiers and graph class labels, the letter D (``deep'') denotes the bulk subsurface soil and PR (``rhizosphere'') the root-adjacent soil; all subsurface samples are shallow. We collected three field replicates per compartment using sterile tubes and sterile plastic spoons, or three tubes taped together. The depths are nominal for the compartment (Limitations, Usage Notes). We stored samples at $-20$\degree C in the field
-in an Engel MR040F portable freezer, and transferred samples to an $-80$\degree C freezer in the laboratory at the end of each campaign. Table~\ref{tab:sample_coverage} lists the soil specimens of the primary sites by campaign and compartment, together with the specimens that yielded a retained amplicon profile or a shotgun library, and Figure~\ref{fig:assay_completeness} shows the assays available at each site.
+At each site, we sampled three soil compartments: bulk surface soil (hereafter ``surface''), bulk subsurface soil (nominal 5--10 cm depth, ``shallow subsurface''), and subsurface soil collected near roots (nominal 5--10 cm depth, ``root-adjacent''). In sample identifiers and graph class labels, the letter D (``deep'') denotes the bulk subsurface soil and PR (``rhizosphere'') the root-adjacent soil. We collected three field replicates per compartment using sterile tubes and sterile plastic spoons, or three tubes taped together. We stored samples at $-20$\degree C in the field
+in an Engel MR040F portable freezer, and transferred samples to an $-80$\degree C freezer in the laboratory at the end of each campaign. Table~\ref{tab:sample_coverage} lists the soil samples of the primary sites by campaign and compartment, the samples that yielded an amplicon profile or a metagenome library, and Figure~\ref{fig:assay_completeness} shows the assays available at each site.
 
-The specimen catalogue contains 2,550 source records: 2,268 soil specimens, 248 plant specimens and 34 laboratory-control rows. The 2,516 non-control entries are the soil and plant specimens. Of the soil specimens, 2,232 come from the 60 primary sites (nine tubes at each of 60 sites in Trips~1, 3, 4 and 5 and at eight sites in Trip~2) and 36 from four further locations sampled only in Trip~1 (source site numbers 61--64). Assay coverage is uneven and depends on campaign and compartment (Table~\ref{tab:sample_coverage}). A retained amplicon profile exists for 1,186 of the 2,232 primary-site specimens (53\%), ranging from 33\% in Trips~2 and~4 to 83\% in Trip~3, and from 17\% for surface soil to 74\% for root-adjacent soil in Trip~5. A shotgun library exists for 547 specimens (25\%), with root-adjacent soil represented about twice as often as surface soil. The laboratory records (extraction sheets of each campaign, the 16S library book of Trips~1--3, the Trip~5 extraction and PCR workbook) record a DNA extract for 1,850 of the 2,232 primary-site specimens: 531, 71, 534, 180 and 534 in Trips~1--5. In Trip~4, one replicate per site and compartment was extracted. Table~\ref{tab:missingness} assigns each primary-site specimen without a retained amplicon profile to the step at which it left the workflow. The main causes differ by campaign: in Trip~4 one replicate per site and compartment was extracted and the others remained in the archive; in Trip~5 most specimens were extracted and the first PCR gave a product for 221 of 534 extracts (failures: 149 surface and 123 subsurface specimens); in Trips~1--3 most specimens without a profile had an extract and a PCR product and left the workflow before the deposited runs. Amplification failed most often in surface soil, so the profiled specimens over-represent root-adjacent soil, and analyses that compare compartments or campaigns should use the per-specimen assay flags of the catalogue. Shotgun libraries were prepared from a selection of specimens with an extract, generally one replicate per site, campaign and compartment. In Trip~4 the sequenced replicate was always replicate~1, and in Trips~1 and~3, where one replicate of a site and compartment was sequenced, it was the replicate with the highest recorded DNA concentration in 34 of 39 and 57 of 63 cases.
-\todo[inline]{Laboratory: state the rule by which specimens were chosen for shotgun sequencing. The records contain no written rule; the pattern given here was inferred from the DNA concentrations and cannot be tested for Trip~5.}
 
 
 \begin{table}[h]
@@ -80,8 +77,8 @@ The specimen catalogue contains 2,550 source records: 2,268 soil specimens, 248 
 \end{table}
 
 
-\subsubsection{Field observations}
-We recorded air temperature, atmospheric pressure, and relative humidity during site visits, although coverage varied between campaigns (Table~\ref{tab:env_summary}). Temperature is reported in degrees Celsius, pressure in pascals, and relative humidity in percent. The field logs record pressure in hectopascals (millibars); we multiplied these values by 100 and assert them in pascals (\texttt{obo:UO\_0000110}) in the graph. Trip~2 recorded only temperature, with eight measurements spanning 34.5--41.9\degree C. Field observations entered the dataset only when their site identity and measurement range could be established. Additionally, field researchers classified each site by an observed environmental feature (\textit{e.g.} sand dune, saline pan, gravel), and we mapped these features to ENVO \cite{envo}.
+% \subsubsection{Field observations}
+We recorded air temperature, atmospheric pressure, and relative humidity during site visits, although coverage varied between campaigns (Table~\ref{tab:env_summary}). Temperature is reported in degrees Celsius, pressure in pascals, and relative humidity in percent. The field logs record pressure in hectopascals (millibars), and we multiplied these values by 100 and assert them in pascals (\texttt{obo:UO\_0000110}) in the graph. Trip~2 recorded only temperature. Field observations were included in the dataset only when their site identity and measurement range could be established. Additionally, field researchers classified each site by an observed environmental feature (\textit{e.g.} sand dune, saline pan, gravel), and we mapped these features to ENVO \cite{envo}.
 
 
 \begin{table}[h]
@@ -109,12 +106,9 @@ We recorded air temperature, atmospheric pressure, and relative humidity during 
 Genomic DNA was extracted from 0.9--1.2~g of soil using either the
 QIAGEN PowerLyzer PowerSoil Kit (catalogue no.\ 12855-50) or the QIAGEN
 DNeasy PowerSoil Pro Kit (catalogue no.\ 47014). The extraction kit and method were recorded for samples when available. Frozen soil samples were thawed on ice and processed immediately. Before homogenization, samples were incubated at 65\degree C for 10~min with agitation at 1,200~rpm, then homogenized using a PowerLyzer 24 Homogenizer at 4,000~rpm for one 45-second cycle. The remaining purification steps were performed either
-manually or using a QIAcube Connect instrument, following the
+manually or using a QIAcube Connect instrument following the
 manufacturer's protocol. DNA was eluted in 50~\textmu L of the elution
-buffer supplied with each kit, and stored at $-20$\degree C.
-
-Extracted DNA was quantified using the Qubit dsDNA High Sensitivity
-assay, with fluorescence measured using a Varioskan LUX multimode
+buffer supplied with each kit, and stored at $-20$\degree C. Extracted DNA was quantified using the Qubit dsDNA High Sensitivity assay, with fluorescence measured using a Varioskan LUX multimode
 plate reader (Thermo Fisher Scientific). Extract concentrations and processing information were recorded per sample.
 
 The V3--V4 region of the bacterial 16S rRNA gene was amplified using
@@ -124,33 +118,28 @@ both carrying Illumina overhang adapters. First-round PCR used TaKaRa Ex Taq DNA
 RR001B). Each 50-\textmu L reaction contained
 5~\textmu L of 10$\times$ buffer with Mg$^{2+}$, 4~\textmu L of dNTP mix
 (2.5~mM each), 2~\textmu L of each primer (10~\textmu M), 0.25~\textmu L of polymerase (5~U/\textmu L), 5~\textmu L of DNA and 31.75~\textmu L of
-nuclease-free water, giving final concentrations of 0.4~\textmu M of each
-primer, 0.2~mM of each dNTP and 1.25~U of polymerase. Cycling conditions
+nuclease-free water, with final concentrations of 0.4~\textmu M of each
+primer, 0.2~mM of each dNTP and 1.25~U of polymerase. PCR conditions
 were 95\degree C for 3~min; 35 cycles of 95\degree C for 10~s, 65\degree C
-for 30~s and 72\degree C for 1~min; and a final extension at 75\degree C for 5~min.
-
-PCR products were checked on a 1\% agarose gel for an expected amplicon size of 500~bp. Samples without a visible product were re-amplified with 8~\textmu L and then 12~\textmu L of DNA, with DNA input set by volume because most extracts had low or undetectable concentrations. Samples that failed all three attempts were recorded as failed.
+for 30~s and 72\degree C for 1~min; and a final extension at 75\degree C for 5~min. PCR products were checked on a 1\% agarose gel for an expected amplicon size of 500~bp. Samples without a visible product were re-amplified with 8~\textmu L and then 12~\textmu L of DNA, with DNA input set by volume because most extracts had low or undetectable concentrations. Samples that failed all three attempts were recorded as failed.
 
 Dual indices and Illumina sequencing adapters were added in a
 second-round PCR using the QIAGEN Multiplex PCR Kit (catalogue no.\
 206143), following the Illumina 16S Metagenomic Sequencing Library
-Preparation protocol \cite{illumina16S}: initial activation at
+Preparation protocol \cite{illumina16S} with the following PCR conditions: initial activation at
 94\degree C for 15~min; 8 cycles of 94\degree C for 30~s, 55\degree C
 for 30~s and 72\degree C for 30~s; final extension at 72\degree C for
 5~min.
 
 Indexed libraries were purified using Agencourt AMPure XP beads (0.8:1 bead to sample volume), quantified with the Qubit dsDNA High Sensitivity assay, and checked for fragment size on an Agilent 4200 TapeStation (D5000 ScreenTape). Libraries were pooled in equimolar amounts, calculating molarity from concentration and fragment size. Pools were sequenced on an Illumina NovaSeq~6000 with an SP flow cell and a 500-cycle kit ($2 \times 250$~bp paired-end reads). Library preparation was performed in the research laboratory and sequencing at the KAUST Bioscience Core Lab.
 
-\subsection{Laboratory controls and paired PMA treatments}
+\subsection{Control samples}
 
+Controls cover different processing stages following reporting guidance for low-biomass samples \cite{fierer2025controls} (Table~\ref{tab:controls}). To control for contamination introduced during DNA extraction, extraction blanks with nuclease-free water as input were processed in the same way as soil samples. Trips~1--3 used one extraction blank per extraction kit, and Trips~1--2 included shared extraction days, while Trips~4--5 used one blank per extraction day batch. For Trip~4, we sequenced six extraction blanks (SEB, EB1--EB5), which cover six of the nine extraction batches. The blanks cover 95 samples for Trip~4 and 217 for Trip~5.
 
-Controls cover different processing stages, following reporting guidance for low-biomass samples \cite{fierer2025controls} (Table~\ref{tab:controls}). To control for contamination introduced during DNA extraction, extraction blanks with nuclease-free water as input were processed in the same way as soil samples. Trips~1--3 used one extraction blank per extraction kit, and Trips~1--2 included shared extraction days; Trips~4--5 used one blank per trip-specific extraction-day batch. For Trip~4, we sequenced six extraction blanks (SEB, EB1--EB5), which cover six of the nine extraction batches. For Trip~5, we sequenced 18 extraction blanks (EB1--EB18), 17 of which have confirmed batch links to 217 biological profiles; EB18 is used for characterisation only. The mapped blanks cover 95 canonical biological profiles for Trip~4 and 217 for Trip~5. These batch memberships are recorded separately from the campaign labels.
-
-PCR negative controls comprised two types. No-template controls (NTCs) contained PCR reagents and nuclease-free water, and reagent-only controls per amplification plate contained the reagents alone. Reagent-only controls had low or undetectable DNA concentrations and TapeStation profiles of only adapter dimers, and sequencing was limited to the NTCs. We sequenced six NTCs that were prepared with Trip~5 samples.
-
-Positive standards assess recovery of expected genera. The Trips 1 and 2 protocol used the ZymoBIOMICS HMW DNA Standard (D6322), which contained purified DNA and was added at the PCR step. D6322 contains seven bacterial genomes (14\% of genomic DNA each) and one yeast (2\%). The Trip~3 protocol used the ZymoBIOMICS Microbial Community Standard (D6300) which contains whole cells and was therefore included from the extraction step. D6300 contains eight
+PCR negative controls comprised two types. No-template controls (NTCs) contained PCR reagents and nuclease-free water, and reagent-only controls per amplification plate contained the reagents alone. Reagent-only controls had low or undetectable DNA concentrations and TapeStation profiles of only adapter dimers, so sequencing was limited to the NTCs. We sequenced six NTCs that were prepared with Trip~5 samples. Positive standards assess recovery of expected genera. The Trips 1 and 2 protocol used the ZymoBIOMICS HMW DNA Standard (D6322), which contained purified DNA and was added at the PCR step. D6322 contains seven bacterial genomes (14\% of genomic DNA each) and one yeast (2\%). The Trip~3 protocol used the ZymoBIOMICS Microbial Community Standard (D6300) which contains whole cells and was therefore included from the extraction step. D6300 contains eight
 bacteria (12\% of genomic DNA each) and two yeasts (2\% each). These
-proportions are the manufacturer's values. Four D6322 libraries (two each in Trips~1 and~2) and three D6300 libraries (Trip~3) were amplified and sequenced as 16S controls, and one D6300 library was shotgun sequenced with Trip~5.
+proportions are the manufacturer's values. Four D6322 libraries (two each in Trips~1 and~2) and three D6300 libraries (Trip~3) were amplified and sequenced as 16S controls, and one D6300 library was sequenced with whole genome sequencing.
 
 \begin{table}[h]
 \centering
@@ -165,40 +154,48 @@ Trip & Extraction blanks & PCR negative controls & Positive standards \\
 1 & One per kit; PowerSoil Pro blank sequenced & Nuclease-free water & Two D6322 (DNA), assigned from labels \\
 2 & One per kit & NTC-2 & Two D6322 (DNA) \\
 3 & One per kit & PCRCtrl (index 728) & Three D6300 (whole cells) \\
-4 & One per batch; 6 of 9 sequenced & Not sequenced; one shotgun NTC & No 16S standard; one shotgun library labelled positive \\
-5 & 18 sequenced; 17 batch-linked & Six NTCs sequenced & D6300, shotgun sequenced \\
+4 & One per batch; 6 of 9 sequenced & Not sequenced; one whole genome NTC & No 16S standard; one whole genome library labelled positive \\
+5 & 18 sequenced; 17 batch-linked & Six NTCs sequenced & D6300, whole genome sequenced \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+\subsection{PMA treatment}
 
-DNA extracted from soil includes DNA from intact cells as well as extracellular DNA and DNA from dead or damaged cells \cite{carini2016relic}. Propidium monoazide (PMA) is a dye that enters only cells with damaged membranes and binds to free DNA, and prevents amplification by PCR when exposed to light. The paired-treatment dataset records 16S rRNA gene profiles from PMA-treated and untreated aliquots of a subset of Trip~5 samples, with shared preparation and exposure conditions.
+DNA extracted from soil includes DNA from intact cells as well as extracellular DNA and DNA from dead or damaged cells \cite{carini2016relic}. Propidium monoazide (PMA) is a dye that enters only cells with damaged membranes and binds to free DNA, and prevents amplification by PCR when exposed to light. The PMA dataset includes three soil samples collected from campsites during Trip~5. The source material comprised root-adjacent soil from campsite C1, and root-adjacent and surface soil from campsite C2. From each collection tube, three subsamples were suspended in phosphate-buffered saline (PBS, pH~7.4) at a soil-to-buffer ratio of 1:10 (w/v). The three samples from each collection tube are technical replicates of the treatment. Each sample was split into a treated aliquot that included 50~\textmu M PMAxx, and an untreated aliquot, giving nine treated/untreated pairs.
 
-The PMA dataset includes three soil samples collected from campsites during Trip~5. The source material comprised root-adjacent soil from campsite C1, and root-adjacent and surface soil from campsite C2. From each collection tube, three subsamples were taken and each suspended in phosphate-buffered saline (PBS, pH~7.4) at a soil-to-buffer ratio of 1:10 (w/v). The three samples from each collection tube are technical replicates of the treatment. Each sample was split into a treated aliquot that included 50~\textmu M PMAxx, and an untreated aliquot, giving nine treated/untreated pairs.
-
-Both aliquots followed the same exposure procedure: they were kept in the dark for 10~min to allow the dye to enter the cells, and then exposed to 450~nm light for 35~min at a distance of 15--20~cm from the light source, and turned every 15~min to ensure even exposure. Aliquots were stored at $-20$\degree C, and DNA was extracted from 860~\textmu L of each aliquot with the PowerSoil Pro kit.
-
-
-\subsection{Amplicon profiles and predicted functions}
-Raw amplicon reads were processed with nf-core/ampliseq (v2.14.0)
-\cite{nfcore, ampliseq}, using DADA2 \cite{dada2} for error
-correction and denoising, and SILVA (v138.2) \cite{silva} for taxonomic assignment. This resulted in 351,472 amplicon sequence variants (ASVs) in 1,271 profiles (Table~\ref{tab:reconciliation}). Twenty-four profiles are laboratory controls (18 extraction blanks and six no-template controls of Trip~5). Of the 1,247 biological profiles, 1,230 belong to 1,201 catalogued soil specimens, 29 of which have two profiles from separate library preparations, and 17 belong to reprocessed aliquots of 13 Trip~5 specimens (identifiers with the suffixes O, T, R and RE). For each of the 29 specimens (28 of Trip~3 and \texttt{T1Dr1} of Trip~2), one profile comes from the 2023--2024 preparation recorded in the library book and sequenced on NovaSeq~6000 flow cell HVJY5DRX3, and the other from the 2025 preparation sequenced on flow cell H2JLYDRX7; the deduplicated cohort retains the 2025 profile for 25 specimens and the earlier profile for four. Quality filtering excludes the 24 control profiles and ten biological profiles with fewer than 1,000 reads, including one \texttt{T1Dr1} run with 934 reads. This leaves 1,237 profiles: 1,227 from sites~1--60 and ten from the Trip~1-only locations. The 1,227 primary-site profiles represent 1,186 specimens, 1,183 under their catalogue identifier and three only through a reprocessed aliquot; the deduplicated cohort retains one profile for each of these 1,186 specimens. The released table combines two executions of the pipeline with identical settings. The first, in August 2025 under Nextflow v25.04.6, processed the libraries of Trips~1--4; the second, in March 2026 under Nextflow v25.04.2, processed the 258 libraries of Trip~5. Both used the institutional configuration profile with Singularity and the container images pinned by the pipeline release (DADA2 v1.30.0, cutadapt v4.6, FastQC v0.12.1, QIIME~2 v2024.10 \cite{qiime2}). Cutadapt removed the primers with the sequences \texttt{CCTACGGGNGGCWGCAG} and \texttt{GGACTACNVGGGTWTCTAAT}. The second sequence covers Bakt\_785R up to its last two bases, and each variant sequence ends with these two bases (GG in the orientation of the released sequences). Reads were truncated where the median quality fell below 25, provided that 75\% of the reads were retained, and reads with more than two expected errors or shorter than 50~bp after trimming were removed. Samples were denoised independently with the error model for binned NovaSeq quality scores. For Trips~1--4, QIIME~2 then removed mitochondrial and chloroplast sequences, the contaminants identified by the prevalence method of decontam \cite{decontam} against the sequenced controls at a threshold of 0.52, variants with fewer than five reads or present in a single profile, and the control profiles. The Trip~5 table is the denoised output of the pipeline with its 24 control profiles. QIIME~2 v2024.10 merged the two feature tables, the representative sequences and the taxonomy on 9 March 2026, and the merged table is the released table. The Trip~5 part of the table retains organelle sequences, candidate contaminants and variants of a single profile. Comparisons of richness between campaigns apply the Trips~1--4 filters to the Trip~5 profiles. With these filters, 61,185 of the 331,325 variants of the Trip~5 part remain, the expected number of variants at 25,000 reads of the 233 Trip~5 profiles of that depth is lower by a median of 13\% (interquartile range 10--19\%), and the ranking of the profiles is retained (Spearman correlation 0.96). The repository holds the command lines, the parameter records and the software versions of both executions, the filtering commands and the merge command.
-
-
-Gene family and pathway abundances were predicted from the 16S rRNA data with PICRUSt2 v2.4.1 \cite{picrust2}. Two executions used the Trips~1--4 ampliseq output and the Trip~5 output (330,830 ASVs). KEGG Orthology (KO) prediction used the phylogenetic independent contrasts method, edge exponent 0.5, and random seed 100. Enzyme Commission (EC) and KO abundances required 100 reads, and pathway abundances were inferred from the EC predictions.
+Both aliquots were subjected to the same processing. First, they were kept in the dark for 10~min to allow the dye to enter the cells. They were then exposed to 450~nm light for 35~min at a distance of 15--20~cm from the light source and turned every 15~min to ensure even exposure. Finally, aliquots were stored at $-20$\degree C, and DNA was extracted from 860~\textmu L of each aliquot with the PowerSoil Pro kit.
 
 \subsection{Soil chemistry and climate observations}\label{methods:xrf}
-Soil elemental composition was measured by X-ray fluorescence (XRF) using an Olympus Vanta VMR-XXX-G3-E handheld analyser (serial no.\ 841307), both in the field during Trip~5 and in the laboratory on archived soil samples from all campaigns. The field log contains 106 entries across 59 sites. For field measurements, the instrument was used in Geochem (3-Beam) mode with NORMAL settings, and 71 complete measurement sessions from 58 sites were retained, including repeated sessions at nine sites. In the laboratory, we analyzed 725 samples with the instrument in Fast Mode with the Fast Screening-He8mm setting. Instrument-reported elemental and oxide values are stored as separate variables. The field values are the concentrations stored in the result database of the instrument, exported as stored; they are mass percentages, and in each of the 71 sessions the element values and the instrument's light-element balance sum to 100.00. The laboratory values are mass percentages as well, exported from the same instrument (silicon 20.1 and iron 0.35 in a surface sand); their detection limits are given in parts per million. They support comparisons of one analyte among samples measured with the same workflow and campaign. For laboratory samples with repeated readings, the reported value is the largest positive reading in Trips~1--4 and the last reading in Trip~5, as in the source workbooks, which are distributed with the repository; a maximum exceeds a single reading on average, so laboratory values are compared within a campaign, or between Trips~1--4, and after standardisation within campaign otherwise. 
-
-
-To assess agreement between field and laboratory measurements, the comparison paired the median of repeated field sessions at each site with the corresponding Trip~5 laboratory measurements at the 58 sites measured using both methods. This comparison assesses agreement in site-level rankings, with correlations reported in Technical Validation.
-
-The mapping cross-referenced the 93 instrument reporting channels against ChEBI r247 (3 December 2025) and PubChem properties (retrieved 23 July 2026) \cite{chebi,pubchem}. The mapping identified corresponding ChEBI entries for 79 channels and PubChem entries for 91 channels. Verification covered identifier validity, names, chemical formulae, charge, and whether each variable represented an element or an oxide.
+Soil elemental composition was measured with an Olympus Vanta handheld
+X-ray fluorescence (XRF) analyser, in the field during Trip~5 and in the
+laboratory on archived samples from all campaigns. Field measurements
+(Geochem 3-Beam mode, NORMAL settings) comprise 71 complete sessions from
+58 sites, with repeated sessions at nine sites. Laboratory measurements
+(Fast Mode, Fast Screening-He8mm setting) cover 725 samples. Values are exported as stored by the instrument, with elements and oxides as separate variables. Values are mass percentages and detection limits are given in ppm. For
+laboratory samples with repeated readings, we report the maximum positive
+reading in Trips~1--4 and the last reading in Trip~5, as in the source
+workbooks (distributed with the repository). Because a maximum exceeds a
+single reading on average, laboratory values should be compared within a
+campaign (or among Trips~1--4), and standardised within campaign
+otherwise. Field--laboratory agreement was assessed at the 58 sites with
+both measurements, comparing the median of repeated field sessions with the
+Trip~5 laboratory value (Technical Validation). The 93 instrument
+reporting channels were mapped to ChEBI r247 \cite{chebi} (79 matches) and
+PubChem \cite{pubchem} (91 matches), and the mappings were checked for
+identifier validity, names, formulae, charge and element/oxide status.
 
 \label{methods:ph}
-Archived-soil pH measurements cover all five campaigns. Dried soil was sieved to below 2~mm; 1~g was mixed with 2.5~mL of 0.01~M CaCl$_2$. Each suspension was mixed for 30~min in a HulaMixer and left to stand for another 30~min at room temperature before measuring pH.
-
-The pH measurements used an accumet AB315 meter with a Fisher Scientific electrode (cat. no.~13-620-112) calibrated at the start of each session, with the electrode slope and the reading of the pH~10 buffer recorded for every session. The electrode was rinsed with Milli-Q water between measurements. Of 767 recorded measurements, 36 were quarantined because of date provenance and 19 because of quality control. The retained dataset contains 712 measurements with a recorded electrode slope between 95\% and 102\% and a pH~10 buffer reading within 0.1 units of its nominal value (Table~\ref{tab:ph_coverage}). All 156 admitted Trip~4 pH measurements used archived field replicate~2. Each admitted measurement is linked to its physical specimen and retains the identifier recorded in the laboratory workbook. In Trip~5, pH was measured on the 220 specimens that yielded an amplicon profile, so the pH coverage of that campaign follows the success of amplification (Table~\ref{tab:sample_coverage}).
+Soil pH was measured on archived samples from all five campaigns. Dried
+soil was sieved (<2~mm), and 1~g was mixed with 2.5~mL of 0.01~M CaCl$_2$
+for 30~min, then left to stand for 30~min before measurement with an
+accumet AB315 meter and a Fisher Scientific electrode (13-620-112),
+calibrated at the start of each session. Of 767 measurements, 55 were
+excluded (36 for date provenance, 19 for quality control), leaving 712
+with an electrode slope of 95--102\% and a pH~10 buffer reading within 0.1
+units of nominal (Table~\ref{tab:ph_coverage}). Each retained measurement
+is linked to its physical sample. In Trip~5, pH was measured only on the 220 samples
+that yielded an amplicon profile (Table~\ref{tab:sample_coverage}).
 
 \begin{table}[h]
 \centering
@@ -220,178 +217,148 @@ Total & 191 & 221 & 300 & 712 \\
 \end{tabular}
 \end{table}
 
+Climate data were retrieved from the Open-Meteo archive API
+\cite{openmeteo} for 66 sites (the 60 primary sites and six named
+locations). The monthly product (12,936 values; temperature, total
+precipitation, rainfall, mean relative humidity) covers January 2022 to
+January 2026, with January 2026 only partial (ends 20 January). The daily
+product (temperature, total precipitation, rainfall) covers 1 January 2022
+to 1 February 2026. Daily precipitation from NASA POWER (PRECTOTCORR) is
+also provided for sites 1--60 from 1 January 2022 to 31 December 2025
+(87,660 records).
 
-Historical climate data were retrieved from the Open-Meteo archive API \cite{openmeteo} by geographic coordinates for 66 sites, the 60 primary sites and six of the ten named locations, yielding both monthly and daily climate observations. The monthly dataset contains 12,936 values that cover temperature, total precipitation, rainfall, and mean relative humidity from January 2022 to January 2026. The daily dataset covers 1~January 2022 to 1~February 2026 and covers temperature, total precipitation, and rainfall. The monthly and daily products come from two separately configured acquisitions; the monthly acquisition ends on 20~January 2026, so January 2026 is a partial month in the monthly data.
 
-Daily precipitation data were also retrieved from NASA POWER PRECTOTCORR for sites 1--60 from 1 January 2022 to 31 December 2025, which yielded 87,660 records.
+\subsection{Amplicon profiles and predicted functions}
+Amplicon reads were processed with nf-core/ampliseq (v2.14.0) \cite{nfcore, ampliseq}, using cutadapt (v4.6) \cite{cutadapt} for primer removal, DADA2 \cite{dada2} for error correction and denoising, and SILVA (v138.2) \cite{silva} for taxonomic assignment. This resulted in 351,472 amplicon sequence variants (ASVs) in 1,271 sample profiles (Table~\ref{tab:reconciliation}), including 24 controls (18 extraction blanks and six NTCs). After removing controls and ten profiles with fewer than 1,000 reads, 1,237 profiles remained. Of these, 1,227 came from the 60 primary sites and represented 1,186 samples, while the remaining ten came from sites sampled only during Trip~1. Because some samples had multiple profiles from separate library preparations or reprocessed aliquots, we provide a deduplicated cohort retaining one profile per sample, yielding 1,186 profiles from the primary sites. Command lines, parameter records, and software versions are included in the reproducibility repository.
+
+Gene family and pathway abundances were predicted from the 16S rRNA gene data with PICRUSt2 v2.4.1 \cite{picrust2}. KEGG Orthology (KO) prediction used the phylogenetic independent contrasts method, edge exponent 0.5, and random seed 100. Enzyme Commission (EC) and KO abundances required 100 reads, and pathway abundances were inferred from the EC predictions.
 
 
-% \input{02_methods_taxonomy}
 
-\subsection{Shotgun metagenomics and genome catalogue}\label{methods:shotgun}
 
-Shotgun metagenomic sequencing complements the amplicon profiles with
+\subsection{Metagenome and genome catalogue}\label{methods:shotgun}
+
+Shotgun metagenomic sequencing complemented the amplicon profiles with
 genome assemblies and gene annotations from the same sampling campaigns.
-The read-bearing library inventory contains 551 libraries across 61 site
-codes (59 primary transect sites, comprising all primary sites except
-site~56, plus two Trip~1 named locations at sites~62 and~64): 210 from
-Trip~1, 37 from Trip~2, 128 from Trip~3, 85 from Trip~4 and 91 from
-Trip~5. Library metadata records the campaign, source site, soil
-compartment and replicate. The libraries were sequenced as 554
-paired-end runs, 221 on an Illumina NovaSeq 6000 and 333 on an Illumina
-NovaSeq X; three libraries were sequenced on both instruments. Libraries
-for 81 runs were prepared with the NEBNext Ultra II DNA Library Prep Kit
-and for 473 runs with the QIAseq FX DNA Library UDI Kit. Reads are
-$2\times151$~bp, except for the 69 Trip~4 libraries of flow cell HCV25DSXY
-($2\times101$~bp). All libraries were sequenced at the KAUST Bioscience Core Lab. 
-\todo[inline]{Laboratory (the person who prepared the shotgun libraries): supply the input DNA amount, the number of PCR cycles, fragmentation and size selection of both library kits.}
- The shotgun study is registered at ENA
-under \texttt{PRJEB125153} (secondary accession \texttt{ERP204894}).
+The study comprised 551 libraries from 61 sites: 59 primary transect sites
+(all primary sites except site~56) and two Trip~1 named locations at
+sites~62 and~64. Library metadata record campaign, site, soil compartment
+and replicate. Libraries were prepared with the NEBNext Ultra II DNA Library
+Prep Kit or the QIAseq FX DNA Library UDI Kit and sequenced as paired-end
+runs on an Illumina NovaSeq 6000 or NovaSeq X at the KAUST Bioscience Core
+Lab. Because laboratory batches were only partly shared between campaigns, the
+processing record of every library (extraction kit and batch, library kit,
+sequencing run, flow cell and lane) is released with the data.
 
-Reads were quality-filtered with fastp \cite{fastp}, v1.0.1 for 548
-libraries and v0.22.0 for library \texttt{48Dr2}, with base correction in
-overlapping regions, a minimum read length of 50~bp and removal of reads in
-which more than 40\% of the bases have a quality below 20; adapters were
-detected from the read-pair overlap. A median of 78.4 million read pairs per
-library passed the filter (79.8 million before). Quality-control reports exist for 549 libraries; analyses that use read depth as a covariate therefore omit \texttt{F45PRr3}
-(Table~\ref{tab:shotgun_cohorts}). A per-library table gives the tool
-version, parameters and read counts before and after filtering.
-
-Campaigns shared laboratory batches only partly, and the processing
-record of every library is released so that batch can be modelled
-together with campaign. In Trips~4 and~5, each extraction day processed
-specimens of a single campaign. Trips~1--3 were extracted with the
-PowerLyzer PowerSoil and PowerSoil Pro kits (and 96 Trip~3 specimens with
-the earlier MO BIO PowerSoil kit), Trips~4 and~5 with the PowerSoil Pro kit
-on the QIAcube.
-The NEBNext libraries come from Trips~1 and~3 only. The shotgun runs were
-distributed over four flow cells: NovaSeq~6000 flow cell HF3FJDSXC carried
-152 libraries of Trips~1--3, flow cell HCV25DSXY 69 libraries of Trip~4,
-NovaSeq~X flow cell 235YJ5LT4 39 libraries of Trips~1 and~4, and flow cell
-23J2WMLT4 294 libraries of Trips~1, 2, 3 and~5, including all 91 Trip~5
-libraries. The 16S profiles came from three NovaSeq~6000 flow cells:
-HVJY5DRX3 for the 2023--2024 preparation of Trips~2 and~3 (468 profiles),
-H2JLYDRX7 for the 2025 preparation of Trips~1, 2, 3 and~4 (545 profiles) and
-H7L25DRX7 for Trip~5 and its 24 controls (258 profiles). Of the 450 retained Trip~3 profiles, 425 come
-from flow cell HVJY5DRX3 and 25 from H2JLYDRX7, and all retained profiles of
-Trips~1 and~4 come from H2JLYDRX7. Campaign and flow cell therefore coincide
-for Trip~5 and largely for Trip~3 in the 16S data, and largely for Trip~4 in
-the shotgun data; Technical Validation measures the difference between the
-two preparations on specimens that were prepared twice. A per-library table gives the extraction kit, extraction
-batch (Trips~4 and~5, where each batch has its own extraction blank),
-library kit, sequencing run, flow cell and lane.
-
-Genome reconstruction combined MEGAHIT v1.2.9 assembly \cite{megahit} with single-sample and
-self-supervised SemiBin2 v2.2.1 binning \cite{semibin2}, followed by DAS Tool
-v1.1.7 refinement \cite{dastool}. MEGAHIT produced contigs of at least
-500~bp for 549 of the 551 libraries. The two other libraries are \texttt{F5Dr1}, with 616 read pairs, and \texttt{51Sr1}, whose assembly stopped for lack of memory at its first k-mer step: with
-1.63 billion read pairs after quality control, 21 times the median library,
-it received 57\% of the reads of its flow-cell lane. Its reads are part of
-the mapping products, and its composition is closest to that of libraries
-from the neighbouring eastern sites~57 and~58.
- The two SemiBin2 runs produced 16,333 and 21,616 bins of at least
-medium quality, 37,949 in total, and DAS Tool reconciled them into 14,426
-refined bins from 539 libraries. CheckM2 v1.1.0 \cite{checkm2} estimated completeness and contamination for the
-refined bins, and 12,434 refined bins reached at least 50\% completeness
-with at most 10\% contamination. The bins were dereplicated with dRep v3.6.2 \cite{drep}, using
-CheckM2 quality estimates, a minimum completeness of 50\%, a maximum
-contamination of 10\%, and a minimum genome length of 50,000~bp.
-The recorded clustering parameters specify 90\% primary ANI and
-95\% secondary ANI, with fastANI for secondary comparisons and a minimum
-alignment coverage of 0.1 using dRep's \texttt{larger} coverage mode.
-dRep retained 12,433 of the 12,434 bins (bin \texttt{25PRr2\_\_self\_SemiBin\_2\_sub} is absent from its cluster table) and grouped them into 5,438 secondary clusters, each represented by its highest-scoring genome. To establish how much of two genomes of one cluster aligns at 95\% identity, we examined the aligned fractions of the 78,051 pairs of bins placed in the same cluster. The median aligned fraction was 0.86 for the better-covered genome of a pair and 0.66 for the other; in 0.95\% of the pairs the better-covered genome aligned over less than half of its length, and in 0.08\% over less than 30\%. The clusters are operational species clusters at 95\% average nucleotide identity. The resulting catalogue contains 5,438 representative identifiers.
-DAS Tool removed contigs from 1,010 of the representatives during
-refinement (identifiers ending in \texttt{\_sub}); all downstream products
-use the refined sequences.
-The provenance table links each identifier to its source library,
-binning strategy and bin, and records quality estimates from the refined-bin
-CheckM2 report; the binning strategy is recorded for 5,394 representatives.
-The 44 other representatives come from library \texttt{48PRr1}, whose identifiers lack the strategy token; its binning log records self-supervised single-sample SemiBin2 v2.2.1 (277 bins) and its refinement log DAS Tool v1.1.7.
+Reads were quality filtered with fastp v1.0.1 \cite{fastp}, with adapter
+detection from read-pair overlap, base correction in overlapping regions, a
+minimum read length of 50~bp, and removal of reads in which more than 40\% of
+bases had a quality below 20. Tool versions, parameters and read counts
+before and after filtering are provided for each library in the repository.
 
 
-Taxonomic assignments for the refined representatives used GTDB-Tk
-v2.7.2 with GTDB release R232 \cite{gtdb}. The two native classification
-tables contain 4,847 bacterial and 591 archaeal representatives, and
-their genome identifiers match the representative catalogue exactly.
-The annotation workflow detected rRNA genes with barrnap v0.9 and tRNA genes with tRNAscan-SE
-v2.0.12 \cite{trnascan}, and assigned each representative a quality tier
-following the MIMAG standard \cite{mimag}. Of the 5,438 representatives,
-126 meet the high-quality criteria, which require more than 90\%
-completeness, less than 5\% contamination, the 23S, 16S and 5S rRNA genes
-and tRNAs for at least 18 of the 20 amino acids. Another 5,311 meet the
-strict medium-quality criteria of at least 50\% completeness and less than 10\%
-contamination, giving 5,437 strict HQ+MQ representatives deposited as ENA
-MAGs. The remaining representative, \texttt{48Dr2\_\_self\_SemiBin\_25}
-(completeness 94.22\%, contamination 10.0\%), sits at the 10\% contamination
-boundary; it is classified as below-medium under strict MIMAG criteria and
-deposited in ENA as a binned metagenome, while operational dRep analyses
-using the inclusive $\le 10\%$ contamination threshold include all 5,438
-species representatives (126 high-quality and 5,312 non-high-quality
-representatives).
+\subsubsection{Assembly and binning}
+Metagenomes were assembled individually with MEGAHIT v1.2.9 \cite{megahit}
+and contigs $\geq$ 500~bp were retained. Contigs were binned with
+SemiBin2 v2.2.1 \cite{semibin2} in single-sample and self-supervised modes,
+and the two bin sets were refined with DAS Tool v1.1.7 \cite{dastool}.
+Completeness and contamination of the refined bins were estimated with
+CheckM2 v1.1.0 \cite{checkm2}. Bins with $\geq$50\% completeness, $\leq$
+10\% contamination, and $\geq$ 50,000~bp were dereplicated with
+dRep v3.6.2 \cite{drep} using the CheckM2 estimates. Genomes were clustered
+at 90\% primary and 95\% secondary average nucleotide identity (ANI; fastANI,
+minimum alignment coverage 0.1, \texttt{larger} coverage mode), and the
+highest-scoring genome of each secondary cluster was selected as its
+representative. Clusters are treated as operational species clusters. To
+evaluate cluster cohesion, the aligned fractions of all genome pairs within
+clusters were calculated. All downstream analyses use the refined sequences.
+A provenance table links each representative genome to its source library,
+binning mode and bin, with the CheckM2 quality estimates of the refined bin.
 
-We screened the 12,434 bins for chimerism with GUNC v1.1.1 \cite{gunc}
-and the proGenomes~3 reference database \cite{progenomes3}, using the
-default clade separation score threshold of 0.45. GUNC assigns each genome
-a reference representation score, and we recorded a bin as unscored when
-this score was below 0.3.
+\subsubsection{Taxonomic assignment}
+Representative genomes were classified with GTDB-Tk v2.7.2 using GTDB
+release R232 \cite{gtdb}. Ribosomal RNA genes were detected with barrnap
+v0.9 and tRNA genes with tRNAscan-SE v2.0.12 \cite{trnascan}, and each
+representative was assigned a quality tier following the MIMAG standard
+\cite{mimag}. High quality genomes had $\geq$ 90\% completeness, $<$ 5\% contamination, 23S, 16S and 5S rRNA genes, and tRNAs for at least 18
+of the 20 amino acids. Medium quality genomes had $\geq$ 50\%
+completeness and $<$ 10\% contamination. High and medium quality representatives were deposited in the European Nucleotide Archive (ENA) as
+metagenome-assembled genomes (MAGs). Representatives that passed the dRep
+threshold ($<10\%$ contamination) but not the MIMAG criterion were
+deposited as binned metagenomes. Bins were screened for chimerism with GUNC
+v1.1.1 \cite{gunc} against the proGenomes~3 database \cite{progenomes3}, with
+the default clade separation score threshold of 0.45, and bins with a reference
+representation score below 0.3 were recorded as unscored.
 
-Two gene-calling products exist for the 5,438 representatives
-(Table~\ref{tab:products}). In the release annotation, the genes of each representative were annotated with Bakta v1.12.0
-\cite{bakta} and its full database v6.0, predicting coding sequences and
-translated proteins alongside rRNA and tRNA genes. eggNOG-mapper v2.1.13
-\cite{eggnog} searched these predicted proteins against the eggNOG v5.0.2
-database with DIAMOND v2.0.15 to assign functional annotations, KEGG
-orthologs (KOs), Pfam domains and CAZy families (counts in
-Table~\ref{tab:products}). Per-genome summaries count the predicted
-proteins, the proteins with an eggNOG assignment and the proteins with at
-least one KO, and list the genome--feature pairs that occur in the
-annotations. In the Pyrodigal protein set, Pyrodigal v3.7.1
-\cite{larralde2022pyrodigal} predicted 20,451,986 proteins on the 5,438 representative genomes, training
-its gene model on each genome (single-genome mode); the companion
-studies of community ecology and of protein families use these proteins
-\cite{ecology_companion,proteome_companion}. The trait product
-(Section~\ref{methods:microtrait}) contains 20,379,930 genes, which
-Prodigal v2.6.3 \cite{hyatt2010prodigal} predicted on the same genomes in metagenomic mode. Predicting the genes again on the refined sequences of 63
-genomes reproduced all of their 230,695 released genes.
+\subsubsection{Gene prediction and annotation}
+Genes of each representative genome were annotated with Bakta v1.12.0
+\cite{bakta} (full database v6.0), which predicted coding sequences and
+translated proteins alongside rRNA and tRNA genes. Predicted proteins were
+searched against the eggNOG v5.0.2 database with eggNOG-mapper v2.1.13
+\cite{eggnog} and DIAMOND v2.0.15 to assign functional annotations, KEGG
+orthologs (KOs), Pfam domains and CAZy families. Per-genome summaries
+count the predicted proteins, the proteins with an eggNOG assignment, and the
+proteins with at least one KO.
 
-The Pyrodigal protein set (single-genome mode, 20,451,986 genes) and the trait product (Prodigal v2.6.3 in metagenomic mode, 20,379,930 genes) were predicted on the same genomes. We repeated both predictions on the 5,438 genomes. Metagenomic-mode prediction gave 20,379,858 genes, 72 fewer than the trait product, all in 33 refined genomes whose contigs without genes are absent from the protein files. The 72,056 additional genes of the Pyrodigal protein set are therefore the net difference between the two prediction modes on the same sequences. Of the Pyrodigal genes, 18,831,745 have the same coordinates in both modes and 1,287,130 the same stop codon with a different start; 333,111 genes are predicted only in single-genome mode and 260,983 only in metagenomic mode. Single-genome mode predicted more genes in 3,335 genomes and fewer in 1,999. The difference grew with fragmentation (median 3 additional genes in genomes with fewer than 100 contigs, 24 in genomes with 1,000 contigs or more) and was larger in archaea (median 12) than in bacteria (median 5). The Pyrodigal genes were also compared with the 753,305,533 proteins predicted on the whole assemblies: 18,831,742 have the same coordinates and sequence on the source contig.
+A second gene set was generated with Pyrodigal v3.7.1
+\cite{larralde2022pyrodigal} in single-genome mode, training the gene model
+on each genome. The companion studies of community ecology and protein
+families use this protein set \cite{ecology_companion,proteome_companion}.
+The trait product (Section~\ref{methods:microtrait}) uses genes predicted
+with Prodigal v2.6.3 \cite{hyatt2010prodigal} in metagenomic mode on the same
+genomes. To assess the effect of prediction mode, both predictions were
+repeated on all representative genomes and compared by gene coordinates and
+stop codon. Pyrodigal genes were also compared with proteins predicted
+on the whole assemblies.
 
-A gene-level crosswalk relates the Pyrodigal protein set to the release annotation. Bakta renames contigs and records the original identifier of each, which allows every Pyrodigal gene to be placed on the annotated contigs. Of the 20,451,986 Pyrodigal genes, 16,655,771 (81.4\%) have the same contig, strand, start and end as a Bakta coding sequence, and 1,532,171 (7.5\%) have the same strand and stop codon position with a different start; these 18,187,942 genes inherit the Bakta and eggNOG annotation of their counterpart. A further 365,154 genes (1.8\%) overlap a Bakta coding sequence over at least half of their length without sharing a stop, and 1,898,890 (9.3\%) have no counterpart. The genes without a counterpart are shorter than the matched ones (mean 624 nucleotides, against 993 for exactly matched genes with an eggNOG record). Genes of both classes carry no annotation in the release product. Conversely, 997,690 of the 19,185,632 Bakta coding sequences have no Pyrodigal counterpart. The 19,186,792 proteins of the release annotation comprise these coding sequences and 1,160 small open reading frames that Bakta reports as a separate feature type; the crosswalk covers the coding sequences. The differences arise because the two products were predicted separately on the same representative genomes, by Pyrodigal in single-genome mode and by the gene prediction of Bakta. The crosswalk table lists, for every Pyrodigal gene, its match class and, where matched, the Bakta locus tag, product, eggNOG orthologous group, COG category, KEGG orthologue and Pfam domains, so that each gene carries the reason for its annotation status.
+A gene-level crosswalk relates the Pyrodigal genes to the Bakta annotation.
+Bakta renames contigs and records the original identifiers, which allowed
+every Pyrodigal gene to be placed on the annotated contigs. Each gene was
+assigned to one of four classes: same contig, strand, start and end as a
+Bakta coding sequence; same strand and stop codon but a different start;
+overlap of at least half of its length with a Bakta coding sequence without a
+shared stop; and no counterpart. Genes in the first two classes inherit the
+Bakta and eggNOG annotation of their counterpart. The crosswalk table lists,
+for every Pyrodigal gene, its match class and, where matched, the Bakta locus
+tag, product, eggNOG orthologous group, COG category, KEGG ortholog and Pfam
+domains.
 
-Two read-mapping products record the abundance and detection of the
-representatives across the shotgun libraries. For the depth and breadth
-product, we mapped the reads of all 551
-libraries to a single reference that contains every contig of the 5,438
-representatives. Each contig identifier was prefixed with its genome
-identifier, so that contigs with the same assembler-assigned name in
-different genomes remain distinct. Bowtie2 v2.5.1 \cite{bowtie2} aligned
-the first 200 million read pairs of each library in
-\texttt{--very-sensitive} mode and retained aligned reads only; SAMtools
-v1.16.1 \cite{samtools} sorted the alignments. CoverM v0.6.1
-\cite{coverm} in genome mode counted reads aligned with at least 95\%
-identity and reported, for every genome, the mean depth, the covered
-fraction, the trimmed mean depth, the number of mapped reads and the
-genome length. For the relative-abundance product, CoverM v0.7.0 in genome mode
-aligned all read pairs of each library with minimap2 v2.30
-\cite{li2018minimap2} and reported the share of reads assigned to each genome
-and the unmapped share (settings in Section~\ref{methods:coverm_comparison}).
-This product defines the shotgun cohorts.
+\subsubsection{Genome-resolved trait annotation}\label{methods:microtrait}
+Functional traits of all 5,438 representative genomes were inferred with
+microTrait \cite{karaoz2022microtrait}. Genes were predicted with Prodigal v2.6.3 in
+metagenomic mode, so the trait dataset has its own gene calls and
+identifiers. Profile searches used the pinned microTrait models and the
+selected dbCAN V14 glycoside-hydrolase models, with the published profile
+thresholds and logical trait rules. Growth rate and optimum temperature were
+predicted for each genome with gRodon \cite{weissman2021grodon}, and applicability flags were recorded
+for each prediction. Trait values were calculated as the number of satisfied
+rules within a category, with binary categories capped at one.
 
-Exact specimen joins and post-QC read-depth availability define these
-nested subsets (Table~\ref{tab:shotgun_cohorts}), while per-library
-admission flags and excluded sample identifiers are recorded in the
-packaged cohort accounting table.
+\subsubsection{Read mapping}
+Two read-mapping datasets record the abundance and detection of the
+representatives across libraries (Table~\ref{tab:shotgun_cohorts}). Depth and breadth dataset was
+generated by mapping the reads of all 551 libraries to a single reference
+containing every contig of the representative genomes. Bowtie2 v2.5.1 \cite{bowtie2} aligned the
+first 200 million read pairs of each library in \texttt{--very-sensitive}
+mode retaining aligned reads only, and SAMtools v1.16.1 \cite{samtools}
+sorted the alignments. CoverM v0.6.1 \cite{coverm} in genome mode counted
+reads aligned with at least 95\% identity and reported, the
+mean depth, covered fraction, trimmed mean depth, number of mapped reads and
+genome length for each genome. Relative-abundance dataset was generated with CoverM
+v0.7.0 in genome mode, which aligned all read pairs of each library with
+minimap2 v2.30 \cite{li2018minimap2} and reported the share of reads
+assigned to each genome and the unmapped share with default settings (no minimum identity; genomes below 10\% covered fraction reported as absent).
 
 \begin{table}[h]
 \centering
-\caption{Nested shotgun metagenomic cohorts derived from the 551 study libraries. Product key: A, depth and breadth product (Bowtie2 and CoverM v0.6.1); B, relative-abundance product (CoverM v0.7.0).}
+\caption{Nested metagenomic cohorts derived from the 551 study libraries. Product key: A, depth and breadth product (Bowtie2 and CoverM v0.6.1); B, relative-abundance product (CoverM v0.7.0).}
 \label{tab:shotgun_cohorts}
 \small
 \begin{tabular}{p{0.24\textwidth} p{0.08\textwidth} p{0.42\textwidth} p{0.11\textwidth}}
 \toprule
 \textbf{Cohort} & \textbf{Count} & \textbf{Defining exclusion or intersection} & \textbf{Product} \\
 \midrule
-All study libraries & 551 & Read-bearing libraries across all five campaigns & A \\
+All study libraries & 551 & Libraries across all five campaigns & A \\
 Non-zero mapped & 550 & Excludes library with zero mapped reads (\texttt{F5Dr1}) & B \\
 Core-transect & 546 & Excludes four Trip~1 named-site libraries (\texttt{62PRr2}, \texttt{64Dr3}, \texttt{64PRr2}, \texttt{64Sr2}); spans 59 primary sites & B \\
 Core post-QC depth & 545 & Excludes core library lacking post-QC read-depth metadata (\texttt{F45PRr3}) & B \\
@@ -406,51 +373,6 @@ Matched post-QC depth & 441 & Intersects 442 matched cohort with complete post-Q
 
 \input{03_knowledge_representation.tex}
 
-% \subsection{Schema validation}
-
-% We checked RDF structure using Shape
-% Expressions (ShEx) \cite{shex}. ShEx provides a formal structural
-% schema language that validates the presence, cardinality, and datatype
-% of RDF properties. We defined specific ShEx shapes for all core entity
-% types in the knowledge graph. These entity types include sampling
-% sites, soil samples, DNA extracts, sequencing datasets, measurements,
-% quality control records, laboratory control materials, control roles,
-% laboratory batches, control sequence occurrences, archived-soil pH
-% processes, values and sessions, and taxonomy mappings.
-
-% We integrated this schema validation into our deployment workflow
-% using a Shape Map. The Shape Map functions as a binding directive,
-% explicitly linking node selectors (e.g., all instances of the sampling
-% site class) to their respective ShEx shape definitions. The workflow
-% tests each newly generated segment of instance data against the
-% schema. It terminates the deployment if it detects missing mandatory
-% properties (e.g., GPS coordinates for a sampling site) or invalid
-% datatypes. Each passing test establishes conformance to the assigned shape's
-% specified constraints.
-% We implemented this validation using the Apache Jena ShEx library (v4.10.0) invoked from custom Groovy scripts.
-% The multi-gigabyte taxonomy ABox is excluded from this memory-bounded
-% ShEx run; the exact generated file is instead parsed in full with an
-% independent Turtle parser and checked by a streaming validator over
-% every classification process--dataset--quality--value relationship.
-
-% \subsection{Logical consistency (OWL reasoning)}
-
-% We ran ELK v0.4.3 \cite{elk} through OWL API v4.5.26, loading
-% the tractable modules into a merged ontology. This operational check
-% processes the constructs supported by ELK. The modules also contain
-% universal restrictions, inverse properties and other constructs
-% outside that support. An explicit OWL profile report and checked
-% projection are required to establish the logical scope of the result.
-% The run excludes the multi-gigabyte taxonomy ABox and large
-% reference modules. We report the checked subset and the return value
-% separately from structural validation in Technical Validation.
-
-\subsection{Genome-resolved trait annotation}
-\label{methods:microtrait}
-
-We profiled all 5,438 representative genomes with microTrait \cite{karaoz2022microtrait}, using their checksum-verified nucleotide sequences. This trait product uses its own Prodigal v2.6.3 gene calls in metagenomic mode and its own gene identifiers. Profile searches used the pinned microTrait models and the selected dbCAN V14 glycoside-hydrolase models, with the published profile thresholds and logical trait rules. The package records the exact microTrait and gRodon source revisions, database assets, software environment and execution parameters.
-
-The outputs comprise model-hit and rule matrices, trait matrices at three levels of aggregation, and per-genome growth and optimum-temperature predictions with applicability flags. Trait values count satisfied rules within a category, with binary categories capped at one. Predicted growth and temperature values describe model-derived genomic properties; their interpretation retains genome completeness, fragmentation and archaeal applicability information. Of 1,831 model identifiers required by the rules, 1,829 were assayed. The release lacked the \texttt{aphA} and \texttt{phoN} models. For the phosphatase rule combining these models with \texttt{phoA} and \texttt{phoD}, the interpretation-safe table records a positive call when either assayed model supports it and otherwise records an unassessed value. The unmodified software output is retained alongside this coverage-aware table.
 
 \subsection{Reproducible workflow}
 A Nextflow \cite{di2017nextflow} workflow generates the knowledge graph modules, runs the validation checks, and computes the statistics reported in this manuscript. Configuration profiles are available for running the workflow locally or on a computing cluster. Sample processing (Section~\ref{methods}) was run separately with its own parameters and software environments.

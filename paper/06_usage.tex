@@ -2,147 +2,156 @@
 
 \section{Usage notes}\label{usage}
 
-The portal at \url{https://rubalkhali.science/} provides site pages and
-a SPARQL editor. The endpoint
-\url{https://rubalkhali.science/sparql} accepts SPARQL~1.1 queries.
-For a local, low-memory example, load the base, site and XRF modules
-listed in Table~\ref{tab:modules} and execute the Site~10 query in
-Listing~\ref{lst:sparql_xrf}. Compare its 46 returned observations with
-the distributed expected identifiers and values. Taxonomic queries also
-require the taxonomy module and its mapping dependencies. The named-run
-example retrieves the complete genus profile for \texttt{ERR16061083};
-all-run exports require a locally loaded snapshot and a long-running join.
-The reproduction instructions accompanying the data provide retrieval,
-checksum, environment and execution details (Section~\ref{records}).
+The portal at \url{https://rubalkhali.science/} provides site pages and a
+SPARQL editor, and the endpoint \url{https://rubalkhali.science/sparql}
+accepts SPARQL~1.1 queries. For a small local example, load the base, site
+and XRF modules (Table~\ref{tab:modules}) and run the site~10 query in
+Listing~\ref{lst:sparql_xrf}. It should return the 46 observations listed
+in the distributed expected results. Taxonomic queries also require the
+taxonomy module and its mapping dependencies. The example query for run
+\texttt{ERR16061083} retrieves its complete genus profile, whereas exporting
+profiles for all runs requires a local copy of the graph and a long-running
+join. Instructions for retrieval, checksum verification, environment setup
+and execution accompany the data (Section~\ref{records}).
 
-\subsection{A worked example: from one specimen to an annotated gene}
+\subsection{A worked example: from one sample to an annotated gene}
 
-Specimen \texttt{10Dr2} is the second shallow-subsurface tube collected at site~10 in Trip~1 (graph identifier \texttt{RAK\_6000083}). Table~\ref{tab:worked_example} follows it from the tube to one annotated gene of the most abundant genome in its metagenome. The script \texttt{examples/worked\_example/worked\_example\_10Dr2.py} of the data-processing repository produces every value in the table from released files only: the specimen catalogue, amplicon accession and diversity tables, cohort and mapping tables, and pH table of the repository, the library, genome, coverage and annotation tables of the genome deposit, and the per-gene table of the gene crosswalk. The script joins on the specimen identifier and, from the abundance profile onwards, on the genome and gene identifiers. It uses the Python standard library only. We ran it in a new virtual environment without packages on a compute node with no network access, after checking the deposit files against their checksums, and its output matched the expected output distributed with it. The script also checks three cases that a join must handle: specimen \texttt{F15PRr1} has two amplicon profiles from separate preparations, extraction blank \texttt{EB1} belongs to no cohort, and replicates \texttt{10Dr1} and \texttt{10Dr3} have no admitted pH value, which the script reports as missing for each tube. The specimen belongs to the deduplicated amplicon cohort and to the core-transect shotgun cohort, and therefore to the 442 specimens with both assays.
+Sample \texttt{10Dr2} is the second shallow-subsurface tube collected at
+site~10 in Trip~1 (graph identifier \texttt{RAK\_6000083}).
+Table~\ref{tab:worked_example} follows it from the tube to an annotated
+gene of the most abundant genome in its metagenome. The script
+\texttt{examples/worked\_example/worked\_example\_10Dr2.py} in the
+data-processing repository generates every value in the table from the
+released files alone. It joins the sample catalogue, the amplicon, cohort,
+mapping and pH tables, the library, genome, coverage and annotation tables
+of the genome deposit, and the gene crosswalk, first on the sample
+identifier and then on genome and gene identifiers. The script uses only
+the Python standard library. Run on a clean environment without network
+access after checksum verification of the deposit, it reproduced the
+distributed expected output. It also handles three cases that a join must
+treat correctly: sample \texttt{F15PRr1} has two amplicon profiles from
+separate preparations, extraction blank \texttt{EB1} belongs to no cohort,
+and replicates \texttt{10Dr1} and \texttt{10Dr3} have no admitted pH value
+and are reported as missing. Sample \texttt{10Dr2} belongs to both the
+deduplicated amplicon cohort and the core-transect metagenomic cohort, and
+is therefore one of the 442 samples with both assays.
 
 \begin{table}[!htbp]
 \centering
-\caption{Records linked to specimen \texttt{10Dr2}, from the tube to an annotated gene. Abundances are given for both genome-abundance products (Section~\ref{methods:coverm_comparison}).}
+\caption{Records linked to sample \texttt{10Dr2}, from the tube to an annotated gene. Abundances are given for both genome-abundance datasets (Section~\ref{methods:coverm_comparison}).}
 \label{tab:worked_example}
 \small
 \begin{tabular}{p{0.24\textwidth} p{0.68\textwidth}}
 \toprule
 Record & Value \\
 \midrule
-Specimen & Site~10, Trip~1, shallow subsurface soil, field replicate~2; BioSample \texttt{ERS28393005}; DNeasy PowerSoil Pro extract \\
+Sample & Site~10, Trip~1, shallow subsurface soil, field replicate~2; BioSample \texttt{ERS28393005}; DNeasy PowerSoil Pro extract \\
 Amplicon profile & Run \texttt{ERR16062320}; profile \texttt{e0325\_10Dr2}; 503,679 reads; Shannon diversity 6.66 \\
-Shotgun library & Run \texttt{ERR17796560} (NovaSeq~X, QIAseq FX); 164.5 million reads after quality control; assembly \texttt{ERZ30552869} \\
-Abundance profile & 36.0\% of reads assigned to 682 of the 5,438 representative genomes (relative-abundance product); 22.7\% of reads aligned with at least 95\% identity and 347 genomes at least 10\% covered (depth and breadth product) \\
+Metagenomic library & Run \texttt{ERR17796560} (NovaSeq~X, QIAseq FX); 164.5 million reads after quality control; assembly \texttt{ERZ30552869} \\
+Abundance profile & 36.0\% of reads assigned to 682 of the 5,438 representative genomes (relative-abundance dataset); 22.7\% of reads aligned with at least 95\% identity and 347 genomes at least 10\% covered (depth and breadth dataset) \\
 Most abundant genome & \texttt{10Dr2\_\_single\_SemiBin\_6}, assembled from this library: 1.9\% of reads, mean depth 87, 99.9\% of the genome covered; Micromonosporaceae, no named genus; completeness 97.1\%, contamination 3.4\%; passes the chimerism screen; \texttt{GCA\_990080536}; 1,577 distinct KOs \\
 Gene & \texttt{10Dr2\_296453\_13}, contig \texttt{10Dr2\_296453}, positions 13,525--14,157, forward strand; same coordinates as Bakta coding sequence \texttt{OPDCOJ\_03486} \\
-Annotation & Carbonic anhydrase; eggNOG \texttt{COG0288}, COG category P; KEGG orthologue K01673 \\
+Annotation & Carbonic anhydrase; eggNOG \texttt{COG0288}, COG category P; KEGG ortholog K01673 \\
 Soil pH & 7.70 in CaCl$_2$ (electrode slope 96.1\%) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The third most abundant genome in this library, \texttt{V4Sr1\_\_single\_SemiBin\_4\_sub}, was assembled from a Trip~5 surface specimen and represents its species cluster in the catalogue; the abundance of a genome in a library is therefore independent of the specimen from which the genome was assembled.
 
 \subsection{Choosing observations for reuse}
 
-Use specimen, collection-visit and assay identifiers when joining
-observations. The primary repeated-campaign frame comprises sites
-1--60; the source identifiers 61--64 refer to four named catalogue
-locations sampled in Trip~1. Coordinate matching established these
-aliases, which account for 36 source specimens. Several feature
-profiles share a source specimen identifier. Analyses should group
-these profiles by their documented specimen and processing relationships.
+Join observations on sample, collection-visit and assay identifiers. The
+repeatedly sampled sites are sites~1--60. Source identifiers 61--64 refer to
+four named locations sampled only in Trip~1, which were matched to the
+catalogue by coordinates and account for 36 source samples. Some samples
+have more than one profile, and analyses should group these profiles by the
+documented sample and processing relationships.
 
-The cohort and product manifest records the libraries of each cohort
-(Table~\ref{tab:shotgun_cohorts}) and the profiles of each amplicon subset
-(Table~\ref{tab:reconciliation}), so that a companion analysis can be repeated
-on the same specimens (Table~\ref{tab:companions}). New analyses of gene
-content should use the release annotation and the GTDB R232 taxonomy. The
-gene crosswalk transfers the release annotation to 88.9\% of the genes of the
-Pyrodigal protein set and marks the remainder as unmatched, which connects
-results obtained on either gene set. Earlier analytical products are needed
-only to repeat earlier companion analyses (Section~\ref{records:legacy}).
-
-\todo[inline]{Analysis (with the ecology lead): the comparison of amplicon and genome-resolved profiles on the 442 specimens with both assays, proposed by a reviewer as a method benchmark, was not done here because it overlaps with the ecology paper. Decide where it belongs.}
+The cohort and dataset manifest records the libraries of each metagenomic
+cohort (Table~\ref{tab:shotgun_cohorts}) and the profiles of each amplicon
+subset (Table~\ref{tab:reconciliation}), so that each companion analysis can
+be repeated on the same samples (Table~\ref{tab:companions}). New analyses
+of gene content should use the Bakta and eggNOG annotation and the GTDB
+R232 taxonomy. The gene crosswalk transfers this annotation to 88.9\% of the
+genes of the Pyrodigal protein set and marks the remainder as unmatched, so
+results obtained with either gene set can be related. The earlier
+analytical datasets are needed only to repeat earlier companion analyses
+(Section~\ref{records:legacy}).
 
 The genome catalogue is inclusive, and its quality and chimerism tables
-allow three selections. The 5,438 representatives form the
-most complete reference for read recruitment and abundance profiling. The reads recruited by a flagged
-representative can originate from more than one organism. The 4,319 representatives that pass the chimerism screen suit
-analyses of gene content across genomes, in which a genome assembled from
-more than one organism would create false co-occurrences. The 2,003
-representatives that pass the screen and have at least 90\% completeness
-and less than 5\% contamination suit analyses that interpret the absence of
-a gene; excluding the probable laboratory contaminant leaves 2,002. These
-genomes are incomplete assemblies, and a gene absent from one of them can
-lie in an unassembled region. The 126 representatives of the
-high-quality tier of MIMAG are defined by completeness, contamination and
-the rRNA and tRNA genes, independently of the chimerism screen: 103 of them
-pass it, five are flagged and 18 unscored. Results obtained on the
-inclusive catalogue should be repeated on the passing subset. The
-companion analysis of protein families shows the size of this effect
-\cite{proteome_companion}. Its first test, a screen within taxonomic
-families, returned 10,489 families associated with habitat, and 6,837 of
-them (65\%) were returned again for the same habitat variable and direction
-when the flagged and unscored genomes were excluded.
-\todo[inline]{Robert and the lead of the protein-family paper: the earlier sentence on the 1,295 candidate habitat markers was removed because its count (1,030 returned on the passing subset) did not reproduce. The protein-family revision proposes: ``The companion study reports 1,295 families that both this screen and a second, tree-based test support, 867 of which a third, permutation-based test also supports. Of the 1,295, 994 (77\%) were returned again by the screen for the same habitat variable when the flagged and unscored genomes were excluded.'' Insert it once that paper has fixed these numbers; they are not produced by the package of this article.}
+support three selections. All 5,438 representatives form the most complete
+reference for read recruitment and abundance profiling, although reads
+recruited by a flagged representative may come from more than one
+organism. The 4,319 representatives that pass the chimerism screen are
+suited to comparisons of gene content across genomes, where a genome
+assembled from more than one organism would create false co-occurrences.
+The 2,003 representatives that pass the screen and have at least 90\%
+completeness and less than 5\% contamination (2,002 after excluding the
+probable laboratory contaminant) are suited to analyses that interpret the
+absence of a gene. Even these genomes are incomplete, and a missing gene may
+lie in an unassembled region. The 126 MIMAG high-quality representatives are
+defined independently of the chimerism screen: 103 pass it, five are
+flagged and 18 are unscored. Results obtained on the full catalogue should
+be repeated on the passing subset. In the companion analysis of protein
+families \cite{proteome_companion}, a screen within taxonomic families
+returned 10,489 families associated with habitat, of which 6,837 (65\%) were
+recovered for the same habitat variable and direction when flagged and
+unscored genomes were excluded.
 
+For genome abundance, the relative-abundance dataset is the default and is
+used by the companion studies of community ecology and protein families.
+The companion studies of viruses and of hydrogen uptake computed their own
+mappings for their detection rules (Table~\ref{tab:companions}). The depth
+and breadth dataset adds per-genome coverage breadth for setting detection
+thresholds. The two datasets rank libraries consistently and agree on the
+abundance of genomes they both detect, but they differ in the number of
+low-coverage genomes detected (Section~\ref{methods:coverm_comparison}), so
+a single analysis should use only one of them. Viral and plasmid sequences
+recovered from the same assemblies are described in the companion study of
+viruses and their hosts \cite{virome_companion}.
 
-For genome abundance, the relative-abundance product is the default and the
-one used by the companion studies of community ecology and of protein
-families; the companion studies of viruses and of hydrogen uptake computed
-their own mappings for their own detection rules
-(Table~\ref{tab:companions}). The depth and breadth profiles add per-genome coverage breadth for
-detection thresholds. The two products were computed with different mappers
-and thresholds; they rank libraries consistently and agree on the abundance of genomes
-that both detect, name the same most abundant genome in 324 of 550
-libraries, and detect different numbers of low-coverage genomes
-(Section~\ref{methods:coverm_comparison}). One analysis should therefore
-use one of them. The catalogues of viral and plasmid
-sequences recovered from the same assemblies are described in the companion
-study of viruses and their hosts \cite{virome_companion}.
-
-The control registry distinguishes assay, processing stage,
-extraction group and identity evidence. The Trip~5 candidate screen
-uses 17 extraction blanks linked to 217 biological profiles and
-identifies 351 ASVs. The canonical feature table retains these ASVs;
-the companion sensitivity analysis applies their removal to the linked
-profiles. Trip~4 has six separately denoised extraction blanks and
-three batches with unsequenced blanks, leaving complete or partial
-coverage gaps at 28 sites. Concentration measurements exist in the
-source records; any concentration-based screen requires
-links between specimens, extractions and concentration measurements. Three
-of the seven 16S positive standards recovered every expected genus
+The control registry records the assay, processing stage, extraction group
+and identity evidence of each control. The Trip~5 contaminant screen used 17
+extraction blanks linked to 217 biological profiles and identified 351
+candidate ASVs. These ASVs are retained in the feature table, and the
+companion sensitivity analysis removes them from the linked profiles. In
+Trip~4, six extraction blanks were sequenced and denoised separately, and
+three batches have unsequenced blanks, leaving complete or partial gaps in
+blank coverage at 28 sites. DNA concentrations are available in the source
+records, but a concentration-based contaminant screen would require linking
+samples, extractions and concentration measurements. Three of the seven 16S
+positive standards recovered every expected genus
 (Table~\ref{tab:control_outcomes}); Trips~4 and~5 have no 16S standard, and
-the Trip~5 shotgun standard contained \emph{E.~coli} only.
+the Trip~5 metagenomic standard recovered essentially only \emph{E.~coli}.
 
-Archived-soil pH describes specimens measured in CaCl$_2$ under the
-admission rules of Section~\ref{methods:ph}. Coverage varies by
-campaign and compartment. In Trips~1--3 and~5, pH and sequence data of the same tube exist for
-many specimens, and 212 specimens have an amplicon profile, a shotgun
-library and a pH value. All Trip~4 pH assays used archived field
-replicate~2, and the Trip~4 profiles and libraries come from the other
-replicates; Trip~4 pH is therefore compared with community profiles at the
-level of campaign, site and compartment. The pH table gives the confirmed
-specimen of every measurement.
+Soil pH was measured on archived samples in CaCl$_2$ and admitted according
+to the criteria in Section~\ref{methods:ph}, and its coverage varies by
+campaign and compartment. In Trips~1--3 and~5, pH and sequence data are
+available from the same tube for many samples, and 212 samples have an
+amplicon profile, a metagenomic library and a pH value. All Trip~4 pH
+measurements used field replicate~2, whereas the Trip~4 profiles and
+libraries come from other replicates, so Trip~4 pH should be related to
+community data at the level of campaign, site and compartment. The pH table
+gives the confirmed sample of every measurement.
 
+Field and laboratory XRF values were acquired separately and are mass
+percentages reported by the instrument (Section~\ref{methods:xrf}). They
+support comparisons of one analyte among samples measured with the same
+workflow. Field and laboratory values of the same analyte agree only weakly
+in rank (Table~\ref{tab:xrf_agreement}), and calibration between workflows
+would require paired aliquots and reference materials. Field readings at
+site~4 include different substrates, so a site-level summary there combines
+local heterogeneity with instrument repeatability.
 
-Field and laboratory XRF observations have separate acquisition
-provenance, and their values are mass percentages reported by the instrument (Section~\ref{methods:xrf}). They support comparisons of one analyte
-among samples of the same workflow. Field and laboratory values of the
-same analyte agree weakly in rank (Table~\ref{tab:xrf_agreement}).
-Cross-workflow calibration requires documented units, paired aliquots and
-reference materials. Site~4 field readings include different substrates, so a
-site-level summary combines that local heterogeneity with instrument
-repeatability.
+The PMA table contains three site--compartment groups at two campsites.
+Each group derives from one collection tube, from which three separate
+slurries provided treated and untreated pairs. Paired summaries retain this
+structure and compare dye treatment under matched dark and light exposure.
 
-The PMA table contains three site-compartment groups at two campsites.
-Each group has one parent collection tube, from which three separate
-slurries supplied treated/untreated pairs. Descriptive paired summaries
-retain this preparation structure and compare dye treatment under
-matched dark and light exposure.
-
-
-Further RDF examples for sampling, laboratory protocols, taxonomic abundance, XRF measurements, the sequencing workflow and read-quality metrics, together with the namespace prefixes, are given in Section~\ref{methods:graph_examples}.
+Further RDF examples for sampling, laboratory protocols, taxonomic
+abundance, XRF measurements, the sequencing workflow and read-quality
+metrics, together with the namespace prefixes, are given in
+Section~\ref{methods:graph_examples}.
 
 \subsection{Limitations}
 
@@ -151,9 +160,7 @@ the collection depth of surface specimens, the individual depths of
 subsurface specimens and the distance from roots were not recorded. The
 laboratory records hold no written rule for the choice of specimens for
 shotgun sequencing, and neither the input DNA amount nor the number of PCR
-cycles of the shotgun libraries. The binning strategy of 44 representatives
-of library \texttt{48PRr1}, the container digest and parameter file of the
-amplicon runs, and the unit of the XRF values were not kept. Sample size,
+cycles of the shotgun libraries. Sample size,
 organic carbon, water content and texture were not measured. Libraries
 \texttt{F45PRr3} and \texttt{F5Dr1} have no quality-control report, and
 libraries \texttt{F5Dr1} and \texttt{51Sr1} have no assembly in the
@@ -162,14 +169,16 @@ sequenced, and blank \texttt{EB18} has no recorded extraction batch. The
 profiled specimens are not a random sample of the collected specimens. Viral and plasmid sequences are not part of this resource.
 
 \subsection{Retrieving measurements and community profiles}
-Listing~\ref{lst:sparql_xrf} retrieves XRF measurements for a specific site, requiring traversal of
-the measurement process, quality, and value entities.
 
-\begin{lstlisting}[caption={SPARQL query to retrieve field XRF
-    measurements for Site 10. The query starts from the field-XRF
-    measuring processes whose target is the site and walks to the
-    individual analyte values. The property \texttt{rak:2000012} holds
-    the instrument-reported value of each analyte.},
+Listing~\ref{lst:sparql_xrf} retrieves the field XRF measurements of one
+site by following each measurement process to its values and the qualities
+they quantify.
+
+\begin{lstlisting}[caption={SPARQL query retrieving the field XRF
+    measurements of site~10. The query starts from the field XRF
+    measurement processes that target the site and follows them to the
+    individual analyte values. The property \texttt{rak:2000012} holds the
+    instrument-reported value of each analyte.},
   label={lst:sparql_xrf}, basicstyle=\ttfamily\scriptsize,
   frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
@@ -194,21 +203,16 @@ WHERE {
 ORDER BY ?processLabel ?analyte
 \end{lstlisting}
 
-The query selects field-XRF processes targeting Site~10, then
-retrieves each output and its analyte quality. It returns one row
-per process/analyte combination, excluding the aggregate Light
-Elements channel. The instrument-reported values have undocumented units.
+The query returns one row per process and analyte, excluding the aggregate
+light-element channel. For site~10 it returned 46 rows, 24 from measurement
+session 5847 and 22 from session 5848, matching the expected observations
+derived from the source data.
 
-The query returned 46 analyte-value rows for Site~10: 24 from Test~5847
-and 22 from Test~5848. Validation compares the returned identifiers and
-values with the expected observations from the site and XRF data.
+Listing~\ref{lst:sparql_taxon} retrieves the complete genus profile of run
+\texttt{ERR16061083} by joining the bioinformatic workflow, the FASTQ
+dataset and the taxon observations.
 
-Listing~\ref{lst:sparql_taxon} retrieves the complete genus profile for
-run \texttt{ERR16061083},
-joining across bioinformatic workflows, FASTQ datasets, and taxon
-observations.
-
-\begin{lstlisting}[caption={Complete genus-level profile for run ERR16061083, ordered by descending read count and lineage.},label={lst:sparql_taxon},basicstyle=\ttfamily\scriptsize,frame=single]
+\begin{lstlisting}[caption={Complete genus-level profile of run ERR16061083, ordered by descending read count and lineage.},label={lst:sparql_taxon},basicstyle=\ttfamily\scriptsize,frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
 PREFIX sio: <http://semanticscience.org/resource/SIO_>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -242,17 +246,19 @@ WHERE {
 ORDER BY ?runLabel DESC(xsd:double(?count)) ?lineage ?proc
 \end{lstlisting}
 
-The query binds both count and relative-abundance values to the same
-workflow, source FASTQ dataset, taxon and classifier lineage. Dataset
-labels encode rank through the suffix \texttt{(Genus)}.
-The query uses that emitted convention explicitly and returns all
-48 observations for the named run. The source-derived expected table
-contains the complete profile, including each classifier lineage.
-The all-run query retrieves profiles from a locally loaded snapshot. That unrestricted export
-is a long-running operation. The environmental example additionally binds
-field temperature and specimen collection to the same site visit.
+The query requires the read count and the relative abundance to share the
+same workflow, FASTQ dataset, taxon and classifier lineage. The taxonomic
+rank is encoded in the dataset label by the suffix \texttt{(Genus)}, which
+the query uses as a filter. It returns all 48 observations of the run,
+matching the expected profile derived from the source data. Running the
+same query without the run restriction exports the profiles of all runs,
+but this requires a local copy of the graph and takes a long time.
 
-\begin{lstlisting}[caption={SPARQL query to retrieve Pseudomonas relative abundance at sites with high temperature.}, label={lst:sparql_env_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
+Listing~\ref{lst:sparql_env_tax} combines environmental and taxonomic data
+by linking the field temperature and the sample collection to the same
+site visit.
+
+\begin{lstlisting}[caption={SPARQL query retrieving the relative abundance of \emph{Pseudomonas} in samples collected during site visits with a field temperature above 35\,\degree C.}, label={lst:sparql_env_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
 PREFIX sio: <http://semanticscience.org/resource/SIO_>
 PREFIX pato: <http://purl.obolibrary.org/obo/PATO_>
@@ -289,84 +295,89 @@ WHERE {
 ORDER BY ?visit ?sample ?fastq ?tempVal ?lineage
 \end{lstlisting}
 
-Each result retains the collection visit, specimen, sequence dataset,
-temperature observation and genus lineage. A site's visits are joined
-through their process provenance. This provides an environmental
-temperature associated with the collection visit of each returned
-microbial profile.
+Each result row contains the site visit, sample, sequence dataset,
+temperature observation and genus lineage. Because the temperature and the
+sample are both linked to the same visit, each microbial profile is paired
+with the temperature measured when its sample was collected, not with
+another visit to the same site.
 
 
 \subsection{Versioning and supported operations}
 
-Use the versioned modules and their reference ontologies to reproduce
-queries. Updating an external ontology requires revalidating identifiers
-and mappings before regenerating the affected modules and query results.
+To reproduce queries, we recommend the use of the versioned modules and the reference
+ontology versions they import. If an external ontology is updated,
+identifiers and mappings must be revalidated before the affected modules
+and query results are regenerated.
 
-KG v3.1.0 serves the asserted graph at
-\url{https://rubalkhali.science/graph/asserted/3.1.0}.
-This graph is the default dataset for portal and SPARQL queries.
-Explicit \texttt{FROM}, \texttt{FROM NAMED} and SPARQL protocol
-dataset parameters select the dataset for an individual request.
-The service evaluates stored assertions directly and rejects
-unavailable query modes.
+The asserted graph of KG v3.1.0 is served at
+\url{https://rubalkhali.science/graph/asserted/3.1.0} and is the default
+dataset for portal and SPARQL queries. A different dataset can be selected
+for an individual request with \texttt{FROM}, \texttt{FROM NAMED} or the
+dataset parameters of the SPARQL protocol. The endpoint queries the stored
+assertions directly, without inference, and rejects query modes it does
+not support.
 
-The bundled finite-rule implementation supports the separate
-reasoning workflow described in Section~\ref{subsec:owl_rdf}.
-Publication of its output requires completion and validation of that
-workflow. Changes to released artifacts require a new semantic version.
+The rule-based inference workflow (Section~\ref{subsec:owl_rdf}) is
+distributed with the release. Its output will be published only after the
+workflow has completed and been validated. Any change to a released file
+requires a new version number.
 
-A local copy of the deposited graph provides fixed inputs independently
-of the portal's deployed version. The rebuild kit verifies and loads the
-16 distributed modules; generating the scientific modules uses the source
-data and code described in Section~\ref{records}. Analyses requiring
-additional OWL consequences need a reasoner and validation workload
-suited to those constructs.
+A local copy of the deposited graph gives fixed inputs that do not depend
+on the version deployed on the portal. The rebuild kit verifies and loads
+the 16 distributed modules, and the scientific modules can be regenerated
+from the source data and code described in Section~\ref{records}. Analyses
+that need further OWL inferences require a reasoner and validation suited
+to the constructs involved.
 
 
 \section{Data availability}\label{data_availability}
 
-Sequence data are deposited at the European Nucleotide Archive (ENA).
-Study \texttt{PRJEB106069} holds the 16S rRNA gene amplicon runs. Study
-\texttt{PRJEB125153} (secondary accession \texttt{ERP204894}) holds the
-shotgun data: 554 read runs from 551 soil BioSamples, 549 primary metagenome
-assemblies, the 12,434 refined bins as binned metagenomes, and 5,437 of the
-5,438 representatives as MAGs with GCA accessions. ENA admits a genome as a
-MAG only below 10\% contamination, so \texttt{48Dr2\_\_self\_SemiBin\_25} is
-deposited as a binned metagenome. Both studies were released on
-3~December 2026 and belong to the umbrella study \texttt{PRJEB107792},
-which also links the study of the companion pangenome reference
-(\texttt{PRJEB111735}). On the day of release the public records showed the
-554 shotgun runs of 551 BioSamples, the 549 primary assemblies, the 12,434
-binned metagenomes and 1,268 amplicon runs, and read files were retrievable
-without an account.
-\todo[inline]{Robert: on 3 December the 5,437 genome (GCA) accessions were not yet returned by the public ENA search for study PRJEB125153; ENA states that the release can take a few days to appear. Check again and confirm one genome accession anonymously. The umbrella study also lists PRJEB104209 as a child, a public study without runs, samples or analyses; decide whether it is removed from the umbrella.}
- The data repository lists the
-BioSample, run, assembly and genome accessions of every amplicon profile,
-shotgun library, bin and MAG.
+Sequence data are deposited in the European Nucleotide Archive (ENA) under
+the umbrella study \texttt{PRJEB107792}. Study \texttt{PRJEB106069} contains
+the 16S rRNA gene amplicon runs. Study \texttt{PRJEB125153} (secondary
+accession \texttt{ERP204894}) contains the metagenomic data: 554 read runs
+from 551 soil BioSamples, 549 primary metagenome assemblies, the 12,434
+refined bins as binned metagenomes, and 5,437 of the 5,438 representative
+genomes as MAGs with GCA accessions. Because ENA accepts a genome as a MAG
+only if its contamination is below 10\%, \texttt{48Dr2\_\_self\_SemiBin\_25}
+is deposited as a binned metagenome. The umbrella study also links the
+companion pangenome reference (\texttt{PRJEB111735}). The data repository
+lists the BioSample, run, assembly and genome accessions of every amplicon
+profile, metagenomic library, bin and MAG.
 
-The genome archive (v1.1.0) contains the sequences of the 5,438
-representatives, their quality, chimerism and taxonomy tables, the release
-annotation, the Pyrodigal protein set and the gene crosswalk, both genome
-abundance products, the accession and library tables, and the worked example
-with its expected output. Its file inventory with checksums is part of the
-data repository. The archive is deposited at Zenodo
-(\url{https://doi.org/10.5281/zenodo.24824084}) \cite{rubalkhali_mags_v1}.
+
+The genome archive (v1.1.0; \url{https://doi.org/10.5281/zenodo.24824084})
+\cite{rubalkhali_mags_v1} contains the sequences of the 5,438 representative
+genomes; their quality, chimerism and taxonomy tables; the Bakta and eggNOG
+annotation, the Pyrodigal protein set and the gene crosswalk; both
+genome-abundance datasets; the accession and library tables; and the worked
+example with its expected output. Its file inventory with checksums is
+included in the data repository.
 
 KG v3.1.0, its 17 modules and the rebuild kit are archived at
-\url{https://doi.org/10.5281/zenodo.24823583} \cite{rubalkhali_kg310}; this
-deposit contains the files enumerated in its manifest. The specimen
-catalogue, the measurement tables, the cohort and product manifest, the
-generators of the graph modules, and the validation
-evidence are maintained at
-\url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data};
-the canonical amplicon feature table is a release asset of this repository.
-Project-authored RDF, ontology terms, definitions, tables and dataset
-metadata are licensed under CC BY 4.0. Imported vocabularies retain their
-respective licences, listed in the third-party attribution file of the
-release.
+\url{https://doi.org/10.5281/zenodo.24823583} \cite{rubalkhali_kg310}, with
+all files listed in the deposit manifest. The sample catalogue, measurement
+tables, cohort and dataset manifest, graph-module generators and validation
+records are maintained at
+\url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data},
+and the canonical amplicon feature table is provided as a release asset of
+this repository. Project-authored RDF, ontology terms, definitions, tables
+and dataset metadata are licensed under CC BY 4.0. Imported vocabularies
+keep their own licences, which are listed in the third-party attribution
+file of the release.
 
 \section{Code availability}\label{code}
-The data-processing sources are maintained at \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}: the RDF generators, the Nextflow workflow, the scripts that produce the tables, figures and numbers of this article, the manuscript sources and the tests. The archived KG v3.1.0 release includes the rebuild kit and its version-specific manifest~\cite{rubalkhali_kg310}. RDF generation uses Groovy scripts with OWL API v5.1.20 \cite{owlapi}; the ELK validation wrapper uses OWL API v4.5.26. The repository supplies execution profiles, a pinned Conda recipe and a hash-locked Python environment. Project software is MIT-licensed.
+
+The data-processing code is maintained at
+\url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}.
+It includes the RDF generators, the Nextflow workflow, the scripts that
+produce the tables, figures and numbers in this article, the manuscript
+sources and the tests. The archived KG v3.1.0 release includes the rebuild
+kit and its version-specific manifest \cite{rubalkhali_kg310}. RDF modules
+were generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}, and
+the ELK validation used OWL API v4.5.26. The repository provides execution
+profiles, a pinned Conda recipe and a hash-locked Python environment.
+Project software is released under the MIT licence.
 
 
 \end{revision}

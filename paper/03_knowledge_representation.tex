@@ -19,9 +19,12 @@ parts of the dataset.
 
 \subsubsection{Representing provenance}
 
-The data model rests on two distinctions. First, physical material (a soil sample, a DNA extract), the process applied to it (extraction, sequencing), and the data those processes produce (a FASTQ dataset) are represented as separate entities connected by inputs and outputs. Second, a measured value is kept separate from the property it quantifies and from the entity that has the property. Together, these distinctions record where every value came from.
+The data model rests on two distinctions that record where every value came from. First, physical material (a soil sample, a DNA extract), the process applied to it (extraction, sequencing), and the data those processes produce (a FASTQ dataset) are represented as separate entities connected by inputs and outputs. Second, a measured value is kept separate from the property it quantifies and from the entity that has the property.
 
-Established ontology terms describe shared entity types (Table~\ref{tab:external_resources}). Because these identifiers are shared with other resources, the data can be queried and compared alongside other datasets. Original labels and values are retained with the mapped identifiers.
+Shared entity types are described with established ontology terms
+(Table~\ref{tab:external_resources}), so that the data can be queried and
+compared with other datasets. Original labels and values are retained
+alongside the mapped identifiers.
 
 \begin{table}[h]
 \centering
@@ -93,85 +96,46 @@ Each SILVA assignment describes the organism across seven ranks from domain to s
 For each SILVA assignment, the mapping procedure checks for a candidate NCBI identifier from a fixed NCBI Taxonomy release (OBO Foundry NCBITaxon r2025-03-13 built from NCBI Taxonomy 1 March 2025). A candidate was only accepted if the identifier exists in that release, its rank matches, its name matches the SILVA name or a documented synonym, and its parent taxa in NCBI match identifiers already accepted for the higher ranks of the same assignment. When no candidate met these criteria, the name was given a project-specific identifier, which refers to a unique combination of rank, name, and parent taxa. Users can query each ASV by its original SILVA assignment or by its NCBI or project identifier.
 
 
-
-
-% \subsubsection{Taxonomic and chemical observations}
-% We represent taxonomic abundances and chemical measurements as
-% observations linked to the taxa, specimens or sites they describe.
-% This distinguishes the measured values from the entities being
-% measured and preserves their context for querying and comparison.
-% For example, we link each ASV abundance to its taxonomic assignment
-% and source community profile, allowing users to retrieve abundance
-% data across taxonomic ranks while retaining the original sequence
-% and classification information.
-
-% We also link observations to external ontologies and reference
-% resources to provide standardized identifiers and definitions.
-% For taxonomy, we map SILVA assignments to NCBI Taxonomy where
-% possible and retain project-specific identifiers when no suitable
-% match is available. For chemical measurements, we link reported
-% elements and compounds to ChEBI and PubChem identifiers where
-% available. These mappings support consistent interpretation and
-% integration with other datasets, while retaining the original
-% labels and measurement values.
-
 \input{03a_modelling_patterns.tex}
 
 \subsubsection{OWL and RDF implementation}\label{subsec:owl_rdf}
 
 The modules are generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}.
 Keeping the shared terminology separate from the study data allows each to be updated and checked independently
-\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the whole resource. Release KG v3.1.0 serves the asserted triples.
+\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the resource. Release KG v3.1.0 serves the asserted triples.
 
-Some facts follow from the asserted statements without being stated
-explicitly; for example, a sample of a subclass of soil sample is also a
-soil sample. A separate workflow derives such facts with a rule program v1.5.0 of positive RDF rules and stores them in a separate graph, so that recorded statements can be distinguished from those that are derived. The rules cover equivalent classes and properties, subclass and subproperty hierarchies, instance types, property domains and resource-valued ranges, and inverse, symmetric, and transitive properties. For property chains, one rule is generated for each non-empty finite chain in the loaded schema, including chains with inverse properties. Further rules handle value restrictions, existential restrictions (classified from
-existing links and typed targets), universal restrictions (applied to
-existing targets), intersections, union membership and enumerated classes.
-The rules derive statements over the existing RDF terms. The schema audit lists the imported
-ontologies and the OWL constructs not covered by the rules.
-
-The implementation computes the least fixed point of these rules, with a complete pass adding no triples as the stopping criterion. Its run metadata and clash diagnostics define the scope of the inferred output. The Usage Notes describe execution and completion checks separately from the asserted release.
+Facts that follow from asserted statements (for example, that a sample of a
+subclass of soil sample is also a soil sample) were derived by a separate
+workflow using a rule program (v1.5.0) of positive RDF rules and stored in
+a separate graph, so that asserted and derived statements remain
+distinguishable. The rules cover equivalent and subsumed classes and
+properties, instance types, property domains and ranges, inverse, symmetric
+and transitive properties, property chains, value, existential and
+universal restrictions, intersections, unions and enumerated classes. The
+rules were applied until a complete pass added no new triples. The schema
+audit lists the imported ontologies and the OWL constructs the rules do not
+cover.
 
 \subsubsection{Validation}\label{subsec:schema_def}
-The generated graph was checked for structural integrity with Shape Expressions (ShEx) and for logical consistency with an OWL reasoner. These checks assess required graph structure and the logical consequences within the supported reasoning scope. Results are reported in Section~\ref{valid}.
-
-ShEx \cite{shex} is a schema language that checks whether selected
-entities have the required types and properties, how many values each
-property has and whether the values have the correct datatype. The resource defines
-shapes for all main entity types: sampling sites, soil samples, DNA
+The generated graph was checked for structural integrity with Shape
+Expressions (ShEx) \cite{shex} and for logical consistency with an OWL
+reasoner. ShEx shapes specify the required types, properties, cardinalities
+and datatypes of each entity type: sampling sites, soil samples, DNA
 extracts, sequencing datasets, measurements, quality-control records,
 laboratory control materials, control roles, laboratory batches, sequences
 detected in controls, soil pH measurements, values and sessions, and
-taxonomy mappings. For example, the sample shape requires a replicate
-type, a label, a source identifier and a link to the site from which the
-sample was derived, and the DNA concentration shape checks the numerical
-value, the unit (ng/\textmu L) and the links to the measured quality and
-process.
-
-The shapes have known limits. The site shape checks that a geometry is
-present, but not that it is valid WKT with correct coordinate syntax. The
-XRF-process shape requires an input or target, but checking that it
-belongs to the correct class requires an additional check. The shapes are
-open, so entities may have properties beyond those declared, and
-additional types are accepted regardless of how they were asserted. Test
-data that deliberately violate the shapes confirm that the failures
-reported in Technical Validation are detected.
-
-A Shape Map assigns each set of entities (e.g.\ all sampling sites) to its
-shape. During deployment, each newly generated data module is checked, and
-deployment stops if a required property is missing (e.g.\ the coordinates
-of a site) or a value has the wrong datatype. Validation used the Apache
-Jena ShEx library v4.10.0, called from Groovy scripts. The multi-gigabyte
-taxonomy data are too large for this in-memory check; instead, the file is
-parsed in full with an independent Turtle parser and checked with a
-streaming validator that covers every link between classification
-process, dataset, quality and value.
+taxonomy mappings. A Shape Map assigns each set of entities to its shape.
+Each newly generated data module was validated at deployment with the
+Apache Jena ShEx library v4.10.0, called from Groovy scripts, and
+deployment stopped if a required property was missing or a value had the
+wrong datatype. Taxonomy data are too large for in-memory validation, so
+this file was parsed in full with an independent Turtle parser and checked
+with a streaming validator covering every link between classification
+process, dataset, quality and value. Test data that deliberately violate
+the shapes were used to confirm that failures are detected.
 
 Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}
 through OWL API v4.5.26, after merging the modules that ELK can process
-into a single ontology. ELK supports only part of the OWL language, and
-the modules also contain universal restrictions, inverse properties and other constructs outside the fragment that ELK supports. The ELK run is therefore a
-diagnostic of the axioms that ELK supports, and the validation of the
-release rests on the structural checks described above. The taxonomy data and large reference modules were excluded.
+into a single ontology. The taxonomy data and large reference modules were
+excluded. Results of both checks are reported in Section~\ref{valid}.
 \end{revision}
