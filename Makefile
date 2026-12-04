@@ -98,7 +98,7 @@ figures: check-env
 		paper/figures/descriptor/
 
 paper:
-	cd paper && for document in sn-article sn-supplement; do \
+	cd paper && for document in sn-article; do \
 		SOURCE_DATE_EPOCH=$(SOURCE_DATE_EPOCH) FORCE_SOURCE_DATE=1 \
 		latexmk -pdf -interaction=nonstopmode -halt-on-error $$document.tex || exit 1; \
 	done
@@ -117,4 +117,4 @@ evidence-stub: bootstrap
 		--outdir "$(CURDIR)/results/evidence-stub"
 
 clean:
-	cd paper && latexmk -C sn-article.tex && latexmk -C sn-supplement.tex
+	cd paper && latexmk -C sn-article.tex

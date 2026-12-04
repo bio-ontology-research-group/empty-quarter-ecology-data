@@ -19,7 +19,8 @@
    },
    {
     "name": "Alajel, Sulaiman M.",
-    "affiliation": "Ministry of Environment, Water and Agriculture, Saudi Arabia"
+    "affiliation": "Ministry of Environment, Water and Agriculture, Saudi Arabia",
+    "orcid": "0000-0002-8840-6931"
    },
    {
     "name": "Alarawi, Mohammed",
@@ -72,7 +73,8 @@
    },
    {
     "name": "Sivakumar, Krishnakumar",
-    "affiliation": "Bio-Ontology Research Group (BORG), Computer, Electrical and Mathematical Sciences and Engineering (CEMSE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+    "affiliation": "Bio-Ontology Research Group (BORG), Computer, Electrical and Mathematical Sciences and Engineering (CEMSE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia",
+    "orcid": "0009-0003-8029-0836"
    },
    {
     "name": "Wang, Tiannyu",
@@ -90,7 +92,8 @@
    },
    {
     "name": "Rueping, Magnus",
-    "affiliation": "Physical Science and Engineering (PSE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+    "affiliation": "Physical Science and Engineering (PSE) Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia",
+    "orcid": "0000-0003-4580-5227"
    },
    {
     "name": "Hoehndorf, Robert",
@@ -112,7 +115,7 @@
   ],
   "related_identifiers": [
    {
-    "identifier": "10.5281/zenodo.23134168",
+    "identifier": "10.5281/zenodo.23134167",
     "relation": "isSupplementTo",
     "scheme": "doi"
    },
@@ -132,6 +135,7 @@
     "scheme": "url"
    }
   ],
-  "prereserve_doi": true
+  "prereserve_doi": true,
+  "publication_date": "2026-12-04"
  }
 }

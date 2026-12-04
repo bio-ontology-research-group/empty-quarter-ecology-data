@@ -131,7 +131,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         cite_re = re.compile(r"\\cite[tp]?\*?(?:\[[^\]]*\])*\{([^}]*)\}")
         for name in (
             "sn-article.tex",
-            "sn-supplement.tex",
+            "03a_modelling_patterns.tex",
             "01_introduction.tex",
             "02_methods.tex",
             "02_methods_taxonomy.tex",
@@ -730,7 +730,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         representation = (
             self.text("03_knowledge_representation.tex")
             + self.text("knowledge_examples.tex")
-            + self.text("sn-supplement.tex")
+            + self.text("03a_modelling_patterns.tex")
         )
         validation = self.text("05_validation.tex") + "\n" + self.text("06_usage.tex")
         # Only the field-XRF listing is in scope: later listings legitimately
@@ -774,7 +774,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             r"24 from Test~5847\s+and 22 from Test~5848",
         )
         self.assertIn("expected result tuples", validation)
-        self.assertIn("For KG v3.0.1", self.prose("05_validation.tex"))
+        self.assertIn("For KG v3.1.0", self.prose("05_validation.tex"))
 
         query_path = (
             STAGE / "sparql" / "field_xrf_site10.rq"
@@ -931,7 +931,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         methods = self.text("02_methods.tex")
         records = self.text("04_data_records.tex")
         usage = self.text("06_usage.tex")
-        supplement = self.prose("sn-supplement.tex")
+        supplement = records
         readme = (
             STAGE / "README.md"
         ).read_text(encoding="utf-8")
@@ -939,8 +939,8 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         # The earlier Trips 1-3 pilot products are described in the
         # Supplementary Information (section "Earlier analytical products");
         # the paired PMA design is described in Methods and Usage Notes.
-        self.assertIn(r"\label{supp:legacy}", supplement)
-        legacy = supplement[supplement.index(r"\label{supp:legacy}"):]
+        self.assertIn(r"\label{records:legacy}", supplement)
+        legacy = supplement[supplement.index(r"\label{records:legacy}"):]
         for phrase in (
             "150 CoverM profiles",
             "earlier draft catalogue of 991 genomes",
@@ -1311,13 +1311,16 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         validation = self.prose("05_validation.tex")
         # Historical numerical checks remain above; manuscript claims refer
         # to the current release, whose evidence is tested independently.
-        self.assertIn("For KG v3.0.1", validation)
-        self.assertIn("45,707,660-quad export", validation)
+        self.assertIn("For KG v3.1.0", validation)
+        self.assertIn("46,134,023-quad export", validation)
         records = self.prose("04_data_records.tex").replace(r"\_", "_")
-        self.assertIn("45,707,660 asserted triples from 16 modules", records)
+        self.assertIn("46,134,023 asserted triples from 17 modules", records)
         modules = json.loads((evidence / "input-modules-manifest.json").read_text())
         self.assertEqual(16, len(modules["records"]))
-        self.assertEqual(16, len(re.findall(r"(?m)^.+ & .+\\\\$", self.text("04_data_records.tex"))) - 1)
+        module_table = self.text("04_data_records.tex")
+        module_table = module_table[module_table.index("RDF modules included in KG v3.1.0"):]
+        module_table = module_table[:module_table.index("\\end{")]
+        self.assertEqual(17, len(re.findall(r"(?m)^.+ & .+\\\\$", module_table)) - 1)
         replay = json.loads((evidence / "source-rebuild-verification.json").read_text())
         self.assertTrue(replay["passed"])
         self.assertEqual({row["file"]: row["sha256"] for row in modules["records"]},

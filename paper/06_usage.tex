@@ -60,7 +60,7 @@ content should use the release annotation and the GTDB R232 taxonomy. The
 gene crosswalk transfers the release annotation to 88.9\% of the genes of the
 Pyrodigal protein set and marks the remainder as unmatched, which connects
 results obtained on either gene set. Earlier analytical products are needed
-only to repeat earlier companion analyses (Supplementary Section~S5).
+only to repeat earlier companion analyses (Section~\ref{records:legacy}).
 
 \todo[inline]{Analysis (with the ecology lead): the comparison of amplicon and genome-resolved profiles on the 442 specimens with both assays, proposed by a reviewer as a method benchmark, was not done here because it overlaps with the ecology paper. Decide where it belongs.}
 
@@ -142,7 +142,7 @@ retain this preparation structure and compare dye treatment under
 matched dark and light exposure.
 
 
-Further RDF examples for sampling, laboratory protocols, taxonomic abundance, XRF measurements, the sequencing workflow and read-quality metrics, together with the namespace prefixes, are given in the Supplementary Information.
+Further RDF examples for sampling, laboratory protocols, taxonomic abundance, XRF measurements, the sequencing workflow and read-quality metrics, together with the namespace prefixes, are given in Section~\ref{methods:graph_examples}.
 
 \subsection{Limitations}
 
@@ -159,10 +159,7 @@ organic carbon, water content and texture were not measured. Libraries
 libraries \texttt{F5Dr1} and \texttt{51Sr1} have no assembly in the
 release. The extraction blanks of three of the nine Trip~4 batches were not
 sequenced, and blank \texttt{EB18} has no recorded extraction batch. The
-profiled specimens are not a random sample of the collected specimens. KG
-v3.0.1 does not contain the shotgun libraries, assemblies and genomes, and
-the genome bridge module is not part of the archived graph or the public
-endpoint. Viral and plasmid sequences are not part of this resource.
+profiled specimens are not a random sample of the collected specimens. Viral and plasmid sequences are not part of this resource.
 
 \subsection{Retrieving measurements and community profiles}
 Listing~\ref{lst:sparql_xrf} retrieves XRF measurements for a specific site, requiring traversal of
@@ -305,8 +302,8 @@ Use the versioned modules and their reference ontologies to reproduce
 queries. Updating an external ontology requires revalidating identifiers
 and mappings before regenerating the affected modules and query results.
 
-KG v3.0.1 serves the asserted graph at
-\url{https://rubalkhali.science/graph/asserted/3.0.1}.
+KG v3.1.0 serves the asserted graph at
+\url{https://rubalkhali.science/graph/asserted/3.1.0}.
 This graph is the default dataset for portal and SPARQL queries.
 Explicit \texttt{FROM}, \texttt{FROM NAMED} and SPARQL protocol
 dataset parameters select the dataset for an individual request.
@@ -352,14 +349,14 @@ representatives, their quality, chimerism and taxonomy tables, the release
 annotation, the Pyrodigal protein set and the gene crosswalk, both genome
 abundance products, the accession and library tables, and the worked example
 with its expected output. Its file inventory with checksums is part of the
-data repository (\texttt{release/genome-archive}). The archive is prepared for
-deposition at Zenodo \cite{rubalkhali_mags_v1} and has no DOI yet.
+data repository. The archive is deposited at Zenodo
+(\url{https://doi.org/10.5281/zenodo.24824084}) \cite{rubalkhali_mags_v1}.
 
-KG v3.0.1, its 16 modules and the rebuild kit are archived at
-\url{https://doi.org/10.5281/zenodo.23134168} \cite{rubalkhali_kg301}; this
+KG v3.1.0, its 17 modules and the rebuild kit are archived at
+\url{https://doi.org/10.5281/zenodo.24823583} \cite{rubalkhali_kg310}; this
 deposit contains the files enumerated in its manifest. The specimen
 catalogue, the measurement tables, the cohort and product manifest, the
-supplementary RDF module for libraries and genomes, and the validation
+generators of the graph modules, and the validation
 evidence are maintained at
 \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data};
 the canonical amplicon feature table is a release asset of this repository.
@@ -369,7 +366,7 @@ respective licences, listed in the third-party attribution file of the
 release.
 
 \section{Code availability}\label{code}
-The data-processing sources are maintained at \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}: the RDF generators, the Nextflow workflow, the scripts that produce the tables, figures and numbers of this article, the manuscript sources and the tests. The archived KG v3.0.1 release includes the rebuild kit and its version-specific manifest~\cite{rubalkhali_kg301}. RDF generation uses Groovy scripts with OWL API v5.1.20 \cite{owlapi}; the ELK validation wrapper uses OWL API v4.5.26. The repository supplies execution profiles, a pinned Conda recipe and a hash-locked Python environment. Project software is MIT-licensed.
+The data-processing sources are maintained at \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}: the RDF generators, the Nextflow workflow, the scripts that produce the tables, figures and numbers of this article, the manuscript sources and the tests. The archived KG v3.1.0 release includes the rebuild kit and its version-specific manifest~\cite{rubalkhali_kg310}. RDF generation uses Groovy scripts with OWL API v5.1.20 \cite{owlapi}; the ELK validation wrapper uses OWL API v4.5.26. The repository supplies execution profiles, a pinned Conda recipe and a hash-locked Python environment. Project software is MIT-licensed.
 
 
 \end{revision}

@@ -7,8 +7,8 @@ The resource is represented as a modular RDF knowledge base that connects sampli
 
 The graph separates a shared terminology module, which defines the classes and relationships used to describe the data, from modules containing the actual study records. In ontology terminology, these correspond to the TBox and ABox, respectively. Shared identifiers connect the modules (Table~\ref{tab:modules}), while the Semanticscience Integrated Ontology (SIO) provides general classes and relationships for representing entities, processes, and measurements \cite{sio}. The terminology module declares 333 classes (297 defined for this project and 36 from other ontologies), 20 object properties, and 35 datatype properties written in OWL \cite{owl2}.
 
-To support interpretation and reuse, KG v3.0.1 provides English
-definitions for all 342 project terms, recorded using SKOS and IAO
+To support interpretation and reuse, KG v3.1.0 provides English
+definitions for all 374 project terms, recorded using SKOS and IAO
 definition annotations. Claude Sonnet 5.5 drafted the definitions from term labels,
 axioms and dataset context, and OpenAI Codex assisted with automated
 review and editing. The release distributes the definitions, model provenance
@@ -115,18 +115,63 @@ For each SILVA assignment, the mapping procedure checks for a candidate NCBI ide
 % integration with other datasets, while retaining the original
 % labels and measurement values.
 
-The Supplementary Information states the modelling patterns for sampling, protocols, taxonomic abundance, XRF measurements, sequencing and read-quality metrics as description-logic expressions and gives an RDF example of each.
+\input{03a_modelling_patterns.tex}
 
 \subsubsection{OWL and RDF implementation}\label{subsec:owl_rdf}
 
 The modules are generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}.
 Keeping the shared terminology separate from the study data allows each to be updated and checked independently
-\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the whole resource. Release KG v3.0.1 serves the asserted triples.
+\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the whole resource. Release KG v3.1.0 serves the asserted triples.
 
-A separate workflow derives facts that follow from the asserted statements (for example, that a sample of a subclass of soil sample is a soil sample) with a program of positive RDF rules and stores them in a separate graph, so that recorded and derived statements remain distinguishable; Supplementary Information Section~S4 describes the rules, their coverage and the stopping criterion.
+Some facts follow from the asserted statements without being stated
+explicitly; for example, a sample of a subclass of soil sample is also a
+soil sample. A separate workflow derives such facts with a rule program v1.5.0 of positive RDF rules and stores them in a separate graph, so that recorded statements can be distinguished from those that are derived. The rules cover equivalent classes and properties, subclass and subproperty hierarchies, instance types, property domains and resource-valued ranges, and inverse, symmetric, and transitive properties. For property chains, one rule is generated for each non-empty finite chain in the loaded schema, including chains with inverse properties. Further rules handle value restrictions, existential restrictions (classified from
+existing links and typed targets), universal restrictions (applied to
+existing targets), intersections, union membership and enumerated classes.
+The rules derive statements over the existing RDF terms. The schema audit lists the imported
+ontologies and the OWL constructs not covered by the rules.
+
+The implementation computes the least fixed point of these rules, with a complete pass adding no triples as the stopping criterion. Its run metadata and clash diagnostics define the scope of the inferred output. The Usage Notes describe execution and completion checks separately from the asserted release.
 
 \subsubsection{Validation}\label{subsec:schema_def}
 The generated graph was checked for structural integrity with Shape Expressions (ShEx) and for logical consistency with an OWL reasoner. These checks assess required graph structure and the logical consequences within the supported reasoning scope. Results are reported in Section~\ref{valid}.
 
-ShEx \cite{shex} checks whether selected entities have the required types and properties, how many values each property has and whether the values have the correct datatype. The resource defines shapes for all main entity types, and deployment stops when a newly generated module violates them; the multi-gigabyte taxonomy module is checked with a streaming validator instead. Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}, which supports part of the OWL language and therefore serves as a diagnostic of the axioms it supports. Supplementary Information Section~S4 gives the shapes, their known limits, the Shape Map, the streaming validation and the scope of the ELK run.
+ShEx \cite{shex} is a schema language that checks whether selected
+entities have the required types and properties, how many values each
+property has and whether the values have the correct datatype. The resource defines
+shapes for all main entity types: sampling sites, soil samples, DNA
+extracts, sequencing datasets, measurements, quality-control records,
+laboratory control materials, control roles, laboratory batches, sequences
+detected in controls, soil pH measurements, values and sessions, and
+taxonomy mappings. For example, the sample shape requires a replicate
+type, a label, a source identifier and a link to the site from which the
+sample was derived, and the DNA concentration shape checks the numerical
+value, the unit (ng/\textmu L) and the links to the measured quality and
+process.
+
+The shapes have known limits. The site shape checks that a geometry is
+present, but not that it is valid WKT with correct coordinate syntax. The
+XRF-process shape requires an input or target, but checking that it
+belongs to the correct class requires an additional check. The shapes are
+open, so entities may have properties beyond those declared, and
+additional types are accepted regardless of how they were asserted. Test
+data that deliberately violate the shapes confirm that the failures
+reported in Technical Validation are detected.
+
+A Shape Map assigns each set of entities (e.g.\ all sampling sites) to its
+shape. During deployment, each newly generated data module is checked, and
+deployment stops if a required property is missing (e.g.\ the coordinates
+of a site) or a value has the wrong datatype. Validation used the Apache
+Jena ShEx library v4.10.0, called from Groovy scripts. The multi-gigabyte
+taxonomy data are too large for this in-memory check; instead, the file is
+parsed in full with an independent Turtle parser and checked with a
+streaming validator that covers every link between classification
+process, dataset, quality and value.
+
+Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}
+through OWL API v4.5.26, after merging the modules that ELK can process
+into a single ontology. ELK supports only part of the OWL language, and
+the modules also contain universal restrictions, inverse properties and other constructs outside the fragment that ELK supports. The ELK run is therefore a
+diagnostic of the axioms that ELK supports, and the validation of the
+release rests on the structural checks described above. The taxonomy data and large reference modules were excluded.
 \end{revision}

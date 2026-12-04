@@ -205,7 +205,7 @@ of Trip~5 specimens measure a different component, because each derives
 from a new aliquot and extraction of the tube: their median dissimilarity
 to the other profiles of the specimen was 0.27, the level of field
 replicates of that campaign (0.28).
-\todo[inline]{Laboratory: confirm whether the two library preparations of the 29 specimens started from the same DNA extract or from separate extractions. The records do not say, and the answer decides whether the 0.07 includes extraction. Analysis: the denoising error models were learned per run; this was not checked.}
+\todo[inline]{Laboratory: confirm whether the two library preparations of the 29 specimens started from the same DNA extract or from separate extractions. The answer decides whether the 0.07 includes extraction.}
 
 
 \begin{figure}[!htbp]
@@ -244,10 +244,10 @@ tolerances of $10^{-12}$; coordinate comparisons use an absolute
 tolerance of $10^{-10}$ degrees. The query comparisons test the links between observations and their
 specimen, process and site context.
 
-For KG v3.0.1, release validation verifies all 16 input-module hashes and
-parses the complete 45,707,660-quad export, checking every graph context.
+For KG v3.1.0, release validation verifies all 17 input-module hashes and
+parses the complete 46,134,023-quad export, checking every graph context.
 The terminology validation checks the term axioms and one definition per
-annotation property for each of 342 project terms. Public-release checks
+annotation property for each of 374 project terms. Public-release checks
 verify equivalent ontology content in RDF/XML, Turtle, JSON-LD and
 N-Triples, resolution of the four reference imports, manifest integrity,
 the live asserted-graph count and the deposited artifacts.
@@ -278,7 +278,7 @@ CQ10 & Which genomes are detected in the libraries of specimens that have an amp
 \end{table}
 
 CQ8--CQ10 cross the amplicon, shotgun and measurement records and use the
-genome bridge module together with KG v3.0.1. Each returned the answer
+genome module together with the other modules of KG v3.1.0. Each returned the answer
 computed independently from the tables. For specimen \texttt{10Dr2}, CQ8
 returns amplicon run \texttt{ERR16062320}, shotgun run
 \texttt{ERR17796560}, assembly \texttt{ERZ30552869} and genome
@@ -287,26 +287,24 @@ returns amplicon run \texttt{ERR16062320}, shotgun run
 genomes for Trips~1--5. For CQ10 at pH above 8.0, 78 specimens qualify and
 4,883 genomes are detected in their libraries; only three admitted pH
 values exceed 8.5, and none of those tubes has a shotgun library. The
-module conforms to its ShEx schema, and none of its 31,029 new identifiers
-occurs in KG v3.0.1.
+module conforms to its ShEx schema, and its 31,029 identifiers are
+its own within the graph.
 
-The association of amplicon profiles with runs in KG v3.0.1 was compared
-with an explicit crosswalk from raw files to runs and profiles. The graph
-agrees with the crosswalk for 1,177 of the 1,242 amplicon runs, including
-all profiles of specimens with one library, and six runs have no profile.
-The 59 other runs belong to specimens with two libraries, for which the
-graph pairs the two profiles with the two runs by name order: for 29
-specimens the crosswalk, which follows the order in which the libraries were
-submitted, assigns the two profiles to the opposite runs, and for specimen
-\texttt{T2Dr2} the graph attaches one profile to both runs. The crosswalk
-table of the data repository gives the run of every profile and the basis
-of each assignment. The file names of the public ENA run records, read on
-3~December 2026, decide between the two pairings: each of the 59 raw files
-of these 30 specimens matches the submitted file name of exactly one run,
-and in all 59 cases it is the run that the crosswalk assigns. The amplicon study holds 1,279 runs (1,253 of specimens and 26 of controls), and each of the 1,271 profiles of the
-canonical table has a run (1,247 specimen profiles and 24 controls). The runs of the
-eleven profiles of the auxiliary sites 61--64 were submitted on 4~December 2026; the repository lists their accessions.
-\todo[inline]{Robert: the graph needs a corrected release in which every profile has exactly one run; the same check found that the sequence-quality module attaches the raw files of a specimen to each of its runs, and two malformed term identifiers.}
+KG v3.1.0 links each amplicon profile to the sequencing run that holds its
+read files. The link follows a table of the data repository that gives the
+run of each of the 1,271 profiles of the canonical table, assigned by the
+read-file names that ENA records for each run. The amplicon study holds
+1,279 runs (1,253 of specimens and 26 of controls), and each of the 1,271
+profiles has a run of its own (1,247 specimen profiles and 24 controls).
+The graph holds the 1,253 specimen runs and the 1,246 specimen profiles that
+contain reads. The release checks confirm one run for every profile, one
+profile at most for every run and one run for every read-quality record, and
+they identify each profile in the graph by specimen and read total and find
+it on the run that the table assigns. The 30 specimens with two libraries
+carry each profile on the run of its own library. The runs of the eleven
+profiles of the auxiliary sites 61--64 were registered at ENA on
+4~December 2026 and are part of the graph. Identifiers are stable
+across releases of the graph.
 
 
 Regression fixtures execute the taxonomic and environmental queries in Usage Notes on deliberately confusable

@@ -6,8 +6,7 @@ It includes `01_introduction.tex`, `02_methods.tex`,
 `04_data_records.tex`, `05_validation.tex`, and `06_usage.tex`.
 `main.tex` is a compatibility wrapper for the same article.
 
-Protocol details are integrated into Methods. The Supplementary Information
-file is built from `sn-supplement.tex`. The complete 93-channel XRF mapping and environmental
+Protocol details are integrated into Methods. The complete 93-channel XRF mapping and environmental
 observations are repository data listed in Data Records. `xrf_table.tex`
 and `env_table.tex` are retained generated artifacts, not article inputs.
 
@@ -20,7 +19,7 @@ branch still builds that paper's main article and supplement.
 
 The current Overleaf project is `6a741d888df17653bc201f8a`; the retired project
 `6923feb98c08b3a931f0b384` is not authoritative. The manuscript describes
-KG v3.0.1. Author contributions and final approval remain author-controlled.
+KG v3.1.0. Author contributions and final approval remain author-controlled.
 Review packets retain their dated comparisons; the current unified review
 supersedes earlier two-document submission packages.
 
@@ -50,3 +49,14 @@ questions on the genome bridge module and the run-to-profile check. New figures 
 `figures/descriptor/`; the two assay tables are generated
 (`updated_tables/assay_coverage_table.tex`, `updated_tables/missingness_table.tex`).
 The change log is `../empty-quarter/revision-20261202/data/CHANGES.md`.
+
+## Revision of 4 December 2026
+
+The article describes KG v3.1.0 (17 modules, 46,134,023 asserted triples, Zenodo
+10.5281/zenodo.24823583) and cites the genome archive v1.1.0 by its Zenodo DOI
+(10.5281/zenodo.24824084). Scientific Data has no supplement: the description-logic
+patterns and RDF listings (`03a_modelling_patterns.tex`), the MIxS crosswalk, the
+description of derived statements and shape checks, the earlier analytical products
+and the comparison of gene-prediction modes are part of the article, and
+`sn-supplement.tex` is retired. Author contributions, acknowledgements, funding and
+ORCIDs follow the ecology paper.

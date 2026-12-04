@@ -1,8 +1,7 @@
 # Manuscript sources: Rub' al-Khali Data Descriptor
 
-`sn-article.tex` (article) and `sn-supplement.tex` (Supplementary Information)
-are the manuscript roots; the other TeX files, tables under `updated_tables/`
-and figures under `figures/` are included from those roots.
+`sn-article.tex` is the manuscript root; the other TeX files, tables under
+`updated_tables/` and figures under `figures/` are included from it.
 `AUTHORITATIVE_MANUSCRIPT.md` describes the sources.
 
 This folder is a copy of the authoritative manuscript checkout. Refresh it from
@@ -12,14 +11,13 @@ the repository root with
 make sync-paper MANUSCRIPT_DIR=/path/to/manuscript-checkout
 ```
 
-(`scripts/manuscript/sync_paper_sources.py` copies the roots, every file they
-input or include, the bibliography, class and style files, `figures/` and
-`updated_tables/`, and prints the manuscript commit it copied.) Build both
-documents from the repository root with `make paper`, or from this directory with:
+(`scripts/manuscript/sync_paper_sources.py` copies the root, every file it
+inputs or includes, the bibliography, class and style files, `figures/` and
+`updated_tables/`, and prints the manuscript commit it copied.) Build the
+article from the repository root with `make paper`, or from this directory with:
 
 ```bash
 latexmk -pdf -interaction=nonstopmode -halt-on-error sn-article.tex
-latexmk -pdf -interaction=nonstopmode -halt-on-error sn-supplement.tex
 ```
 
 `make numbers` checks the numbers of these sources against the package.

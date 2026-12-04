@@ -2,12 +2,12 @@
 """Copy the authoritative manuscript sources into paper/ (`make sync-paper`).
 
 The manuscript is edited in its own checkout; paper/ holds the copy from which
-`make paper` builds sn-article.pdf and sn-supplement.pdf and against which
+`make paper` builds sn-article.pdf and against which
 `make test` and `make numbers` check the package.
 
 Copied from SOURCE (a manuscript checkout) to TARGET (default <repo>/paper):
-  * the roots sn-article.tex and sn-supplement.tex;
-  * every file they use, found by following \\input, \\include, \\includegraphics,
+  * the root sn-article.tex;
+  * every file it uses, found by following \\input, \\include, \\includegraphics,
     \\lstinputlisting, \\bibliography, \\bibliographystyle, \\documentclass (class
     and the bibliography style named in its options) and \\usepackage of local
     .sty files, recursively, ignoring commented-out lines;
@@ -39,7 +39,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-ROOTS = ("sn-article.tex", "sn-supplement.tex")
+ROOTS = ("sn-article.tex",)
 FIXED_GLOBS = ("0*.tex", "kg_model.tex", "knowledge_examples.tex", "resource_workflow.tex",
                "id_spaces.tex", "sn-bibliography.bib", "sn-jnl.cls", "sn-*.bst",
                "AUTHORITATIVE_MANUSCRIPT.md")

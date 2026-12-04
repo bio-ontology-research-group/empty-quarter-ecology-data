@@ -19,10 +19,10 @@ def test_release_metadata_and_paper_counts_agree():
     assert public['manifest_sha256'] == hashlib.sha256(raw).hexdigest()
     assert manifest['input_manifest_sha256'] == hashlib.sha256((EVIDENCE/'input-modules-manifest.json').read_bytes()).hexdigest()
     records = ' '.join((ROOT/'paper/04_data_records.tex').read_text().split())
-    assert '45,707,660 asserted triples from 16 modules' in records
+    assert '46,134,023 asserted triples from 17 modules' in records
     usage = (ROOT/'paper/06_usage.tex').read_text()
-    assert '10.5281/zenodo.23134168' in usage
-    assert 'graph/asserted/3.0.1' in usage
+    assert '10.5281/zenodo.24823583' in usage
+    assert 'graph/asserted/3.1.0' in usage
     assert 'CC BY 4.0' in usage
     assert 'licence\nremain separate publication requirements' not in usage
 
@@ -99,8 +99,9 @@ def test_submission_prose_describes_final_data_and_confines_paths_to_data_record
     abstract = re.search(r'\\abstract\{(.*?)\}\n', main, re.S).group(1)
     assert len(title) <= 110 and len(abstract.split()) <= 170
     assert not (ROOT/'paper/supplement.tex').exists()
-    # The worked RDF listings are part of the Supplementary Information file.
-    assert 'lst:ttl_' in (ROOT/'paper/sn-supplement.tex').read_text()
+    # The worked RDF listings are part of the article (Methods).
+    assert not (ROOT/'paper/sn-supplement.tex').exists()
+    assert 'lst:ttl_' in (ROOT/'paper/03a_modelling_patterns.tex').read_text()
     field_data = ROOT/'metadata/environmental/environmental_measurements_curated.tsv'
     assert hashlib.sha256(field_data.read_bytes()).hexdigest() == '51177fb6b21e4b10712daaa731cdf3783d0fc351c536f562851efd233386573f'
 

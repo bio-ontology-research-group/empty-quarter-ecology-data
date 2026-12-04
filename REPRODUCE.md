@@ -78,7 +78,7 @@ make test         # tests that need only files tracked in Git
 make test-bulk    # tests that need the bulk downloads of step 1
 make numbers      # numbers of the manuscript in paper/ against the package
 make figures      # data figures of the descriptor from the released tables
-make paper        # paper/sn-article.pdf and paper/sn-supplement.pdf
+make paper        # paper/sn-article.pdf
 make all          # environment check, verify, test, numbers, figures, paper
 ```
 
@@ -169,7 +169,7 @@ The package supports:
 - ShEx/OWL/project-invariant checks, a streaming full-ABox audit and archived
   competency-query replay;
 - recreation of the manuscript figure and tables; and
-- clean builds of the data descriptor and supplement.
+- a clean build of the data descriptor.
 
 Public module and analytical release downloads are available. Reconstruction of
 the canonical amplicon, shotgun and PMA inputs from raw reads remains incomplete. Those are release
