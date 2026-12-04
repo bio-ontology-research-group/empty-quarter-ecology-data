@@ -191,7 +191,6 @@ Gene family and pathway abundances were predicted from the 16S rRNA data with PI
 
 \subsection{Soil chemistry and climate observations}\label{methods:xrf}
 Soil elemental composition was measured by X-ray fluorescence (XRF) using an Olympus Vanta VMR-XXX-G3-E handheld analyser (serial no.\ 841307), both in the field during Trip~5 and in the laboratory on archived soil samples from all campaigns. The field log contains 106 entries across 59 sites. For field measurements, the instrument was used in Geochem (3-Beam) mode with NORMAL settings, and 71 complete measurement sessions from 58 sites were retained, including repeated sessions at nine sites. In the laboratory, we analyzed 725 samples with the instrument in Fast Mode with the Fast Screening-He8mm setting. Instrument-reported elemental and oxide values are stored as separate variables. The field values are the concentrations stored in the result database of the instrument, exported as stored; they are mass percentages, and in each of the 71 sessions the element values and the instrument's light-element balance sum to 100.00. The laboratory values are mass percentages as well, exported from the same instrument (silicon 20.1 and iron 0.35 in a surface sand); their detection limits are given in parts per million. They support comparisons of one analyte among samples measured with the same workflow and campaign. For laboratory samples with repeated readings, the reported value is the largest positive reading in Trips~1--4 and the last reading in Trip~5, as in the source workbooks, which are distributed with the repository; a maximum exceeds a single reading on average, so laboratory values are compared within a campaign, or between Trips~1--4, and after standardisation within campaign otherwise. 
-\todo[inline]{Wet lab: certified soil reference materials measured in both workflows would give the calibration between the field and the laboratory mode.}
 
 
 To assess agreement between field and laboratory measurements, the comparison paired the median of repeated field sessions at each site with the corresponding Trip~5 laboratory measurements at the 58 sites measured using both methods. This comparison assesses agreement in site-level rankings, with correlations reported in Technical Validation.
@@ -246,8 +245,8 @@ NovaSeq X; three libraries were sequenced on both instruments. Libraries
 for 81 runs were prepared with the NEBNext Ultra II DNA Library Prep Kit
 and for 473 runs with the QIAseq FX DNA Library UDI Kit. Reads are
 $2\times151$~bp, except for the 69 Trip~4 libraries of flow cell HCV25DSXY
-($2\times101$~bp). 
-\todo[inline]{Laboratory (the person who prepared the shotgun libraries, and the sequencing facility): supply the input DNA amount, the number of PCR cycles, fragmentation and size selection of both library kits, and the name of the facility that sequenced the shotgun libraries. None of these is in the laboratory records of the repository.}
+($2\times101$~bp). All libraries were sequenced at the KAUST Bioscience Core Lab. 
+\todo[inline]{Laboratory (the person who prepared the shotgun libraries): supply the input DNA amount, the number of PCR cycles, fragmentation and size selection of both library kits.}
  The shotgun study is registered at ENA
 under \texttt{PRJEB125153} (secondary accession \texttt{ERP204894}).
 
@@ -292,11 +291,6 @@ v1.1.7 refinement \cite{dastool}. MEGAHIT produced contigs of at least
 it received 57\% of the reads of its flow-cell lane. Its reads are part of
 the mapping products, and its composition is closest to that of libraries
 from the neighbouring eastern sites~57 and~58.
-An assembly of its first 200 million read pairs with the same
-MEGAHIT version and parameters gave 1,379,023 contigs of at least 500~bp
-with a total length of 2.33~Gb and an N50 of 2,772~bp; this assembly is not
-part of the release or of the genome catalogue.
-\todo[inline]{Wet lab: a shotgun library of replicate 51Sr2 or 51Sr3 would show whether the size of 51Sr1 comes from the sequencing pool. For F5Dr1 no assembly log exists; the statement rests on its 616 read pairs. Robert: decide whether the subsample assembly of 51Sr1 is kept; it is on cluster scratch only.}
  The two SemiBin2 runs produced 16,333 and 21,616 bins of at least
 medium quality, 37,949 in total, and DAS Tool reconciled them into 14,426
 refined bins from 539 libraries. CheckM2 v1.1.0 \cite{checkm2} estimated completeness and contamination for the
