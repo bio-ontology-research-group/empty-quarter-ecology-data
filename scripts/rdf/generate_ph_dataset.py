@@ -14,7 +14,7 @@ The RDF follows the project's four-individual SIO measurement pattern:
     specimen -> acidity quality -> pH measurement value <- measuring process
 
 The value is both ``sio:SIO_000070`` (measurement value) and
-``sio:SIO_001089`` (pH), uses ``uo:UO_0000196``, and carries its numeric value
+``sio:SIO_001089`` (pH), has no unit (SIO pH is dimensionless), and carries its numeric value
 through ``sio:SIO_000300``.  The operational method is represented as a
 protocol because soil pH depends on the extraction medium and ratio.
 """
@@ -522,7 +522,7 @@ def build_graph(
             session_key_text = "|".join(clean_text(value) for value in session_key_values)
             session_iri, session_key = stable_iri("session", session_key_text)
             sessions[session_key_values] = session_iri
-            graph.add((session_iri, RDF.type, SIO.SIO_000994))
+            graph.add((session_iri, RDF.type, SIO.SIO_000999))
             graph.add((session_iri, DCTERMS.identifier, Literal(session_key_text)))
             graph.add((session_iri, RDFS.label, Literal(f"pH measurement session {session_key_text}")))
             graph.add((session_iri, DCTERMS.date, Literal(row["measurement_date"], datatype=XSD.date)))
@@ -593,7 +593,6 @@ def build_graph(
                                + "; the original workbook identifier is preserved in the source key.")))
         graph.add((process_iri, DCTERMS.date, Literal(row["measurement_date"], datatype=XSD.date)))
         graph.add((process_iri, SIO.SIO_000230, specimen_iri))
-        graph.add((process_iri, SIO.SIO_000291, specimen_iri))
         graph.add((process_iri, SIO.SIO_000229, value_iri))
         graph.add((process_iri, SIO.SIO_000339, protocol_iri))
         graph.add((process_iri, SIO.SIO_000132, device_iri))
@@ -612,7 +611,6 @@ def build_graph(
         graph.add((value_iri, RDFS.label, Literal(f"pH value for {label_tail}")))
         graph.add((value_iri, DCTERMS.identifier, Literal(base_key)))
         graph.add((value_iri, SIO.SIO_000300, Literal(float(row["ph_value"]), datatype=XSD.double)))
-        graph.add((value_iri, SIO.SIO_000221, UO['0000196']))
         graph.add((value_iri, SIO.SIO_000215, quality_iri))
         graph.add((value_iri, SIO.SIO_000232, process_iri))
 

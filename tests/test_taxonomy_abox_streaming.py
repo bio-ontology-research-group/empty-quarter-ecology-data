@@ -72,6 +72,12 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                 validator.RDFS_LABEL,
                 literal("16S amplicon processing protocol"),
             ),
+            triple(protocol, validator.RDF_TYPE, iri(validator.WORKFLOW_CLASS)),
+            triple(
+                protocol,
+                validator.RDF_TYPE,
+                iri(validator.ACTION_SPECIFICATION_CLASS),
+            ),
             triple(
                 process,
                 validator.RDF_TYPE,
@@ -80,7 +86,7 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
             triple(
                 process,
                 validator.RDF_TYPE,
-                iri(validator.WORKFLOW_CLASS),
+                iri(validator.WORKFLOW_RUN_CLASS),
             ),
         ]
     )
@@ -142,7 +148,7 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
         pato_class = (
             validator.AMOUNT_QUALITY_CLASS
             if absolute
-            else validator.CONCENTRATION_QUALITY_CLASS
+            else validator.PROPORTION_QUALITY_CLASS
         )
         value = value_iris[offset]
         if broken_quality_link and number == 1:
@@ -158,6 +164,11 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                 triple(quality, validator.RDF_TYPE, iri(quality_class)),
                 triple(quality, validator.SIO_IS_ATTRIBUTE_OF, iri(taxon)),
                 triple(quality, validator.SIO_IS_ATTRIBUTE_OF, iri(fastq)),
+                triple(
+                    quality,
+                    validator.SIO_IS_ATTRIBUTE_OF,
+                    iri(base + f"RAK_TA{offset // 2 + 1:08d}"),
+                ),
                 triple(
                     quality,
                     validator.SIO_HAS_MEASUREMENT_VALUE,
@@ -181,7 +192,7 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
             if absolute
             else validator.RELATIVE_VALUE_PROPERTY
         )
-        numeric = "2.0" if absolute else "0.5"
+        numeric = "2" if absolute else "0.5"
         lineage = "; ".join(
             f"{item}: Taxon"
             for item in validator.RANKS[: (offset // 2) + 1]
@@ -202,12 +213,10 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                 triple(
                     value,
                     value_predicate,
-                    literal(numeric, validator.XSD_DOUBLE),
-                ),
-                triple(
-                    value,
-                    validator.LINEAGE_PROPERTY,
-                    literal(lineage),
+                    literal(
+                        numeric,
+                        validator.XSD_INTEGER if absolute else validator.XSD_DOUBLE,
+                    ),
                 ),
                 triple(
                     value,
@@ -215,6 +224,38 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                     literal(
                         f"{kind} abundance of Taxon in sample1 ({rank})"
                     ),
+                ),
+            ]
+        )
+        if absolute:
+            continue
+        assignment = base + f"RAK_TA{number // 2:08d}"
+        lines.extend(
+            [
+                triple(
+                    assignment,
+                    validator.RDF_TYPE,
+                    iri(validator.OWL_NAMED_INDIVIDUAL),
+                ),
+                triple(assignment, validator.RDF_TYPE, iri(validator.ASSIGNMENT_CLASS)),
+                triple(assignment, validator.SIO_IS_ABOUT, iri(fastq)),
+                triple(
+                    assignment,
+                    validator.SIO_HAS_ATTRIBUTE,
+                    iri(quality_iris[offset - 1]),
+                ),
+                triple(
+                    assignment, validator.SIO_HAS_ATTRIBUTE, iri(quality_iris[offset])
+                ),
+                triple(
+                    assignment,
+                    validator.LINEAGE_PROPERTY,
+                    literal(lineage),
+                ),
+                triple(
+                    assignment,
+                    validator.RDFS_LABEL,
+                    literal(f"Taxonomic assignment of Taxon in sample1 ({rank})"),
                 ),
             ]
         )
@@ -254,6 +295,7 @@ def test_complete_streaming_gate_accepts_structurally_valid_fixture(tmp_path):
         == report["turtle_parser"]["triple_count"]
     )
     assert report["structural_results"]["category_counts"] == {
+        "assignments": 7,
         "datasets": 14,
         "fastq_bearer_subjects": 1,
         "other_bearer_subjects": 1,
@@ -320,3 +362,25 @@ def test_gate_fails_closed_when_streaming_parser_is_unavailable(tmp_path):
     assert result.returncode == 1
     assert report["status"] == "failed"
     assert "Raptor rapper is required" in report["execution_errors"][0]
+
+
+def test_lineage_on_a_measurement_value_is_rejected(tmp_path):
+    value = validator.BASE + "RAK_V00000001"
+    label = triple(
+        value,
+        validator.RDFS_LABEL,
+        literal("Absolute abundance of Taxon in sample1 (Domain)"),
+    )
+    source = valid_fixture()
+    assert label in source
+    result, report = run_validator(
+        tmp_path,
+        source.replace(
+            label,
+            label
+            + "\n"
+            + triple(value, validator.LINEAGE_PROPERTY, literal("Domain: Taxon")),
+        ),
+    )
+    assert result.returncode != 0
+    assert "unexpected_predicate" in json.dumps(report["structural_results"])

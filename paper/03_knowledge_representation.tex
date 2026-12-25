@@ -5,10 +5,10 @@ The resource is represented as a modular RDF knowledge base that connects sampli
 
 \input{kg_model}
 
-The graph separates a shared terminology module, which defines the classes and relationships used to describe the data, from modules containing the actual study records. In ontology terminology, these correspond to the TBox and ABox, respectively. Shared identifiers connect the modules (Table~\ref{tab:modules}), while the Semanticscience Integrated Ontology (SIO) provides general classes and relationships for representing entities, processes, and measurements \cite{sio}. The terminology module declares 333 classes (297 defined for this project and 36 from other ontologies), 20 object properties, and 35 datatype properties written in OWL \cite{owl2}.
+The graph separates a shared terminology module, which defines the classes and relationships used to describe the data, from modules containing the actual study records. In ontology terminology, these correspond to the TBox and ABox, respectively. Shared identifiers connect the modules (Table~\ref{tab:modules}), while the Semanticscience Integrated Ontology (SIO) provides general classes and relationships for representing entities, processes, and measurements \cite{sio}. The terminology module declares 355 classes (319 defined for this project and 36 from other ontologies), 22 object properties, and 50 datatype properties written in OWL \cite{owl2}.
 
-To support interpretation and reuse, KG v3.1.0 provides English
-definitions for all 374 project terms, recorded using SKOS and IAO
+To support interpretation and reuse, KG v3.3.0 provides English
+definitions for all 381 project terms, recorded using SKOS and IAO
 definition annotations. Claude Sonnet 5.5 drafted the definitions from term labels,
 axioms and dataset context, and OpenAI Codex assisted with automated
 review and editing. The release distributes the definitions, model provenance
@@ -48,11 +48,13 @@ ChEBI \cite{chebi}, PubChem \cite{pubchem} & Elements and oxides reported
 \end{tabular}
 \end{table}
 
-Measurements are represented separately from the biological or environmental qualities they describe. For example, the temperature of a site is a property (quality) of that site (Listing~\ref{lst:ttl_temp}). A measurement process carried out during a particular site visit produces a value for that property. The graph links the value to the quality, the quality to the site, and the measurement process to the visit. Because SIO provides relations in both directions between a value and its quality, queries can start from either and retrieve each measurement together with its sampling context. This separates what was measured from how, where, and when it was measured, and allows the same quality to be measured repeatedly across visits without ambiguity.
+Measurements are represented separately from the biological or environmental qualities they describe. For example, the temperature recorded during a site visit is a quality of the air at that site, about 1~m above the ground. A measurement process carried out during the visit produces a value for that quality. The graph links the value to the quality, the quality to the air, the air to the site, and the measurement process to the visit. This separates what was measured from how, where, and when it was measured, and allows the same quality to be measured at repeated visits without ambiguity.
 
-Each value holds its numerical reading and, where documented, its unit. The ShEx shape assigned to each type of value specifies its datatype and unit requirements, which differ for counts and measurements with units.
+The graph also separates the location of a process from the material it uses. A site is the place where visits, sampling and field measurements happen, so these processes are located in the site. The material that is measured or processed, such as a soil sample or a DNA extract, is an input of the process.
 
-Listing~\ref{lst:ttl_temp} shows this representation for a field temperature measurement. The measurement process is part of a site visit, the visit targets the site, and the process produces a value of 20.7~\degree C, which quantifies the temperature of that site. Because SIO provides relations in both directions between a value and its quality, users can start a query from either and retrieve each measurement together with its sampling context.
+Each value holds its numerical reading and, where documented, its unit. Counts and pH are dimensionless and are stored as numbers without a unit. The ShEx shape assigned to each type of value specifies its datatype and unit requirements, which differ for counts and measurements with units.
+
+Listing~\ref{lst:ttl_temp} shows this representation for a field temperature measurement. The measurement process is part of a site visit and takes the air at the site as input. It produces a value of 20.7~\degree C, which quantifies the temperature of that air. The visit and the air are both located in the site. Because SIO provides relations in both directions between a value and its quality, users can start a query from either and retrieve each measurement together with its sampling context.
 
 \begin{lstlisting}[caption={Field temperature and its visit provenance.},label={lst:ttl_temp},basicstyle=\ttfamily\scriptsize,frame=single]
 @prefix rak: <https://rubalkhali.science/kb/RAK_> .
@@ -62,13 +64,19 @@ Listing~\ref{lst:ttl_temp} shows this representation for a field temperature mea
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 # Measurement process
-rak:P000001 a rak:0000006 ;            # type: field measurement process
+rak:P000001 a rak:0000006 ;            # type: temperature measuring
     sio:000068 rak:3000001 ;           # is part of -> site visit
+    sio:000230 rak:AIR_3000001 ;       # has input -> air at the site
     sio:000229 rak:4000001 .           # has output -> measured value
 
 # Site visit
 rak:3000001 a rak:0000003 ;            # type: site visit
-    sio:000291 rak:1000001 .           # has target -> sampling site
+    sio:000061 rak:1000001 .           # is located in -> sampling site
+
+# Air about 1 m above the ground during the visit
+rak:AIR_3000001 a rak:0000082 ;        # type: near-surface air
+    sio:000061 rak:1000001 ;           # is located in -> sampling site
+    sio:000008 rak:5000001 .           # has attribute -> temperature
 
 # Measured value
 rak:4000001 a rak:0000010 ;            # type: measurement value
@@ -76,18 +84,11 @@ rak:4000001 a rak:0000010 ;            # type: measurement value
     rak:2000003 "20.7"^^xsd:double ;   # numerical value
     sio:000215 rak:5000001 .           # is measurement value of -> quality
 
-# Quality of the site
+# Quality of the air
 rak:5000001 a pato:0000146 ;           # type: temperature (PATO)
-    sio:000011 rak:1000001 ;           # is attribute of -> sampling site
+    sio:000011 rak:AIR_3000001 ;       # is attribute of -> air
     sio:000216 rak:4000001 .           # has measurement value -> value
 \end{lstlisting}
-
-% \textbf{Sites and sampling.} Each sampling process targets a site and produces a collection of samples. Field replicates are memebers of this collection, which links them to the sampling event, and also directly to the site. Site visits
-% and campaigns are represented explicitly, so that samples and field
-% measurements from repeated visits to the same site remain distinct.
-
-% \textbf{Laboratory processing.} Laboratory processing is represented as a chain of linked processes and products. For example, DNA extraction produces a DNA extract from a soil sample, and the extract is subsequently used as input for library preparation. These relationships preserve the provenance of laboratory samples and their links to their source material and downstream analyses. Where available, we also retain protocol, batch, and quality-control information. Section~\ref{methods:graph_examples} gives
-% corresponding graph examples.
 
 A taxonomic label can denote different taxa across databases and releases, and a taxon can be referred to by several labels \cite{balvovciute2017silva}. To ensure consistent identification, the mapping retains SILVA assignments for each ASV and links each ASV to either a validated NCBI Taxonomy identifier or a project-specific identifier when no suitable NCBI Taxonomy identifier was found.
 
@@ -102,19 +103,8 @@ For each SILVA assignment, the mapping procedure checks for a candidate NCBI ide
 
 The modules are generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}.
 Keeping the shared terminology separate from the study data allows each to be updated and checked independently
-\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the resource. Release KG v3.1.0 serves the asserted triples.
-
-Facts that follow from asserted statements (for example, that a sample of a
-subclass of soil sample is also a soil sample) were derived by a separate
-workflow using a rule program (v1.5.0) of positive RDF rules and stored in
-a separate graph, so that asserted and derived statements remain
-distinguishable. The rules cover equivalent and subsumed classes and
-properties, instance types, property domains and ranges, inverse, symmetric
-and transitive properties, property chains, value, existential and
-universal restrictions, intersections, unions and enumerated classes. The
-rules were applied until a complete pass added no new triples. The schema
-audit lists the imported ontologies and the OWL constructs the rules do not
-cover.
+\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the resource. KG v3.3.0 stores
+asserted triples only, and the endpoint answers queries from these triples.
 
 \subsubsection{Validation}\label{subsec:schema_def}
 The generated graph was checked for structural integrity with Shape
@@ -123,19 +113,24 @@ reasoner. ShEx shapes specify the required types, properties, cardinalities
 and datatypes of each entity type: sampling sites, soil samples, DNA
 extracts, sequencing datasets, measurements, quality-control records,
 laboratory control materials, control roles, laboratory batches, sequences
-detected in controls, soil pH measurements, values and sessions, and
-taxonomy mappings. A Shape Map assigns each set of entities to its shape.
+detected in controls, soil pH and conductivity measurements, values and
+sessions, and taxonomic assignments. A Shape Map assigns each set of entities to its shape.
 Each newly generated data module was validated at deployment with the
 Apache Jena ShEx library v4.10.0, called from Groovy scripts, and
 deployment stopped if a required property was missing or a value had the
 wrong datatype. Taxonomy data are too large for in-memory validation, so
 this file was parsed in full with an independent Turtle parser and checked
-with a streaming validator covering every link between classification
-process, dataset, quality and value. Test data that deliberately violate
+with a streaming validator covering every link between workflow
+run, sequence dataset, taxonomic assignment, quality and value. Test data that deliberately violate
 the shapes were used to confirm that failures are detected.
 
-Logical consistency was checked with the ELK reasoner v0.4.3 \cite{elk}
-through OWL API v4.5.26, after merging the modules that ELK can process
-into a single ontology. The taxonomy data and large reference modules were
-excluded. Results of both checks are reported in Section~\ref{valid}.
+Logical consistency was checked with the OWL reasoner HermiT v1.4.5
+\cite{hermit}, which supports all of OWL~2 DL \cite{owl2profiles}. We merged the
+project terminology with SIO v1.64 and one representative of every kind of
+individual in each data module, where a kind is a combination of classes and
+properties. For the taxonomic observations, we used the domain-level datasets
+of one amplicon profile. Each module was tested separately and then together
+with all other modules and the pangenome graph. As controls, we introduced
+ten modelling faults, one at a time, and confirmed that the reasoner rejects
+each of them. Results of both checks are reported in Section~\ref{valid}.
 \end{revision}

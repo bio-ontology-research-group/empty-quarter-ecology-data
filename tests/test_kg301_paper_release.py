@@ -19,10 +19,10 @@ def test_release_metadata_and_paper_counts_agree():
     assert public['manifest_sha256'] == hashlib.sha256(raw).hexdigest()
     assert manifest['input_manifest_sha256'] == hashlib.sha256((EVIDENCE/'input-modules-manifest.json').read_bytes()).hexdigest()
     records = ' '.join((ROOT/'paper/04_data_records.tex').read_text().split())
-    assert '46,134,023 asserted triples from 17 modules' in records
+    assert '56,550,960 asserted triples in 18 RDF modules' in records
     usage = (ROOT/'paper/06_usage.tex').read_text()
-    assert '10.5281/zenodo.24823583' in usage
-    assert 'graph/asserted/3.1.0' in usage
+    assert '10.5281/zenodo.25635592' in usage
+    assert 'graph/asserted/3.3.0' in usage
     assert 'CC BY 4.0' in usage
     assert 'licence\nremain separate publication requirements' not in usage
 

@@ -1,0 +1,103 @@
+{
+  "version": "3.3.0",
+  "release_mode": "asserted-only",
+  "released_at": "2026-12-25",
+  "version_iri": "https://rubalkhali.science/kb/v3.3.0/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_scope": "Project-authored RDF, ontology terms and metadata; imported content retains source licences.",
+  "third_party_licenses": "https://zenodo.org/records/25635592/files/THIRD_PARTY_ATTRIBUTIONS.json",
+  "files": [
+    {
+      "name": "rubalkhali-kg-3.3.0-asserted.nq.gz",
+      "url": "https://zenodo.org/records/25635592/files/rubalkhali-kg-3.3.0-asserted.nq.gz",
+      "bytes": 392897513,
+      "sha256": "73c48eb7fca082f305dd50f09db2e3ddbaa147052573cda12493e446ec678775",
+      "uncompressed_sha256": "e5b46ae630910d5ac80114d1bb6490823e336b833cb297d9449c0b736d8e3601",
+      "triples": 56550960,
+      "graph": "https://rubalkhali.science/graph/asserted/3.3.0",
+      "kind": "asserted",
+      "media_type": "application/gzip",
+      "description": "Asserted union of the eighteen checksum-listed modules, exported as N-Quads."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.0-kit.tar.gz",
+      "url": "https://zenodo.org/records/25635592/files/rubalkhali-kg-3.3.0-kit.tar.gz",
+      "bytes": 71205,
+      "sha256": "34bbd09a82f42b866f5d7cf5fbe4af54cb860b3e7549cd31b19dacb7b8e9e71b",
+      "kind": "source",
+      "media_type": "application/gzip",
+      "description": "Build, load and export code with the validation evidence."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.0-modules.tar.gz",
+      "url": "https://zenodo.org/records/25635592/files/rubalkhali-kg-3.3.0-modules.tar.gz",
+      "bytes": 480307493,
+      "sha256": "f1e6d368626bdee6067c8bd67b7161905c3eb71d8caca849b6b6387d33b61fa7",
+      "kind": "modules",
+      "media_type": "application/gzip",
+      "description": "Eighteen RDF modules, checksum manifest and licence notices."
+    },
+    {
+      "name": "rubalkhali.owl",
+      "url": "https://zenodo.org/records/25635592/files/rubalkhali.owl",
+      "bytes": 274021,
+      "sha256": "53cb55d82f532b814c2a97b8dd855fa85f9d85b49fc755cca0ca883f2f61c3b0",
+      "kind": "ontology",
+      "media_type": "application/rdf+xml",
+      "description": "OWL ontology with an English definition for each of its terms."
+    },
+    {
+      "name": "rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "url": "https://zenodo.org/records/25635592/files/rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "bytes": 9245961,
+      "sha256": "f80f39ba060959db4784bfff61de1f54ba352f206deba58fcf448581714f7a2d",
+      "kind": "optional-module",
+      "media_type": "application/gzip",
+      "description": "Optional module: detection of each genome in each shotgun library (relative abundance)."
+    },
+    {
+      "name": "rakpr-kg-1.0.1.tar.gz",
+      "url": "https://zenodo.org/records/25635592/files/rakpr-kg-1.0.1.tar.gz",
+      "bytes": 482427,
+      "sha256": "6cc4c52e86f9fe543822ab4e573505ad4c634f5531af5ba0f3f1f637e0651d36",
+      "kind": "pangenome-graph",
+      "graph": "https://rubalkhali.science/graph/rakpr/1.0.1",
+      "media_type": "application/gzip",
+      "description": "Knowledge graph of the cultured-genome and pangenome resource (RAK-PR 1.0.1), served in its own named graph: six Turtle modules, N-Quads and validation record."
+    }
+  ],
+  "graphs": {
+    "asserted": "https://rubalkhali.science/graph/asserted/3.3.0",
+    "pangenome": "https://rubalkhali.science/graph/rakpr/1.0.1"
+  },
+  "counts": {
+    "asserted": 56550960,
+    "pangenome": 85174
+  },
+  "default_graph": "https://rubalkhali.science/graph/asserted/3.3.0",
+  "available_modes": [
+    "asserted"
+  ],
+  "query_time_inference": false,
+  "input_manifest_url": "https://zenodo.org/records/25635592/files/input-modules-manifest.json",
+  "input_manifest_sha256": "31e970a3d202f7405c30a2bf5c3fd5b516397211bbd5b0182e1e5eb8b8a432b2",
+  "source_repository": "https://github.com/bio-ontology-research-group/empty-quarter-ecology-data",
+  "doi": "https://doi.org/10.5281/zenodo.25635592",
+  "previous_release": "https://doi.org/10.5281/zenodo.24823583",
+  "previous_release_version": "3.1.0",
+  "changes": [
+    "Soil electrical conductivity of 1:5 soil-to-water extracts: module with measurements, batches, protocol and sample links",
+    "Study individuals are typed sio:SIO_001066 (study)",
+    "SIO 1.64 replaces SIO 1.59",
+    "Workflow runs (amplicon processing, assembly, binning) are procedure executions; the workflow is the plan they follow",
+    "DNA extraction, PCR and the pH and conductivity sessions are procedure executions",
+    "Taxonomic assignments carry the lineage; read counts and fractions carry one value each",
+    "Error of an XRF value and start and end of a time interval are properties of their own, separate from 'has value'",
+    "Element contents and GC content are proportions; read length and read number are counts",
+    "Air temperature is an attribute of the air about 1 m above the ground at the site",
+    "A site is the location of visits, samplings and measurements, not their target or the origin of a sample",
+    "Measured samples and extracts are inputs; 'has target' is kept for materials a process changes",
+    "Three property chains are removed: targets of the parts of a process, and the bearer of a measured quality (recorded for every quality)"
+  ],
+  "definition_provenance": "https://zenodo.org/records/25635592/files/definition-provenance.json"
+}

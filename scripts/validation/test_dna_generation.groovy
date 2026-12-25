@@ -51,7 +51,7 @@ WHERE {
     ?protocol rdfs:label ?protocolLabel .
   }
   OPTIONAL {
-    ?measProcess sio:SIO_000291 ?dnaExtract ;
+    ?measProcess sio:SIO_000230 ?dnaExtract ;
                  sio:SIO_000229 ?quantity .
     ?quantity a <http://purl.obolibrary.org/obo/PATO_0000033> ;
               rak_kb:RAK_200002 ?concentrationValue .

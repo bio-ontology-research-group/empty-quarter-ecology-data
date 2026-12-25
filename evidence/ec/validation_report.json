@@ -1,0 +1,21 @@
+{
+  "module": "rubalkhali_ec_eq_ec_shared_v1_0_0.ttl",
+  "module_sha256": "725e5b2040c1b6ea1250d4e4d3ffc2ee0b48b16b4339d1acfb76f0a1c7804543",
+  "passed": true,
+  "shape_schema_sha256": "a6fb4a7b67c6bf6ce0fb85062255a0d4570c5db71e49ad2f7961b2385005c1c9",
+  "shex": {
+    "conform": true,
+    "exit_code": 0,
+    "negative_control_rejected": true,
+    "negative_exit_code": 1,
+    "nodes": 140
+  },
+  "structure": {
+    "accepted_rows": 140,
+    "passed": true,
+    "problems": [],
+    "processes": 140,
+    "values": 140
+  },
+  "triples": 3494
+}

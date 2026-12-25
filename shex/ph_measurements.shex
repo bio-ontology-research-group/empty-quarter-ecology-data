@@ -16,7 +16,6 @@ BASE <https://rubalkhali.science/schema/ph_measurements>
     dcterms:identifier xsd:string ;
     dcterms:date xsd:date ;
     sio:SIO_000230 IRI ;
-    sio:SIO_000291 IRI ;
     sio:SIO_000229 @<#PHMeasurementValueShape> ;
     sio:SIO_000339 @<#PHProtocolShape> ;
     sio:SIO_000132 @<#PHDeviceShape> ;
@@ -30,13 +29,13 @@ BASE <https://rubalkhali.science/schema/ph_measurements>
     rdfs:label xsd:string ;
     dcterms:identifier xsd:string ;
     sio:SIO_000300 xsd:double MININCLUSIVE 0 MAXINCLUSIVE 14 ;
-    sio:SIO_000221 [uo:UO_0000196] ;
+    sio:SIO_000221 . {0} ;                            # SIO pH is dimensionless
     sio:SIO_000215 @<#AcidityQualityShape> ;
     sio:SIO_000232 @<#PHMeasurementProcessShape>
 }
 
 <#AcidityQualityShape> IRI EXTRA rdf:type {
-    rdf:type [pato:PATO_0001842] ;
+    rdf:type [pato:0001842] ;
     rdfs:label xsd:string ;
     sio:SIO_000011 IRI ;
     sio:SIO_000216 @<#PHMeasurementValueShape>
@@ -57,7 +56,7 @@ BASE <https://rubalkhali.science/schema/ph_measurements>
 }
 
 <#PHSessionShape> IRI EXTRA rdf:type {
-    rdf:type [sio:SIO_000994] ;
+    rdf:type [sio:SIO_000999] ;
     rdfs:label xsd:string ;
     dcterms:identifier xsd:string ;
     dcterms:date xsd:date ;

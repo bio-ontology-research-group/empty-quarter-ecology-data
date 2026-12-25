@@ -78,8 +78,6 @@ def isMeasurementValueOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000215"
 
 // Units
 def uoPercent = df.getOWLNamedIndividual(IRI.create(UO + "0000187"))
-def uoCount = df.getOWLNamedIndividual(IRI.create(UO + "0000189"))
-def uoBp = df.getOWLNamedIndividual(IRI.create(UO + "0000244"))
 
 
 // --- Mapping Logic ---
@@ -329,7 +327,7 @@ qcParser.each { record ->
                 isFwd ? qSeqCountFwd : qSeqCountRev,
                 isFwd ? vSeqCountFwd : vSeqCountRev,
                 isFwd ? dpSeqCountFwd : dpSeqCountRev,
-                countVal, uoCount, "Sequence Count", qualityCounter++, valueCounter++)
+                countVal, null, "Sequence Count", qualityCounter++, valueCounter++)
         }
 
         // Duplicates
@@ -345,11 +343,12 @@ qcParser.each { record ->
         // Length
         if (record.isSet("fastqc-avg_sequence_length")) {
             double val = Double.parseDouble(record.get("fastqc-avg_sequence_length"))
+            if (val != Math.rint(val)) throw new IllegalStateException("Read length ${val} is not a whole number of bases")
             createMeasurement(manager, df, ontology, processInd, datasetIri, runAccession,
                 isFwd ? qLenFwd : qLenRev,
                 isFwd ? vLenFwd : vLenRev,
                 isFwd ? dpLenFwd : dpLenRev,
-                val, uoBp, "Mean Read Length", qualityCounter++, valueCounter++)
+                (int) val, null, "Mean Read Length", qualityCounter++, valueCounter++)
         }
         
         // Increment globals
@@ -401,7 +400,8 @@ def createMeasurement(manager, df, ontology, processInd, datasetIri, runAccessio
     }
 
     def hasUnit = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000221"))
-    manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, vInd, unitInd))
+    // Counts (reads, base positions) are dimensionless in SIO and carry no unit.
+    if (unitInd) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, vInd, unitInd))
 
     // Quality ↔ value: SIO-canonical bidirectional pair (215 + 216).
     def isMeasurementValueOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000215"))

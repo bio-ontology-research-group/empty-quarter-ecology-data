@@ -38,7 +38,8 @@ record produced by the process.
 | `SIO_000216` | **has measurement value** | **quality → value** (quality is subject; inverse of 215) |
 | `SIO_000229` | has output | process → value |
 | `SIO_000232` | is output of | value → process |
-| `SIO_000291` | has target | process → bearer |
+| `SIO_000230` | has input | process → bearer (a sample, extract, genome or the air) |
+| `SIO_000061` | is located in | process at a site → site |
 | `SIO_000221` | has unit | value → unit individual |
 
 Three SIO sub-properties commonly appear alongside, equally directional:
@@ -68,8 +69,9 @@ quality   sio:SIO_000216  value   .            # has measurement value     (inve
 process   sio:SIO_000229  value   .            # has output
 value     sio:SIO_000232  process .            # is output of
 
-# Process targets the bearer
-process   sio:SIO_000291  bearer  .            # has target
+# What is measured is the input; SIO_000291 "has target" is only for what a process changes.
+# A measurement made at a site with no recorded input is located in the site: process sio:SIO_000061 site .
+process   sio:SIO_000230  bearer  .            # has input
 
 # Numeric payload + unit on the VALUE (never on the quality)
 value     <rak:has-some-value>  "10.5"^^xsd:double .
@@ -82,28 +84,10 @@ so do not rely on `owl:inverseOf` to materialise the reverse triple.
 Asserting both directions also makes the data robust under SPARQL queries
 that traverse either direction without needing inference.
 
-## TBox property chain
+## No property chain for the bearer
 
-`scripts/rdf/update_rubalkhali_ontology.groovy` declares two chains so that
-`isAttributeOf` between the quality and the bearer can be derived from the
-process structure even when not asserted directly:
-
-```
-hasMeasurementValue ∘ isOutputOf ∘ hasTarget  ⊑  isAttributeOf
-hasMeasurementValue ∘ isOutputOf ∘ hasInput   ⊑  isAttributeOf
-```
-
-Read at the class level: `Quality ⊑ ∃isAttributeOf.Bearer` is derivable
-through the chain. The validation harness verifies this against ELK by
-adding `Quality ⊑ ∃hasMeasurementValue.MeasurementValue`,
-`MeasurementValue ⊑ ∃isOutputOf.MeasuringProcess`,
-`MeasuringProcess ⊑ ∃hasTarget.Bearer` to the test TBox and asserting
-`Quality` becomes a subclass of `∃isAttributeOf.Bearer`.
-
-The chain MUST start with `SIO_000216` (has-measurement-value), NOT
-`SIO_000215`. Prior to 2026-05-07 the chain used `SIO_000215`, which only
-fired under the (incorrect) reversed-direction ABox usage that XRF and
-measurements had at the time.
+Every generator writes `isAttributeOf` for every quality. Releases before 3.3.0 also derived it with two chains over
+`isOutputOf`; they added no link and put the graph outside OWL 2 DL (`KG_V3_3_0_CORRECTIONS.md`).
 
 ## ShEx schema
 
@@ -125,12 +109,14 @@ reference). Two important Jena-ShEx-specific gotchas, observed during the
 
 | Domain | Quality class | Value class | Process class |
 |---|---|---|---|
-| XRF (per analyte) | `RAK_0000100`–`191` ⊑ `RAK_0000029` ⊑ `pato:0000033` | `RAK_0000500`–`591` ⊑ `RAK_0000030` ⊑ `sio:SIO_000070` | `RAK_0000025` |
+| XRF (per analyte) | `RAK_0000100`–`191` ⊑ `RAK_0000029` ⊑ `pato:0001470` (proportion) | `RAK_0000500`–`591` ⊑ `RAK_0000030` ⊑ `sio:SIO_000070` | `RAK_0000025` |
 | Climate (temp / pressure / humidity / annual) | `pato:0000146`, `envo:00002005`, etc. | `RAK_0000010`–`15` ⊑ `sio:SIO_000070` | `RAK_0000006`–`9` |
 | **DNA concentration (NEW 2026-05-07)** | **`RAK_0000043`** ⊑ `pato:0000033` | **`RAK_0000044`** ⊑ `sio:SIO_000070` | `RAK_0000041` |
 | Sequencing QC | `RAK_0000201`–`212` (qualities) | `RAK_0000213`–`224` (values) | `RAK_0000200` |
-| Taxon abundance (absolute) | `RAK_0000078` | `RAK_0000076` | `RAK_0000071` (workflow) |
-| Taxon abundance (relative) | `RAK_0000072` | `RAK_0000073` | `RAK_0000071` (workflow) |
+| Taxon abundance (absolute) | `RAK_0000078` | `RAK_0000076` | `RAK_0000080` (run; the plan it follows is a `RAK_0000071` workflow) |
+| Taxon abundance (relative) | `RAK_0000072` | `RAK_0000073` | `RAK_0000080` (run; the plan it follows is a `RAK_0000071` workflow) |
+| Soil pH | `pato:0001842` | `sio:SIO_000070` and `sio:SIO_001089` | `sio:SIO_001054` |
+| Soil electrical conductivity (1:5 extract; see `EC_MEASUREMENTS.md`) | `RAK_0000330` ⊑ `pato:0001757` | `RAK_0000331` ⊑ `sio:SIO_000070` | `sio:SIO_001054` |
 
 (See `scripts/validation/check_iri_registry.py` for the full IRI registry.)
 

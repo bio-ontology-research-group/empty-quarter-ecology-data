@@ -1,0 +1,67 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX rak: <https://rubalkhali.science/kb/>
+BASE <https://rubalkhali.science/schema/ec_measurements>
+
+# Soil electrical conductivity of 1:5 soil-to-water extracts.
+# Same structure as ph_measurements.shex. The link between value and quality
+# is validated from the value; the quality refers back with a plain IRI
+# (docs/MEASUREMENT_PATTERN.md, ShEx notes).
+
+<#ECMeasurementProcessShape> IRI EXTRA rdf:type {
+    rdf:type [sio:SIO_001054] ;
+    rdfs:label xsd:string ;
+    dcterms:identifier xsd:string ;
+    dcterms:date xsd:date ;
+    sio:SIO_000230 IRI ;
+    sio:SIO_000229 @<#ECMeasurementValueShape> ;
+    sio:SIO_000339 @<#ECProtocolShape> ;
+    sio:SIO_000132 @<#ECDeviceShape> ;
+    sio:SIO_000068 @<#ECSessionShape> ;
+    sio:SIO_000772 IRI
+}
+
+<#ECMeasurementValueShape> IRI EXTRA rdf:type {
+    rdf:type [sio:SIO_000070] ;
+    rdf:type [rak:RAK_0000331] ;
+    rdfs:label xsd:string ;
+    dcterms:identifier xsd:string ;
+    sio:SIO_000300 xsd:double MINEXCLUSIVE 0 MAXINCLUSIVE 1000 ;
+    sio:SIO_000221 [rak:RAK_0000332] ;
+    sio:SIO_000215 @<#ConductivityQualityShape> ;
+    sio:SIO_000232 IRI
+}
+
+<#ConductivityQualityShape> IRI EXTRA rdf:type {
+    rdf:type [rak:RAK_0000330] ;
+    rdfs:label xsd:string ;
+    sio:SIO_000011 IRI ;
+    sio:SIO_000216 IRI
+}
+
+<#ECProtocolShape> IRI EXTRA rdf:type {
+    rdf:type [sio:SIO_001043] ;
+    rdfs:label xsd:string ;
+    dcterms:identifier xsd:string ;
+    dcterms:description xsd:string ;
+    dcterms:source IRI
+}
+
+<#ECDeviceShape> IRI EXTRA rdf:type {
+    rdf:type [sio:SIO_000956] ;
+    rdfs:label xsd:string ;
+    dcterms:identifier xsd:string
+}
+
+<#ECSessionShape> IRI EXTRA rdf:type {
+    rdf:type [sio:SIO_000999] ;
+    rdfs:label xsd:string ;
+    dcterms:identifier xsd:string ;
+    dcterms:date xsd:date ;
+    dcterms:description xsd:string ;
+    sio:SIO_000132 @<#ECDeviceShape> ;
+    sio:SIO_000772 IRI
+}

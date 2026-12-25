@@ -47,9 +47,8 @@ def usesFwdPrimer = df.getOWLObjectProperty(IRI.create(BASE + "RAK_2000018"))
 def usesRevPrimer = df.getOWLObjectProperty(IRI.create(BASE + "RAK_2000019"))
 
 // Classes from rubalkhali.owl or SIO
-def experimentClass = df.getOWLClass(IRI.create(SIO + "SIO_000994"))
 def experimentalProtocolClass = df.getOWLClass(IRI.create(SIO + "SIO_001043"))
-def studyClass = df.getOWLClass(IRI.create(SIO + "SIO_001080"))
+def studyClass = df.getOWLClass(IRI.create(SIO + "SIO_001066"))
 def organizationClass = df.getOWLClass(IRI.create(SIO + "SIO_000012"))
 
 def ampliconLibClass = df.getOWLClass(IRI.create(BASE + "RAK_0000060"))

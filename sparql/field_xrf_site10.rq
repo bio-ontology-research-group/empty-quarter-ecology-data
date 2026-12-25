@@ -6,7 +6,7 @@ SELECT ?processLabel ?siteLabel ?analyte ?concentration
 WHERE {
   ?process a rak:0000025 ;
            rdfs:label ?processLabel ;
-           sio:000291 ?site ;
+           sio:000061 ?site ;
            sio:000229 ?value .
   FILTER(CONTAINS(LCASE(STR(?processLabel)), "field xrf"))
   ?site rdfs:label ?siteLabel .

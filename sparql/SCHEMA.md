@@ -40,7 +40,7 @@ The Knowledge Base (KB) is a Linked Data graph built on the **Semantic Science I
 *   `Site Visit` — **hasTarget** —> `Sampling Site`
 
 ### Material Derivation
-*   `Sample` — **isDerivedFrom** —> `Sampling Site`
+*   `Sample` <— **hasMember** — `Collection` <— **hasOutput** — `Sampling Process` — **isLocatedIn** —> `Sampling Site`
 *   `Collection` — **hasMember** —> `Sample`
 *   `Sampling Process` — **hasOutput** —> `Collection`
 
@@ -86,7 +86,7 @@ The Knowledge Base is validated against Shape Expressions (ShEx) definitions loc
 ### 6.2 Samples (`samples.shex`)
 *   **SamplingProcessShape**: Must target a Site and output a Collection.
 *   **CollectionShape**: Must contain at least one Sample member.
-*   **SampleShape**: Must be derived from a Site and have a unique `dc:identifier`.
+*   **SampleShape**: Must be a member of the output of a sampling process located in a Site, and have a unique `dc:identifier`.
 
 ### 6.3 Measurements (`measurements.shex`)
 *   **ExpeditionShape**: Must have a Team agent and optional Time interval.
@@ -121,8 +121,8 @@ The Knowledge Base is validated against Shape Expressions (ShEx) definitions loc
     *   **Quality ID**: `RAK_54nnnn`
 
 | `RAK_0000063` | FASTQ Dataset | `sio:SIO_000089` |
-| `RAK_0000065` | Library Preparation Process | `sio:SIO_000994` |
-| `RAK_0000066` | Sequencing Process | `sio:SIO_000994` |
+| `RAK_0000065` | Library Preparation Process | `sio:SIO_000006` |
+| `RAK_0000066` | Sequencing Process | `sio:SIO_000006` |
 
 ### Sequencing QC (MultiQC)
 

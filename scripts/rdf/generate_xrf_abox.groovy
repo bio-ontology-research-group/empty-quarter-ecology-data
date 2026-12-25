@@ -41,7 +41,7 @@ df = manager.getOWLDataFactory()
 // Properties
 hasAgent = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000139"))
 hasInput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000230"))
-hasTarget = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000291"))
+isLocatedIn = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000061"))
 hasOutput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000229"))
 isOutputOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000232"))
 isMeasurementValueOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000215"))   // value -> quality (SIO-canonical)
@@ -216,7 +216,7 @@ if (fieldFile.exists()) {
         addIdentifier(procInd.getIRI(), testId)
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAgent, procInd, trip5Team))
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isSpecifiedBy, procInd, fieldProtocol))
-        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, procInd, siteInd))
+        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, procInd, siteInd))
 
         // LE measurement (predefined IRIs RAK_0000032/RAK_0000033)
         double leConc = parts[colLe].toDouble()

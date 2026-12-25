@@ -9,8 +9,8 @@ We validated the release by reconciling source records against the released tabl
 A workflow produced a sample catalogue and reconciliation
 summaries for samples, extracts, libraries, runs and community profiles. 2,516 eligible source rows reconcile exactly to 2,516 generated sample
 individuals, 1,647 extraction-eligible rows to 1,647 DNA extracts, and
-the 1,242 resolved sequence rows to 1,242 amplicon libraries and 1,242 FASTQ
-datasets. 1,271 profiles of the canonical table carry 1,242 distinct
+the 1,253 sample runs of the amplicon study to 1,253 amplicon libraries and
+1,253 FASTQ datasets. 1,271 profiles of the canonical table carry 1,242 distinct
 sample identifiers because 29 samples have two profiles.
 
 Table~\ref{tab:reconciliation} follows the records from source rows to the
@@ -75,8 +75,34 @@ was checked for every retained measurement, including field replicate~2 for
 all 156 Trip~4 measurements, and the released pH table names the same
 samples as the graph.
 
+\ecnew{The conductivity validation accounts for all 177 rows of the laboratory
+record: 140 sample readings, 14 method blanks, 17 check-standard readings and
+six readings of the reference soil. The blanks read 1.0 to
+2.3~$\mu$S~cm$^{-1}$, the 16 readings of the 1,413~$\mu$S~cm$^{-1}$ standard
+lie within 1.8\% of nominal, and the reference soil reads 80.2 to
+85.4~$\mu$S~cm$^{-1}$ across the six measuring days (set-up mean 82.3, SD
+1.6, $n=5$). Independent standards read 101.6\% of nominal at
+1.413~mS~cm$^{-1}$ (0.01~M KCl), 101.7 and 101.9\% at 12.89~mS~cm$^{-1}$
+(0.1~M KCl prepared on 9 December) and 101.3\% at 12.88~mS~cm$^{-1}$ (0.1~M KCl
+prepared by weight on 13 December), and 100.6 to 101.0\% at 50~mS~cm$^{-1}$,
+which covers the 39 readings above 0.2~mS~cm$^{-1}$. A 0.001~M KCl standard
+prepared by weight reads 146.1~$\mu$S~cm$^{-1}$, 99.4\% of nominal, which
+covers the 101 readings below 0.2~mS~cm$^{-1}$. Three further solutions read
+above their nominal value: a decanted 12.9~mS~cm$^{-1}$ standard and a
+30.1~mS~cm$^{-1}$ mixed-salt standard by 3.3 to 3.7\%, and a 0.001~M KCl
+solution prepared by volumetric dilution by 11\%. A second extract differs from the first by 1
+to 10\% in the five surface samples and by 22 to 68\% in the damp, clumped or
+fine shallow-subsurface samples of sites 41, 45 and 59. After drying and
+homogenization, the two extracts of the second field replicate of these
+samples agree within 1 to 8\%. Drying changed the readings of the three
+low-conductivity samples by $-7$ to $+7\%$, and their dried extracts agree
+within 1, 2 and 26\% (37.5 and 48.5~$\mu$S~cm$^{-1}$). The graph contains the
+140 admitted values of the released table, each with its unit, sample, batch
+and protocol, and every measurement conforms to the shape schema of the
+module.}
 
-KG v3.1.0 links each amplicon profile to the sequencing run that holds its
+
+KG v3.3.0 links each amplicon profile to the sequencing run that holds its
 reads. A table in the data repository assigns each of the 1,271 profiles of
 the canonical table to its run, based on the read-file names that ENA
 records for each run. The amplicon study holds 1,279 runs (1,253 from
@@ -160,6 +186,25 @@ median of 0.21 (range $-0.40$ to 0.48; Table~\ref{tab:xrf_agreement}), with
 the best agreement for Si, Mg, S and Ca. Al and K were
 uncorrelated between workflows, and Fe correlated only weakly.
 
+\begin{table}[h]
+\centering
+\caption{Agreement of field and laboratory XRF values at the 58 sites measured with both workflows in Trip~5. Spearman correlation between the site median of the field sessions and the laboratory value of the shallow subsurface sample, over the sites with a positive value in both workflows.}
+\label{tab:xrf_agreement}
+\small
+\begin{tabular}{lrrlrr}
+\toprule
+Analyte & Sites & Spearman $\rho$ & Analyte & Sites & Spearman $\rho$ \\
+\midrule
+Si & 58 & 0.48 & Fe & 58 & 0.16 \\
+Mg & 17 & 0.45 & Cr & 13 & 0.07 \\
+S & 43 & 0.39 & Sr & 33 & $-0.05$ \\
+Ca & 58 & 0.33 & K & 58 & $-0.08$ \\
+Zr & 32 & 0.31 & Al & 51 & $-0.09$ \\
+Ti & 37 & 0.26 & Ba & 18 & $-0.40$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{Technical and biological variation of the amplicon profiles}\label{valid:technical}
 
 Campaign, library preparation and sequencing run are partly confounded
@@ -213,14 +258,14 @@ Competency questions define the intended retrieval tasks
 (Table~\ref{tab:cq}), and query workload covers site, geochemical and
 molecular provenance, and taxonomic data. Expected results derived from the
 source data specify the complete outputs of selected queries: the 46-row
-XRF result for site~10, the 48-observation genus profile of run
-\texttt{ERR16061083}, the 360-row environment--taxon join, 70 site
+XRF result for site~10, the 46-observation genus profile of run
+\texttt{ERR16061083}, the 367-row environment--taxon join, 70 site
 coordinates and six PCR no-template control roles. The release validator
 compares full result multisets, preserving duplicate rows and requiring
 exact identifiers. Numeric comparisons use absolute and relative tolerances
 of $10^{-12}$, and coordinate comparisons use an absolute tolerance of
 $10^{-10}$ degrees. These comparisons test the links between observations
-and their sample, process and site context. Release validation verified the checksums of all 17 modules and parsed the complete export.
+and their sample, process and site context. Release validation verified the checksums of all 18 modules and parsed the complete export.
 
 \begin{table}[h]
 \centering
@@ -246,7 +291,7 @@ CQ10 & Which genomes are detected in the libraries of samples that have an ampli
 \end{table}
 
 CQ8--CQ10 combine amplicon, metagenomic and measurement records and query
-the genome module together with the other modules of KG v3.1.0. Each
+the genome module together with the other modules of KG v3.3.0. Each
 returned the same answer as an independent computation from the source
 tables. CQ8 returns the worked example (Table~\ref{tab:worked_example}). CQ9 returns 530, 56,
 288, 149 and 285 genomes for Trips~1--5. For CQ10 with a pH threshold of
@@ -391,38 +436,35 @@ which depends on the identity and coverage thresholds.
 
 All modules except the taxonomy data were validated against the shapes
 described in Section~\ref{subsec:schema_def}, and all passed. The pH module
-was validated separately over all 712 measurement processes, values and
-acidity qualities and all 29 measurement sessions, and the
-laboratory-control module passed its shape checks and additional
+was validated over all 712 measurement processes and values and all 29
+measurement sessions, the conductivity module over all 140 measurements, and
+the laboratory-control module passed its shape checks and additional
 consistency checks. To confirm that violations are detected, we built four
 test datasets, each breaking one constraint: missing site coordinates, an
 invalid value datatype, a reversed value-to-quality relation, and an XRF
-process with neither input nor target. The released shapes rejected all
+process with neither input nor location. The released shapes rejected all
 four. The taxonomy data are too large for in-memory validation. They were
 instead parsed in full with an independent Turtle parser and checked with a
-streaming validator, which processed 44,528,482 triples in 5,953,690
-subject blocks with no structural violations.
+streaming validator, which processed 55,168,093 triples in 7,471,637
+subject blocks. Every one of the 1,488,723 taxonomic assignments has its
+read count, relative abundance, lineage and sequence dataset, and every link
+between a value and its quality is present in both directions.
 
 The shapes have known limits. The site shape checks that a geometry is
 present but not that it is valid WKT. The XRF-process shape requires an
-input or target but does not check its class. The shapes are open, so
+input or location but does not check its class. The shapes are open, so
 entities may carry properties beyond those declared.
 
 \subsection{Logical consistency}
 
-The ELK reasoner found the merged scientific modules consistent, including
-the ecosystem, pH and laboratory-control modules. The taxonomy data and
-large reference modules were excluded, and class-hierarchy precomputation
-was not run. ELK supports only part of OWL \cite{owl2profiles},
-and the ontology also uses \texttt{xsd:double} literals, universal
-restrictions, inverse properties and other constructs outside that
-fragment. The ELK result therefore applies only to the axioms ELK
-processes, and validation of the release relies mainly on the structural
-checks described above.
-
-The rule-based inference (Section~\ref{subsec:owl_rdf}) was tested on
-synthetic examples covering long hierarchies, transitive cycles, property
-chains of both lengths used in the project, classification by restrictions
-and intersections, and ancestry of PCR controls.
+HermiT found each data module consistent with the project terminology and
+SIO v1.64, and found all modules consistent together with the
+pangenome graph. The combined test covered 17,768 axioms, 916 individuals and
+384 classes, and every class was satisfiable. All ten introduced faults were
+rejected, for example a workflow run typed as the workflow itself, a pH value
+with a unit, and a visit time stored as text. The test covers every
+combination of classes and properties in the data modules, with one amplicon
+profile for the taxonomic observations, and the structural checks described
+above cover every individual.
 
 \end{revision}

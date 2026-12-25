@@ -1,13 +1,14 @@
 # Rub' al-Khali multimodal dataset and knowledge graph
 
-## KG v3.0.1
+## KG v3.3.0
 
-The asserted KG contains **45,707,660 triples** from sixteen modules and is
-archived at [Zenodo](https://doi.org/10.5281/zenodo.23134168).
-[Release manifest](https://bio2vec.net/data/empty-quarter/kg/3.0.1/manifest.json)
+The asserted KG contains **56,550,960 triples** from eighteen modules and is
+archived at [Zenodo](https://doi.org/10.5281/zenodo.25635592).
+[Release manifest](https://bio2vec.net/data/empty-quarter/kg/3.3.0/manifest.json)
 provides module, asserted-export and rebuild-kit hashes. Project-authored RDF,
 terms and metadata are CC BY 4.0; imported content retains source licences.
-See [release and reproduction guide](docs/KG_V3_0_1_RELEASE.md).
+See [release and reproduction guide](docs/KG_V3_3_0_RELEASE.md) and
+[modelling patterns](docs/KG_V3_3_0_CORRECTIONS.md).
 
 The companion ecology paper and this manuscript use pH v1.0.1, corrected Site 52
 geometry and the same control/cohort definitions. The current rainfall inputs
@@ -465,7 +466,7 @@ manifest and reproducibility bundle.
   variation of the 16S profiles and the extraction-blank contaminant benchmark
 - `release/genome-archive/`: deposit set of the genome catalogue
 - `release/genome-bridge/`: supplementary RDF module that links shotgun
-  libraries and genomes to the specimens of the graph (not part of KG v3.0.1)
+  libraries and genomes to the specimens of the graph
 
 The intended generation order is base ontology, sites, samples,
 measurements, XRF, DNA, SRA, QC, taxonomy, controls, pH, and ecosystem mapping.

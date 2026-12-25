@@ -193,8 +193,7 @@ def validate(
 
     for process in processes:
         specimen_input = exactly_one(graph, process, SIO.SIO_000230)
-        specimen_target = exactly_one(graph, process, SIO.SIO_000291)
-        assert specimen_input == specimen_target
+        assert (process, SIO.SIO_000291, None) not in graph
         value = exactly_one(graph, process, SIO.SIO_000229)
         assert value in values
         assert (value, SIO.SIO_000232, process) in graph
@@ -212,7 +211,7 @@ def validate(
         assert len(numeric) == 1
         assert numeric[0].datatype == XSD.double
         assert 0.0 <= float(numeric[0]) <= 14.0
-        assert list(graph.objects(value, SIO.SIO_000221)) == [UO.UO_0000196]
+        assert list(graph.objects(value, SIO.SIO_000221)) == []  # SIO pH is dimensionless
         quality = exactly_one(graph, value, SIO.SIO_000215)
         process = exactly_one(graph, value, SIO.SIO_000232)
         assert quality in qualities
@@ -223,7 +222,7 @@ def validate(
 
     protocol = exactly_one(graph, next(iter(processes)), SIO.SIO_000339)
     device = exactly_one(graph, next(iter(processes)), SIO.SIO_000132)
-    sessions = set(graph.subjects(RDF.type, SIO.SIO_000994))
+    sessions = set(graph.subjects(RDF.type, SIO.SIO_000999))
     entries = [(node, "PHMeasurementProcessShape") for node in sorted(processes, key=str)]
     entries += [(node, "PHMeasurementValueShape") for node in sorted(values, key=str)]
     entries += [(node, "AcidityQualityShape") for node in sorted(qualities, key=str)]
@@ -257,10 +256,10 @@ def validate(
     ):
         for triple in graph.triples((subject, None, None)):
             negative.add(triple)
-    negative.remove((first_value, SIO.SIO_000221, UO.UO_0000196))
-    negative_path = kg / "ph_negative_missing_unit.ttl"
-    negative_shape_map = kg / "ph_negative_missing_unit.shexmap"
-    negative_log = kg / "ph_negative_missing_unit.log"
+    negative.add((first_value, SIO.SIO_000221, UO.UO_0000196))
+    negative_path = kg / "ph_negative_with_unit.ttl"
+    negative_shape_map = kg / "ph_negative_with_unit.shexmap"
+    negative_log = kg / "ph_negative_with_unit.log"
     write_sorted_ntriples(negative, negative_path)
     write_shape_map(
         negative_shape_map,

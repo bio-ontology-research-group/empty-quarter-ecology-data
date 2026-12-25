@@ -30,7 +30,6 @@ def addLabel = { iri, label -> manager.addAxiom(ontology, df.getOWLAnnotationAss
 def hasInput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000230"))
 def hasOutput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000229"))
 def isOutputOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000232"))
-def hasTarget = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000291"))
 def isSpecifiedBy = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000339"))
 def hasParticipant = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000132"))
 def hasFunction = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000001"))
@@ -51,7 +50,6 @@ def hasDNAConcentration = df.getOWLDataProperty(IRI.create(BASE + "RAK_2000015")
 // Classes from rubalkhali.owl
 def dnaExtractClass = df.getOWLClass(IRI.create(BASE + "RAK_0000040"))
 def dnaExtractionProcessClass = df.getOWLClass(IRI.create(BASE + "RAK_0000309"))
-def experimentClass = df.getOWLClass(IRI.create(SIO + "SIO_000994"))
 def protocolClass = df.getOWLClass(IRI.create(SIO + "SIO_001043"))
 def measurementProcessClass = df.getOWLClass(IRI.create(BASE + "RAK_0000041"))
 def nanodropClass = df.getOWLClass(IRI.create(BASE + "RAK_0000042"))
@@ -205,7 +203,6 @@ int qualityCounter  = 900001        // RAK_5XXXXXX — qualities
         
         def extProcInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
         manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(dnaExtractionProcessClass, extProcInd))
-        manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(experimentClass, extProcInd))
         addLabel(extProcInd.getIRI(), "DNA extraction process for sample ${sampleId}")
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasInput, extProcInd, df.getOWLNamedIndividual(soilSampleIri)))
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasOutput, extProcInd, dnaInd))
@@ -240,7 +237,7 @@ int qualityCounter  = 900001        // RAK_5XXXXXX — qualities
             def measProcInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(measurementProcessClass, measProcInd))
             addLabel(measProcInd.getIRI(), "DNA concentration measurement process for ${sampleId}")
-            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, measProcInd, dnaInd))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasInput, measProcInd, dnaInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasParticipant, measProcInd, nanodropInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAgent, measProcInd, marwaInd))
 

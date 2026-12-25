@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "admitted_rows": 140,
+    "admitted_sites": 60,
+    "admitted_specimens": 123,
+    "dispositions": {
+      "ADMITTED_MEASUREMENT": 140,
+      "QC_CHECK_STANDARD": 17,
+      "QC_METHOD_BLANK": 14,
+      "QC_REFERENCE_SOIL": 6
+    },
+    "rdf_measurement_processes": 140,
+    "rdf_values": 140,
+    "sessions": 13,
+    "source_rows": 177,
+    "triples": 3634
+  },
+  "dataset_version": "EQ-EC-SHARED-v1.0.0",
+  "limits": {
+    "blank_max_us_cm": 5.0,
+    "ccv_max_deviation": 0.03,
+    "icv_max_deviation": 0.02,
+    "ratio_tolerance": 0.01,
+    "water_to_soil_ml_per_g": 5.0
+  },
+  "meter_range_checks": {
+    "r1": "not_checked",
+    "r2": "passed",
+    "r3": "passed",
+    "r4": "passed",
+    "r5": "passed"
+  },
+  "meter_ranges_awaiting_check_standard": [],
+  "ontology_iri": "https://rubalkhali.science/kb/rubalkhali_ec_eq_ec_shared_v1_0_0.owl",
+  "protocol_key": "EQ-EC-1TO5-WATER-4G-v1.0.0",
+  "protocols": {
+    "EQ-EC-1TO5-WATER-4G-DRIED40C-SIEVED-v1.0.0": 2,
+    "EQ-EC-1TO5-WATER-4G-DRIED40C-v1.0.0": 11,
+    "EQ-EC-1TO5-WATER-4G-SIEVED2MM-v1.0.0": 1,
+    "EQ-EC-1TO5-WATER-4G-v1.0.0": 126
+  },
+  "release_gate": {
+    "canonical_kg_import_allowed": true
+  },
+  "schema_version": "ec-measurement-v1",
+  "source": {
+    "bytes": 215108,
+    "file": "soil_ec_workbook.xlsx",
+    "sha256": "ea22297c69790a8d49990057173f00829bb2e618b67a9b993f79cb346f6a3205"
+  },
+  "specimen_links": {
+    "total": 140,
+    "unconfirmed": 0
+  },
+  "status": "FROZEN"
+}

@@ -1,0 +1,47 @@
+{
+  "dataset_version": "EQ-EC-SHARED-v1.0.0",
+  "purpose": "shared-manuscripts",
+  "status": "FROZEN",
+  "received_on": "2026-12-13",
+  "measurement_cutoff": "2026-12-13",
+  "measurement_campaign_closed": true,
+  "source": {
+    "file": "soil_ec_workbook.xlsx",
+    "sha256": "ea22297c69790a8d49990057173f00829bb2e618b67a9b993f79cb346f6a3205",
+    "bytes": 215108,
+    "origin": "Laboratory workbook 'Soil_EC_Empty_quarter_updated_Dec13' (Marwa Abdelhakim), as received on 13 December 2026 in the project channel."
+  },
+  "specimen_links": {
+    "file": "specimen_links.tsv",
+    "sha256": "793de916b10c153f18ab4e78db84267cd0a6e83008d5827305769194a0eb2b3d",
+    "rows": 140,
+    "status": "confirmed by the laboratory for every reading (statements of 9 and 13 December 2026)"
+  },
+  "evidence": {
+    "file": "correspondence.json",
+    "sha256": "86e7b6b4598fa977553358b6940523b13d0b7c84ec4dcc1c37ce7b797b0d15d6"
+  },
+  "check_standards_set_aside": [
+    {
+      "standard": "0.001 M KCl (prepared 9 Dec)",
+      "meter_range": "r2",
+      "reading_percent_of_true": 111.5,
+      "reason": "Prepared by two volumetric dilutions in tubes; the laboratory attributes the reading to dilution or carry-over and remakes the standard by weight.",
+      "evidence_id": "EQ-EC-LABORATORY-STATEMENT-20261209",
+      "consequence": "Superseded by the 0.001 M KCl standard prepared by weight on 13 December 2026 (99.4%), which verifies the range."
+    }
+  ],
+  "admission_policy": {
+    "version": "ec-measurement-v1",
+    "imputation_allowed": false,
+    "silent_source_correction_allowed": false,
+    "frozen_version_requires_confirmed_specimen_links": true,
+    "frozen_version_requires_closed_campaign": true,
+    "frozen_version_requires_valid_check_standard_per_used_range": true
+  },
+  "version_policy": {
+    "draft_not_for_release": false,
+    "future_corrections_require_a_new_version": true,
+    "supersedes": "EQ-EC-SHARED-v0.2.0-draft"
+  }
+}

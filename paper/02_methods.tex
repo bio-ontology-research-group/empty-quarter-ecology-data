@@ -21,7 +21,7 @@ MAG annotation & Bakta v1.12.0 / database v6.0; Pyrodigal v3.7.1; Prodigal v2.6.
 Genome comparison & skani v0.3.1 \\
 MAG coverage & Bowtie2 v2.5.1; SAMtools v1.16.1; CoverM v0.6.1; CoverM v0.7.0 with minimap2 v2.30 \\
 Graph generation & OWL API v5.1.20; reference ontologies in Table~\ref{tab:modules} \\
-Graph validation & Jena ShEx v4.10.0; ELK v0.4.3 with OWL API v4.5.26 \\
+Graph validation & Jena ShEx v4.10.0; HermiT v1.4.5 through ROBOT; Raptor v2.0.16 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -78,7 +78,7 @@ in an Engel MR040F portable freezer, and transferred samples to an $-80$\degree 
 
 
 % \subsubsection{Field observations}
-We recorded air temperature, atmospheric pressure, and relative humidity during site visits, although coverage varied between campaigns (Table~\ref{tab:env_summary}). Temperature is reported in degrees Celsius, pressure in pascals, and relative humidity in percent. The field logs record pressure in hectopascals (millibars), and we multiplied these values by 100 and assert them in pascals (\texttt{obo:UO\_0000110}) in the graph. Trip~2 recorded only temperature. Field observations were included in the dataset only when their site identity and measurement range could be established. Additionally, field researchers classified each site by an observed environmental feature (\textit{e.g.} sand dune, saline pan, gravel), and we mapped these features to ENVO \cite{envo}.
+We recorded air temperature about 1~m above the ground, atmospheric pressure, and relative humidity during site visits, although coverage varied between campaigns (Table~\ref{tab:env_summary}). Temperature is reported in degrees Celsius, pressure in pascals, and relative humidity in percent. The field logs record pressure in hectopascals (millibars), and we multiplied these values by 100 and assert them in pascals (\texttt{obo:UO\_0000110}) in the graph. Trip~2 recorded only temperature. Field observations were included in the dataset only when their site identity and measurement range could be established. Additionally, field researchers classified each site by an observed environmental feature (\textit{e.g.} sand dune, saline pan, gravel), and we mapped these features to ENVO \cite{envo}.
 
 
 \begin{table}[h]
@@ -196,6 +196,32 @@ with an electrode slope of 95--102\% and a pH~10 buffer reading within 0.1
 units of nominal (Table~\ref{tab:ph_coverage}). Each retained measurement
 is linked to its physical sample. In Trip~5, pH was measured only on the 220 samples
 that yielded an amplicon profile (Table~\ref{tab:sample_coverage}).
+
+\label{methods:ec}
+\ecnew{Soil electrical conductivity was measured on archived Trip~5 surface and
+shallow-subsurface soils of all 60 primary sites in a 1:5 soil-to-water
+extract ($EC_{1:5}$). For each sample, 4~g of soil as collected was mixed end
+over end with 20~mL of deionized water (18.2~M$\Omega$~cm) for 30~min and
+centrifuged for 10~min at 3,000~$\times$~g, and the conductivity of the
+supernatant was read on the day of extraction with an Oakton PC~700 meter,
+which reports conductivity at 25\degree C. The meter was calibrated at
+1,413~$\mu$S~cm$^{-1}$ on each measuring day. Each batch contained a method
+blank and the 1,413~$\mu$S~cm$^{-1}$ check standard, a reference soil was
+measured on each measuring day, and independent standards were read in every
+meter range used. A reading is admitted when the blank of
+its batch reads at most 5~$\mu$S~cm$^{-1}$, every check standard of its batch
+reads within 3\% of nominal, the extract has the 1:5 ratio, and an
+independent standard of its meter range reads within 2\% of nominal. All 140 sample readings
+are admitted. They comprise the first extract of 120 samples (60 surface, 60
+shallow subsurface; field replicate~1 except for three samples), a second
+extract of eight of these samples, and 12 extracts of portions dried at
+40\degree C to constant mass and homogenized: two each of field replicate~2 of
+the shallow-subsurface samples of sites 41, 45 and 59, and two each of three
+low-conductivity samples. The first extracts span 0.021 to 60.3~dS~m$^{-1}$
+with a median of 0.059~dS~m$^{-1}$; 94 of the 120 read below 0.2~dS~m$^{-1}$
+and 13 read 2~dS~m$^{-1}$ or more. Values are released in dS~m$^{-1}$, and each
+one is linked to its physical sample, batch and protocol; the protocol records
+the preparation of the soil.}
 
 \begin{table}[h]
 \centering

@@ -203,7 +203,7 @@ def main():
     env_rows = []
     sampling_processes = set(graph.subjects(RDF.type, R["0000024"]))
     for visit in graph.subjects(RDF.type, R["0000003"]):
-        for site in graph.objects(visit, S["000291"]):
+        for site in graph.objects(visit, S["000061"]):
             temperatures = []
             for process in graph.subjects(S["000068"], visit):
                 for value in graph.objects(process, S["000229"]):
@@ -211,10 +211,11 @@ def main():
                         if float(temp) <= 35:
                             continue
                         for quality in graph.objects(value, S["000215"]):
-                            if (quality, RDF.type, P["0000146"]) in graph and (quality, S["000011"], site) in graph:
+                            if (quality, RDF.type, P["0000146"]) in graph and any((air, S["000061"], site) in graph
+                                                                                              for air in graph.objects(quality, S["000011"])):
                                 temperatures.append((process, value, float(temp)))
             for sampling in graph.subjects(S["000068"], visit):
-                if sampling not in sampling_processes or (sampling, S["000291"], site) not in graph:
+                if sampling not in sampling_processes or (sampling, S["000061"], site) not in graph:
                     continue
                 for collection in graph.objects(sampling, S["000229"]):
                     for sample in graph.objects(collection, S["000059"]):

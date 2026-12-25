@@ -17,7 +17,7 @@ OWL_NAMED_INDIVIDUAL = "{http://www.w3.org/2002/07/owl#}NamedIndividual"
 RDF_ABOUT = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}about"
 RDF_RESOURCE = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}resource"
 SIO_IS_PART_OF = "{http://semanticscience.org/resource/}SIO_000068"
-SIO_HAS_TARGET = "{http://semanticscience.org/resource/}SIO_000291"
+SIO_IS_LOCATED_IN = "{http://semanticscience.org/resource/}SIO_000061"
 
 
 def named_individuals(path: Path) -> set[str]:
@@ -65,8 +65,8 @@ def test_all_sample_process_visit_targets_resolve_in_the_package() -> None:
 
 def test_all_linked_visits_target_the_sample_process_site() -> None:
     sample_visits = individual_resource_targets(SAMPLES, SIO_IS_PART_OF)
-    sample_sites = individual_resource_targets(SAMPLES, SIO_HAS_TARGET)
-    visit_sites = individual_resource_targets(MEASUREMENTS, SIO_HAS_TARGET)
+    sample_sites = individual_resource_targets(SAMPLES, SIO_IS_LOCATED_IN)
+    visit_sites = individual_resource_targets(MEASUREMENTS, SIO_IS_LOCATED_IN)
     links = [
         (process, visit)
         for process, visits in sample_visits.items()

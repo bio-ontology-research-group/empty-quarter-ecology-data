@@ -99,10 +99,13 @@ if (existingFormat) {
 }
 
 
-def defineDataProp = { id, label, description, domainIri = SIO + "SIO_000070" ->
+def defineDataProp = { id, label, description, domainIri = SIO + "SIO_000070", hasValueKind = true ->
     def iri = IRI.create(BASE + id)
     def prop = df.getOWLDataProperty(iri)
-    manager.addAxiom(newOntology, df.getOWLSubDataPropertyOfAxiom(prop, df.getOWLDataProperty(IRI.create(SIO + "SIO_000300"))))
+    // SIO 'has value' is functional: only the one value of a node may be a kind of it.
+    if (hasValueKind) {
+        manager.addAxiom(newOntology, df.getOWLSubDataPropertyOfAxiom(prop, df.getOWLDataProperty(IRI.create(SIO + "SIO_000300"))))
+    }
     manager.addAxiom(newOntology, df.getOWLAnnotationAssertionAxiom(iri, df.getOWLAnnotation(df.getRDFSLabel(), df.getOWLLiteral(label))))
     manager.addAxiom(newOntology, df.getOWLAnnotationAssertionAxiom(iri, df.getOWLAnnotation(df.getOWLAnnotationProperty(IRI.create(DCTERMS + "description")), df.getOWLLiteral(description))))
     if (domainIri) {
@@ -167,8 +170,8 @@ defineClass("RAK_0000025", "XRF measuring process", measuringClassIri)
 defineClass("RAK_0000026", "XRF device", SIO + "SIO_001236")
 defineClass("RAK_0000027", "Field XRF protocol", SIO + "SIO_000091")
 defineClass("RAK_0000028", "Lab XRF protocol", SIO + "SIO_000091")
-defineClass("RAK_0000029", "chemical analyte concentration", PATO + "0000033")
-manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(df.getOWLClass(IRI.create(BASE + "RAK_0000029")), df.getOWLClass(IRI.create(SIO + "SIO_001088"))))
+defineClass("RAK_0000029", "chemical analyte concentration", PATO + "0001470")
+manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(df.getOWLClass(IRI.create(BASE + "RAK_0000029")), df.getOWLClass(IRI.create(SIO + "SIO_000005"))))
 defineClass("RAK_0000030", "analyte concentration measurement value", SIO + "SIO_000070")
 defineClass("RAK_0000031", "Light Elements mixture", SIO + "SIO_000004")
 
@@ -200,12 +203,16 @@ defineClass("RAK_0000066", "sequencing process", SIO + "SIO_000006")
 
 defineClass("RAK_0000070", "bioinformatic workflow", SIO + "SIO_000127")
 defineClass("RAK_0000071", "16S amplicon processing workflow", BASE + "RAK_0000070")
-defineClass("RAK_0000072", "taxon relative abundance quality", SIO + "SIO_000651")
-defineClass("RAK_0000073", "relative abundance measurement value", SIO + "SIO_000070")
+defineClass("RAK_0000072", "taxon relative abundance quality", SIO + "SIO_000005")
+defineClass("RAK_0000073", "relative abundance measurement value", SIO + "SIO_000257")
 defineClass("RAK_0000074", "taxon absolute abundance dataset", SIO + "SIO_000089")
 defineClass("RAK_0000075", "taxon relative abundance dataset", SIO + "SIO_000089")
-defineClass("RAK_0000076", "absolute abundance measurement value", SIO + "SIO_000070")
-defineClass("RAK_0000078", "taxon absolute abundance quality", SIO + "SIO_000651")
+defineClass("RAK_0000076", "absolute abundance measurement value", SIO + "SIO_000794")
+defineClass("RAK_0000078", "taxon absolute abundance quality", SIO + "SIO_000005")
+defineClass("RAK_0000079", "bioinformatic workflow run", SIO + "SIO_000999")
+defineClass("RAK_0000080", "16S amplicon processing run", BASE + "RAK_0000079")
+defineClass("RAK_0000081", "taxonomic assignment", SIO + "SIO_000015")
+defineClass("RAK_0000082", "near-surface air at a sampling site", SIO + "SIO_000004")
 
 // --- XRF lab protocol subclasses (RAK_0000251-0000253) ---
 defineClass("RAK_0000251", "XRF Lab Protocol (Surface Soil)", BASE + "RAK_0000028")
@@ -231,12 +238,12 @@ defineClass("RAK_0000308", "laboratory processing batch", SIO + "SIO_000006")
 defineClass("RAK_0000309", "DNA extraction process", SIO + "SIO_000006")
 manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(
         df.getOWLClass(IRI.create(BASE + "RAK_0000309")),
-        df.getOWLClass(IRI.create(SIO + "SIO_000994"))))
+        df.getOWLClass(IRI.create(SIO + "SIO_000999"))))
 defineClass("RAK_0000310", "PCR batch", BASE + "RAK_0000308")
 defineClass("RAK_0000311", "amplicon PCR process", SIO + "SIO_000006")
 manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(
         df.getOWLClass(IRI.create(BASE + "RAK_0000311")),
-        df.getOWLClass(IRI.create(SIO + "SIO_000994"))))
+        df.getOWLClass(IRI.create(SIO + "SIO_000999"))))
 defineClass("RAK_0000312", "control sequencing assay", SIO + "SIO_000006")
 defineClass("RAK_0000313", "control metadata assertion", SIO + "SIO_001183")
 defineClass("RAK_0000314", "control metadata status", SIO + "SIO_001326")
@@ -264,26 +271,28 @@ defineClass("RAK_0000200", "Sequencing QC Process", SIO + "SIO_000006")
 defineClass("RAK_0000201", "sequence count quality", PATO + "0000070")
 defineClass("RAK_0000202", "forward sequence count quality", BASE + "RAK_0000201")
 defineClass("RAK_0000203", "reverse sequence count quality", BASE + "RAK_0000201")
-defineClass("RAK_0000204", "GC content quality", PATO + "0000033")
+defineClass("RAK_0000204", "GC content quality", PATO + "0001470")
+manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(df.getOWLClass(IRI.create(BASE + "RAK_0000204")), df.getOWLClass(IRI.create(SIO + "SIO_000005"))))
 defineClass("RAK_0000205", "forward GC content quality", BASE + "RAK_0000204")
 defineClass("RAK_0000206", "reverse GC content quality", BASE + "RAK_0000204")
 defineClass("RAK_0000207", "duplicate rate quality", PATO + "0001470")
 defineClass("RAK_0000208", "forward duplicate rate quality", BASE + "RAK_0000207")
 defineClass("RAK_0000209", "reverse duplicate rate quality", BASE + "RAK_0000207")
-defineClass("RAK_0000210", "read length quality", PATO + "0000122")
+defineClass("RAK_0000210", "read length quality", PATO + "0000070")
+manager.addAxiom(newOntology, df.getOWLSubClassOfAxiom(df.getOWLClass(IRI.create(BASE + "RAK_0000210")), df.getOWLClass(IRI.create(SIO + "SIO_000005"))))
 defineClass("RAK_0000211", "forward read length quality", BASE + "RAK_0000210")
 defineClass("RAK_0000212", "reverse read length quality", BASE + "RAK_0000210")
 // Values (parent + forward/reverse)
 defineClass("RAK_0000213", "sequence count value", SIO + "SIO_000794")
 defineClass("RAK_0000214", "forward sequence count value", BASE + "RAK_0000213")
 defineClass("RAK_0000215", "reverse sequence count value", BASE + "RAK_0000213")
-defineClass("RAK_0000216", "GC content value", SIO + "SIO_001088")
+defineClass("RAK_0000216", "GC content value", SIO + "SIO_000070")
 defineClass("RAK_0000217", "forward GC content value", BASE + "RAK_0000216")
 defineClass("RAK_0000218", "reverse GC content value", BASE + "RAK_0000216")
 defineClass("RAK_0000219", "duplicate rate value", SIO + "SIO_000052")
 defineClass("RAK_0000220", "forward duplicate rate value", BASE + "RAK_0000219")
 defineClass("RAK_0000221", "reverse duplicate rate value", BASE + "RAK_0000219")
-defineClass("RAK_0000222", "read length value", SIO + "SIO_000041")
+defineClass("RAK_0000222", "read length value", SIO + "SIO_000794")
 defineClass("RAK_0000223", "forward read length value", BASE + "RAK_0000222")
 defineClass("RAK_0000224", "reverse read length value", BASE + "RAK_0000222")
 
@@ -347,33 +356,33 @@ defineDataProp("RAK_2000006", "has time value", "The date and time value of a te
 defineDataProp("RAK_2000007", "has annual mean temperature value", "The numerical value of the annual mean temperature at a site.")
 defineDataProp("RAK_2000008", "has annual total precipitation value", "The numerical value of the annual total precipitation at a site.")
 defineDataProp("RAK_2000009", "has annual total rain value", "The numerical value of the annual total rain at a site.")
-defineDataProp("RAK_2000010", "has start time value", "The start date and time of a temporal interval.")
-defineDataProp("RAK_2000011", "has end time value", "The end date and time of a temporal interval.")
+defineDataProp("RAK_2000010", "has start time value", "The start of the interval that a time measurement describes.", SIO + "SIO_000391", false)
+defineDataProp("RAK_2000011", "has end time value", "The end of the interval that a time measurement describes.", SIO + "SIO_000391", false)
 defineDataProp("RAK_2000012", "has concentration value", "The numerical value of a chemical analyte concentration.")
-defineDataProp("RAK_2000013", "has concentration error", "The numerical value of the error in a concentration measurement.")
-defineDataProp("RAK_2000015", "has DNA concentration", "The numerical value of a DNA concentration measurement.", SIO + "SIO_000300")
-defineDataProp("RAK_2000017", "has sequence value", "The literal nucleotide sequence string.", SIO + "SIO_000300")
+defineDataProp("RAK_2000013", "has concentration error", "The error reported for a measurement value by the instrument.", SIO + "SIO_000070", false)
+defineDataProp("RAK_2000015", "has DNA concentration", "The numerical value of a DNA concentration measurement.")
+defineDataProp("RAK_2000017", "has sequence value", "The literal nucleotide sequence string.", null)
 defineDataProp("RAK_2000020", "has relative abundance value", "The numerical value of a relative taxon abundance measurement.", SIO + "SIO_000070")
 defineDataProp("RAK_2000021", "has monthly mean temperature value", "The numerical value of the monthly mean temperature at a site.")
 defineDataProp("RAK_2000022", "has monthly total precipitation value", "The numerical value of the monthly total precipitation at a site.")
 defineDataProp("RAK_2000023", "has monthly total rain value", "The numerical value of the monthly total rain at a site.")
 defineDataProp("RAK_2000024", "has monthly mean humidity value", "The numerical value of the monthly mean relative humidity at a site.")
-defineDataProp("RAK_2000025", "has lineage string", "The taxonomic lineage as a semicolon-separated rank string.", SIO + "SIO_000300")
+defineDataProp("RAK_2000025", "has lineage string", "The taxonomic lineage as a semicolon-separated rank string.", null, false)
 defineDataProp("RAK_2000026", "has absolute abundance value", "The numerical value of an absolute taxon abundance (read-count) measurement.", SIO + "SIO_000070")
 
 // --- Sequencing QC data properties (RAK_2000070-2000081) ---
-defineDataProp("RAK_2000070", "has sequence count", "The total number of sequences in a FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000071", "has forward sequence count", "The number of forward (R1) sequences in a paired-end FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000072", "has reverse sequence count", "The number of reverse (R2) sequences in a paired-end FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000073", "has GC content", "The percentage GC content of a FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000074", "has forward GC content", "The percentage GC content of forward (R1) reads.", SIO + "SIO_000300")
-defineDataProp("RAK_2000075", "has reverse GC content", "The percentage GC content of reverse (R2) reads.", SIO + "SIO_000300")
-defineDataProp("RAK_2000076", "has duplicate rate", "The fraction of duplicated reads in a FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000077", "has forward duplicate rate", "The fraction of duplicated forward (R1) reads.", SIO + "SIO_000300")
-defineDataProp("RAK_2000078", "has reverse duplicate rate", "The fraction of duplicated reverse (R2) reads.", SIO + "SIO_000300")
-defineDataProp("RAK_2000079", "has read length", "The mean read length of a FASTQ dataset.", SIO + "SIO_000300")
-defineDataProp("RAK_2000080", "has forward read length", "The mean length of forward (R1) reads.", SIO + "SIO_000300")
-defineDataProp("RAK_2000081", "has reverse read length", "The mean length of reverse (R2) reads.", SIO + "SIO_000300")
+defineDataProp("RAK_2000070", "has sequence count", "The total number of sequences in a FASTQ dataset.")
+defineDataProp("RAK_2000071", "has forward sequence count", "The number of forward (R1) sequences in a paired-end FASTQ dataset.")
+defineDataProp("RAK_2000072", "has reverse sequence count", "The number of reverse (R2) sequences in a paired-end FASTQ dataset.")
+defineDataProp("RAK_2000073", "has GC content", "The percentage GC content of a FASTQ dataset.")
+defineDataProp("RAK_2000074", "has forward GC content", "The percentage GC content of forward (R1) reads.")
+defineDataProp("RAK_2000075", "has reverse GC content", "The percentage GC content of reverse (R2) reads.")
+defineDataProp("RAK_2000076", "has duplicate rate", "The fraction of duplicated reads in a FASTQ dataset.")
+defineDataProp("RAK_2000077", "has forward duplicate rate", "The fraction of duplicated forward (R1) reads.")
+defineDataProp("RAK_2000078", "has reverse duplicate rate", "The fraction of duplicated reverse (R2) reads.")
+defineDataProp("RAK_2000079", "has read length", "The mean read length of a FASTQ dataset.")
+defineDataProp("RAK_2000080", "has forward read length", "The mean length of forward (R1) reads.")
+defineDataProp("RAK_2000081", "has reverse read length", "The mean length of reverse (R2) reads.")
 defineDataProp("RAK_2000096", "has assertion literal object", "Identifies the literal object of a reified control metadata assertion.", null)
 defineDataProp("RAK_2000098", "has relation IRI lexical value", "The validated IRI lexical value represented by an asserted-relation descriptor.", null)
 
@@ -428,18 +437,12 @@ manager.addAxiom(newOntology, df.getOWLDataPropertyRangeAxiom(
 // tests/measurement_pattern/ for the validation harness and
 // docs/MEASUREMENT_PATTERN.md for the full design rationale.
 //
-//   hasMeasurementValue ∘ isOutputOf ∘ hasTarget ⊑ isAttributeOf
-//   hasMeasurementValue ∘ isOutputOf ∘ hasInput  ⊑ isAttributeOf
-OWLObjectProperty hasMeasurementValue = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000216"))
-OWLObjectProperty isOutputOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000232"))
-OWLObjectProperty hasTarget = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000291"))
-OWLObjectProperty hasInput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000230"))
-OWLObjectProperty isAttributeOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000011"))
+// No chains hasMeasurementValue o isOutputOf o (hasTarget | hasInput) -> isAttributeOf: the generators write
+// isAttributeOf for every quality, and the chains make hasAttribute non-simple (outside OWL 2 DL with SIO_000753).
 OWLObjectProperty isPartOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000068"))
 
-manager.addAxiom(newOntology, df.getOWLSubPropertyChainOfAxiom([hasMeasurementValue, isOutputOf, hasTarget], isAttributeOf))
-manager.addAxiom(newOntology, df.getOWLSubPropertyChainOfAxiom([hasMeasurementValue, isOutputOf, hasInput], isAttributeOf))
-manager.addAxiom(newOntology, df.getOWLSubPropertyChainOfAxiom([isPartOf, hasTarget], hasTarget))
+// No chain isPartOf o hasTarget -> hasTarget: a step does not have the targets of its parent process, and the
+// chain makes SIO_000132 non-simple, which OWL 2 DL forbids because SIO uses it in a cardinality restriction.
 manager.addAxiom(newOntology, df.getOWLSubPropertyChainOfAxiom([isPartOf, isPartOf], isPartOf))
 
 // Save ontology

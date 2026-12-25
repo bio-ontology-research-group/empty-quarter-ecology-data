@@ -96,7 +96,10 @@ def to_graph(gb, *triple_lists, extra_nt=None):
         g.parse(data=nt, format="nt")
     if extra_nt:
         with gzip.open(extra_nt, "rt") as fh:
-            g.parse(data="".join(l for l in fh if not l.startswith("#")), format="nt")
+            # the extract is of KG v3.0.1; since 3.1.0 the pH quality is PATO_0001842, and KG 3.3.0 types the 16S
+            # runs RAK_0000080 (docs/KG_V3_3_0_CORRECTIONS.md)
+            g.parse(data="".join(l for l in fh if not l.startswith("#")).replace("RAK_0000071>", "RAK_0000080>")
+                    .replace("PATO_PATO_0001842>", "PATO_0001842>"), format="nt")
     return g
 
 
@@ -146,6 +149,10 @@ def test_released_module_is_reproduced(gb):
     spec, ext = gb.specimen_and_extract_iris(REPO / "ontology/rubalkhali_samples.owl", REPO / "ontology/rubalkhali_dna.owl")
     T0, _D0, _ = gb.build(tables, spec, ext, None)
     text, n = gb.render_module(terms, T0)
+    # KG 3.3.0 corrects the parent and definition of the three run classes; nothing else may differ from 1.1.0
+    assert text.count("rdfs:subClassOf rak:0000079 ;") == 3 and text.count("A bioinformatic workflow run that ") == 6
+    text = text.replace("rdfs:subClassOf rak:0000079 ;", "rdfs:subClassOf rak:0000070 ;")
+    text = text.replace("A bioinformatic workflow run that ", "A bioinformatic workflow that ")
     assert text.encode() == data
     assert n == released["module_triples"]
 

@@ -101,7 +101,7 @@ def test_shared_graph_uses_sio_pattern_and_is_canonical() -> None:
     assert len(processes) == len(values) == len(qualities) == 712
     for value in values:
         assert (value, RDF.type, SIO.SIO_000070) in generated_ttl
-        assert (value, SIO.SIO_000221, UO.UO_0000196) in generated_ttl
+        assert not list(generated_ttl.objects(value, SIO.SIO_000221))  # SIO pH has no unit
         assert len(list(generated_ttl.objects(value, SIO.SIO_000215))) == 1
         assert len(list(generated_ttl.objects(value, SIO.SIO_000232))) == 1
 
@@ -128,12 +128,12 @@ def test_shared_sh_ex_evidence_enumerates_nodes_and_negative_fixture() -> None:
         for row in entries
     )
 
-    negative = Graph().parse(kg / "ph_negative_missing_unit.ttl", format="turtle")
+    negative = Graph().parse(kg / "ph_negative_with_unit.ttl", format="turtle")
     negative_values = set(negative.subjects(RDF.type, SIO.SIO_001089))
     assert len(negative_values) == 1
     negative_value = next(iter(negative_values))
-    assert (negative_value, SIO.SIO_000221, UO.UO_0000196) not in negative
-    assert (kg / "ph_negative_missing_unit.log").read_text(
+    assert (negative_value, SIO.SIO_000221, UO.UO_0000196) in negative
+    assert (kg / "ph_negative_with_unit.log").read_text(
         encoding="utf-8"
     ).startswith("FAIL\n")
 

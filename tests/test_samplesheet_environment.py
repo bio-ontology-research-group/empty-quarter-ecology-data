@@ -221,8 +221,8 @@ def test_ambiguous_named_trip1_sites_resolve_by_exact_coordinates() -> None:
         ROOT / "data/processed/ontology/rubalkhali_measurements.owl"
     )
     visit_class = URIRef(f"{BASE}RAK_0000003")
-    has_target = URIRef(
-        "http://semanticscience.org/resource/SIO_000291"
+    is_located_in = URIRef(
+        "http://semanticscience.org/resource/SIO_000061"
     )
     expected = {
         "Site water well (location 2)": f"{BASE}RAK_1000067",
@@ -241,7 +241,7 @@ def test_ambiguous_named_trip1_sites_resolve_by_exact_coordinates() -> None:
         }
         assert len(visits) == 1
         visit = next(iter(visits))
-        assert (visit, has_target, URIRef(target)) in graph
+        assert (visit, is_located_in, URIRef(target)) in graph
 
 
 def test_auxiliary_rows_require_an_exact_site_label() -> None:

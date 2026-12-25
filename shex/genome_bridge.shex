@@ -3,7 +3,7 @@
 # @<ShotgunLibraryPreparation>, every rak:0000066 with a rak:0000600 input -> @<ShotgunSequencing>,
 # every rak:0000063 with a rak:2000103 accession -> @<ShotgunRun>, every rak:0000602 -> @<AssemblyProcess>,
 # every rak:0000601 -> @<Assembly>, every rak:0000603 -> @<BinningProcess>, every rak:0000604 -> @<Genome>.
-# Shapes are open (extra properties allowed); links into KG v3.0.1 (specimen, DNA extract) are checked
+# Shapes are open (extra properties allowed); links into KG v3.3.0 (specimen, DNA extract) are checked
 # as IRIs here and against the specimen module in tests/test_genome_bridge.py.
 
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
@@ -16,7 +16,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <ShotgunLibraryPreparation> {
   a [rak:0000065] ;
   rdfs:label xsd:string ;
-  sio:000230 IRI ;                       # DNA extract or specimen of KG v3.0.1
+  sio:000230 IRI ;                       # DNA extract or specimen of KG v3.3.0
   sio:000229 @<ShotgunLibrary> ;
   sio:000339 IRI ;                       # protocol
   rak:2000100 IRI +                      # library preparation kit
@@ -26,7 +26,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
   a [rak:0000600] ;
   rdfs:label xsd:string ;
   dc:identifier xsd:string ;
-  sio:000244 IRI ;                       # specimen of KG v3.0.1
+  sio:000244 IRI ;                       # specimen of KG v3.3.0
   rdfs:seeAlso IRI ;                     # BioSample
   rak:2000115 xsd:integer ?
 }

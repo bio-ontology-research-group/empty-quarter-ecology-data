@@ -1,6 +1,6 @@
 # CQ-B. Genomes that pass the chimerism screen with completeness >= 90% and contamination < 5%,
 # assembled from root-adjacent (rhizosphere) specimens, counted per campaign.
-# Needs: KG v3.0.1 (samples module: specimen class and sampling context) + genome bridge module.
+# Needs: KG v3.3.0 (samples module: specimen class and sampling context) (with its genome module).
 # Triple patterns are written in join order (each pattern shares a variable bound by an earlier one).
 # Type checks after the first pattern are written as `?x a ?tN ... FILTER(?tN = C)` (equivalent to `?x a C`),
 # which rdflib evaluates much faster; with rdflib also disable its triple reordering as tests/test_genome_bridge.py does.

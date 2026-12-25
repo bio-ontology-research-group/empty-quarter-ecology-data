@@ -45,7 +45,7 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 <#ExtractionProcessShape> IRI EXTRA rdf:type {
     rdf:type [rak:RAK_0000309] ;
-    rdf:type IRI + ;
+    rdf:type IRI * ;
     rdfs:label xsd:string ;
     dcterms:identifier xsd:string ;
     sio:SIO_000230 IRI ;
@@ -57,7 +57,7 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 <#PCRProcessShape> IRI EXTRA rdf:type {
     rdf:type [rak:RAK_0000311] ;
-    rdf:type IRI + ;
+    rdf:type IRI * ;
     rdfs:label xsd:string ;
     dcterms:identifier xsd:string ;
     sio:SIO_000230 IRI ;

@@ -29,7 +29,7 @@ SELECT ?testId ?analyte ?concentration ?error
 WHERE {
   ?process a rak:RAK_0000025 ;
            sio:SIO_000339 rak:RAK_L000001 ;
-           sio:SIO_000291 ?site ;
+           sio:SIO_000061 ?site ;
            dc:identifier ?testId .
   ?site a rak:RAK_0000002 ;
         rdfs:label "Site ${siteId}" ;

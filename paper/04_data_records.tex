@@ -1,20 +1,19 @@
 \begin{revision}
 \section{Data records}\label{records}
-
-KG v3.1.0 contains 46,134,023 asserted triples in 17 RDF modules
+KG v3.3.0 contains 56,550,960 asserted triples in 18 RDF modules
 (Table~\ref{tab:modules}) and is archived at Zenodo
-\cite{rubalkhali_kg310}. The deposit contains the modules, the combined
+\cite{rubalkhali_kg330}. The deposit contains the modules, the combined
 asserted graph, a reproducibility package (code, term definitions and
 validation evidence) and an inventory with checksums. Modules are provided
 in RDF/XML and Turtle, and the combined graph as compressed N-Quads. Shared
 site, sample and process identifiers connect observations across modules.
-The terminology module declares 333 classes (297 defined for this project
-and 36 from other ontologies), 20 object properties and 35 datatype
+The terminology module declares 355 classes (319 defined for this project
+and 36 from other ontologies), 22 object properties and 50 datatype
 properties, and English definitions are provided for all project terms.
 
 \begin{table}[h]
 \centering
-\caption{The 17 RDF modules included in KG v3.1.0.}
+\caption{The 18 RDF modules included in KG v3.3.0.}
 \label{tab:modules}
 \small
 \begin{tabular}{p{0.38\textwidth} p{0.54\textwidth}}
@@ -24,17 +23,18 @@ properties, and English definitions are provided for all project terms.
 Project terminology & Base ontology (TBox) \\
 Sampling sites & Sampling sites with coordinates and biome annotations \\
 Samples & Soil and plant samples with compartment types \\
-Environmental observations & Field environmental measurements and climate records \\
+Environmental observations & Site visits, air temperature, pressure and humidity, and climate records \\
 XRF measurements & XRF values from field and laboratory workflows \\
 DNA extracts & DNA extracts with concentration data \\
 Sequencing runs & Sequencing runs linked to ENA accessions \\
 Sequence quality & Sequencing quality metrics (GC content, duplicate rate, sequence counts) \\
 Laboratory controls & Control materials, roles, batches and sequences detected in controls \\
 Soil pH & Archived-soil pH measurements, sessions and sample links \\
-Taxonomic observations & Taxon observations over feature profiles \\
+\ecnew{Soil conductivity} & \ecnew{Electrical conductivity of 1:5 soil-to-water extracts, batches, protocols and sample links} \\
+Taxonomic observations & Workflow runs, taxonomic assignments, read counts and relative abundances \\
 Taxonomic vocabulary & Vocabulary supporting taxonomic mappings \\
 Genomes & Shotgun libraries, runs, assemblies and representative genomes with quality, taxonomy and accessions \\
-SIO & Semanticscience Integrated Ontology v1.59 \\
+SIO & Semanticscience Integrated Ontology v1.64 \\
 ENVO & Environment Ontology, 20 October 2025 \\
 PATO & Phenotype and Trait Ontology, 14 May 2025 \\
 UO & Units Ontology, 25 May 2023 \\
@@ -43,7 +43,7 @@ UO & Units Ontology, 25 May 2023 \\
 \end{table}
 
 Table~\ref{tab:products} distinguishes the biological datasets from their
-graph metadata. KG v3.1.0 contains the samples, DNA extracts, amplicon
+graph metadata. KG v3.3.0 contains the samples, DNA extracts, amplicon
 libraries and runs, taxon observations, controls and environmental
 measurements. Metagenome libraries, assemblies, genomes, annotations and
 abundances are provided as tables and sequence files that carry the sample
@@ -54,7 +54,7 @@ of the graph. Each genome carries its source assembly, quality
 estimates, chimerism status, GTDB R232 lineage and accession. An optional
 module adds 470,825 detections of genomes in libraries from the
 relative abundance dataset. The deposit also contains the knowledge graph of
-the companion cultured genome and pangenome resource (85,272 triples), which
+the companion cultured genome and pangenome resource (v1.0.1, 85,174 triples), which
 the endpoint serves in a separate named graph.
 
 The sample catalogue links collection visits, samples, extractions,
@@ -68,12 +68,11 @@ physical sample and the identifier recorded in the laboratory workbook. A
 machine-readable cohort and dataset manifest lists every dataset with its
 version, files, checksums and cohort libraries, and names the companion
 study that uses it (identifiers in Table~\ref{tab:product_ids}).
-Section~\ref{records:legacy} describes earlier analytical datasets retained
-in the reproducibility package for the companion analyses. The microTrait
+The microTrait
 dataset provides genome-resolved trait matrices and continuous predictions
 as a separate annotation dataset, with compact tables and provenance in the
 reproducibility package and larger intermediates kept on institutional
-storage. It is not part of the archived KG v3.1.0.
+storage.
 
 \begin{table}[!htbp]\centering\small
 \caption{Principal datasets and their representation. Counts refer to the
@@ -85,17 +84,18 @@ Sample catalogue & 2,516 non-control entries & Tables and RDF sample and process
 Amplicon profiles & 1,271 profiles (1,186 deduplicated primary-transect samples) & Count tables; taxonomic observations and provenance in RDF \tabularnewline
 Metagenomic reads & 551 libraries; 554 runs & ENA reads and accession tables; linked by the genome module of the graph \tabularnewline
 Primary assemblies & 549 assemblies & ENA sequences and provenance tables; linked by the genome module of the graph \tabularnewline
-Representative genomes & 5,438 genomes (126 HQ, 5,311 strict MQ, 1 at 10.0\% contamination) & FASTA and quality, chimerism and taxonomy tables; separate from the 16 RDF modules \tabularnewline
+Representative genomes & 5,438 genomes (126 HQ, 5,311 strict MQ, 1 at 10.0\% contamination) & FASTA and quality, chimerism and taxonomy tables; linked by the genome module of the graph \tabularnewline
 Bakta and eggNOG annotations & 19,186,792 proteins (16,119,759 annotated; 8,516,493 KO across 11,386 KOs, 9,703 Pfam, 141 CAZy) & Gene and genome feature tables, tool versions and checksums \tabularnewline
 Pyrodigal protein set & 20,451,986 representative proteins (single-genome mode) & Protein sequences and reconciliation summaries \tabularnewline
 Gene crosswalk & 20,451,986 Pyrodigal genes; 18,187,942 matched to a Bakta coding sequence & Per-gene table of match class and transferred annotation \tabularnewline
 microTrait genome traits & 5,438 genomes; 37, 100 and 189 categories & Compressed model, rule, trait and continuous-prediction tables; separate from the graph \tabularnewline
 Genome abundance & 551 libraries in the depth and breadth dataset; 550, 546, 545, 442 and 441 libraries in the cohorts of the relative-abundance dataset & Per-library coverage tables and one relative-abundance matrix; detections as an optional file of the genome module \tabularnewline
 Soil pH & 712 admitted measurements & Tables and RDF, with excluded-row dispositions and confirmed sample links \tabularnewline
+\ecnew{Soil conductivity} & \ecnew{140 admitted measurements of 123 samples at 60 sites} & \ecnew{Tables and RDF, with the disposition of every reading, blank and standard} \tabularnewline
 XRF & 725 laboratory records; 71 field sessions & Tables and RDF; acquisition workflows kept separate \tabularnewline
 Cohort and dataset manifest & 5,438 genomes; 551 metagenomic and 1,186 amplicon cohort flags & Machine-readable provenance manifest, per-library accounting and MIMAG boundary table \tabularnewline
-Asserted knowledge graph & 17 modules (46,134,023 triples) & RDF/XML, Turtle and combined compressed N-Quads \tabularnewline
-Genome module of the graph & 551 libraries, 554 runs, 549 assemblies, 5,438 genomes (210,071 triples) & Turtle; one of the 17 modules \tabularnewline
+Asserted knowledge graph & 18 modules (56,550,960 triples) & RDF/XML, Turtle and combined compressed N-Quads \tabularnewline
+Genome module of the graph & 551 libraries, 554 runs, 549 assemblies, 5,438 genomes (210,071 triples) & Turtle; one of the 18 modules \tabularnewline
 \bottomrule\end{tabular}\end{table}
 
 5,438 representative genomes comprise 4,847 bacterial and 591 archaeal
@@ -124,16 +124,6 @@ libraries of the named locations.
 \end{figure}
 
 
-\subsection{Earlier analytical datasets}\label{records:legacy}
-The reproducibility package also contains four datasets used in companion
-analyses before the present release: an earlier genome taxonomy (with a
-reconciliation table to the GTDB R232 classification), an earlier KO matrix
-for the 5,438 representatives, an archaeal competitive-mapping dataset, and
-a pilot dataset of Trips~1--3 mapped against an earlier draft genome
-catalogue. They are retained only so that those analyses can be repeated and
-are superseded by the datasets described above. Their identifiers are listed
-in the cohort and dataset manifest (Table~\ref{tab:product_ids}).
-
 \begin{table}[ht]
 \centering
 \caption{Products and their identifiers in the cohort and product manifest of the data repository.}
@@ -150,10 +140,7 @@ Trait product (microTrait) & \texttt{EQ-MICROTRAIT-REP-v1.0.0} \\
 Depth and breadth product & \texttt{EQ-COVERM-REFINED-v1.0.0} \\
 Relative-abundance product & \texttt{EQ-COVERM-REL-ABUND-v1.0.0} \\
 Archived-soil pH table & \texttt{EQ-PH-SHARED-v1.0.1} \\
-Earlier analytical taxonomy & \texttt{EQ-TAX-LEGACY-ANALYTICAL-v0} \\
-Earlier analytical KO matrix & \texttt{EQ-KO-LEGACY-ANALYTICAL-v0} \\
-Archaeal competitive mapping & \texttt{EQ-COVERM-ARCHAEA-COMP-v1.0.0} \\
-Trips~1--3 pilot data set & \texttt{EQ-COVERM-LEGACY-991-v0} \\
+Soil conductivity table & \texttt{EQ-EC-SHARED-v1.0.0} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -185,7 +172,8 @@ samples, and assembly terms for the 545 assembled libraries. Four terms
 describe uniform sample handling (collection device and method, material
 processing, adapters; see Methods) and four are not applicable to this
 resource (library screen, library vector, altitude, annotation). Of the
-soil-specific terms, pH is available for 712 samples; total organic carbon,
+soil-specific terms, pH is available for 712 samples and electrical
+conductivity for 123; total organic carbon,
 water content, texture and soil type were not measured, and sample size
 was not recorded. Values at site level are shared by the nine samples of a
 site visit.
@@ -217,7 +205,7 @@ MIxS term & Released field or value & Samples \\
 \texttt{seq\_meth} & Instrument model of each library & 1,295 \\
 \addlinespace
 \multicolumn{3}{l}{\emph{Recommended}} \\
-\texttt{temp} & Air temperature at the site visit & 2,232 \\
+\texttt{temp} & Air temperature about 1~m above the ground at the site visit & 2,232 \\
 \texttt{nucl\_acid\_ext} & Extraction kit of the sample & 1,760 \\
 \texttt{nucl\_acid\_amp} & 16S V3--V4 PCR protocol (Methods) & 1,193 \\
 \texttt{lib\_layout} & Paired-end & 1,295 \\
@@ -240,6 +228,7 @@ MIxS term & Released field or value & Samples \\
 \texttt{cur\_vegetation} & Plant sample collected at each site visit; species not identified & site level \\
 \texttt{samp\_store\_temp} & $-80$\degree C & 2,232 \\
 \texttt{link\_climate\_info} & Annual and monthly climate tables per site and campaign & 2,232 \\
+\texttt{(extension)} & Electrical conductivity ($EC_{1:5}$) & 123 \\
 \texttt{(extension)} & XRF values of laboratory samples & 725 records \\
 \end{longtable}
 

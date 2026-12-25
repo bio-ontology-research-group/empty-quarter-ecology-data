@@ -27,7 +27,7 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
         rak:RAK_0000223 rak:RAK_0000224               # Read Length value (Fwd/Rev)
     ] ;
     rdfs:label xsd:string ;
-    sio:SIO_000221 IRI ;                              # has unit
+    sio:SIO_000221 IRI ? ;                            # has unit (percentages; counts have none)
     sio:SIO_000215 @<#QCQualityShape> ;               # is measurement value of
     (   rak:RAK_2000071 xsd:integer                   # has fwd seq count
       | rak:RAK_2000072 xsd:integer                   # has rev seq count
@@ -35,8 +35,8 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
       | rak:RAK_2000075 xsd:double                    # has rev GC content
       | rak:RAK_2000077 xsd:double                    # has fwd dup rate
       | rak:RAK_2000078 xsd:double                    # has rev dup rate
-      | rak:RAK_2000080 xsd:double                    # has fwd read length
-      | rak:RAK_2000081 xsd:double                    # has rev read length
+      | rak:RAK_2000080 xsd:integer                   # has fwd read length
+      | rak:RAK_2000081 xsd:integer                   # has rev read length
     )
 }
 

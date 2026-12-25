@@ -1,0 +1,4 @@
+dataset_version	status	date	workbook_sha256	note
+EQ-EC-SHARED-v0.1.0-draft	DRAFT	2026-12-09	c29cc9ed8aa497cae0c7a74fa333826ecde582b59421eb566a37b2739d464ca5	Staging build; specimen links provisional; measurement campaign open
+EQ-EC-SHARED-v0.2.0-draft	DRAFT	2026-12-11	70c9ef7bff99bd045907ae41d7c4abd258ea446ef8fe1011fc94c19f4942656a	Staging build; 59 of 60 sites; site 17 pending; links of 10 December provisional; low-range check standard to be remade
+EQ-EC-SHARED-v1.0.0	FROZEN	2026-12-13	ea22297c69790a8d49990057173f00829bb2e618b67a9b993f79cb346f6a3205	All 60 sites, both layers; specimen links confirmed; every used meter range checked; for KG 3.2.0

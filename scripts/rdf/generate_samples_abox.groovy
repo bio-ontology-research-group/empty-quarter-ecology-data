@@ -130,9 +130,8 @@ if (correctionsFile.exists()) {
 def hasOutput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000229"))
 def isOutputOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000232"))
 def hasMember = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000059"))
-def isDerivedFrom = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000244"))
 def isPartOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000068"))
-def hasTarget = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000291"))
+def isLocatedIn = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000061"))
 def dcIdentifier = df.getOWLAnnotationProperty(IRI.create(DC + "identifier"))
 def rdfsLabel = df.getRDFSLabel()
 
@@ -149,7 +148,9 @@ def visitMap = [:]
 def measurementsFile = new File("data/processed/ontology/rubalkhali_measurements.owl")
 if (measurementsFile.exists()) {
     def mOnt = manager.loadOntologyFromOntologyDocument(measurementsFile)
-    mOnt.getIndividualsInSignature().each { ind ->
+    // only site visits: the air at a visit carries the label of the visit too
+    def visits = mOnt.getClassAssertionAxioms(df.getOWLClass(IRI.create(BASE + "RAK_0000003"))).collect { it.getIndividual() }
+    visits.each { ind ->
         mOnt.getAnnotationAssertionAxioms(ind.getIRI()).each { ax ->
             if (ax.getProperty().isLabel()) {
                 def label = ax.getValue().asLiteral().get().getLiteral()
@@ -195,7 +196,7 @@ Workbook workbook = new XSSFWorkbook(fis)
         def procInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
         manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(samplingProcessClass, procInd))
         addLabel(procInd.getIRI(), "Sampling process for ${displayType} at Site ${siteId} (${tripDisplayName})")
-        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, procInd, siteInd))
+        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, procInd, siteInd))
         if (visitIri) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isPartOf, procInd, df.getOWLNamedIndividual(visitIri)))
         def collInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_7" + String.format("%06d", collCounter++)))
         manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(collOfReplicatesClass, collInd))
@@ -213,7 +214,6 @@ Workbook workbook = new XSSFWorkbook(fis)
             addLabel(sInd.getIRI(), "Sample ${sId} (Rep ${repNum}) - ${displayType} from Site ${siteId} (${tripDisplayName})")
             addIdentifier(sInd.getIRI(), sId)
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasMember, collInd, sInd))
-            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isDerivedFrom, sInd, siteInd))
         }
     }
 }
@@ -234,7 +234,7 @@ if (plantsTsv.exists()) {
             def procInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(samplingProcessClass, procInd))
             addLabel(procInd.getIRI(), "Sampling process for ${displayType} at Site ${sId} (${parts[cT]})")
-            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, procInd, siteInd))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, procInd, siteInd))
             if (visitIri) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isPartOf, procInd, df.getOWLNamedIndividual(visitIri)))
             def collInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_7" + String.format("%06d", collCounter++)))
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(collOfReplicatesClass, collInd))
@@ -248,7 +248,6 @@ if (plantsTsv.exists()) {
             addLabel(sInd.getIRI(), "Sample ${sampleId} (Rep 1) - ${displayType} from Site ${sId} (${parts[cT]})")
             addIdentifier(sInd.getIRI(), sampleId)
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasMember, collInd, sInd))
-            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isDerivedFrom, sInd, siteInd))
         }
     }
 }

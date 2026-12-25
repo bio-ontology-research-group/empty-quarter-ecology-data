@@ -70,7 +70,8 @@ def validationConfig = [
         data: "data/processed/semantics/ontology/rubalkhali_taxonomy_abox.ttl",
         shex: "data/processed/semantics/shex/taxonomy.shex",
         shapes: [
-            "https://rubalkhali.science/kb/RAK_0000071": "BioinformaticWorkflowShape",
+            "https://rubalkhali.science/kb/RAK_0000080": "AmpliconProcessingRunShape",
+            "https://rubalkhali.science/kb/RAK_0000081": "TaxonomicAssignmentShape",
             "https://rubalkhali.science/kb/RAK_0000072": "RelativeAbundanceQualityShape",
             "https://rubalkhali.science/kb/RAK_0000073": "RelativeAbundanceValueShape"
         ]

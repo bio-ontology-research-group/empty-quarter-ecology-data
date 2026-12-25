@@ -185,7 +185,6 @@ class Builder:
         dna_graph = Graph()
         dna_graph.parse(root / "data/processed/semantics/ontology/rubalkhali_dna.owl")
         extraction_processes = set(dna_graph.subjects(RDF.type, BASE.RAK_0000309))
-        extraction_processes.update(dna_graph.subjects(RDF.type, SIO.SIO_000994))
         for process in extraction_processes:
             for label in dna_graph.objects(process, RDFS.label):
                 match = re.fullmatch(r"DNA extraction process for sample (.+)", str(label))
@@ -410,7 +409,6 @@ class Builder:
             f"{key}:DNA", f"DNA extract of {key}", source, row
         )
         self.graph.add((process, RDF.type, BASE.RAK_0000309))
-        self.graph.add((process, RDF.type, SIO.SIO_000994))
         self.graph.add((extract, RDF.type, BASE.RAK_0000040))
         for predicate, subject, obj in [
             (SIO.SIO_000230, process, material), (SIO.SIO_000231, material, process),
@@ -462,7 +460,6 @@ class Builder:
         )
         self.graph.add((library, RDF.type, BASE.RAK_0000060))
         self.graph.add((pcr, RDF.type, BASE.RAK_0000311))
-        self.graph.add((pcr, RDF.type, SIO.SIO_000994))
         self.graph.add((run, RDF.type, BASE.RAK_0000312))
         self.graph.add((fastq, RDF.type, BASE.RAK_0000063))
         self.graph.add((fastq, RDF.type, BASE.RAK_0000318))
@@ -824,7 +821,6 @@ class Builder:
         self.graph.add((pcr_material, RDF.type, BASE.RAK_0000300))
         self.graph.add((pcr_material, RDF.type, BASE.RAK_0000302))
         self.graph.add((pcr_process, RDF.type, BASE.RAK_0000311))
-        self.graph.add((pcr_process, RDF.type, SIO.SIO_000994))
         self.graph.add((pcr_library, RDF.type, BASE.RAK_0000060))
         self.graph.add((pcr_process, SIO.SIO_000230, pcr_material))
         self.graph.add((pcr_material, SIO.SIO_000231, pcr_process))

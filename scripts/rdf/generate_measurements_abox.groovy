@@ -85,7 +85,7 @@ def ontology = manager.createOntology(IRI.create(BASE + "rubalkhali_measurements
 
 // Properties (Referencing rubalkhali.owl)
 def hasAttribute = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000008"))
-def hasTarget = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000291"))
+def isLocatedIn = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000061"))
 def hasOutput = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000229"))
 def isOutputOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000232"))
 def isMeasurementValueOf = df.getOWLObjectProperty(IRI.create(SIO + "SIO_000215"))   // value -> quality (SIO-canonical)
@@ -137,7 +137,7 @@ def dcDescription = df.getOWLAnnotationProperty(IRI.create(DCTERMS + "descriptio
 def addLabel = { iri, label -> manager.addAxiom(ontology, df.getOWLAnnotationAssertionAxiom(iri, df.getOWLAnnotation(rdfsLabel, df.getOWLLiteral(label)))) }
 def isDouble = { s -> try { s.toDouble(); return true } catch (e) { return false } }
 
-def addMeasurement = { siteInd, parentVisitInd, teamInd, qualityClassIri, value, unitIri, processClass, deviceInd, dataProp, valueClass, label, description ->
+def addMeasurement = { siteInd, parentVisitInd, teamInd, qualityClassIri, value, unitIri, processClass, deviceInd, dataProp, valueClass, label, description, bearerInd = null ->
     def mValInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_4" + String.format("%06d", measurementCounter++)))
     def qualityInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_5" + String.format("%06d", qualityCounter++)))
     def processInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
@@ -151,8 +151,9 @@ def addMeasurement = { siteInd, parentVisitInd, teamInd, qualityClassIri, value,
     // SIO-canonical: value SIO_000215 quality, quality SIO_000216 value
     manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isMeasurementValueOf, mValInd, qualityInd))
     manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasMeasurementValue, qualityInd, mValInd))
-    manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAttribute, siteInd, qualityInd))
-    manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isAttributeOf, qualityInd, siteInd))
+    manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAttribute, bearerInd ?: siteInd, qualityInd))
+    manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isAttributeOf, qualityInd, bearerInd ?: siteInd))
+    if (bearerInd) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(df.getOWLObjectProperty(IRI.create(SIO + "SIO_000230")), processInd, bearerInd))
     manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(valueClass, mValInd))
     try { manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(dataProp, mValInd, value.toDouble())) } catch (Exception e) {}
     if (unitIri) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, mValInd, df.getOWLNamedIndividual(IRI.create(unitIri))))
@@ -371,16 +372,23 @@ trips.each { filename ->
         def timeStr = (colTime != -1 && parts.size() > colTime) ? parts[colTime].trim() : "00:00"
         def visitInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_3" + String.format("%06d", visitCounter++)))
         manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(siteVisitClass, visitInd))
-        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, visitInd, siteInd))
+        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, visitInd, siteInd))
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isPartOf, visitInd, effectiveExpInd))
         addLabel(visitInd.getIRI(), "Visit to ${canonicalSiteLabel} during ${effectiveExpName} on ${dateStrIso} ${timeStr}")
         if (dateStr != "Unknown Date") {
             def vTimeInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_T" + String.format("%06d", timeCounter++)))
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(timeMeasurementClass, vTimeInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(existsAt, visitInd, vTimeInd))
-            manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasTimeValue, vTimeInd, dateStrIso + "T" + timeStr))
+            manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasTimeValue, vTimeInd, df.getOWLLiteral(dateStrIso + "T" + timeStr + ":00", df.getOWLDatatype(IRI.create("http://www.w3.org/2001/XMLSchema#dateTime")))))
         }
-        if (values.temperature) addMeasurement(siteInd, visitInd, effectiveTeamInd, "http://purl.obolibrary.org/obo/PATO_0000146", values.temperature, UO + "0000027", tempMeasuringClass, testoThermometer, hasTempValue, tempValueClass, "Temperature for ${canonicalSiteLabel}", "Surface temperature.")
+        if (values.temperature) {
+            // The thermometer reads the air about 1 m above the ground (R. Hoehndorf, 25 December 2026).
+            def airInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_AIR_" + visitInd.getIRI().toString().split("RAK_")[1]))
+            manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(df.getOWLClass(IRI.create(BASE + "RAK_0000082")), airInd))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(df.getOWLObjectProperty(IRI.create(SIO + "SIO_000061")), airInd, siteInd))
+            addLabel(airInd.getIRI(), "Near-surface air: Visit to ${canonicalSiteLabel} during ${effectiveExpName} on ${dateStrIso} ${timeStr}")
+            addMeasurement(siteInd, visitInd, effectiveTeamInd, "http://purl.obolibrary.org/obo/PATO_0000146", values.temperature, UO + "0000027", tempMeasuringClass, testoThermometer, hasTempValue, tempValueClass, "Temperature for ${canonicalSiteLabel}", "Air temperature, measured about 1 m above the ground surface.", airInd)
+        }
         if (values.pressure) {
             // Field sheets record atmospheric pressure in mbar/hPa. The
             // asserted UO_0000110 unit is pascal, so convert before minting
@@ -447,7 +455,7 @@ new File("data/metadata/geodata").listFiles()
             def processInd = df.getOWLNamedIndividual(IRI.create(BASE + "RAK_P" + String.format("%06d", processCounter++)))
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(annualMeasuringClass, processInd))
             addLabel(processInd.getIRI(), "Measuring process for " + lbl)
-            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, processInd, siteInd))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, processInd, siteInd))
             if (teamInd) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAgent, processInd, teamInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAttribute, siteInd, qualityInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isAttributeOf, qualityInd, siteInd))
@@ -526,7 +534,7 @@ if (monthlyFile.exists()) {
                 
                 manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(monthlyMeasuringClass, processInd))
                 addLabel(processInd.getIRI(), "Measuring process for " + lbl)
-                manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasTarget, processInd, siteInd))
+                manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isLocatedIn, processInd, siteInd))
                 manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAttribute, processInd, monthTimeInd)) // Bind time to process
                 
                 manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasAttribute, siteInd, qualityInd))

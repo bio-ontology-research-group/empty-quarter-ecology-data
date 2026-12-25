@@ -1,12 +1,12 @@
 \subsubsection{Modelling patterns}\label{methods:patterns}
 
-The following description-logic expressions summarize the intended entity relationships~\cite{dlhandbook}. The published project TBox declares class hierarchies and property axioms, including four property chains, but contains no explicit restriction nodes. The expressions below therefore describe modelling patterns; the released ShEx shapes specify which corresponding links are required in stored data. Section~\ref{subsec:schema_def} gives the scope of each shape. In the notation below, $\sqsubseteq$
+The following description-logic expressions summarize the intended entity relationships~\cite{dlhandbook}. The published project TBox declares class hierarchies and property axioms, including the transitivity of parthood. The expressions below describe modelling patterns; the released ShEx shapes specify which corresponding links are required in stored data. Section~\ref{subsec:schema_def} gives the scope of each shape. In the notation below, $\sqsubseteq$
 means ``is a subclass of'', $\sqcap$ means ``and'', $\exists R.C$ means
 ``has at least one relation $R$ to a member of class $C$'', and
 $\forall R.C$ means ``all relations $R$ point to members of class $C$''.
 Section~\ref{methods:graph_examples} gives the corresponding RDF examples.
 
-A sampling process targets a site and produces a collection of samples, and each sample is also linked directly to its site.
+A sampling process is located in a site and produces a collection of samples. The site of a sample is the location of the process that produced it.
 
 \begin{small}
 \begin{align}
@@ -16,52 +16,58 @@ A sampling process targets a site and produces a collection of samples, and each
     \text{SampleCollection} & \sqsubseteq \text{Collection} \sqcap
         \forall \text{hasMember}.\text{Sample} \\
 	\text{SamplingProcess} & \sqsubseteq \exists
-                                 \text{hasTarget}.\text{Site} \sqcap
+                                 \text{isLocatedIn}.\text{Site} \sqcap
                                  \exists
-                                 \text{hasOutput}.\text{SampleCollection} \\
-	\text{Sample} & \sqsubseteq \exists \text{isDerivedFrom}.\text{Site}
+                                 \text{hasOutput}.\text{SampleCollection}
 \end{align}
 \end{small}
 
-Each field or laboratory step is recorded as the execution of a
-protocol, with the material or data it used and produced.
+A protocol or workflow is a plan, and each time it is carried out is a
+process of its own, a procedure execution. The execution names the plan
+it follows and the material or data it used and produced.
 
 \begin{small}
 \begin{align}
 	\label{eq:protocol}
-	\text{ProtocolExecution} & \sqsubseteq \text{Process} \\
+	\text{ProcedureExecution} & \sqsubseteq \text{Process} \\
 	\text{Protocol} & \sqsubseteq \text{InformationContentEntity} \\
-	\text{ProtocolExecution} & \sqsubseteq \exists
+	\text{ProcedureExecution} & \sqsubseteq \exists
 	    \text{isSpecifiedBy}.\text{Protocol} \\
-	\text{ProtocolExecution} & \sqsubseteq \exists
+	\text{ProcedureExecution} & \sqsubseteq \exists
 	    \text{hasInput}.\text{Entity} \sqcap \exists
 	    \text{hasOutput}.\text{Entity}
 \end{align}
 \end{small}
 
-A value quantifies the abundance of a taxon and belongs to a dataset
-produced by a bioinformatic workflow from a sequence dataset.
+A run of the bioinformatic workflow produces taxonomic datasets from a
+sequence dataset. Each value in such a dataset quantifies the abundance of a
+taxon. A taxonomic assignment states which lineage the classifier gave to
+reads of the sequence dataset, and has the read count and the relative
+abundance as attributes.
 
 \begin{small}
 \begin{align}
 	\label{eq:taxabundance}
-	\text{BioinformaticWorkflow} & \sqsubseteq \text{Process} \\
+	\text{WorkflowRun} & \sqsubseteq \text{ProcedureExecution} \sqcap
+	    \exists \text{isSpecifiedBy}.\text{Workflow} \\
 	\text{TaxonomicDataset} & \sqsubseteq \text{Collection} \\
-	\text{BioinformaticWorkflow} & \sqsubseteq \exists
+	\text{WorkflowRun} & \sqsubseteq \exists
 	    \text{hasInput}.\text{SequenceDataset} \sqcap \exists
 	    \text{hasOutput}.\text{TaxonomicDataset} \\
 	\text{TaxonomicDataset} & \sqsubseteq \forall
-	    \text{hasMember}.\text{AbundanceObservation} \\
-	\text{AbundanceObservation} & \sqsubseteq \text{Quantity} \sqcap
+	    \text{hasMember}.\text{AbundanceValue} \\
+	\text{AbundanceValue} & \sqsubseteq
 	    \exists \text{isMeasurementValueOf}.\text{AbundanceQuality} \\
 	\text{AbundanceQuality} & \sqsubseteq \exists
-	    \text{isAttributeOf}.\text{Taxon} \\
-	\text{AbundanceQuality} & \sqsubseteq \exists
-	    \text{hasMeasurementValue}.\text{AbundanceObservation}
+	    \text{isAttributeOf}.\text{Taxon} \sqcap \exists
+	    \text{isAttributeOf}.\text{TaxonomicAssignment} \\
+	\text{TaxonomicAssignment} & \sqsubseteq \exists
+	    \text{isAbout}.\text{SequenceDataset} \sqcap \exists
+	    \text{hasAttribute}.\text{AbundanceQuality}
 \end{align}
 \end{small}
 
-Laboratory XRF measurements take a soil sample as input, field measurements target a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is the mass percentage reported by the instrument.
+Laboratory XRF measurements take a soil sample as input, field measurements are located in a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is the mass percentage reported by the instrument.
 
 \begin{small}
 \begin{align}
@@ -73,7 +79,7 @@ Laboratory XRF measurements take a soil sample as input, field measurements targ
   \text{hasInput}.\text{SoilSample} \\
 \text{FieldXRFProcess} & \sqsubseteq
   \text{XRFProcess} \sqcap \exists
-  \text{hasTarget}.\text{SamplingSite} \\
+  \text{isLocatedIn}.\text{SamplingSite} \\
 \text{Concentration} & \sqsubseteq \text{Quantity} \sqcap
   \exists \text{isMeasurementValueOf}.\text{AnalyteQuality}
 \end{align}
@@ -84,15 +90,15 @@ DNA extraction, library preparation and sequencing are linked through their shar
 \begin{small}
 \begin{align}
 	\label{eq:sequencing}
-	\text{DNAExtractionProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{DNAExtractionProcess} & \sqsubseteq \text{ProcedureExecution} \\
 	\text{DNAExtractionProcess} & \sqsubseteq \exists
 	    \text{hasInput}.\text{SoilSample} \sqcap \exists
 	    \text{hasOutput}.\text{DNAExtract} \\
-	\text{LibraryPreparationProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{LibraryPreparationProcess} & \sqsubseteq \text{ProcedureExecution} \\
 	\text{LibraryPreparationProcess} & \sqsubseteq \exists
 	    \text{hasInput}.\text{DNAExtract} \sqcap \exists
 	    \text{hasOutput}.\text{AmpliconLibrary} \\
-	\text{SequencingProcess} & \sqsubseteq \text{ProtocolExecution} \\
+	\text{SequencingProcess} & \sqsubseteq \text{ProcedureExecution} \\
 	\text{SequencingProcess} & \sqsubseteq \exists
 	    \text{hasInput}.\text{AmpliconLibrary} \sqcap \exists
 	    \text{hasOutput}.\text{FASTQDataset} \\
@@ -157,20 +163,21 @@ with the corresponding modules and pinned reference terms.
 \end{table}
 
 Listing~\ref{lst:ttl_sampling} represents the Trip~1, Site~1
-shallow-subsurface sample. The sampling process targets a site and
-outputs a collection containing the samples. The sample also links
-directly to its source site, allowing queries to recover provenance without traversing the sampling event.
+shallow-subsurface sample. The sampling process is part of a site visit, is
+located in the site and outputs a collection containing the samples. A query
+finds the site of a sample through the sampling process that produced its
+collection.
 
 \begin{lstlisting}[caption={Turtle representation of a sampling process.}, label={lst:ttl_sampling}, basicstyle=\ttfamily\scriptsize, frame=single]
 rak:P100001 a rak:0000024 ; # Sampling Process
-  sio:000291 rak:1000001 ; # hasTarget
+  sio:000068 rak:3000001 ; # isPartOf (Site Visit)
+  sio:000061 rak:1000001 ; # isLocatedIn (Site)
   sio:000229 rak:7000001 . # hasOutput (Collection)
 
 rak:7000001 a sio:001419 ; # Material sample collection
   sio:000059 rak:6000001 . # hasMember
 
-rak:6000001 a rak:0000021 ; # Deep Soil Sample
-  sio:000244 rak:1000001 . # isDerivedFrom
+rak:6000001 a rak:0000021, sio:001418 . # Deep Soil Sample
 \end{lstlisting}
 
 The same sample is the input of the extraction process in
@@ -180,7 +187,7 @@ A separate measurement value quantifies that quality through the
 reciprocal SIO measurement relations.
 
 \begin{lstlisting}[caption={Turtle representation of a DNA extraction protocol.}, label={lst:ttl_protocol}, basicstyle=\ttfamily\scriptsize, frame=single]
-rak:P200001 a sio:000994 ; # Scientific Protocol Execution
+rak:P200001 a rak:0000309 ; # DNA Extraction Process
   sio:000339 rak_kb:DNA_ext_powersoil ; # isSpecifiedBy
   sio:000230 rak:6000001 ; # hasInput (Soil Sample)
   sio:000229 rak:6800001 . # hasOutput (DNA Extract)
@@ -189,16 +196,16 @@ rak:6800001 a rak:0000040 ; # DNA Extract
   sio:000008 rak:5900001 . # hasAttribute (Concentration Quality)
 \end{lstlisting}
 
-Taxonomic observations bind a count to both a taxon and its source
-sequence dataset (Listing~\ref{lst:ttl_tax}). Here, sequencing run
-\texttt{ERR16783308} from sample \texttt{V10Dr1} has 853,814 reads
-assigned to Bacteria. Each taxonomic dataset contains one rank and
-one abundance basis. Count and relative abundance datasets retain the
-same classifier lineage and source sample context.
+Taxonomic observations bind a count to a taxon, to its source sequence
+dataset and to a taxonomic assignment (Listing~\ref{lst:ttl_tax}). Here,
+sequencing run \texttt{ERR16783308} from sample \texttt{V10Dr1} has 853,814
+reads assigned to Bacteria. Each taxonomic dataset contains one rank and one
+abundance basis. The assignment holds the classifier lineage once and has
+both the read count and the relative abundance as attributes.
 
 \begin{lstlisting}[caption={Turtle representation of taxonomic abundance formalized from a feature table.}, label={lst:ttl_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
-rak:P290001 a rak:0000071 ; # Bioinformatic Workflow
-  sio:000339 rak:L000012 ; # 16S amplicon processing protocol
+rak:P290001 a rak:0000080 ; # 16S Amplicon Processing Run
+  sio:000339 rak:L000012 ; # isSpecifiedBy (Workflow)
   sio:000230 rak:7791009 ; # hasInput (FASTQ Dataset, ERR16783308)
   sio:000229 rak:7740001 . # hasOutput (Taxonomic Dataset)
 
@@ -207,19 +214,23 @@ rak:7740001 a rak:0000074 ; # taxon absolute abundance dataset
 
 rak:V00000001 a rak:0000076 ; # Absolute abundance value
   sio:000215 rak:Q00000001 ; # isMeasurementValueOf
-  rak:2000025 "Domain: Bacteria" ; # classifier lineage
-  rak:2000026 "853814.0"^^xsd:double . # absolute read count
+  rak:2000026 853814 . # read count
 
 rak:Q00000001 a rak:0000078, pato:0000070 ; # Absolute Abundance Quality
-  sio:000011 ncbitaxon:2, rak:7791009 ; # taxon and FASTQ bearers
+  sio:000011 ncbitaxon:2, rak:7791009, rak:TA00000001 ; # isAttributeOf
   sio:000216 rak:V00000001 . # hasMeasurementValue
+
+rak:TA00000001 a rak:0000081 ; # Taxonomic Assignment
+  sio:000332 rak:7791009 ; # isAbout (FASTQ Dataset)
+  rak:2000025 "Domain: Bacteria" ; # classifier lineage
+  sio:000008 rak:Q00000001, rak:Q00000002 . # count and relative abundance
 \end{lstlisting}
 
 Laboratory XRF specializes the measurement pattern by linking the
 process to the archived sample from which it was measured. Listing~\ref{lst:ttl_xrf} shows the
 aluminium observation for \texttt{V1Sr1}. Its numerical value and
-quality have reciprocal links. Value is the mass percentage reported by the instrument. Field sessions instead
-identify a target site through \texttt{sio:000291}.
+quality have reciprocal links. The value is the mass percentage reported by the instrument. Field sessions
+are linked to their site through \texttt{sio:000061} (is located in).
 
 \begin{lstlisting}[caption={Turtle representation of an XRF geochemistry measurement.}, label={lst:ttl_xrf}, basicstyle=\ttfamily\scriptsize, frame=single]
 rak:P300072 a rak:0000025 ; # XRF Measuring Process
@@ -242,7 +253,7 @@ dataset links to its ENA accession. A SPARQL traversal can therefore
 recover the recorded provenance from sample to sequencing run.
 
 \begin{lstlisting}[caption={Turtle representation of the sequencing workflow from soil sample T1Dr1 to ENA run ERR16061083.}, label={lst:ttl_sequencing}, basicstyle=\ttfamily\scriptsize, frame=single]
-rak:P200923 a sio:000994 ; # DNA Extraction Process
+rak:P200923 a rak:0000309 ; # DNA Extraction Process
   sio:000339 rak_kb:DNA_ext_powersoil ; # isSpecifiedBy
   sio:000230 rak:6000577 ; # hasInput (T1Dr1 Soil Sample)
   sio:000229 rak:6800540 . # hasOutput (DNA Extract)

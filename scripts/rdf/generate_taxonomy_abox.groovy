@@ -737,7 +737,11 @@ def RELATIVE_VALUE_PROPERTY = BASE + "RAK_2000020"
 def LINEAGE_PROPERTY = BASE + "RAK_2000025"
 def ABSOLUTE_VALUE_PROPERTY = BASE + "RAK_2000026"
 
-def WORKFLOW_CLASS = BASE + "RAK_0000071"
+def WORKFLOW_CLASS = BASE + "RAK_0000071"        // the plan (RAK_L000012)
+def WORKFLOW_RUN_CLASS = BASE + "RAK_0000080"    // one execution of the plan
+def ASSIGNMENT_CLASS = BASE + "RAK_0000081"
+def ACTION_SPECIFICATION_CLASS = SIO + "SIO_000091"
+def IS_ABOUT = SIO + "SIO_000332"
 def RELATIVE_QUALITY_CLASS = BASE + "RAK_0000072"
 def RELATIVE_VALUE_CLASS = BASE + "RAK_0000073"
 def ABSOLUTE_DATASET_CLASS = BASE + "RAK_0000074"
@@ -745,7 +749,7 @@ def RELATIVE_DATASET_CLASS = BASE + "RAK_0000075"
 def ABSOLUTE_VALUE_CLASS = BASE + "RAK_0000076"
 def ABSOLUTE_QUALITY_CLASS = BASE + "RAK_0000078"
 def AMOUNT_QUALITY_CLASS = PATO + "0000070"
-def CONCENTRATION_QUALITY_CLASS = PATO + "0000033"
+def PROPORTION_QUALITY_CLASS = PATO + "0001470"
 def PROTOCOL_IRI = BASE + "RAK_L000012"
 def ONTOLOGY_IRI = BASE + "rubalkhali_taxonomy_abox.owl"
 
@@ -765,6 +769,9 @@ def doubleToken = { double value ->
 def qIri = { long number -> BASE + String.format("RAK_Q%08d", number) }
 def vIri = { long number -> BASE + String.format("RAK_V%08d", number) }
 def pIri = { long number -> BASE + String.format("RAK_P%06d", number) }
+def integerToken = { long value -> "\"${value}\"^^<http://www.w3.org/2001/XMLSchema#integer>" }
+// Assignment N owns the count quality 2N-1 and the fraction quality 2N.
+def aIri = { long qualityNumber -> BASE + String.format("RAK_TA%08d", (qualityNumber + 1L).intdiv(2)) }
 def dIri = { long number -> BASE + String.format("RAK_7%06d", number) }
 def lineageFor = { Object abundance ->
     abundance.sourceLineage.toString().split(";", -1).toList()
@@ -821,6 +828,7 @@ try {
             HAS_OUTPUT,
             HAS_INPUT,
             IS_SPECIFIED_BY,
+            IS_ABOUT,
         ].sort().each { property ->
             triple(property, RDF_TYPE, iriToken(OWL_OBJECT_PROPERTY))
             endSubject()
@@ -835,6 +843,8 @@ try {
         }
         [
             WORKFLOW_CLASS,
+            WORKFLOW_RUN_CLASS,
+            ASSIGNMENT_CLASS,
             RELATIVE_QUALITY_CLASS,
             RELATIVE_VALUE_CLASS,
             ABSOLUTE_DATASET_CLASS,
@@ -842,7 +852,7 @@ try {
             ABSOLUTE_VALUE_CLASS,
             ABSOLUTE_QUALITY_CLASS,
             AMOUNT_QUALITY_CLASS,
-            CONCENTRATION_QUALITY_CLASS,
+            PROPORTION_QUALITY_CLASS,
         ].sort().each { owlClass ->
             triple(owlClass, RDF_TYPE, iriToken(OWL_CLASS))
             endSubject()
@@ -853,13 +863,15 @@ try {
             RDFS_LABEL,
             literalToken("16S amplicon processing protocol")
         )
+        triple(PROTOCOL_IRI, RDF_TYPE, iriToken(WORKFLOW_CLASS))
+        triple(PROTOCOL_IRI, RDF_TYPE, iriToken(ACTION_SPECIFICATION_CLASS))
         endSubject()
 
         // Processes: output datasets are fixed consecutive ranges.
         processPlans.each { plan ->
             def processIri = pIri((long) plan.processNumber)
             triple(processIri, RDF_TYPE, iriToken(OWL_NAMED_INDIVIDUAL))
-            triple(processIri, RDF_TYPE, iriToken(WORKFLOW_CLASS))
+            triple(processIri, RDF_TYPE, iriToken(WORKFLOW_RUN_CLASS))
             (0L..<14L).each { offset ->
                 triple(
                     processIri,
@@ -994,6 +1006,11 @@ try {
                         )
                         triple(
                             absoluteQualityIri,
+                            IS_ATTRIBUTE_OF,
+                            iriToken(aIri(absoluteQualityNumber))
+                        )
+                        triple(
+                            absoluteQualityIri,
                             HAS_MEASUREMENT_VALUE,
                             iriToken(vIri(absoluteValueNumber))
                         )
@@ -1012,7 +1029,7 @@ try {
                         triple(
                             relativeQualityIri,
                             RDF_TYPE,
-                            iriToken(CONCENTRATION_QUALITY_CLASS)
+                            iriToken(PROPORTION_QUALITY_CLASS)
                         )
                         triple(
                             relativeQualityIri,
@@ -1023,6 +1040,11 @@ try {
                             relativeQualityIri,
                             IS_ATTRIBUTE_OF,
                             iriToken(plan.fastqIri)
+                        )
+                        triple(
+                            relativeQualityIri,
+                            IS_ATTRIBUTE_OF,
+                            iriToken(aIri(relativeQualityNumber))
                         )
                         triple(
                             relativeQualityIri,
@@ -1079,13 +1101,8 @@ try {
                         )
                         triple(
                             absoluteValueIri,
-                            LINEAGE_PROPERTY,
-                            literalToken(lineage)
-                        )
-                        triple(
-                            absoluteValueIri,
                             ABSOLUTE_VALUE_PROPERTY,
-                            doubleToken(count)
+                            integerToken((long) count)
                         )
                         triple(
                             absoluteValueIri,
@@ -1114,11 +1131,6 @@ try {
                         )
                         triple(
                             relativeValueIri,
-                            LINEAGE_PROPERTY,
-                            literalToken(lineage)
-                        )
-                        triple(
-                            relativeValueIri,
                             RELATIVE_VALUE_PROPERTY,
                             doubleToken(count / (double) plan.total)
                         )
@@ -1127,6 +1139,23 @@ try {
                             RDFS_LABEL,
                             literalToken(
                                 "Relative abundance of ${abundance.label} in " +
+                                    "${plan.sampleName} (${rankLabel})"
+                            )
+                        )
+                        endSubject()
+
+                        def assignmentIri = aIri(absoluteQualityNumber)
+                        triple(assignmentIri, RDF_TYPE, iriToken(OWL_NAMED_INDIVIDUAL))
+                        triple(assignmentIri, RDF_TYPE, iriToken(ASSIGNMENT_CLASS))
+                        triple(assignmentIri, IS_ABOUT, iriToken(plan.fastqIri))
+                        triple(assignmentIri, HAS_ATTRIBUTE, iriToken(qIri(absoluteQualityNumber)))
+                        triple(assignmentIri, HAS_ATTRIBUTE, iriToken(qIri(relativeQualityNumber)))
+                        triple(assignmentIri, LINEAGE_PROPERTY, literalToken(lineage))
+                        triple(
+                            assignmentIri,
+                            RDFS_LABEL,
+                            literalToken(
+                                "Taxonomic assignment of ${abundance.label} in " +
                                     "${plan.sampleName} (${rankLabel})"
                             )
                         )

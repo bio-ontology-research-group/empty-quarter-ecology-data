@@ -370,8 +370,10 @@ CHECKS: list[tuple[str, str, dict[str, Value]]] = [
      {"contigs": product("EQ-MAG-REFINED-v1.0.0", "total_contigs"),
       "bp": product("EQ-MAG-REFINED-v1.0.0", "total_bases")}),
     ("Asserted triples",
-     rf"(?P<n>{NUM}) asserted triples from (?P<m>{NUM})",
-     {"n": product("EQ-KG-ASSERTED-v3.0.1", "asserted_triples"), "m": product("EQ-KG-ASSERTED-v3.0.1", "modules")}),
+     rf"(?P<n>{NUM}) asserted triples in (?P<m>{NUM}) RDF",
+     {"n": lambda v, m: json.loads((ROOT / "evidence/kg-v3.3.0/manifest.json").read_text())["counts"]["asserted"],
+      "m": lambda v, m: len(json.loads(
+          (ROOT / "evidence/kg-v3.3.0/input-modules-manifest.json").read_text())["records"])}),
     ("XRF records",
      rf"(?P<lab>{NUM}) laboratory records; (?P<field>{NUM}) field sessions",
      {"lab": product("EQ-XRF-CANONICAL-v1.0.0", "lab_canonical_records"),

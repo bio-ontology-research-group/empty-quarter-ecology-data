@@ -14,6 +14,8 @@
 \newif\ifshowedits
 \showeditsfalse
 \newenvironment{revision}{\ifshowedits\color{blue!65!black}\fi}{}
+% Soil conductivity additions of 11 December 2026, in colour for review; set to \newcommand{\ecnew}[1]{#1} once accepted.
+\newcommand{\ecnew}[1]{{\color{red!75!black}#1}}
 \setlength{\emergencystretch}{2em}
 \usepackage{textcomp}
 \usepackage{manyfoot}
@@ -59,8 +61,8 @@
 \author*[1]{\fnm{Robert} \sur{Hoehndorf}}\email{robert.hoehndorf@kaust.edu.sa}
 
 \affil[1]{\orgdiv{Bio-Ontology Research Group (BORG), Computer, Electrical and Mathematical Sciences and Engineering (CEMSE) Division}, \orgname{King Abdullah University of Science and Technology (KAUST)}, \orgaddress{\city{Thuwal}, \country{Saudi Arabia}}}
-\affil[2]{\orgdiv{Sano Centre for Computational Personalized Medicine}, \orgaddress{\city{Krak\'ow}, \country{Poland}}}
-\affil[3]{\orgdiv{Luxembourg Centre for Systems Biomedicine (LCSB)}, \orgname{University of Luxembourg}, \orgaddress{\city{Esch-sur-Alzette}, \country{Luxembourg}}}
+\affil[2]{\orgdiv{Structural and Functional Genomics Group, Sano Centre for Computational Personalized Medicine}, \orgaddress{\city{Krak\'ow}, \country{Poland}}}
+\affil[3]{\orgname{NIUM}, \orgaddress{\city{Esch-sur-Alzette}, \country{Luxembourg}}}
 \affil[4]{\orgname{Ministry of Environment, Water and Agriculture}, \country{Saudi Arabia}}
 \affil[5]{\orgdiv{National Livestock \& Fisheries Development Program (NLFDP)}, \orgname{Ministry of Environment, Water and Agriculture (MEWA)}, \orgaddress{\city{Riyadh}, \postcode{13413}, \country{Saudi Arabia}}}
 \affil[6]{\orgdiv{Bioscience Core Lab}, \orgname{King Abdullah University of Science and Technology}, \orgaddress{\city{Thuwal}, \country{Saudi Arabia}}}
@@ -71,7 +73,7 @@
 \affil[11]{\orgname{Independent Researcher}, \orgaddress{\city{Santiago}, \country{Chile}}}
 
 
-\abstract{Hyperarid sand deserts are poorly represented in global soil datasets. We provide a resource of the soil microbiome of the Rub' al-Khali in Saudi Arabia, constructed from data collected over five sampling campaigns between 2023 and 2025 in which 60 sites were sampled along a 1,043~km transect. Each site is represented by trireplicate samples from three soil compartments. The resource contains 551 metagenomes, 5,438 species-representative metagenome-assembled genomes, and 16S rRNA gene profiles of 1,186 samples. We combine this with measurements of soil pH, X-ray fluorescence signals, and field and climate observations. We provide this resource as an RDF knowledge graph that links samples, laboratory processing, controls, community profiles and measurements, preserving the experimental and computational provenance of the resource. Genomes, annotations and abundances are provided in tables keyed by the same sample identifiers. We validate the resource through checks of source reconciliation, control outcomes, technical variation and query consistency.}
+\abstract{Hyperarid sand deserts are poorly represented in global soil datasets. We provide a resource of the soil microbiome of the Rub' al-Khali in Saudi Arabia, constructed from data collected over five sampling campaigns between 2023 and 2025 in which 60 sites were sampled along a 1,043~km transect. Each site is represented by trireplicate samples from three soil compartments. The resource contains 551 metagenomes, 5,438 species-representative metagenome-assembled genomes, and 16S rRNA gene profiles of 1,186 samples. We combine this with measurements of soil pH and electrical conductivity, X-ray fluorescence signals, and field and climate observations. We provide this resource as an RDF knowledge graph that links samples, laboratory processing, controls, community profiles and measurements, preserving the experimental and computational provenance of the resource. Genomes, annotations and abundances are provided in tables keyed by the same sample identifiers. We validate the resource through checks of source reconciliation, control outcomes, technical variation and query consistency.}
 
 \keywords{Knowledge graph, Amplicon sequencing, Metagenomics, Metagenome-assembled genomes, Rub' al-Khali, SIO, Semantic web}
 
@@ -92,7 +94,8 @@ R.H.\ conceived and supervised the study. R.T.\ and R.H.\ designed the experimen
 R.T., R.H., R.G., T.W., K.N., M.R., M.P., S.Al.\ and M.Al.\ collected samples.
 R.T., A.LV., M.Ab., H.A., J.Z.\ and K.N.\ extracted DNA, and R.T., A.LV.\ and M.Ab.\ prepared sequencing libraries.
 D.DM.\ and X.Z.\ performed sequencing.
-R.T., R.H., A.LV.\ and S.MA.\ performed the computational analyses.
+A.LV.\ performed the metagenomic analyses: assembly, binning, bin refinement, dereplication, genome quality and chimerism screening, and taxonomic classification of the genomes.
+R.T., R.H.\ and S.MA.\ performed the other computational analyses.
 M.D.\ integrated the data. K.S., A.D.\ and M.LH.\ supported the analyses.
 R.H., R.T.\ and A.LV.\ prepared the manuscript.
 All authors read and approved the final manuscript.

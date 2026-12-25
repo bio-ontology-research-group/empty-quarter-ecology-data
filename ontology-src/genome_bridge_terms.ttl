@@ -14,7 +14,7 @@
 #   properties  RAK_2000100 - RAK_2000116   (KG v3.0.1 properties end at RAK_2000098)
 # Every external IRI used below was looked up in SIO 1.59 (sio.owl) or the EBI OLS on 2 December 2026.
 # Reused KG v3.0.1 terms: RAK_0000063 FASTQ dataset, RAK_0000065 library preparation process,
-# RAK_0000066 sequencing process, RAK_0000070 bioinformatic workflow, RAK_0000073 relative abundance
+# RAK_0000066 sequencing process, RAK_0000079 bioinformatic workflow run, RAK_0000073 relative abundance
 # measurement value, RAK_2000020 has relative abundance value, RAK_2000025 has lineage string.
 
 rak:0000600 a owl:Class ;
@@ -31,18 +31,18 @@ rak:0000601 a owl:Class ;
     skos:definition "A sequence assembly of contigs reconstructed de novo from the shotgun reads of one metagenomic library (primary assembly)."@en .
 
 rak:0000602 a owl:Class ;
-    rdfs:subClassOf rak:0000070 ;
+    rdfs:subClassOf rak:0000079 ;
     rdfs:label "metagenome assembly process" ;
     skos:closeMatch edam:operation_0524 ;
-    obo:IAO_0000115 "A bioinformatic workflow that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en ;
-    skos:definition "A bioinformatic workflow that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en .
+    obo:IAO_0000115 "A bioinformatic workflow run that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en ;
+    skos:definition "A bioinformatic workflow run that assembles the shotgun reads of one library de novo into contigs, producing a metagenome assembly."@en .
 
 rak:0000603 a owl:Class ;
-    rdfs:subClassOf rak:0000070 ;
+    rdfs:subClassOf rak:0000079 ;
     rdfs:label "metagenome binning process" ;
     skos:closeMatch obo:OBI_0003926 ;
-    obo:IAO_0000115 "A bioinformatic workflow that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en ;
-    skos:definition "A bioinformatic workflow that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en .
+    obo:IAO_0000115 "A bioinformatic workflow run that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en ;
+    skos:definition "A bioinformatic workflow run that groups the contigs of a metagenome assembly into genome bins, refines and quality-filters the bins and outputs metagenome-assembled genomes."@en .
 
 rak:0000604 a owl:Class ;
     rdfs:subClassOf sio:000989 ;
@@ -76,11 +76,11 @@ rak:0000608 a owl:Class ;
     skos:definition "A measurement value, in percent, of a genome contamination quality."@en .
 
 rak:0000609 a owl:Class ;
-    rdfs:subClassOf rak:0000070 ;
+    rdfs:subClassOf rak:0000079 ;
     rdfs:label "shotgun read mapping process" ;
     skos:closeMatch edam:operation_3198 ;
-    obo:IAO_0000115 "A bioinformatic workflow that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en ;
-    skos:definition "A bioinformatic workflow that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en .
+    obo:IAO_0000115 "A bioinformatic workflow run that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en ;
+    skos:definition "A bioinformatic workflow run that aligns the shotgun reads of one library to a set of reference genomes and reports the fraction of reads assigned to each genome."@en .
 
 rak:0000610 a owl:Class ;
     rdfs:subClassOf sio:000089 ;

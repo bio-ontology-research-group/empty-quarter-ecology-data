@@ -1,0 +1,58 @@
+{
+ "evidence": [
+  {
+   "evidence_id": "EQ-EC-LABORATORY-ANSWERS-20261208",
+   "date": "2026-12-08",
+   "from": "Marwa Abdelhakim",
+   "file": "laboratory_answers_20261208.pdf",
+   "statements": [
+    "The rows of batch B01 (6 December 2026; sites 1, 10, 30) are real measurements entered by hand.",
+    "Soil of the fifth campaign was measured, one surface and one deeper sample per site."
+   ]
+  },
+  {
+   "evidence_id": "EQ-EC-DEPTH-20261209",
+   "date": "2026-12-09",
+   "from": "Robert Hoehndorf",
+   "statements": [
+    "The deeper samples are from the nominal depth of 5-10 cm, as the sample catalogue states. The workbook carries this label from 9 December 2026."
+   ]
+  },
+  {
+   "evidence_id": "EQ-EC-LABORATORY-STATEMENT-20261209",
+   "date": "2026-12-09",
+   "from": "Marwa Abdelhakim",
+   "file": "laboratory_procedure_20261209.pdf",
+   "statements": [
+    "All samples were measured from the first-replicate tube (r1), with two exceptions: 12D from the r2 tube (no r1 tube found) and site 52 from the tubes 52 S r3 and 52 D r3.",
+    "The repeat extractions of 9 December 2026 (sites 41, 45, 59) used the r1 tubes; these tubes are used up.",
+    "The repeats of 59S and 59D were sieved to 2 mm; the originals were not.",
+    "The range 2-20 mS/cm is confirmed with freshly prepared 0.1 M KCl (13.11 and 13.14 against 12.89 mS/cm); the earlier deviation of 3.6% came from an aged, decanted 12.9 mS/cm standard.",
+    "The 0.001 M KCl standard of 9 December 2026 (two volumetric dilutions in tubes) read 111% and is to be remade by weight."
+   ]
+  },
+  {
+   "evidence_id": "EQ-EC-WORKBOOK-20261210",
+   "date": "2026-12-10",
+   "from": "Marwa Abdelhakim",
+   "file": "soil_ec_workbook.xlsx",
+   "statements": [
+    "Identifiers with '-r1-' or '-r2-' name the tube; the Drying sheet names tube r1 for EQ-048-D.",
+    "59 of 60 sites are measured in both layers; site 17 is to be measured on 13 December 2026."
+   ]
+  },
+  {
+   "evidence_id": "EQ-EC-LABORATORY-STATEMENT-20261213",
+   "date": "2026-12-13",
+   "file": "soil_ec_workbook.xlsx",
+   "statements": [
+    "Site 17 was measured on 13 December 2026 (17S: 49.0 µS/cm; 17D: 43.5 µS/cm); batch B13 passed its blank (1.22 µS/cm), reference soil (80.2 µS/cm, within 74.1-90.5) and check standard (1408 µS/cm, 99.6%). The dataset is complete: 60 sites, 120 samples, both layers.",
+    "The range 20-200 µS/cm is verified with a fresh 0.001 M KCl standard prepared by weight (0.5 g of a fresh 0.1 M stock made up to 50 g), which read 146.1 µS/cm (99.4%). The fresh 0.1 M stock read 101.3% at the start and 101.0% at the end of the batch; an expired Sigma-Aldrich 147 µS/cm reference read 151.3 µS/cm (102.9%).",
+    "All samples were measured from the first-replicate tubes (r1), including every sample measured on 10 and 13 December 2026, except 12D (r2, no r1 tube found), site 52 (r3, the only tubes with unaltered labels), and the dried replicates 41D, 45D, 59D and 12D (r2, as named in the workbook).",
+    "Workbook of 13 December 2026: reading EQ-059-D-r2-b of 10 December 2026 is entered as 8.93 mS/cm."
+   ],
+   "from": "Marwa Abdelhakim"
+  }
+ ],
+ "open": []
+}

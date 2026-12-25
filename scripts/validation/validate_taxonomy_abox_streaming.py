@@ -55,8 +55,12 @@ SIO_HAS_MEASUREMENT_VALUE = SIO + "SIO_000216"
 SIO_HAS_OUTPUT = SIO + "SIO_000229"
 SIO_HAS_INPUT = SIO + "SIO_000230"
 SIO_IS_SPECIFIED_BY = SIO + "SIO_000339"
+SIO_IS_ABOUT = SIO + "SIO_000332"
 
 WORKFLOW_CLASS = BASE + "RAK_0000071"
+WORKFLOW_RUN_CLASS = BASE + "RAK_0000080"
+ASSIGNMENT_CLASS = BASE + "RAK_0000081"
+ACTION_SPECIFICATION_CLASS = SIO + "SIO_000091"
 RELATIVE_QUALITY_CLASS = BASE + "RAK_0000072"
 RELATIVE_VALUE_CLASS = BASE + "RAK_0000073"
 ABSOLUTE_DATASET_CLASS = BASE + "RAK_0000074"
@@ -64,12 +68,13 @@ RELATIVE_DATASET_CLASS = BASE + "RAK_0000075"
 ABSOLUTE_VALUE_CLASS = BASE + "RAK_0000076"
 ABSOLUTE_QUALITY_CLASS = BASE + "RAK_0000078"
 AMOUNT_QUALITY_CLASS = PATO + "0000070"
-CONCENTRATION_QUALITY_CLASS = PATO + "0000033"
+PROPORTION_QUALITY_CLASS = PATO + "0001470"
 RELATIVE_VALUE_PROPERTY = BASE + "RAK_2000020"
 LINEAGE_PROPERTY = BASE + "RAK_2000025"
 ABSOLUTE_VALUE_PROPERTY = BASE + "RAK_2000026"
 PROTOCOL_IRI = BASE + "RAK_L000012"
 XSD_DOUBLE = XSD + "double"
+XSD_INTEGER = XSD + "integer"
 
 PROCESS_START = 290001
 DATASET_START = 7740001
@@ -79,6 +84,7 @@ PROCESS_RE = re.compile(rf"^{re.escape(BASE)}RAK_P(\d{{6}})$")
 DATASET_RE = re.compile(rf"^{re.escape(BASE)}RAK_(77[45]\d{{4}})$")
 QUALITY_RE = re.compile(rf"^{re.escape(BASE)}RAK_Q(\d{{8}})$")
 VALUE_RE = re.compile(rf"^{re.escape(BASE)}RAK_V(\d{{8}})$")
+ASSIGNMENT_RE = re.compile(rf"^{re.escape(BASE)}RAK_TA(\d{{8}})$")
 FASTQ_RE = re.compile(rf"^{re.escape(BASE)}RAK_(779\d{{4}})$")
 RAPPER_COUNT_RE = re.compile(r"Parsing returned ([0-9]+) triples")
 LITERAL_RE = re.compile(
@@ -151,6 +157,8 @@ class SubjectBlock:
     inverse_measurement_objects: list[str] = field(default_factory=list)
     labels: list[str] = field(default_factory=list)
     lineages: list[str] = field(default_factory=list)
+    about_objects: list[str] = field(default_factory=list)
+    attribute_objects: list[str] = field(default_factory=list)
     absolute_values: list[tuple[str, str | None]] = field(default_factory=list)
     relative_values: list[tuple[str, str | None]] = field(default_factory=list)
     member_count: int = 0
@@ -180,6 +188,7 @@ class TaxonomyABoxScanner:
             "dataset": DATASET_START,
             "quality": 1,
             "value": 1,
+            "assignment": 1,
         }
 
         self.attribute_forward = MultisetFingerprint()
@@ -290,6 +299,7 @@ class TaxonomyABoxScanner:
             ("dataset", DATASET_RE),
             ("quality", QUALITY_RE),
             ("value", VALUE_RE),
+            ("assignment", ASSIGNMENT_RE),
             ("fastq", FASTQ_RE),
         ):
             match = pattern.match(subject)
@@ -352,6 +362,8 @@ class TaxonomyABoxScanner:
                     block.subject,
                 )
             self.attribute_inverse.add(block.subject + "\0" + obj)
+            if block.kind == "assignment":
+                block.attribute_objects.append(obj)
         elif predicate == SIO_IS_ATTRIBUTE_OF:
             block.bearer_objects.append(obj)
             self.attribute_forward.add(obj + "\0" + block.subject)
@@ -367,6 +379,8 @@ class TaxonomyABoxScanner:
         elif predicate == SIO_HAS_INPUT:
             block.input_objects.append(obj)
             self.process_inputs.add(obj)
+        elif predicate == SIO_IS_ABOUT:
+            block.about_objects.append(obj)
         elif predicate == SIO_IS_SPECIFIED_BY:
             block.protocol_objects.append(obj)
         elif predicate == SIO_HAS_MEMBER:
@@ -491,7 +505,7 @@ class TaxonomyABoxScanner:
                 RDFS_LABEL: 1,
             },
         )
-        expected_types = {OWL_NAMED_INDIVIDUAL, WORKFLOW_CLASS}
+        expected_types = {OWL_NAMED_INDIVIDUAL, WORKFLOW_RUN_CLASS}
         if block.types != expected_types:
             self.violation(
                 "process_types",
@@ -590,14 +604,14 @@ class TaxonomyABoxScanner:
             block,
             {
                 RDF_TYPE: 3,
-                SIO_IS_ATTRIBUTE_OF: 2,
+                SIO_IS_ATTRIBUTE_OF: 3,
                 SIO_HAS_MEASUREMENT_VALUE: 1,
             },
         )
         absolute = block.number % 2 == 1
         expected_types = {
             OWL_NAMED_INDIVIDUAL,
-            AMOUNT_QUALITY_CLASS if absolute else CONCENTRATION_QUALITY_CLASS,
+            AMOUNT_QUALITY_CLASS if absolute else PROPORTION_QUALITY_CLASS,
             ABSOLUTE_QUALITY_CLASS if absolute else RELATIVE_QUALITY_CLASS,
         }
         if block.types != expected_types:
@@ -617,11 +631,16 @@ class TaxonomyABoxScanner:
                 block.subject,
             )
         fastq_count = sum(bool(FASTQ_RE.match(obj)) for obj in block.bearer_objects)
-        if fastq_count != 1 or len(set(block.bearer_objects)) != 2:
+        assignment = BASE + f"RAK_TA{(block.number + 1) // 2:08d}"
+        if (
+            fastq_count != 1
+            or len(set(block.bearer_objects)) != 3
+            or assignment not in block.bearer_objects
+        ):
             self.violation(
                 "quality_bearers",
                 (
-                    "expected two distinct bearers including one FASTQ; "
+                    "expected one FASTQ, one taxon and its own assignment; "
                     f"found {block.bearer_objects}"
                 ),
                 block.subject,
@@ -630,10 +649,11 @@ class TaxonomyABoxScanner:
     def update_numeric(
         self, kind: str, lexical: str, datatype: str | None, subject: str
     ) -> None:
-        if datatype != XSD_DOUBLE:
+        expected = XSD_INTEGER if kind == "absolute" else XSD_DOUBLE
+        if datatype != expected:
             self.violation(
                 "abundance_datatype",
-                f"{kind} abundance datatype is {datatype}, expected {XSD_DOUBLE}",
+                f"{kind} abundance datatype is {datatype}, expected {expected}",
                 subject,
             )
         try:
@@ -687,7 +707,6 @@ class TaxonomyABoxScanner:
             {
                 RDF_TYPE: 2,
                 SIO_IS_MEASUREMENT_VALUE_OF: 1,
-                LINEAGE_PROPERTY: 1,
                 numeric_predicate: 1,
                 RDFS_LABEL: 1,
             },
@@ -742,6 +761,61 @@ class TaxonomyABoxScanner:
                     f"unexpected label: {block.labels[0]}",
                     block.subject,
                 )
+
+    def finalize_assignment(self, block: SubjectBlock) -> None:
+        """One dataset, taxon and rank: the lineage and the two abundance qualities."""
+        assert block.number is not None
+        self.sequence_check("assignment", block.number, block.subject)
+        self.category_counts["assignments"] += 1
+        self.exact_predicates(
+            block,
+            {
+                RDF_TYPE: 2,
+                SIO_IS_ABOUT: 1,
+                SIO_HAS_ATTRIBUTE: 2,
+                LINEAGE_PROPERTY: 1,
+                RDFS_LABEL: 1,
+            },
+        )
+        expected_types = {OWL_NAMED_INDIVIDUAL, ASSIGNMENT_CLASS}
+        if block.types != expected_types:
+            self.violation(
+                "assignment_types",
+                f"types {sorted(block.types)}; expected {sorted(expected_types)}",
+                block.subject,
+            )
+        expected_qualities = [
+            BASE + f"RAK_Q{2 * block.number - 1:08d}",
+            BASE + f"RAK_Q{2 * block.number:08d}",
+        ]
+        if sorted(block.attribute_objects) != expected_qualities:
+            self.violation(
+                "assignment_qualities",
+                f"qualities {block.attribute_objects}; expected {expected_qualities}",
+                block.subject,
+            )
+        if len(block.about_objects) == 1 and not FASTQ_RE.match(
+            block.about_objects[0]
+        ):
+            self.violation(
+                "assignment_not_about_fastq",
+                f"assignment is about {block.about_objects[0]}",
+                block.subject,
+            )
+        label_rank = None
+        if len(block.labels) == 1:
+            match = re.match(
+                rf"^Taxonomic assignment of .+ in .+ \(({'|'.join(RANKS)})\)$",
+                block.labels[0],
+            )
+            if match:
+                label_rank = match.group(1)
+            else:
+                self.violation(
+                    "assignment_label_pattern",
+                    f"unexpected label: {block.labels[0]}",
+                    block.subject,
+                )
         if len(block.lineages) == 1:
             segments = block.lineages[0].split("; ")
             prefixes = [segment.split(": ", 1)[0] for segment in segments]
@@ -786,8 +860,12 @@ class TaxonomyABoxScanner:
     def finalize_protocol(self, block: SubjectBlock) -> None:
         self.category_counts["protocol_subjects"] += 1
         self.protocol_subject_seen = True
-        self.exact_predicates(block, {RDF_TYPE: 1, RDFS_LABEL: 1})
-        if block.types != {OWL_NAMED_INDIVIDUAL}:
+        self.exact_predicates(block, {RDF_TYPE: 3, RDFS_LABEL: 1})
+        if block.types != {
+            OWL_NAMED_INDIVIDUAL,
+            WORKFLOW_CLASS,
+            ACTION_SPECIFICATION_CLASS,
+        }:
             self.violation(
                 "protocol_types",
                 f"unexpected protocol types: {sorted(block.types)}",
@@ -819,6 +897,7 @@ class TaxonomyABoxScanner:
             "dataset": self.finalize_dataset,
             "quality": self.finalize_quality,
             "value": self.finalize_value,
+            "assignment": self.finalize_assignment,
             "fastq": self.finalize_fastq,
             "protocol": self.finalize_protocol,
             "other": self.finalize_other,
@@ -926,6 +1005,12 @@ class TaxonomyABoxScanner:
         datasets = self.category_counts["datasets"]
         qualities = self.category_counts["qualities"]
         values = self.category_counts["values"]
+        assignments = self.category_counts["assignments"]
+        if 2 * assignments != qualities:
+            self.violation(
+                "assignment_count",
+                f"{assignments} assignments for {qualities} qualities",
+            )
         if min(processes, datasets, qualities, values) == 0:
             self.violation(
                 "required_category_empty",

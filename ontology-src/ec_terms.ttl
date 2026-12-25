@@ -1,0 +1,32 @@
+@prefix rak: <https://rubalkhali.science/kb/RAK_> .
+@prefix sio: <http://semanticscience.org/resource/SIO_> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Terms of the soil electrical-conductivity module.
+# Identifier range established for this module: classes RAK_0000330 - RAK_0000339
+# (unused in KG v3.1.0: laboratory-control terms end at RAK_0000323, the genome module starts at RAK_0000600).
+# External IRIs were looked up in the EBI OLS (PATO, UO) and at qudt.org on 9 December 2026.
+# The Units Ontology has siemens (UO_0000264) and millisiemens (UO_0010002), which are units of
+# conductance, and no unit of conductivity; the unit is therefore a project term mapped to QUDT.
+
+rak:0000330 a owl:Class ;
+    rdfs:subClassOf obo:PATO_0001757 ;
+    rdfs:label "electrical conductivity of a 1:5 soil-to-water extract" ;
+    obo:IAO_0000115 "The electrical conductivity of the aqueous extract obtained from a soil sample at a soil-to-water ratio of 1:5 (mass to volume), expressed at 25 degrees Celsius. It indicates the amount of soluble salts in the sample and is distinct from the conductivity of a saturated-paste extract and from the bulk conductivity of soil."@en ;
+    skos:definition "The electrical conductivity of the aqueous extract obtained from a soil sample at a soil-to-water ratio of 1:5 (mass to volume), expressed at 25 degrees Celsius. It indicates the amount of soluble salts in the sample and is distinct from the conductivity of a saturated-paste extract and from the bulk conductivity of soil."@en .
+
+rak:0000331 a owl:Class ;
+    rdfs:subClassOf sio:000070 ;
+    rdfs:label "soil-extract electrical conductivity measurement value" ;
+    obo:IAO_0000115 "A measurement value that records the electrical conductivity of a 1:5 soil-to-water extract in decisiemens per metre."@en ;
+    skos:definition "A measurement value that records the electrical conductivity of a 1:5 soil-to-water extract in decisiemens per metre."@en .
+
+rak:0000332 a owl:Class ;
+    rdfs:subClassOf obo:UO_0000262 ;
+    rdfs:label "decisiemens per metre" ;
+    skos:exactMatch <http://qudt.org/vocab/unit/DeciS-PER-M> ;
+    obo:IAO_0000115 "An electrical conduction unit equal to one tenth of a siemens per metre; one decisiemens per metre equals one millisiemens per centimetre and 1,000 microsiemens per centimetre."@en ;
+    skos:definition "An electrical conduction unit equal to one tenth of a siemens per metre; one decisiemens per metre equals one millisiemens per centimetre and 1,000 microsiemens per centimetre."@en .

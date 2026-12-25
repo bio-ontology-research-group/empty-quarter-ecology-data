@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 import pytest
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef
+from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -279,7 +279,9 @@ def absolute_values_by_rank(graph: Graph) -> dict[str, list[float]]:
     for value in graph.subjects(RDF.type, BASE.RAK_0000076):
         label = str(graph.value(value, RDFS.label))
         rank = label.rsplit("(", 1)[1].removesuffix(")")
-        result[rank].append(float(graph.value(value, BASE.RAK_2000026)))
+        number = graph.value(value, BASE.RAK_2000026)
+        assert number.datatype == XSD.integer
+        result[rank].append(float(number))
     return result
 
 
@@ -322,7 +324,7 @@ def test_sheet_only_recognized_control_is_excluded_from_processes(
     _, graph = generated_fixture
     process_labels = {
         str(graph.value(process, RDFS.label))
-        for process in graph.subjects(RDF.type, BASE.RAK_0000071)
+        for process in graph.subjects(RDF.type, BASE.RAK_0000080)
     }
     assert process_labels == {
         "16S amplicon processing of S1 (ERR000001)"
@@ -330,21 +332,31 @@ def test_sheet_only_recognized_control_is_excluded_from_processes(
     assert not any("EB1" in label for label in process_labels)
 
 
-def test_each_value_has_one_rank_truncated_source_lineage(generated_fixture):
+def test_each_assignment_has_one_rank_truncated_source_lineage(generated_fixture):
     _, graph = generated_fixture
+    assignments = set(graph.subjects(RDF.type, BASE.RAK_0000081))
+    values = set(graph.subjects(RDF.type, BASE.RAK_0000076))
+    assert assignments and len(assignments) == len(values)
+    for assignment in assignments:
+        lineages = list(graph.objects(assignment, BASE.RAK_2000025))
+        assert len(lineages) == 1
+        label = str(graph.value(assignment, RDFS.label))
+        rank = label.rsplit("(", 1)[1].removesuffix(")")
+        segments = str(lineages[0]).split("; ")
+        assert len(segments) == RANK_LABELS.index(rank) + 1
+        assert segments[-1].startswith(f"{rank}: ")
+        qualities = set(graph.objects(assignment, SIO.SIO_000008))
+        assert len(qualities) == 2
+        assert qualities == set(graph.subjects(SIO.SIO_000011, assignment))
+        run = next(graph.subjects(RDF.type, BASE.RAK_0000080))
+        assert (run, SIO.SIO_000230, graph.value(assignment, SIO.SIO_000332)) in graph
     for value_class in (BASE.RAK_0000076, BASE.RAK_0000073):
         for value in graph.subjects(RDF.type, value_class):
-            lineages = list(graph.objects(value, BASE.RAK_2000025))
-            assert len(lineages) == 1
-            label = str(graph.value(value, RDFS.label))
-            rank = label.rsplit("(", 1)[1].removesuffix(")")
-            segments = str(lineages[0]).split("; ")
-            assert len(segments) == RANK_LABELS.index(rank) + 1
-            assert segments[-1].startswith(f"{rank}: ")
+            assert not list(graph.objects(value, BASE.RAK_2000025))
     species_lineages = {
-        str(graph.value(value, BASE.RAK_2000025))
-        for value in graph.subjects(RDF.type, BASE.RAK_0000076)
-        if str(graph.value(value, RDFS.label)).endswith("(Species)")
+        str(graph.value(assignment, BASE.RAK_2000025))
+        for assignment in assignments
+        if str(graph.value(assignment, RDFS.label)).endswith("(Species)")
     }
     assert "Species: NA" in "\n".join(species_lineages)
     assert "supplementary_only" not in "\n".join(species_lineages)
@@ -363,7 +375,8 @@ def test_generation_is_byte_deterministic(generated_fixture):
 def test_streamed_graph_matches_semantic_golden_fixture(generated_fixture):
     _, graph = generated_fixture
     # This blank-node-free canonical triple digest was established against the
-    # former OWLAPI materialization. It guards the streaming refactor against
+    # former OWLAPI materialization and, for KG 3.3.0, against that graph passed
+    # through scripts/release/kg330/migrate_sio164.py. It guards the streaming refactor against
     # silently adding, dropping, or changing any fixture axiom.
     canonical = "".join(
         sorted(
@@ -371,10 +384,10 @@ def test_streamed_graph_matches_semantic_golden_fixture(generated_fixture):
             for subject, predicate, obj in graph
         )
     ).encode("utf-8")
-    assert len(graph) == 488
+    assert len(graph) == 584
     assert (
         hashlib.sha256(canonical).hexdigest()
-        == "40494dd75ba3dbfc8757afd33bb41b4b92a96cdb4369577399ce1401a45c2017"
+        == "1b2892c7ad666dfe98eb28c546efd729e89d36a644143936cc1c925bdff63753"
     )
 
 
@@ -401,7 +414,7 @@ def test_generated_fixture_passes_complete_streaming_validator(
     assert result.returncode == 0, result.stdout + result.stderr
     payload = json.loads(report.read_text(encoding="utf-8"))
     assert payload["status"] == "passed"
-    assert payload["turtle_parser"]["triple_count"] == 488
+    assert payload["turtle_parser"]["triple_count"] == 584
     assert payload["structural_results"]["violations"]["total"] == 0
 
 

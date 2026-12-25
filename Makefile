@@ -20,6 +20,7 @@ TEST_FILES := \
 	workflow/tests/test_environment_lock_alignment.py \
 	workflow/tests/test_release_dictionary.py \
 	tests/test_kg301_paper_release.py \
+	tests/test_kg330_release.py \
 	tests/test_ph_trip4_specimens.py \
 	tests/test_assay_tables.py \
 	tests/test_mag_metadata.py \

@@ -43,7 +43,7 @@ def processClass = xrfModel.createResource(BASE + "RAK_0000025")
 def samplingSiteClass = sitesModel.createResource(BASE + "RAK_0000002")
 def fieldProtocol = xrfModel.createResource(BASE + "RAK_L000001")
 def hasInput = xrfModel.createProperty(SIO + "SIO_000230")
-def hasTarget = xrfModel.createProperty(SIO + "SIO_000291")
+def isLocatedIn = xrfModel.createProperty(SIO + "SIO_000061")
 def hasOutput = xrfModel.createProperty(SIO + "SIO_000229")
 def isSpecifiedBy = xrfModel.createProperty(SIO + "SIO_000339")
 def isMeasurementValueOf = xrfModel.createProperty(SIO + "SIO_000215")
@@ -90,7 +90,7 @@ def actualFieldPairs = [] as Set
 
 println "Validating ${fieldProcesses.size()} field XRF sessions..."
 fieldProcesses.each { process ->
-    def targets = process.listProperties(hasTarget).toList()
+    def targets = process.listProperties(isLocatedIn).toList()
     def inputs = process.listProperties(hasInput).toList()
     def identifiers = process.listProperties(dcIdentifier).toList()
 
@@ -134,7 +134,7 @@ if (actualFieldPairs != expectedFieldPairs) {
 println "Validating ${labProcesses.size()} laboratory XRF processes..."
 labProcesses.each { process ->
     def inputs = process.listProperties(hasInput).toList()
-    def targets = process.listProperties(hasTarget).toList()
+    def targets = process.listProperties(isLocatedIn).toList()
     if (inputs.size() != 1 || !inputs[0].object.isResource()) {
         fail("${process.getURI()} has ${inputs.size()} laboratory inputs; expected one collected sample")
         return

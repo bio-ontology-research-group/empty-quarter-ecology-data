@@ -119,10 +119,10 @@
     
 
 
-    <!-- http://semanticscience.org/resource/SIO_001080 -->
+    <!-- http://semanticscience.org/resource/SIO_001066 -->
 
 
-    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_001080"/>
+    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_001066"/>
     
 
 
@@ -38388,7 +38388,7 @@
 
 
     <owl:NamedIndividual rdf:about="https://rubalkhali.science/kb/RAK_E000010">
-        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_001080"/>
+        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_001066"/>
         <rdfs:label>Rub&apos; al Khali Umbrella Project</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://identifiers.org/bioproject/PRJEB104209"/>
     </owl:NamedIndividual>
@@ -38399,7 +38399,7 @@
 
 
     <owl:NamedIndividual rdf:about="https://rubalkhali.science/kb/RAK_E000011">
-        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_001080"/>
+        <rdf:type rdf:resource="http://semanticscience.org/resource/SIO_001066"/>
         <resource:SIO_000068 rdf:resource="https://rubalkhali.science/kb/RAK_E000010"/>
         <rdfs:label>Rub&apos; al Khali 16S amplicon sequencing</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://identifiers.org/bioproject/PRJEB106069"/>

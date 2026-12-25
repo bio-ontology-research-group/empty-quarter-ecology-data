@@ -142,7 +142,7 @@ WHERE {
 
   # 4. Get DNA Concentration Measurement
   OPTIONAL {
-    ?measProcess sio:SIO_000291 ?dnaExtract ;
+    ?measProcess sio:SIO_000230 ?dnaExtract ;
                  sio:SIO_000229 ?quantity .
     ?quantity rak:RAK_2000015 ?concentrationValue .
   }
@@ -233,7 +233,7 @@ Retrieves the absolute and relative abundance of taxa within specific sequencing
 SELECT DISTINCT ?run ?taxonLabel ?count ?relativeAbundance
 WHERE {
   # 1. Identify the Process and its Dataset outputs
-  ?proc a rak:RAK_0000071 ;
+  ?proc a rak:RAK_0000080 ;
         sio:SIO_000230 ?fastq ;
         sio:SIO_000229 ?dsAbs , ?dsRel .
   
@@ -245,7 +245,7 @@ WHERE {
 
   # 2. Get Absolute Abundance
   ?dsAbs sio:SIO_000059 ?valAbs .
-  ?valAbs rak:RAK_2000021 ?count .
+  ?valAbs rak:RAK_2000026 ?count .
   
   # 3. Get Relative Abundance (linked via the same taxon quality)
   ?valAbs sio:SIO_000215 ?qualAbs .
@@ -277,7 +277,7 @@ WHERE {
   ?qualAbs sio:SIO_000011 ?fastq ;
            a rak:RAK_0000078 ; # taxon absolute abundance quality
            sio:SIO_000214 ?valAbs .
-  ?valAbs rak:RAK_2000021 ?count .
+  ?valAbs rak:RAK_2000026 ?count .
   
   # 3. Identify the Taxon
   ?qualAbs sio:SIO_000011 ?taxon .

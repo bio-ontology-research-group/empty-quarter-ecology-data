@@ -19,8 +19,7 @@ and execution accompany the data (Section~\ref{records}).
 Sample \texttt{10Dr2} is the second shallow-subsurface tube collected at
 site~10 in Trip~1 (graph identifier \texttt{RAK\_6000083}).
 Table~\ref{tab:worked_example} follows it from the tube to an annotated
-gene of the most abundant genome in its metagenome. The script
-\texttt{examples/worked\_example/worked\_example\_10Dr2.py} in the
+gene of the most abundant genome in its metagenome. A script in the
 data-processing repository generates every value in the table from the
 released files alone. It joins the sample catalogue, the amplicon, cohort,
 mapping and pH tables, the library, genome, coverage and annotation tables
@@ -38,7 +37,7 @@ is therefore one of the 442 samples with both assays.
 
 \begin{table}[!htbp]
 \centering
-\caption{Records linked to sample \texttt{10Dr2}, from the tube to an annotated gene. Abundances are given for both genome-abundance datasets (Section~\ref{methods:coverm_comparison}).}
+\caption{Records linked to sample \texttt{10Dr2}, from the tube to an annotated gene. Abundances are given for both genome-abundance datasets (Section~\ref{methods:genome_abundance_comparison}).}
 \label{tab:worked_example}
 \small
 \begin{tabular}{p{0.24\textwidth} p{0.68\textwidth}}
@@ -74,9 +73,7 @@ be repeated on the same samples (Table~\ref{tab:companions}). New analyses
 of gene content should use the Bakta and eggNOG annotation and the GTDB
 R232 taxonomy. The gene crosswalk transfers this annotation to 88.9\% of the
 genes of the Pyrodigal protein set and marks the remainder as unmatched, so
-results obtained with either gene set can be related. The earlier
-analytical datasets are needed only to repeat earlier companion analyses
-(Section~\ref{records:legacy}).
+results obtained with either gene set can be related.
 
 The genome catalogue is inclusive, and its quality and chimerism tables
 support three selections. All 5,438 representatives form the most complete
@@ -105,7 +102,7 @@ mappings for their detection rules (Table~\ref{tab:companions}). The depth
 and breadth dataset adds per-genome coverage breadth for setting detection
 thresholds. The two datasets rank libraries consistently and agree on the
 abundance of genomes they both detect, but they differ in the number of
-low-coverage genomes detected (Section~\ref{methods:coverm_comparison}), so
+low-coverage genomes detected (Section~\ref{methods:genome_abundance_comparison}), so
 a single analysis should use only one of them. Viral and plasmid sequences
 recovered from the same assemblies are described in the companion study of
 viruses and their hosts \cite{virome_companion}.
@@ -123,6 +120,16 @@ samples, extractions and concentration measurements. Three of the seven 16S
 positive standards recovered every expected genus
 (Table~\ref{tab:control_outcomes}); Trips~4 and~5 have no 16S standard, and
 the Trip~5 metagenomic standard recovered essentially only \emph{E.~coli}.
+
+\ecnew{Soil conductivity is reported as $EC_{1:5}$ on soil as collected
+(Section~\ref{methods:ec}); comparison with thresholds defined on
+saturated-paste extracts requires a conversion that depends on soil texture.
+Conductivity was measured on Trip~5 soil, one field replicate per site and
+layer, and describes the site in the other campaigns under the assumption of
+a stable salt content. At the saline sites 41, 45 and 59, the two field
+replicates of the shallow-subsurface layer differ by up to 1.7-fold, so we
+recommend the mean of the log-transformed readings of a site and layer for
+site-level use.}
 
 Soil pH was measured on archived samples in CaCl$_2$ and admitted according
 to the criteria in Section~\ref{methods:ph}, and its coverage varies by
@@ -176,7 +183,7 @@ they quantify.
 
 \begin{lstlisting}[caption={SPARQL query retrieving the field XRF
     measurements of site~10. The query starts from the field XRF
-    measurement processes that target the site and follows them to the
+    measurement processes located in the site and follows them to the
     individual analyte values. The property \texttt{rak:2000012} holds the
     instrument-reported value of each analyte.},
   label={lst:sparql_xrf}, basicstyle=\ttfamily\scriptsize,
@@ -189,7 +196,7 @@ SELECT ?processLabel ?siteLabel ?analyte ?concentration
 WHERE {
   ?process a rak:0000025 ;
            rdfs:label ?processLabel ;
-           sio:000291 ?site ;
+           sio:000061 ?site ;
            sio:000229 ?value .
   FILTER(CONTAINS(LCASE(STR(?processLabel)), "field xrf"))
   ?site rdfs:label ?siteLabel .
@@ -209,20 +216,19 @@ session 5847 and 22 from session 5848, matching the expected observations
 derived from the source data.
 
 Listing~\ref{lst:sparql_taxon} retrieves the complete genus profile of run
-\texttt{ERR16061083} by joining the bioinformatic workflow, the FASTQ
-dataset and the taxon observations.
+\texttt{ERR16061083} by joining the workflow run, the FASTQ dataset, the
+taxonomic assignments and the abundance values.
 
 \begin{lstlisting}[caption={Complete genus-level profile of run ERR16061083, ordered by descending read count and lineage.},label={lst:sparql_taxon},basicstyle=\ttfamily\scriptsize,frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
 PREFIX sio: <http://semanticscience.org/resource/SIO_>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 SELECT ?proc ?fastq ?runLabel ?lineage ?taxon ?taxonLabel
        ?count ?relativeAbundance
 WHERE {
   VALUES ?runLabel { "FASTQ dataset for ERR16061083" }
-  ?proc a rak:0000071 ;
+  ?proc a rak:0000080 ;
         sio:000230 ?fastq ;
         sio:000229 ?dsAbs, ?dsRel .
   ?fastq rdfs:label ?runLabel .
@@ -233,32 +239,34 @@ WHERE {
   FILTER(STRENDS(STR(?absLabel), "(Genus)"))
   FILTER(STRENDS(STR(?relLabel), "(Genus)"))
   ?valAbs rak:2000026 ?count ;
-          rak:2000025 ?lineage ;
           sio:000215 ?qualAbs .
   ?valRel rak:2000020 ?relativeAbundance ;
-          rak:2000025 ?lineage ;
           sio:000215 ?qualRel .
-  ?qualAbs sio:000011 ?taxon, ?fastq .
-  ?qualRel sio:000011 ?taxon, ?fastq .
+  ?assignment a rak:0000081 ;
+              rak:2000025 ?lineage ;
+              sio:000332 ?fastq ;
+              sio:000008 ?qualAbs, ?qualRel .
+  ?qualAbs sio:000011 ?taxon .
+  ?qualRel sio:000011 ?taxon .
   ?taxon rdfs:label ?taxonLabel .
-  FILTER(?taxon != ?fastq)
+  FILTER(?taxon != ?fastq && ?taxon != ?assignment)
 }
-ORDER BY ?runLabel DESC(xsd:double(?count)) ?lineage ?proc
+ORDER BY ?runLabel DESC(?count) ?lineage ?proc
 \end{lstlisting}
 
 The query requires the read count and the relative abundance to share the
-same workflow, FASTQ dataset, taxon and classifier lineage. The taxonomic
+same workflow run, taxonomic assignment and taxon. The taxonomic
 rank is encoded in the dataset label by the suffix \texttt{(Genus)}, which
-the query uses as a filter. It returns all 48 observations of the run,
+the query uses as a filter. It returns all 46 observations of the run,
 matching the expected profile derived from the source data. Running the
 same query without the run restriction exports the profiles of all runs,
 but this requires a local copy of the graph and takes a long time.
 
 Listing~\ref{lst:sparql_env_tax} combines environmental and taxonomic data
-by linking the field temperature and the sample collection to the same
+by linking the air temperature and the sample collection to the same
 site visit.
 
-\begin{lstlisting}[caption={SPARQL query retrieving the relative abundance of \emph{Pseudomonas} in samples collected during site visits with a field temperature above 35\,\degree C.}, label={lst:sparql_env_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
+\begin{lstlisting}[caption={SPARQL query retrieving the relative abundance of \emph{Pseudomonas} in samples collected during site visits with an air temperature above 35\,\degree C.}, label={lst:sparql_env_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
 PREFIX sio: <http://semanticscience.org/resource/SIO_>
 PREFIX pato: <http://purl.obolibrary.org/obo/PATO_>
@@ -268,38 +276,41 @@ SELECT ?visit ?visitLabel ?site ?siteLabel ?sample ?fastq
        ?temperatureProcess ?tempVal ?temp ?lineage ?relAbundance
 WHERE {
   ?visit a rak:0000003 ; rdfs:label ?visitLabel ;
-         sio:000291 ?site .
+         sio:000061 ?site .
   ?site rdfs:label ?siteLabel .
   ?temperatureProcess sio:000068 ?visit ;
                       sio:000229 ?tempVal .
   ?tempVal rak:2000003 ?temp ; sio:000215 ?tempQual .
-  ?tempQual a pato:0000146 ; sio:000011 ?site .
+  ?tempQual a pato:0000146 ; sio:000011 ?air .
+  ?air a rak:0000082 ; sio:000061 ?site .
   FILTER(?temp > 35.0)
   ?sampling a rak:0000024 ; sio:000068 ?visit ;
-            sio:000291 ?site ; sio:000229 ?collection .
+            sio:000061 ?site ; sio:000229 ?collection .
   ?collection sio:000059 ?sample .
   ?ext sio:000230 ?sample ; sio:000229 ?dna .
   ?libPrep a rak:0000065 ; sio:000230 ?dna ;
            sio:000229 ?lib .
   ?seq a rak:0000066 ; sio:000230 ?lib ;
        sio:000229 ?fastq .
-  ?bioinf a rak:0000071 ; sio:000230 ?fastq ;
+  ?bioinf a rak:0000080 ; sio:000230 ?fastq ;
           sio:000229 ?dsRel .
   ?dsRel a rak:0000075 ; rdfs:label ?datasetLabel ;
          sio:000059 ?valRel .
   FILTER(STRENDS(STR(?datasetLabel), "(Genus)"))
   ?valRel rak:2000020 ?relAbundance ;
-          rak:2000025 ?lineage ; sio:000215 ?qualRel .
-  ?qualRel sio:000011 ncbitaxon:286, ?fastq .
+          sio:000215 ?qualRel .
+  ?qualRel sio:000011 ncbitaxon:286, ?assignment .
+  ?assignment a rak:0000081 ; rak:2000025 ?lineage ;
+              sio:000332 ?fastq .
 }
 ORDER BY ?visit ?sample ?fastq ?tempVal ?lineage
 \end{lstlisting}
 
 Each result row contains the site visit, sample, sequence dataset,
-temperature observation and genus lineage. Because the temperature and the
+temperature observation and genus lineage. The query returns 367 rows,
+matching the join of the source tables. Because the temperature and the
 sample are both linked to the same visit, each microbial profile is paired
-with the temperature measured when its sample was collected, not with
-another visit to the same site.
+with the air temperature measured when its sample was collected.
 
 
 \subsection{Versioning and supported operations}
@@ -309,18 +320,15 @@ ontology versions they import. If an external ontology is updated,
 identifiers and mappings must be revalidated before the affected modules
 and query results are regenerated.
 
-The asserted graph of KG v3.1.0 is served at
-\url{https://rubalkhali.science/graph/asserted/3.1.0} and is the default
+The asserted graph of KG v3.3.0 is served at
+\url{https://rubalkhali.science/graph/asserted/3.3.0} and is the default
 dataset for portal and SPARQL queries. A different dataset can be selected
 for an individual request with \texttt{FROM}, \texttt{FROM NAMED} or the
 dataset parameters of the SPARQL protocol. The endpoint queries the stored
 assertions directly, without inference, and rejects query modes it does
 not support.
 
-The rule-based inference workflow (Section~\ref{subsec:owl_rdf}) is
-distributed with the release. Its output will be published only after the
-workflow has completed and been validated. Any change to a released file
-requires a new version number.
+Every change to a released file receives a new version number.
 
 A local copy of the deposited graph gives fixed inputs that do not depend
 on the version deployed on the portal. The rebuild kit verifies and loads
@@ -354,8 +362,8 @@ genome-abundance datasets; the accession and library tables; and the worked
 example with its expected output. Its file inventory with checksums is
 included in the data repository.
 
-KG v3.1.0, its 17 modules and the rebuild kit are archived at
-\url{https://doi.org/10.5281/zenodo.24823583} \cite{rubalkhali_kg310}, with
+KG v3.3.0, its 18 modules and the rebuild kit are archived at
+\url{https://doi.org/10.5281/zenodo.25635592} \cite{rubalkhali_kg330}, with
 all files listed in the deposit manifest. The sample catalogue, measurement
 tables, cohort and dataset manifest, graph-module generators and validation
 records are maintained at
@@ -372,10 +380,10 @@ The data-processing code is maintained at
 \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}.
 It includes the RDF generators, the Nextflow workflow, the scripts that
 produce the tables, figures and numbers in this article, the manuscript
-sources and the tests. The archived KG v3.1.0 release includes the rebuild
-kit and its version-specific manifest \cite{rubalkhali_kg310}. RDF modules
+sources and the tests. The archived KG v3.3.0 release includes the rebuild
+kit and its version-specific manifest \cite{rubalkhali_kg330}. RDF modules
 were generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}, and
-the ELK validation used OWL API v4.5.26. The repository provides execution
+logical consistency was tested with HermiT v1.4.5. The repository provides execution
 profiles, a pinned Conda recipe and a hash-locked Python environment.
 Project software is released under the MIT licence.
 

@@ -740,11 +740,11 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         self.assertRegex(
             representation,
             r"FieldXRFProcess\}[^\\]*?\\sqsubseteq\s*\\text\{XRFProcess\}\s*\\sqcap\s*\\exists\s*"
-            r"\\text\{hasTarget\}\.\\text\{SamplingSite\}",
+            r"\\text\{isLocatedIn\}\.\\text\{SamplingSite\}",
         )
         self.assertRegex(" ".join(representation.split()),
-                         r"field measurements target a sampling site")
-        self.assertIn("sio:000291 ?site", xrf_listing)
+                         r"field measurements are located in a sampling site")
+        self.assertIn("sio:000061 ?site", xrf_listing)
         self.assertNotIn("sio:000230 ?sample", xrf_listing)
         self.assertNotIn("?sample", xrf_listing)
         self.assertNotIn(
@@ -774,7 +774,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             r"24 from Test~5847\s+and 22 from Test~5848",
         )
         self.assertIn("expected result tuples", validation)
-        self.assertIn("For KG v3.1.0", self.prose("05_validation.tex"))
+        self.assertIn("KG v3.3.0", self.prose("05_validation.tex"))
 
         query_path = (
             STAGE / "sparql" / "field_xrf_site10.rq"
@@ -1311,16 +1311,15 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         validation = self.prose("05_validation.tex")
         # Historical numerical checks remain above; manuscript claims refer
         # to the current release, whose evidence is tested independently.
-        self.assertIn("For KG v3.1.0", validation)
-        self.assertIn("46,134,023-quad export", validation)
+        self.assertIn("KG v3.3.0", validation)
         records = self.prose("04_data_records.tex").replace(r"\_", "_")
-        self.assertIn("46,134,023 asserted triples from 17 modules", records)
+        self.assertIn("56,550,960 asserted triples in 18 RDF modules", records)
         modules = json.loads((evidence / "input-modules-manifest.json").read_text())
         self.assertEqual(16, len(modules["records"]))
         module_table = self.text("04_data_records.tex")
-        module_table = module_table[module_table.index("RDF modules included in KG v3.1.0"):]
+        module_table = module_table[module_table.index("RDF modules included in KG v3.3.0"):]
         module_table = module_table[:module_table.index("\\end{")]
-        self.assertEqual(17, len(re.findall(r"(?m)^.+ & .+\\\\$", module_table)) - 1)
+        self.assertEqual(18, len(re.findall(r"(?m)^.+ & .+\\\\$", module_table)) - 1)
         replay = json.loads((evidence / "source-rebuild-verification.json").read_text())
         self.assertTrue(replay["passed"])
         self.assertEqual({row["file"]: row["sha256"] for row in modules["records"]},

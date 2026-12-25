@@ -1,6 +1,6 @@
 # CQ-A. For specimen 10Dr2: its amplicon run, shotgun run, primary assembly and the most abundant
 # genome in its shotgun library, with taxonomy, quality and accession.
-# Needs: KG v3.0.1 (samples, dna, sra modules) + genome bridge module + genome bridge detection file.
+# Needs: KG v3.3.0 (samples, dna, sra modules) (with its genome module) + genome bridge detection file.
 # Triple patterns are written in join order (each pattern shares a variable bound by an earlier one).
 # Type checks after the first pattern are written as `?x a ?tN ... FILTER(?tN = C)` (equivalent to `?x a C`),
 # which rdflib evaluates much faster; with rdflib also disable its triple reordering as tests/test_genome_bridge.py does.

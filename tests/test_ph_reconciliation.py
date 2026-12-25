@@ -84,10 +84,10 @@ def test_exact620_physical_relations_and_stable_measurement_entities(outputs):
         assert set(old.subjects(RDF.type, category)) == set(new.subjects(RDF.type, category))
         assert len(set(new.subjects(RDF.type, category))) == 712
     assert set(old.triples((None, ph.SIO.SIO_000300, None))) == set(new.triples((None, ph.SIO.SIO_000300, None)))
-    predicates = {ph.SIO.SIO_000230, ph.SIO.SIO_000291, ph.SIO.SIO_000011, ph.SIO.SIO_000008}
+    predicates = {ph.SIO.SIO_000230, ph.SIO.SIO_000011, ph.SIO.SIO_000008}
     removed = {t for t in set(old) - set(new) if t[1] in predicates}
     added = {t for t in set(new) - set(old) if t[1] in predicates}
-    assert len(removed) == len(added) == 620
+    assert len(removed) == len(added) == 465
     for predicate in predicates:
         assert sum(t[1] == predicate for t in removed) == sum(t[1] == predicate for t in added) == 155
     mapping = read_rows(VERSION / 'trip4_specimen_reconciliation.tsv')

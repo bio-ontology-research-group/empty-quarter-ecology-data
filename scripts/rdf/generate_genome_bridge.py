@@ -419,20 +419,20 @@ PREFIX rak: <https://rubalkhali.science/kb/RAK_>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 CONSTRUCT {
-  ?sp a ?spt ; dc:identifier ?id ; sio:000244 ?site .
-  ?coll sio:000059 ?sp . ?samp sio:000229 ?coll ; sio:000068 ?visit . ?visit sio:000068 ?trip . ?trip rdfs:label ?tripl .
+  ?sp a ?spt ; dc:identifier ?id .
+  ?coll sio:000059 ?sp . ?samp sio:000229 ?coll ; sio:000061 ?site ; sio:000068 ?visit . ?visit sio:000068 ?trip . ?trip rdfs:label ?tripl .
   ?ep sio:000230 ?sp ; sio:000229 ?ex . ?ex a ?ext .
   ?ap a ?apt ; sio:000230 ?ex ; sio:000229 ?al . ?al a ?alt . ?as sio:000230 ?al ; sio:000229 ?af .
   ?af a ?aft ; rdfs:label ?afl ; rdfs:seeAlso ?afs . ?wf a ?wft ; sio:000230 ?af .
   ?q a ?qt ; sio:000011 ?sp ; sio:000216 ?v . ?v sio:000300 ?ph .
 } WHERE {
   VALUES ?sp { %s }
-  ?sp a ?spt ; dc:identifier ?id ; sio:000244 ?site .
-  OPTIONAL { ?coll sio:000059 ?sp . ?samp sio:000229 ?coll ; sio:000068 ?visit . ?visit sio:000068 ?trip . ?trip rdfs:label ?tripl }
+  ?sp a ?spt ; dc:identifier ?id .
+  OPTIONAL { ?coll sio:000059 ?sp . ?samp sio:000229 ?coll ; sio:000061 ?site ; sio:000068 ?visit . ?visit sio:000068 ?trip . ?trip rdfs:label ?tripl }
   OPTIONAL { ?ep sio:000230 ?sp ; sio:000229 ?ex . ?ex a ?ext . FILTER(?ext = rak:0000040)
     OPTIONAL { ?ap a ?apt ; sio:000230 ?ex ; sio:000229 ?al . FILTER(?apt = rak:0000065) ?al a ?alt .
       ?as sio:000230 ?al ; sio:000229 ?af . ?af a ?aft ; rdfs:label ?afl ; rdfs:seeAlso ?afs . FILTER(?aft = rak:0000063)
-      OPTIONAL { ?wf a ?wft ; sio:000230 ?af . FILTER(?wft = rak:0000071) } } }
+      OPTIONAL { ?wf a ?wft ; sio:000230 ?af . FILTER(?wft = rak:0000080) } } }
   OPTIONAL { ?q sio:000011 ?sp ; a ?qt ; sio:000216 ?v . ?v sio:000300 ?ph .
     FILTER(?qt = <http://purl.obolibrary.org/obo/PATO_PATO_0001842>) }
 }"""

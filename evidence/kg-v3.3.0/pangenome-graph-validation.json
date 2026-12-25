@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "graph": "https://rubalkhali.science/graph/rakpr/1.0.1",
+  "triples": 85174,
+  "files": [
+    {
+      "file": "rakpr_tbox.ttl",
+      "bytes": 9544,
+      "sha256": "175fcd52e47f1bafcbbfbfaa3bfb2000c362f1e6428c578b6b085cc97aba76f2",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    },
+    {
+      "file": "rakpr_sites_env_samples.ttl",
+      "bytes": 21328,
+      "sha256": "4d5ff5f52b21b70da445ddbd0ccf9bf43ccad94aabece81f0f8e22c94a0c20b4",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    },
+    {
+      "file": "rakpr_cultures.ttl",
+      "bytes": 249499,
+      "sha256": "0fadcfad06199b1c1b4572ce8cb29631939233430f4d4287666c2992c0680089",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    },
+    {
+      "file": "rakpr_dna_extraction.ttl",
+      "bytes": 393099,
+      "sha256": "16d1e375287866f901d38abe6869623fd0fed286aa20d0fdaea0fe917e428ab4",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    },
+    {
+      "file": "rakpr_assemblies.ttl",
+      "bytes": 2620328,
+      "sha256": "81130aa285e53aa1a8f0ca3576d3b98c21ac99a0dbd2b0d7500b5870e21930d2",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    },
+    {
+      "file": "rakpr_drep_clusters.ttl",
+      "bytes": 60423,
+      "sha256": "d63719fcfd9a1d66f884bbc55d4196bac3fbb62d9accdbd8673640666870a35d",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/rakpr/1.0.1"
+    }
+  ],
+  "subjects_shared_with_asserted_graph": 0,
+  "export": "rakpr-kg-1.0.1.nq.gz",
+  "export_sha256": "10c34288ef02892ed6ed82dba5572469143236a8300b4842887fcc49ecff6351",
+  "asserted_graph_triples_unchanged": 56550960
+}
