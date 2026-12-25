@@ -1,0 +1,82 @@
+{
+  "version": "3.3.1",
+  "release_mode": "asserted-only",
+  "released_at": "2026-12-25",
+  "version_iri": "https://rubalkhali.science/kb/v3.3.1/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_scope": "Project-authored RDF, ontology terms and metadata; imported content retains source licences.",
+  "third_party_licenses": "https://zenodo.org/records/25639436/files/THIRD_PARTY_ATTRIBUTIONS.json",
+  "files": [
+    {
+      "name": "rubalkhali-kg-3.3.1-asserted.nq.gz",
+      "url": "https://zenodo.org/records/25639436/files/rubalkhali-kg-3.3.1-asserted.nq.gz",
+      "bytes": 393501312,
+      "sha256": "8a54a6539b45bcd20e63ce9e4ec0fdeba991695bcf4507835d3ca178723bce92",
+      "uncompressed_sha256": "64f36c044c38ba8305851762796977e615b6b529e84390c927f10384661551e8",
+      "triples": 56570722,
+      "graph": "https://rubalkhali.science/graph/asserted/3.3.1",
+      "kind": "asserted",
+      "media_type": "application/gzip",
+      "description": "Asserted union of the eighteen checksum-listed modules, exported as N-Quads."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.1-kit.tar.gz",
+      "url": "https://zenodo.org/records/25639436/files/rubalkhali-kg-3.3.1-kit.tar.gz",
+      "bytes": 63696,
+      "sha256": "143f67d7c3ea70b998708bf14f724d2ae11443d5e23fed31427bf24bffef2e2a",
+      "kind": "source",
+      "media_type": "application/gzip",
+      "description": "Build, load and export code with the validation evidence."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.1-modules.tar.gz",
+      "url": "https://zenodo.org/records/25639436/files/rubalkhali-kg-3.3.1-modules.tar.gz",
+      "bytes": 480370142,
+      "sha256": "de055882b7c2d99c05ff7888890849ad1965c629cfa916c9ca669e0d92301803",
+      "kind": "modules",
+      "media_type": "application/gzip",
+      "description": "Eighteen RDF modules, checksum manifest and licence notices."
+    },
+    {
+      "name": "rubalkhali.owl",
+      "url": "https://zenodo.org/records/25639436/files/rubalkhali.owl",
+      "bytes": 274093,
+      "sha256": "5d3266f0ede8b85c3dce9f12073dc4ce857fdda1cf25df571e214b0d73182887",
+      "kind": "ontology",
+      "media_type": "application/rdf+xml",
+      "description": "OWL ontology with an English definition for each of its terms."
+    },
+    {
+      "name": "rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "url": "https://zenodo.org/records/25639436/files/rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "bytes": 9245961,
+      "sha256": "f80f39ba060959db4784bfff61de1f54ba352f206deba58fcf448581714f7a2d",
+      "kind": "optional-module",
+      "media_type": "application/gzip",
+      "description": "Optional module: detection of each genome in each shotgun library (relative abundance)."
+    }
+  ],
+  "graphs": {
+    "asserted": "https://rubalkhali.science/graph/asserted/3.3.1"
+  },
+  "counts": {
+    "asserted": 56570722
+  },
+  "default_graph": "https://rubalkhali.science/graph/asserted/3.3.1",
+  "available_modes": [
+    "asserted"
+  ],
+  "query_time_inference": false,
+  "input_manifest_url": "https://zenodo.org/records/25639436/files/input-modules-manifest.json",
+  "input_manifest_sha256": "2e60fac6e9bdd2d633b1f119418eeafa0cfcb4a7e702f5188a9082a115234edf",
+  "source_repository": "https://github.com/bio-ontology-research-group/empty-quarter-ecology-data",
+  "doi": "https://doi.org/10.5281/zenodo.25639436",
+  "previous_release": "https://doi.org/10.5281/zenodo.25635592",
+  "previous_release_version": "3.3.0",
+  "changes": [
+    "Every XRF value (19,763) has the unit percent (obo:UO_0000187)",
+    "The definitions of the XRF value, its number and its error state the percentage by mass",
+    "The shape of an XRF value requires the unit"
+  ],
+  "definition_provenance": "https://zenodo.org/records/25639436/files/definition-provenance.json"
+}

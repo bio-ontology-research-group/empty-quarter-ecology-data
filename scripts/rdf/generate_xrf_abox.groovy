@@ -18,21 +18,10 @@ SIO = "http://semanticscience.org/resource/"
 UO = "http://purl.obolibrary.org/obo/UO_"
 
 /*
- * Concentration unit assertion.
- *
- * No XRF source artifact declares a unit for the concentration column:
- * scripts/xrf/audit_xrf_unit_evidence.py scans the processed laboratory table,
- * the field log and every raw instrument export and reports
- * documented_concentration_unit = null. The only unit token in the exports is
- * PPM, and it belongs to the lower-limit-of-detection column, not to the
- * concentration column.
- *
- * The percent assertion below is therefore disabled by default. It may be
- * enabled only after a source record establishes that the concentration
- * column is a percentage; preserving old output bytes is not evidence for a
- * unit.
+ * Every XRF value is a percentage by mass (docs/XRF_ACQUISITION.md): in each
+ * field session the elements and the light-element remainder add up to 100, and
+ * silica follows silicon at the mass ratio.
  */
-ASSERT_PERCENT_UNIT = (System.getenv("EQ_XRF_ASSERT_PERCENT_UNIT") ?: "0") == "1"
 
 manager = OWLManager.createOWLOntologyManager()
 ontology = manager.createOntology(IRI.create(BASE + "rubalkhali_xrf.owl"))
@@ -235,7 +224,7 @@ if (fieldFile.exists()) {
         addLabel(leValInd.getIRI(), "Light Elements measurement value (Field XRF - Test ${testId}) for Site ${siteId}")
         manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasConcValue, leValInd, leConc))
         if (leErr > 0) manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasConcError, leValInd, leErr))
-        if (ASSERT_PERCENT_UNIT) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, leValInd, percentUnit))
+        manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, leValInd, percentUnit))
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isOutputOf, leValInd, procInd))
         manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasOutput, procInd, leValInd))
 
@@ -264,7 +253,7 @@ if (fieldFile.exists()) {
 
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(classes.value, valInd))
             addLabel(valInd.getIRI(), "${col} measurement value (Field XRF - Test ${testId}) for Site ${siteId}")
-            if (ASSERT_PERCENT_UNIT) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, valInd, percentUnit))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, valInd, percentUnit))
             manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasConcValue, valInd, conc))
             if (err > 0) manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasConcError, valInd, err))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isOutputOf, valInd, procInd))
@@ -343,7 +332,7 @@ if (labFile.exists()) {
 
             manager.addAxiom(ontology, df.getOWLClassAssertionAxiom(classes.value, valInd))
             addLabel(valInd.getIRI(), "${analyte} measurement value (Lab XRF) for ${sid}")
-            if (ASSERT_PERCENT_UNIT) manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, valInd, percentUnit))
+            manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasUnit, valInd, percentUnit))
             manager.addAxiom(ontology, df.getOWLDataPropertyAssertionAxiom(hasConcValue, valInd, conc))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(isOutputOf, valInd, procInd))
             manager.addAxiom(ontology, df.getOWLObjectPropertyAssertionAxiom(hasOutput, procInd, valInd))

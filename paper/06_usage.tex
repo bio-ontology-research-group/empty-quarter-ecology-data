@@ -185,7 +185,7 @@ they quantify.
     measurements of site~10. The query starts from the field XRF
     measurement processes located in the site and follows them to the
     individual analyte values. The property \texttt{rak:2000012} holds the
-    instrument-reported value of each analyte.},
+    instrument-reported value of each analyte in percent by mass.},
   label={lst:sparql_xrf}, basicstyle=\ttfamily\scriptsize,
   frame=single]
 PREFIX rak: <https://rubalkhali.science/kb/RAK_>
@@ -320,8 +320,8 @@ ontology versions they import. If an external ontology is updated,
 identifiers and mappings must be revalidated before the affected modules
 and query results are regenerated.
 
-The asserted graph of KG v3.3.0 is served at
-\url{https://rubalkhali.science/graph/asserted/3.3.0} and is the default
+The asserted graph of KG v3.3.1 is served at
+\url{https://rubalkhali.science/graph/asserted/3.3.1} and is the default
 dataset for portal and SPARQL queries. A different dataset can be selected
 for an individual request with \texttt{FROM}, \texttt{FROM NAMED} or the
 dataset parameters of the SPARQL protocol. The endpoint queries the stored
@@ -362,8 +362,8 @@ genome-abundance datasets; the accession and library tables; and the worked
 example with its expected output. Its file inventory with checksums is
 included in the data repository.
 
-KG v3.3.0, its 18 modules and the rebuild kit are archived at
-\url{https://doi.org/10.5281/zenodo.25635592} \cite{rubalkhali_kg330}, with
+KG v3.3.1, its 18 modules and the rebuild kit are archived at
+\url{https://doi.org/10.5281/zenodo.25639436} \cite{rubalkhali_kg331}, with
 all files listed in the deposit manifest. The sample catalogue, measurement
 tables, cohort and dataset manifest, graph-module generators and validation
 records are maintained at
@@ -380,8 +380,8 @@ The data-processing code is maintained at
 \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}.
 It includes the RDF generators, the Nextflow workflow, the scripts that
 produce the tables, figures and numbers in this article, the manuscript
-sources and the tests. The archived KG v3.3.0 release includes the rebuild
-kit and its version-specific manifest \cite{rubalkhali_kg330}. RDF modules
+sources and the tests. The archived KG v3.3.1 release includes the rebuild
+kit and its version-specific manifest \cite{rubalkhali_kg331}. RDF modules
 were generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}, and
 logical consistency was tested with HermiT v1.4.5. The repository provides execution
 profiles, a pinned Conda recipe and a hash-locked Python environment.

@@ -19,7 +19,8 @@ rak:RAK_4300001 a rak:RAK_0000500 , owl:NamedIndividual ;
     rdfs:label "SiO2 concentration value" ;
     sio:SIO_000232 rak:RAK_P300001 ;
     sio:SIO_000215 rak:RAK_5300001 ;
-    rak:RAK_2000012 "42.5"^^xsd:double .
+    rak:RAK_2000012 "42.5"^^xsd:double ;
+    sio:SIO_000221 uo:0000187 .
 
 rak:RAK_5300001 a rak:RAK_0000100 , owl:NamedIndividual ;
     sio:SIO_000216 rak:RAK_4300001 ;

@@ -7,7 +7,7 @@ The resource is represented as a modular RDF knowledge base that connects sampli
 
 The graph separates a shared terminology module, which defines the classes and relationships used to describe the data, from modules containing the actual study records. In ontology terminology, these correspond to the TBox and ABox, respectively. Shared identifiers connect the modules (Table~\ref{tab:modules}), while the Semanticscience Integrated Ontology (SIO) provides general classes and relationships for representing entities, processes, and measurements \cite{sio}. The terminology module declares 355 classes (319 defined for this project and 36 from other ontologies), 22 object properties, and 50 datatype properties written in OWL \cite{owl2}.
 
-To support interpretation and reuse, KG v3.3.0 provides English
+To support interpretation and reuse, KG v3.3.1 provides English
 definitions for all 381 project terms, recorded using SKOS and IAO
 definition annotations. Claude Sonnet 5.5 drafted the definitions from term labels,
 axioms and dataset context, and OpenAI Codex assisted with automated
@@ -103,7 +103,7 @@ For each SILVA assignment, the mapping procedure checks for a candidate NCBI ide
 
 The modules are generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}.
 Keeping the shared terminology separate from the study data allows each to be updated and checked independently
-\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the resource. KG v3.3.0 stores
+\cite{cuencagrau2008modular}. The asserted graph is stored in OpenLink Virtuoso \cite{virtuoso} which supports SPARQL queries over the resource. KG v3.3.1 stores
 asserted triples only, and the endpoint answers queries from these triples.
 
 \subsubsection{Validation}\label{subsec:schema_def}

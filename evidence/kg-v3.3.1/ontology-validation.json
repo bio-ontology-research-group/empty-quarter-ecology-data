@@ -1,0 +1,19 @@
+{
+  "version": "3.3.1",
+  "source_sha256": "53cb55d82f532b814c2a97b8dd855fa85f9d85b49fc755cca0ca883f2f61c3b0",
+  "corrected_terms": [
+    "RAK_0000030",
+    "RAK_2000012",
+    "RAK_2000013"
+  ],
+  "source_triples": 2103,
+  "triples": 2102,
+  "project_terms": 381,
+  "terms_from_previous_release": 381,
+  "terms_added": [],
+  "defined_terms": 381,
+  "unchanged_terms_preserved": true,
+  "reference_imports": 4,
+  "sha256": "5d3266f0ede8b85c3dce9f12073dc4ce857fdda1cf25df571e214b0d73182887",
+  "passed": true
+}

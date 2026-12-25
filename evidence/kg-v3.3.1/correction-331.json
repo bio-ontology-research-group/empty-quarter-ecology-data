@@ -1,0 +1,9 @@
+{
+  "rubalkhali_xrf.owl": {
+    "values_with_unit_percent": 19763,
+    "field_sessions_adding_up_to_100": 71,
+    "records_with_silica_at_the_mass_ratio": 794,
+    "triples": 284775,
+    "sha256": "e5b487e354dd530c4bbd6d1ff88f6f491a5e19a1b9a6dd3527ac2f1872710170"
+  }
+}

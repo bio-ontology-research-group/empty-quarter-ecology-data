@@ -1,8 +1,8 @@
 # Reproducing the data descriptor
 
-KG v3.3.0 is publicly archived at https://doi.org/10.5281/zenodo.25635592.
+KG v3.3.1 is publicly archived at https://doi.org/10.5281/zenodo.25639436.
 Its eighteen modules, asserted export and rebuild kit have a checksum-pinned
-reproduction path described in [the release guide](docs/KG_V3_3_0_RELEASE.md).
+reproduction path described in [the release guide](docs/KG_V3_3_1_RELEASE.md).
 
 The broader analytical repository contains scientific producer inputs and
 historical acquisition tables. Current companion-analysis climate packages
@@ -104,7 +104,7 @@ and semantic-validation suite run in the next step.
 
 ## 4. Rebuild the broader scientific workflow
 
-For the exact published v3.3.0 asserted union, use its release kit above.
+For the exact published v3.3.1 asserted union, use its release kit above.
 The producer workflow below covers the broader scientific sources and retains
 its own historical output manifests.
 

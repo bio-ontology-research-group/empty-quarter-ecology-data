@@ -24,7 +24,7 @@ Source: co-author review of 23 December 2026, checked against SIO 1.64.
 
 Open points:
 
-- XRF values carry no unit. The instrument exports give none (`XRF_ACQUISITION.md`).
+- XRF values carry no unit in 3.3.0; release 3.3.1 records percent on every value (`KG_V3_3_1_RELEASE.md`).
 - Read lengths are the mean length reported by MultiQC; all 1,094 are 257 bases.
 - Humidity and pressure at a visit stay attributes of the site.
 - The optional genome-detection module describes 551 mapping runs with `RAK_0000609`; its records need no change.

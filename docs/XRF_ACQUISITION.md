@@ -12,7 +12,13 @@ The Trips 1–4 consolidated workbook preserves 28 XRF export columns. Its index
 
 ## Units and remaining acquisition parameters
 
-The original concentration and calculated-concentration columns carry numeric values with no unit label. Trip 5 uses Excel's `General` format for those values. Percent formats occur in the statistical-error columns, with four additional percent-formatted lower-limit-of-detection cells. PPM labels occur in lower-limit-of-detection columns. The resource therefore retains instrument-reported magnitudes with an unknown concentration unit.
+The original concentration and calculated-concentration columns carry numeric values with no unit label. Trip 5 uses Excel's `General` format for those values. Percent formats occur in the statistical-error columns, with four additional percent-formatted lower-limit-of-detection cells. PPM labels occur in lower-limit-of-detection columns. The values themselves establish the unit:
+
+- In all 71 field sessions the elements and the light-element remainder add up to 100.
+- Silica is silicon multiplied by the oxide-to-element mass ratio (2.14) in 794 of the 795 field and laboratory records with both. The exception is V1Dr1, whose export gives Si 41.4 and SiO2 41.5.
+- In the 725 laboratory records the elements add up to 14–66 and no element exceeds 47, with Fast Mode reporting no light-element remainder.
+
+The values are therefore percentages by mass, and KG 3.3.1 records the unit percent (`UO_0000187`) on each of the 19,763 values. Reported errors are in the unit of the value. `scripts/release/kg331/add_xrf_unit.py` repeats these checks before it writes the unit.
 
 The laboratory analyser model, measurement duration, tube voltage/current, sample preparation, moisture/mass basis, calibration and reference-material results remain undocumented in the recovered files. The Olympus Vanta VMR-XXX-G3-E (serial 841307) identifies the handheld field instrument. Its retained field exports specify `Geochem(3-Beam)` and `NORMAL`; their Duration field is `N/A`.
 

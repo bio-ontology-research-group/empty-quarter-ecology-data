@@ -67,7 +67,7 @@ abundance as attributes.
 \end{align}
 \end{small}
 
-Laboratory XRF measurements take a soil sample as input, field measurements are located in a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is the mass percentage reported by the instrument.
+Laboratory XRF measurements take a soil sample as input, field measurements are located in a sampling site, and both produce one instrument-reported value per analyte. The class \emph{Concentration} and the property \texttt{rak:2000012} (label ``has concentration'') hold this value; for XRF it is the mass percentage reported by the instrument, with the unit percent (\texttt{uo:0000187}).
 
 \begin{small}
 \begin{align}
@@ -229,7 +229,7 @@ rak:TA00000001 a rak:0000081 ; # Taxonomic Assignment
 Laboratory XRF specializes the measurement pattern by linking the
 process to the archived sample from which it was measured. Listing~\ref{lst:ttl_xrf} shows the
 aluminium observation for \texttt{V1Sr1}. Its numerical value and
-quality have reciprocal links. The value is the mass percentage reported by the instrument. Field sessions
+quality have reciprocal links. The value is the mass percentage reported by the instrument and has the unit percent. Field sessions
 are linked to their site through \texttt{sio:000061} (is located in).
 
 \begin{lstlisting}[caption={Turtle representation of an XRF geochemistry measurement.}, label={lst:ttl_xrf}, basicstyle=\ttfamily\scriptsize, frame=single]
@@ -238,9 +238,10 @@ rak:P300072 a rak:0000025 ; # XRF Measuring Process
   sio:000339 rak:L_Surface_Lab ; # laboratory protocol
   sio:000229 rak:4302121 . # hasOutput
 
-rak:4302121 a rak:0000507 ; # Al value (mass percent)
+rak:4302121 a rak:0000507 ; # Al value
   sio:000215 rak:5302121 ; # isMeasurementValueOf
-  rak:2000012 "0.78"^^xsd:double . # instrument-reported value
+  rak:2000012 "0.78"^^xsd:double ; # instrument-reported value
+  sio:000221 uo:0000187 . # hasUnit (percent)
 
 rak:5302121 a rak:0000107 ; # Al analyte quality
   sio:000011 rak:6001732 ; # isAttributeOf

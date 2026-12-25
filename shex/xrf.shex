@@ -3,7 +3,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX rak: <https://rubalkhali.science/kb/>
 PREFIX sio: <http://semanticscience.org/resource/>
-PREFIX uo: <http://purl.obolibrary.org/obo/UO_>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 <#XRFProcessShape> {
     rdf:type [rak:RAK_0000025] ;
@@ -26,6 +26,7 @@ PREFIX uo: <http://purl.obolibrary.org/obo/UO_>
     sio:SIO_000215 @<#XRFQualityShape> ;  # isMeasurementValueOf -> Quality (SIO-canonical)
 
     rak:RAK_2000012 xsd:double ;          # hasConcValue
+    sio:SIO_000221 [obo:UO_0000187] ;     # hasUnit -> percent
     rak:RAK_2000013 xsd:double ? ;        # hasConcError
 }
 
