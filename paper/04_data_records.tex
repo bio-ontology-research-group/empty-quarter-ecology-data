@@ -1,8 +1,8 @@
 \begin{revision}
 \section{Data records}\label{records}
-KG v3.3.1 contains 56,570,722 asserted triples in 18 RDF modules
+KG v3.3.2 contains 46,149,661 asserted triples in 18 RDF modules
 (Table~\ref{tab:modules}) and is archived at Zenodo
-\cite{rubalkhali_kg331}. The deposit contains the modules, the combined
+\cite{rubalkhali_kg332}. The deposit contains the modules, the combined
 asserted graph, a reproducibility package (code, term definitions and
 validation evidence) and an inventory with checksums. Modules are provided
 in RDF/XML and Turtle, and the combined graph as compressed N-Quads. Shared
@@ -13,7 +13,7 @@ properties, and English definitions are provided for all project terms.
 
 \begin{table}[h]
 \centering
-\caption{The 18 RDF modules included in KG v3.3.1.}
+\caption{The 18 RDF modules included in KG v3.3.2.}
 \label{tab:modules}
 \small
 \begin{tabular}{p{0.38\textwidth} p{0.54\textwidth}}
@@ -43,7 +43,7 @@ UO & Units Ontology, 25 May 2023 \\
 \end{table}
 
 Table~\ref{tab:products} distinguishes the biological datasets from their
-graph metadata. KG v3.3.1 contains the samples, DNA extracts, amplicon
+graph metadata. KG v3.3.2 contains the samples, DNA extracts, amplicon
 libraries and runs, taxon observations, controls and environmental
 measurements. Metagenome libraries, assemblies, genomes, annotations and
 abundances are provided as tables and sequence files that carry the sample
@@ -53,9 +53,9 @@ assemblies and 5,438 representative genomes to the samples and DNA extracts
 of the graph. Each genome carries its source assembly, quality
 estimates, chimerism status, GTDB R232 lineage and accession. An optional
 module adds 470,825 detections of genomes in libraries from the
-relative abundance dataset. The deposit also contains the knowledge graph of
-the companion cultured genome and pangenome resource (v1.0.1, 85,174 triples), which
-the endpoint serves in a separate named graph.
+relative abundance dataset. The endpoint also serves the knowledge graph of
+the companion cultured genome and pangenome resource (v1.0.1, 85,174 triples)
+in a separate named graph.
 
 The sample catalogue links collection visits, samples, extractions,
 libraries and runs, which keep separate identifiers because one sample can
@@ -94,7 +94,7 @@ Soil pH & 712 admitted measurements & Tables and RDF, with excluded-row disposit
 \ecnew{Soil conductivity} & \ecnew{140 admitted measurements of 123 samples at 60 sites} & \ecnew{Tables and RDF, with the disposition of every reading, blank and standard} \tabularnewline
 XRF & 725 laboratory records; 71 field sessions & Tables and RDF; acquisition workflows kept separate \tabularnewline
 Cohort and dataset manifest & 5,438 genomes; 551 metagenomic and 1,186 amplicon cohort flags & Machine-readable provenance manifest, per-library accounting and MIMAG boundary table \tabularnewline
-Asserted knowledge graph & 18 modules (56,570,722 triples) & RDF/XML, Turtle and combined compressed N-Quads \tabularnewline
+Asserted knowledge graph & 18 modules (46,149,661 triples) & RDF/XML, Turtle and combined compressed N-Quads \tabularnewline
 Genome module of the graph & 551 libraries, 554 runs, 549 assemblies, 5,438 genomes (210,071 triples) & Turtle; one of the 18 modules \tabularnewline
 \bottomrule\end{tabular}\end{table}
 

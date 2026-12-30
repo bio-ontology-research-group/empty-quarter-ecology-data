@@ -784,7 +784,7 @@ def lineageFor = { Object abundance ->
  * One complete subject is always emitted contiguously. This permits the
  * constant-memory structural validator to check exact predicate cardinality
  * and reciprocal-link fingerprints while the generator retains only compact
- * abundance aggregations and bearer-to-quality integer lists.
+ * abundance aggregations.
  */
 def temporaryOutput = File.createTempFile(
     outputFile.name + ".",
@@ -962,8 +962,8 @@ try {
             }
         }
 
-        // Quality blocks, while building compact inverse bearer lists.
-        def bearerQualities = [:].withDefault { [] }
+        // Quality blocks: each quality is an attribute of its assignment alone.
+        def subjectsOfAssignments = new TreeSet<String>()
         long qualityCursor = 1L
         long qualityValueCursor = 1L
         processPlans.each { plan ->
@@ -997,16 +997,6 @@ try {
                         triple(
                             absoluteQualityIri,
                             IS_ATTRIBUTE_OF,
-                            iriToken(abundance.iri)
-                        )
-                        triple(
-                            absoluteQualityIri,
-                            IS_ATTRIBUTE_OF,
-                            iriToken(plan.fastqIri)
-                        )
-                        triple(
-                            absoluteQualityIri,
-                            IS_ATTRIBUTE_OF,
                             iriToken(aIri(absoluteQualityNumber))
                         )
                         triple(
@@ -1034,16 +1024,6 @@ try {
                         triple(
                             relativeQualityIri,
                             IS_ATTRIBUTE_OF,
-                            iriToken(abundance.iri)
-                        )
-                        triple(
-                            relativeQualityIri,
-                            IS_ATTRIBUTE_OF,
-                            iriToken(plan.fastqIri)
-                        )
-                        triple(
-                            relativeQualityIri,
-                            IS_ATTRIBUTE_OF,
                             iriToken(aIri(relativeQualityNumber))
                         )
                         triple(
@@ -1053,14 +1033,8 @@ try {
                         )
                         endSubject()
 
-                        bearerQualities[abundance.iri.toString()] <<
-                            absoluteQualityNumber
-                        bearerQualities[abundance.iri.toString()] <<
-                            relativeQualityNumber
-                        bearerQualities[plan.fastqIri.toString()] <<
-                            absoluteQualityNumber
-                        bearerQualities[plan.fastqIri.toString()] <<
-                            relativeQualityNumber
+                        subjectsOfAssignments << abundance.iri.toString()
+                        subjectsOfAssignments << plan.fastqIri.toString()
                 }
             }
         }
@@ -1148,6 +1122,7 @@ try {
                         triple(assignmentIri, RDF_TYPE, iriToken(OWL_NAMED_INDIVIDUAL))
                         triple(assignmentIri, RDF_TYPE, iriToken(ASSIGNMENT_CLASS))
                         triple(assignmentIri, IS_ABOUT, iriToken(plan.fastqIri))
+                        triple(assignmentIri, IS_ABOUT, iriToken(abundance.iri))
                         triple(assignmentIri, HAS_ATTRIBUTE, iriToken(qIri(absoluteQualityNumber)))
                         triple(assignmentIri, HAS_ATTRIBUTE, iriToken(qIri(relativeQualityNumber)))
                         triple(assignmentIri, LINEAGE_PROPERTY, literalToken(lineage))
@@ -1164,16 +1139,9 @@ try {
             }
         }
 
-        // Group inverse links by bearer so every subject occurs exactly once.
-        bearerQualities.keySet().sort().each { bearer ->
-            triple(bearer, RDF_TYPE, iriToken(OWL_NAMED_INDIVIDUAL))
-            (bearerQualities[bearer] as List).each { qualityNumber ->
-                triple(
-                    bearer,
-                    HAS_ATTRIBUTE,
-                    iriToken(qIri((long) qualityNumber))
-                )
-            }
+        // The datasets and taxa that the assignments are about.
+        subjectsOfAssignments.each { entity ->
+            triple(entity, RDF_TYPE, iriToken(OWL_NAMED_INDIVIDUAL))
             endSubject()
         }
         writer.flush()

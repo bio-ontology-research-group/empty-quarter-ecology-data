@@ -41,9 +41,9 @@ it follows and the material or data it used and produced.
 
 A run of the bioinformatic workflow produces taxonomic datasets from a
 sequence dataset. Each value in such a dataset quantifies the abundance of a
-taxon. A taxonomic assignment states which lineage the classifier gave to
-reads of the sequence dataset, and has the read count and the relative
-abundance as attributes.
+taxon. A taxonomic assignment states which taxon and lineage the classifier
+gave to reads of the sequence dataset. It is about the dataset and the taxon,
+and has the read count and the relative abundance as attributes.
 
 \begin{small}
 \begin{align}
@@ -59,11 +59,13 @@ abundance as attributes.
 	\text{AbundanceValue} & \sqsubseteq
 	    \exists \text{isMeasurementValueOf}.\text{AbundanceQuality} \\
 	\text{AbundanceQuality} & \sqsubseteq \exists
-	    \text{isAttributeOf}.\text{Taxon} \sqcap \exists
 	    \text{isAttributeOf}.\text{TaxonomicAssignment} \\
-	\text{TaxonomicAssignment} & \sqsubseteq \exists
-	    \text{isAbout}.\text{SequenceDataset} \sqcap \exists
-	    \text{hasAttribute}.\text{AbundanceQuality}
+	\text{TaxonomicAssignment} & \sqsubseteq
+	    \begin{aligned}[t]
+	    &\exists \text{isAbout}.\text{SequenceDataset} \sqcap
+	    \exists \text{isAbout}.\text{Taxon}\\[-0.25ex]
+	    &\sqcap \exists \text{hasAttribute}.\text{AbundanceQuality}
+	    \end{aligned}
 \end{align}
 \end{small}
 
@@ -196,12 +198,13 @@ rak:6800001 a rak:0000040 ; # DNA Extract
   sio:000008 rak:5900001 . # hasAttribute (Concentration Quality)
 \end{lstlisting}
 
-Taxonomic observations bind a count to a taxon, to its source sequence
-dataset and to a taxonomic assignment (Listing~\ref{lst:ttl_tax}). Here,
+A taxonomic assignment links a taxon to the sequence dataset in which it was
+found (Listing~\ref{lst:ttl_tax}). Here,
 sequencing run \texttt{ERR16783308} from sample \texttt{V10Dr1} has 853,814
 reads assigned to Bacteria. Each taxonomic dataset contains one rank and one
-abundance basis. The assignment holds the classifier lineage once and has
-both the read count and the relative abundance as attributes.
+abundance basis. The assignment is about the dataset and the taxon, holds the
+classifier lineage, and has the read count and the relative abundance as
+attributes.
 
 \begin{lstlisting}[caption={Turtle representation of taxonomic abundance formalized from a feature table.}, label={lst:ttl_tax}, basicstyle=\ttfamily\scriptsize, frame=single]
 rak:P290001 a rak:0000080 ; # 16S Amplicon Processing Run
@@ -217,11 +220,11 @@ rak:V00000001 a rak:0000076 ; # Absolute abundance value
   rak:2000026 853814 . # read count
 
 rak:Q00000001 a rak:0000078, pato:0000070 ; # Absolute Abundance Quality
-  sio:000011 ncbitaxon:2, rak:7791009, rak:TA00000001 ; # isAttributeOf
+  sio:000011 rak:TA00000001 ; # isAttributeOf (Taxonomic Assignment)
   sio:000216 rak:V00000001 . # hasMeasurementValue
 
 rak:TA00000001 a rak:0000081 ; # Taxonomic Assignment
-  sio:000332 rak:7791009 ; # isAbout (FASTQ Dataset)
+  sio:000332 rak:7791009, ncbitaxon:2 ; # isAbout (FASTQ Dataset, Bacteria)
   rak:2000025 "Domain: Bacteria" ; # classifier lineage
   sio:000008 rak:Q00000001, rak:Q00000002 . # count and relative abundance
 \end{lstlisting}

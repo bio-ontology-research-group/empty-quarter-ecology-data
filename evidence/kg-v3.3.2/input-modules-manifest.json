@@ -1,0 +1,177 @@
+{
+  "version": "3.3.2",
+  "version_iri": "https://rubalkhali.science/kb/v3.3.2/",
+  "module_count": 18,
+  "load_contract": "Load these 18 RDF modules into one asserted graph. Import declarations name the listed reference ontologies.",
+  "identifier_policy": "Every identifier of release 3.3.1 is kept; none is added.",
+  "changes": [
+    "The read count and the relative abundance (2,977,446 qualities) are attributes of their taxonomic assignment alone",
+    "Every taxonomic assignment (1,488,723) is about (sio:SIO_000332) its FASTQ dataset and its taxon",
+    "The definition of a taxonomic assignment names the dataset, the taxon and the two attributes",
+    "The shapes require one bearer per abundance quality, and one dataset and one taxon per assignment"
+  ],
+  "records": [
+    {
+      "file": "rubalkhali.owl",
+      "bytes": 274145,
+      "sha256": "37917154ee6fba13f7e7b2f5ec44bda604504566062d3fb5cffd386aa93ed716",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "5d3266f0ede8b85c3dce9f12073dc4ce857fdda1cf25df571e214b0d73182887",
+      "status": "corrected in 3.3.2"
+    },
+    {
+      "file": "rubalkhali_sites.owl",
+      "bytes": 86874,
+      "sha256": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "0d1d1996dcb2df292e1302d6cb831e281df90665d6fea4043ed2c661d16cc4c7",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_samples.owl",
+      "bytes": 2409422,
+      "sha256": "262d9de4fceb9b7ecadfe1fdb16afe059a1207ea6491feac2d221968bb98ae28",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "262d9de4fceb9b7ecadfe1fdb16afe059a1207ea6491feac2d221968bb98ae28",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_measurements.owl",
+      "bytes": 26824611,
+      "sha256": "24261ee2b9b2fdd806913dae8d35de37eedc4005899003de6ebd33c980439dba",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "24261ee2b9b2fdd806913dae8d35de37eedc4005899003de6ebd33c980439dba",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_dna.owl",
+      "bytes": 3780653,
+      "sha256": "e86fed9a404dc681b788c35a432887996e4fd462e6b475f15fa60d99c00e157a",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "e86fed9a404dc681b788c35a432887996e4fd462e6b475f15fa60d99c00e157a",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_sra.owl",
+      "bytes": 4006276,
+      "sha256": "f69e3be616783e01fc354546b4595e6ddd2f1c67276aaf0367ed4e3b4219ff3a",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "f69e3be616783e01fc354546b4595e6ddd2f1c67276aaf0367ed4e3b4219ff3a",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_xrf.owl",
+      "bytes": 26774843,
+      "sha256": "e5b487e354dd530c4bbd6d1ff88f6f491a5e19a1b9a6dd3527ac2f1872710170",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "e5b487e354dd530c4bbd6d1ff88f6f491a5e19a1b9a6dd3527ac2f1872710170",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_qc.owl",
+      "bytes": 6883809,
+      "sha256": "c868ddb22756273c870c6356b874ae5cbfca770b4db724c01e489705f80e6df5",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "c868ddb22756273c870c6356b874ae5cbfca770b4db724c01e489705f80e6df5",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_controls.ttl",
+      "bytes": 280904,
+      "sha256": "8af26dcb79071bbd88dea27c3ca75424c28b9127a83231c4c0100655de2ecfbe",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "8af26dcb79071bbd88dea27c3ca75424c28b9127a83231c4c0100655de2ecfbe",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_ph_eq_ph_shared_v1_0_1.ttl",
+      "bytes": 1736941,
+      "sha256": "be7236acb629768c80e936390e3bf72ba5c234720c66d655a1c47589a3c975f9",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "be7236acb629768c80e936390e3bf72ba5c234720c66d655a1c47589a3c975f9",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_ec_eq_ec_shared_v1_0_0.ttl",
+      "bytes": 827146,
+      "sha256": "725e5b2040c1b6ea1250d4e4d3ffc2ee0b48b16b4339d1acfb76f0a1c7804543",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "725e5b2040c1b6ea1250d4e4d3ffc2ee0b48b16b4339d1acfb76f0a1c7804543",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_taxonomy_abox.ttl",
+      "bytes": 6656460629,
+      "sha256": "d1d50c9800631ebf266636f820deb085d18057a5bbeb4be1e85a662861ee8779",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "b378f4c6bc28bf09884e45fdb43c0f930e3f57932a6d5cb98c149318bec1d4ad",
+      "status": "corrected in 3.3.2"
+    },
+    {
+      "file": "ecosystem_module.ttl",
+      "bytes": 4605839,
+      "sha256": "5c4cc5bb85d0bcf46fbe94959eb89062ced28575cfa4c37f01a86f60f70b51bc",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "5c4cc5bb85d0bcf46fbe94959eb89062ced28575cfa4c37f01a86f60f70b51bc",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "rubalkhali_genome_bridge_v1.1.0.ttl",
+      "bytes": 6997027,
+      "sha256": "6176db50bc9c24253e6c23ed85b694f73da93e6213c870a25af34c3ab31145f4",
+      "type": "turtle",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "6176db50bc9c24253e6c23ed85b694f73da93e6213c870a25af34c3ab31145f4",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "sio.owl",
+      "bytes": 1477440,
+      "sha256": "b06eed118ff809099c1e3772f6b83958264d031a496619f62bf0b0b0b9f6ffce",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "b06eed118ff809099c1e3772f6b83958264d031a496619f62bf0b0b0b9f6ffce",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "envo.owl",
+      "bytes": 9596256,
+      "sha256": "dc624f58cd98dc6d95dfb2c9746f15301b97e6be1dbc6fb8e39db817f000f24c",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "dc624f58cd98dc6d95dfb2c9746f15301b97e6be1dbc6fb8e39db817f000f24c",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "pato.owl",
+      "bytes": 21082041,
+      "sha256": "73a80487130a81a3696f1e03c551288f741ed1be5a07639e69e7ecd8b6f0371c",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "73a80487130a81a3696f1e03c551288f741ed1be5a07639e69e7ecd8b6f0371c",
+      "status": "identical to 3.3.1"
+    },
+    {
+      "file": "uo.owl",
+      "bytes": 559907,
+      "sha256": "2fbbe9cf8c8c5edd492957ca0ba9754cc6364537209707788a6fbaa28b5fcbeb",
+      "type": "rdfxml",
+      "load_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "sha256_in_3.3.1": "2fbbe9cf8c8c5edd492957ca0ba9754cc6364537209707788a6fbaa28b5fcbeb",
+      "status": "identical to 3.3.1"
+    }
+  ]
+}

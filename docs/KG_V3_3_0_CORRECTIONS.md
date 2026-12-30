@@ -6,7 +6,7 @@ Source: co-author review of 23 December 2026, checked against SIO 1.64.
 |---|---|---|
 | Workflow runs | 1,246 amplicon runs typed as the workflow; assembly, binning and read-mapping runs a kind of workflow | `RAK_0000080` / `RAK_0000602` / `RAK_0000603` / `RAK_0000609`, kinds of `RAK_0000079` bioinformatic workflow run (procedure execution); `RAK_L000012` is the workflow |
 | DNA extraction, PCR, pH and conductivity sessions | experiment (`SIO_000994`) | procedure execution (`SIO_000999`) |
-| Lineage | on 2,977,446 values, next to the number | on 1,488,723 taxonomic assignments (`RAK_0000081`), each about one FASTQ dataset, with the count and the fraction as attributes |
+| Lineage | on 2,977,446 values, next to the number | on 1,488,723 taxonomic assignments (`RAK_0000081`), each about one FASTQ dataset, with the count and the fraction as attributes; since 3.3.2 the assignment is also about the taxon and is the only bearer of both abundances (`KG_V3_3_2_RELEASE.md`) |
 | Read counts | `xsd:double` | `xsd:integer`, `SIO_000794` count |
 | XRF error; start and end of an interval | kinds of "has value" (functional) | properties of their own |
 | Element contents, GC content | concentration | proportion (`PATO_0001470`) |

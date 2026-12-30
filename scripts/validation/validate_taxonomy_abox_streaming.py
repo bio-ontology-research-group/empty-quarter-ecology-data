@@ -86,6 +86,9 @@ QUALITY_RE = re.compile(rf"^{re.escape(BASE)}RAK_Q(\d{{8}})$")
 VALUE_RE = re.compile(rf"^{re.escape(BASE)}RAK_V(\d{{8}})$")
 ASSIGNMENT_RE = re.compile(rf"^{re.escape(BASE)}RAK_TA(\d{{8}})$")
 FASTQ_RE = re.compile(rf"^{re.escape(BASE)}RAK_(779\d{{4}})$")
+TAXON_RE = re.compile(
+    rf"^(?:http://purl\.obolibrary\.org/obo/NCBITaxon_\d+|{re.escape(BASE)}RAK_(?:CTX_[0-9a-f]+|001\d{{4}}))$"
+)
 RAPPER_COUNT_RE = re.compile(r"Parsing returned ([0-9]+) triples")
 LITERAL_RE = re.compile(
     r'^"((?:[^"\\]|\\.)*)"(?:@([A-Za-z0-9-]+)|\^\^(.+))?$'
@@ -201,6 +204,10 @@ class TaxonomyABoxScanner:
         self.dataset_subjects = MultisetFingerprint()
         self.process_inputs = MultisetFingerprint()
         self.fastq_subjects = MultisetFingerprint()
+        self.about_fastqs: set[str] = set()
+        self.about_taxa: set[str] = set()
+        self.declared_fastqs: set[str] = set()
+        self.declared_taxa: set[str] = set()
         self.members_by_kind_rank = {
             (kind, rank): MultisetFingerprint()
             for kind in ("Absolute", "Relative")
@@ -604,7 +611,7 @@ class TaxonomyABoxScanner:
             block,
             {
                 RDF_TYPE: 3,
-                SIO_IS_ATTRIBUTE_OF: 3,
+                SIO_IS_ATTRIBUTE_OF: 1,
                 SIO_HAS_MEASUREMENT_VALUE: 1,
             },
         )
@@ -630,17 +637,12 @@ class TaxonomyABoxScanner:
                 ),
                 block.subject,
             )
-        fastq_count = sum(bool(FASTQ_RE.match(obj)) for obj in block.bearer_objects)
         assignment = BASE + f"RAK_TA{(block.number + 1) // 2:08d}"
-        if (
-            fastq_count != 1
-            or len(set(block.bearer_objects)) != 3
-            or assignment not in block.bearer_objects
-        ):
+        if block.bearer_objects != [assignment]:
             self.violation(
                 "quality_bearers",
                 (
-                    "expected one FASTQ, one taxon and its own assignment; "
+                    "expected its own assignment alone; "
                     f"found {block.bearer_objects}"
                 ),
                 block.subject,
@@ -771,7 +773,7 @@ class TaxonomyABoxScanner:
             block,
             {
                 RDF_TYPE: 2,
-                SIO_IS_ABOUT: 1,
+                SIO_IS_ABOUT: 2,
                 SIO_HAS_ATTRIBUTE: 2,
                 LINEAGE_PROPERTY: 1,
                 RDFS_LABEL: 1,
@@ -794,14 +796,16 @@ class TaxonomyABoxScanner:
                 f"qualities {block.attribute_objects}; expected {expected_qualities}",
                 block.subject,
             )
-        if len(block.about_objects) == 1 and not FASTQ_RE.match(
-            block.about_objects[0]
-        ):
+        fastqs = [obj for obj in block.about_objects if FASTQ_RE.match(obj)]
+        taxa = [obj for obj in block.about_objects if TAXON_RE.match(obj)]
+        if len(fastqs) != 1 or len(taxa) != 1:
             self.violation(
-                "assignment_not_about_fastq",
-                f"assignment is about {block.about_objects[0]}",
+                "assignment_not_about_fastq_and_taxon",
+                f"assignment is about {block.about_objects}",
                 block.subject,
             )
+        self.about_fastqs.update(fastqs)
+        self.about_taxa.update(taxa)
         label_rank = None
         if len(block.labels) == 1:
             match = re.match(
@@ -842,18 +846,14 @@ class TaxonomyABoxScanner:
                     )
 
     def finalize_fastq(self, block: SubjectBlock) -> None:
-        self.category_counts["fastq_bearer_subjects"] += 1
+        self.category_counts["fastq_subjects"] += 1
         self.fastq_subjects.add(block.subject)
+        self.declared_fastqs.add(block.subject)
+        self.exact_predicates(block, {RDF_TYPE: 1})
         if OWL_NAMED_INDIVIDUAL not in block.types:
             self.violation(
                 "fastq_not_named_individual",
-                "FASTQ bearer lacks owl:NamedIndividual",
-                block.subject,
-            )
-        if block.has_attribute_count < 1:
-            self.violation(
-                "fastq_without_taxonomy_quality",
-                "FASTQ bearer has no taxonomy quality",
+                "FASTQ dataset lacks owl:NamedIndividual",
                 block.subject,
             )
 
@@ -880,11 +880,19 @@ class TaxonomyABoxScanner:
 
     def finalize_other(self, block: SubjectBlock) -> None:
         if block.has_attribute_count:
-            self.category_counts["other_bearer_subjects"] += 1
-            if OWL_NAMED_INDIVIDUAL not in block.types:
+            self.violation(
+                "attribute_outside_assignment",
+                "an abundance quality is an attribute of another entity",
+                block.subject,
+            )
+        if TAXON_RE.match(block.subject):
+            self.category_counts["taxon_subjects"] += 1
+            self.declared_taxa.add(block.subject)
+            self.exact_predicates(block, {RDF_TYPE: 1})
+            if block.types != {OWL_NAMED_INDIVIDUAL}:
                 self.violation(
-                    "bearer_not_named_individual",
-                    "quality bearer lacks owl:NamedIndividual",
+                    "taxon_not_named_individual",
+                    "taxon lacks owl:NamedIndividual",
                     block.subject,
                 )
 
@@ -1039,6 +1047,16 @@ class TaxonomyABoxScanner:
                 "protocol_subject_missing",
                 f"missing protocol subject {PROTOCOL_IRI}",
             )
+        if self.about_fastqs != self.declared_fastqs:
+            self.violation(
+                "assignment_dataset_mismatch",
+                "datasets of the assignments differ from the FASTQ subjects",
+            )
+        if self.about_taxa != self.declared_taxa:
+            self.violation(
+                "assignment_taxon_mismatch",
+                "taxa of the assignments differ from the taxon subjects",
+            )
         self.compare_fingerprint(
             "attribute_inverse_mismatch",
             "quality→bearer and bearer→quality",
@@ -1065,7 +1083,7 @@ class TaxonomyABoxScanner:
         )
         self.compare_fingerprint(
             "process_input_mismatch",
-            "process inputs and FASTQ bearer subjects",
+            "process inputs and FASTQ subjects",
             self.process_inputs,
             self.fastq_subjects,
         )

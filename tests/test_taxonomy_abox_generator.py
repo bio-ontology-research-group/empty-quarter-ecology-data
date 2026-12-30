@@ -100,20 +100,20 @@ def write_fixture(directory: Path) -> dict[str, Path]:
     first_iris = (
         str(NCBI["2"]),
         str(NCBI["1224"]),
-        f"{BASE}RAK_TEST_C1",
-        f"{BASE}RAK_TEST_O1",
-        f"{BASE}RAK_TEST_F1",
-        f"{BASE}RAK_TEST_G1",
+        f"{BASE}RAK_CTX_000000000000000000000100",
+        f"{BASE}RAK_CTX_000000000000000000000106",
+        f"{BASE}RAK_CTX_000000000000000000000102",
+        f"{BASE}RAK_CTX_000000000000000000000104",
         contextual_iri(1),
     )
     second_iris = (
         str(NCBI["2"]),
         str(NCBI["1224"]),
-        f"{BASE}RAK_TEST_C2",
-        f"{BASE}RAK_TEST_O2",
-        f"{BASE}RAK_TEST_F2",
-        f"{BASE}RAK_TEST_G2",
-        f"{BASE}RAK_TEST_S2",
+        f"{BASE}RAK_CTX_000000000000000000000101",
+        f"{BASE}RAK_CTX_000000000000000000000107",
+        f"{BASE}RAK_CTX_000000000000000000000103",
+        f"{BASE}RAK_CTX_000000000000000000000105",
+        f"{BASE}RAK_CTX_000000000000000000000108",
     )
     corrected = {
         ";".join(first): mapping_rows(
@@ -307,15 +307,15 @@ def test_source_lineage_variants_are_split_and_counts_are_conserved(
 
 def test_bacteria_and_unclassified_species_use_audited_iris(generated_fixture):
     _, graph = generated_fixture
-    bearers = {
-        bearer
-        for quality in graph.subjects(RDF.type, BASE.RAK_0000078)
-        for bearer in graph.objects(quality, SIO.SIO_000011)
+    subjects = {
+        entity
+        for assignment in graph.subjects(RDF.type, BASE.RAK_0000081)
+        for entity in graph.objects(assignment, SIO.SIO_000332)
     }
-    assert NCBI["2"] in bearers
-    assert URIRef(contextual_iri(1)) in bearers
+    assert NCBI["2"] in subjects
+    assert URIRef(contextual_iri(1)) in subjects
     # The historical synonym-collision result must never reappear.
-    assert NCBI["629395"] not in bearers
+    assert NCBI["629395"] not in subjects
 
 
 def test_sheet_only_recognized_control_is_excluded_from_processes(
@@ -349,7 +349,12 @@ def test_each_assignment_has_one_rank_truncated_source_lineage(generated_fixture
         assert len(qualities) == 2
         assert qualities == set(graph.subjects(SIO.SIO_000011, assignment))
         run = next(graph.subjects(RDF.type, BASE.RAK_0000080))
-        assert (run, SIO.SIO_000230, graph.value(assignment, SIO.SIO_000332)) in graph
+        fastq = graph.value(run, SIO.SIO_000230)
+        about = set(graph.objects(assignment, SIO.SIO_000332))
+        assert len(about) == 2 and fastq in about
+        for quality in qualities:
+            assert set(graph.objects(quality, SIO.SIO_000011)) == {assignment}
+            assert set(graph.subjects(SIO.SIO_000008, quality)) == {assignment}
     for value_class in (BASE.RAK_0000076, BASE.RAK_0000073):
         for value in graph.subjects(RDF.type, value_class):
             assert not list(graph.objects(value, BASE.RAK_2000025))
@@ -376,7 +381,8 @@ def test_streamed_graph_matches_semantic_golden_fixture(generated_fixture):
     _, graph = generated_fixture
     # This blank-node-free canonical triple digest was established against the
     # former OWLAPI materialization and, for KG 3.3.0, against that graph passed
-    # through scripts/release/kg330/migrate_sio164.py. It guards the streaming refactor against
+    # through scripts/release/kg330/migrate_sio164.py; for KG 3.3.2, against that graph passed
+    # through scripts/release/kg332/assignment_about_taxon.py. It guards the streaming refactor against
     # silently adding, dropping, or changing any fixture axiom.
     canonical = "".join(
         sorted(
@@ -384,10 +390,10 @@ def test_streamed_graph_matches_semantic_golden_fixture(generated_fixture):
             for subject, predicate, obj in graph
         )
     ).encode("utf-8")
-    assert len(graph) == 584
+    assert len(graph) == 493
     assert (
         hashlib.sha256(canonical).hexdigest()
-        == "1b2892c7ad666dfe98eb28c546efd729e89d36a644143936cc1c925bdff63753"
+        == "34b1cff6b828e1cfeafad395c171fa9f8b5f8ff8ac0b649246e0b1bb036cd6d1"
     )
 
 
@@ -414,7 +420,7 @@ def test_generated_fixture_passes_complete_streaming_validator(
     assert result.returncode == 0, result.stdout + result.stderr
     payload = json.loads(report.read_text(encoding="utf-8"))
     assert payload["status"] == "passed"
-    assert payload["turtle_parser"]["triple_count"] == 584
+    assert payload["turtle_parser"]["triple_count"] == 493
     assert payload["structural_results"]["violations"]["total"] == 0
 
 

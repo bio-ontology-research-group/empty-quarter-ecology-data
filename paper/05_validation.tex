@@ -102,7 +102,7 @@ and protocol, and every measurement conforms to the shape schema of the
 module.}
 
 
-KG v3.3.1 links each amplicon profile to the sequencing run that holds its
+KG v3.3.2 links each amplicon profile to the sequencing run that holds its
 reads. A table in the data repository assigns each of the 1,271 profiles of
 the canonical table to its run, based on the read-file names that ENA
 records for each run. The amplicon study holds 1,279 runs (1,253 from
@@ -291,7 +291,7 @@ CQ10 & Which genomes are detected in the libraries of samples that have an ampli
 \end{table}
 
 CQ8--CQ10 combine amplicon, metagenomic and measurement records and query
-the genome module together with the other modules of KG v3.3.1. Each
+the genome module together with the other modules of KG v3.3.2. Each
 returned the same answer as an independent computation from the source
 tables. CQ8 returns the worked example (Table~\ref{tab:worked_example}). CQ9 returns 530, 56,
 288, 149 and 285 genomes for Trips~1--5. For CQ10 with a pH threshold of
@@ -445,9 +445,10 @@ invalid value datatype, a reversed value-to-quality relation, and an XRF
 process with neither input nor location. The released shapes rejected all
 four. The taxonomy data are too large for in-memory validation. They were
 instead parsed in full with an independent Turtle parser and checked with a
-streaming validator, which processed 55,168,093 triples in 7,471,637
+streaming validator, which processed 44,747,032 triples in 7,471,637
 subject blocks. Every one of the 1,488,723 taxonomic assignments has its
-read count, relative abundance, lineage and sequence dataset, and every link
+lineage and is about one sequence dataset and one taxon. Its read count and
+its relative abundance are attributes of the assignment alone, and every link
 between a value and its quality is present in both directions.
 
 The XRF shape also requires the unit percent on every value.
@@ -461,7 +462,7 @@ entities may carry properties beyond those declared.
 
 HermiT found each data module consistent with the project terminology and
 SIO v1.64, and found all modules consistent together with the
-pangenome graph. The combined test covered 17,887 axioms, 916 individuals and
+pangenome graph. The combined test covered 17,881 axioms, 916 individuals and
 384 classes, and every class was satisfiable. All ten introduced faults were
 rejected, for example a workflow run typed as the workflow itself, a pH value
 with a unit, and a visit time stored as text. The test covers every

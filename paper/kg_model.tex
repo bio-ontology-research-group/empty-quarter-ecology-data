@@ -89,7 +89,7 @@
 \draw[rel] (tds) -- node[lbl, above=2pt] {has\\member} (aval);
 \draw[rel] (aval) -- node[lbl, above=2pt] {is measurement\\value of} (aq);
 \draw[rel] (aq) -- node[lbl, above=2pt] {is attribute\\of} (tas);
-\draw[rel] (aq) -- node[lbl, right=1pt] {is attribute of} (tax);
+\draw[rel] (tas.south) |- node[lbl, pos=0.75, below=1pt] {is about} (tax.east);
 \draw[rel] (tas.south) -- ++(0,-2.35) -| node[lbl, pos=0.25, below=1pt] {is about} ([xshift=-0.75cm]fq.south);
 \draw[rel] (qc) -| node[lbl, pos=0.25, below=1pt] {has input} (fq);
 \draw[rel] (qc) -- node[lbl, above=2pt] {has\\output} (qcv);
@@ -137,8 +137,8 @@ to sequencing; laboratory controls enter at the processing step whose role
 they test. A run of the bioinformatic workflow converts each FASTQ dataset
 into taxonomic datasets at seven ranks. Their values quantify the abundance
 of taxa identified by NCBI Taxonomy or project identifiers, and a taxonomic
-assignment holds the classifier lineage together with the count and the
-relative abundance. Sites are linked to ENVO classes through existential
+assignment is about the FASTQ dataset and the taxon, holds the classifier
+lineage, and has the count and the relative abundance as attributes. Sites are linked to ENVO classes through existential
 restrictions (dashed). (b)~Each measurement process produces a value that
 quantifies a quality of the air, a site or a soil sample, and is part of a
 site visit or a laboratory session. Soil samples and air are inputs of the

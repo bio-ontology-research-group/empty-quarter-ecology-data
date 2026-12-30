@@ -1,0 +1,83 @@
+{
+  "version": "3.3.2",
+  "release_mode": "asserted-only",
+  "released_at": "2026-12-30",
+  "version_iri": "https://rubalkhali.science/kb/v3.3.2/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_scope": "Project-authored RDF, ontology terms and metadata; imported content retains source licences.",
+  "third_party_licenses": "https://zenodo.org/records/25793294/files/THIRD_PARTY_ATTRIBUTIONS.json",
+  "files": [
+    {
+      "name": "rubalkhali-kg-3.3.2-asserted.nq.gz",
+      "url": "https://zenodo.org/records/25793294/files/rubalkhali-kg-3.3.2-asserted.nq.gz",
+      "bytes": 347102424,
+      "sha256": "2a89164c1a764b017dce04d0dcb790e8af3419cc9368a50985c08e99e4abfd19",
+      "uncompressed_sha256": "e9852ab86d71b547effa7b0b04491386a005c81492bc9e1bc4081b5fd10d4420",
+      "triples": 46149661,
+      "graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+      "kind": "asserted",
+      "media_type": "application/gzip",
+      "description": "Asserted union of the eighteen checksum-listed modules, exported as N-Quads."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.2-kit.tar.gz",
+      "url": "https://zenodo.org/records/25793294/files/rubalkhali-kg-3.3.2-kit.tar.gz",
+      "bytes": 78602,
+      "sha256": "e7b7221b67c03de0d5ff113b08edbe505bea89da34092c1a467a45505755cf42",
+      "kind": "source",
+      "media_type": "application/gzip",
+      "description": "Build, load and export code with the validation evidence."
+    },
+    {
+      "name": "rubalkhali-kg-3.3.2-modules.tar.gz",
+      "url": "https://zenodo.org/records/25793294/files/rubalkhali-kg-3.3.2-modules.tar.gz",
+      "bytes": 431702603,
+      "sha256": "7ebae9e4a416f4ccd02e0f046d479ac0bb92e0ed6187ceac3d65a671aca4d9f9",
+      "kind": "modules",
+      "media_type": "application/gzip",
+      "description": "Eighteen RDF modules, checksum manifest and licence notices."
+    },
+    {
+      "name": "rubalkhali.owl",
+      "url": "https://zenodo.org/records/25793294/files/rubalkhali.owl",
+      "bytes": 274145,
+      "sha256": "37917154ee6fba13f7e7b2f5ec44bda604504566062d3fb5cffd386aa93ed716",
+      "kind": "ontology",
+      "media_type": "application/rdf+xml",
+      "description": "OWL ontology with an English definition for each of its terms."
+    },
+    {
+      "name": "rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "url": "https://zenodo.org/records/25793294/files/rubalkhali_genome_bridge_detection_v1.1.0.ttl.gz",
+      "bytes": 9245961,
+      "sha256": "f80f39ba060959db4784bfff61de1f54ba352f206deba58fcf448581714f7a2d",
+      "kind": "optional-module",
+      "media_type": "application/gzip",
+      "description": "Optional module: detection of each genome in each shotgun library (relative abundance)."
+    }
+  ],
+  "graphs": {
+    "asserted": "https://rubalkhali.science/graph/asserted/3.3.2"
+  },
+  "counts": {
+    "asserted": 46149661
+  },
+  "default_graph": "https://rubalkhali.science/graph/asserted/3.3.2",
+  "available_modes": [
+    "asserted"
+  ],
+  "query_time_inference": false,
+  "input_manifest_url": "https://zenodo.org/records/25793294/files/input-modules-manifest.json",
+  "input_manifest_sha256": "70c17e196caa358446dffcd032cda00798662b5535450279aec379f642c023c7",
+  "source_repository": "https://github.com/bio-ontology-research-group/empty-quarter-ecology-data",
+  "doi": "https://doi.org/10.5281/zenodo.25793294",
+  "previous_release": "https://doi.org/10.5281/zenodo.25639436",
+  "previous_release_version": "3.3.1",
+  "changes": [
+    "The read count and the relative abundance (2,977,446 qualities) are attributes of their taxonomic assignment alone",
+    "Every taxonomic assignment (1,488,723) is about (sio:SIO_000332) its FASTQ dataset and its taxon",
+    "The definition of a taxonomic assignment names the dataset, the taxon and the two attributes",
+    "The shapes require one bearer per abundance quality, and one dataset and one taxon per assignment"
+  ],
+  "definition_provenance": "https://zenodo.org/records/25793294/files/definition-provenance.json"
+}

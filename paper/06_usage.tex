@@ -244,18 +244,17 @@ WHERE {
           sio:000215 ?qualRel .
   ?assignment a rak:0000081 ;
               rak:2000025 ?lineage ;
-              sio:000332 ?fastq ;
+              sio:000332 ?fastq, ?taxon ;
               sio:000008 ?qualAbs, ?qualRel .
-  ?qualAbs sio:000011 ?taxon .
-  ?qualRel sio:000011 ?taxon .
   ?taxon rdfs:label ?taxonLabel .
-  FILTER(?taxon != ?fastq && ?taxon != ?assignment)
+  FILTER(?taxon != ?fastq)
 }
 ORDER BY ?runLabel DESC(?count) ?lineage ?proc
 \end{lstlisting}
 
-The query requires the read count and the relative abundance to share the
-same workflow run, taxonomic assignment and taxon. The taxonomic
+The query follows each taxonomic assignment to its dataset, its taxon and its
+two attributes, so that the read count and the relative abundance share the
+same workflow run, assignment and taxon. The taxonomic
 rank is encoded in the dataset label by the suffix \texttt{(Genus)}, which
 the query uses as a filter. It returns all 46 observations of the run,
 matching the expected profile derived from the source data. Running the
@@ -299,9 +298,9 @@ WHERE {
   FILTER(STRENDS(STR(?datasetLabel), "(Genus)"))
   ?valRel rak:2000020 ?relAbundance ;
           sio:000215 ?qualRel .
-  ?qualRel sio:000011 ncbitaxon:286, ?assignment .
   ?assignment a rak:0000081 ; rak:2000025 ?lineage ;
-              sio:000332 ?fastq .
+              sio:000332 ?fastq, ncbitaxon:286 ;
+              sio:000008 ?qualRel .
 }
 ORDER BY ?visit ?sample ?fastq ?tempVal ?lineage
 \end{lstlisting}
@@ -320,8 +319,8 @@ ontology versions they import. If an external ontology is updated,
 identifiers and mappings must be revalidated before the affected modules
 and query results are regenerated.
 
-The asserted graph of KG v3.3.1 is served at
-\url{https://rubalkhali.science/graph/asserted/3.3.1} and is the default
+The asserted graph of KG v3.3.2 is served at
+\url{https://rubalkhali.science/graph/asserted/3.3.2} and is the default
 dataset for portal and SPARQL queries. A different dataset can be selected
 for an individual request with \texttt{FROM}, \texttt{FROM NAMED} or the
 dataset parameters of the SPARQL protocol. The endpoint queries the stored
@@ -332,7 +331,7 @@ Every change to a released file receives a new version number.
 
 A local copy of the deposited graph gives fixed inputs that do not depend
 on the version deployed on the portal. The rebuild kit verifies and loads
-the 16 distributed modules, and the scientific modules can be regenerated
+the 18 distributed modules, and the scientific modules can be regenerated
 from the source data and code described in Section~\ref{records}. Analyses
 that need further OWL inferences require a reasoner and validation suited
 to the constructs involved.
@@ -362,8 +361,8 @@ genome-abundance datasets; the accession and library tables; and the worked
 example with its expected output. Its file inventory with checksums is
 included in the data repository.
 
-KG v3.3.1, its 18 modules and the rebuild kit are archived at
-\url{https://doi.org/10.5281/zenodo.25639436} \cite{rubalkhali_kg331}, with
+KG v3.3.2, its 18 modules and the rebuild kit are archived at
+\url{https://doi.org/10.5281/zenodo.25793294} \cite{rubalkhali_kg332}, with
 all files listed in the deposit manifest. The sample catalogue, measurement
 tables, cohort and dataset manifest, graph-module generators and validation
 records are maintained at
@@ -380,8 +379,8 @@ The data-processing code is maintained at
 \url{https://github.com/bio-ontology-research-group/empty-quarter-ecology-data}.
 It includes the RDF generators, the Nextflow workflow, the scripts that
 produce the tables, figures and numbers in this article, the manuscript
-sources and the tests. The archived KG v3.3.1 release includes the rebuild
-kit and its version-specific manifest \cite{rubalkhali_kg331}. RDF modules
+sources and the tests. The archived KG v3.3.2 release includes the rebuild
+kit and its version-specific manifest \cite{rubalkhali_kg332}. RDF modules
 were generated with Groovy scripts using OWL API v5.1.20 \cite{owlapi}, and
 logical consistency was tested with HermiT v1.4.5. The repository provides execution
 profiles, a pinned Conda recipe and a hash-locked Python environment.

@@ -1,0 +1,12 @@
+{
+  "rubalkhali_taxonomy_abox.ttl": {
+    "assignments": 1488723,
+    "links_of_qualities_to_taxa_and_datasets_removed": 5954892,
+    "links_of_taxa_and_datasets_to_qualities_removed": 5954892,
+    "links_of_qualities_to_assignments": 2977446,
+    "taxa": 8061,
+    "datasets": 1246,
+    "sha256": "d1d50c9800631ebf266636f820deb085d18057a5bbeb4be1e85a662861ee8779",
+    "bytes": 6656460629
+  }
+}

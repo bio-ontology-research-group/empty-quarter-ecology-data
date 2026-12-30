@@ -30,7 +30,9 @@ def literal(value: str, datatype: str | None = None) -> str:
     return result
 
 
-def valid_fixture(broken_quality_link: bool = False) -> str:
+def valid_fixture(
+    broken_quality_link: bool = False, taxon_as_bearer: bool = False
+) -> str:
     base = validator.BASE
     taxon = "http://purl.obolibrary.org/obo/NCBITaxon_2"
     fastq = base + "RAK_7790001"
@@ -47,19 +49,9 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
     lines.append(
         triple(taxon, validator.RDF_TYPE, iri(validator.OWL_NAMED_INDIVIDUAL))
     )
-    for quality in quality_iris:
-        lines.append(
-            triple(taxon, validator.SIO_HAS_ATTRIBUTE, iri(quality))
-        )
-
     lines.append(
         triple(fastq, validator.RDF_TYPE, iri(validator.OWL_NAMED_INDIVIDUAL))
     )
-    for quality in quality_iris:
-        lines.append(
-            triple(fastq, validator.SIO_HAS_ATTRIBUTE, iri(quality))
-        )
-
     lines.extend(
         [
             triple(
@@ -162,8 +154,11 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                 ),
                 triple(quality, validator.RDF_TYPE, iri(pato_class)),
                 triple(quality, validator.RDF_TYPE, iri(quality_class)),
-                triple(quality, validator.SIO_IS_ATTRIBUTE_OF, iri(taxon)),
-                triple(quality, validator.SIO_IS_ATTRIBUTE_OF, iri(fastq)),
+                *(
+                    [triple(quality, validator.SIO_IS_ATTRIBUTE_OF, iri(taxon))]
+                    if taxon_as_bearer
+                    else []
+                ),
                 triple(
                     quality,
                     validator.SIO_IS_ATTRIBUTE_OF,
@@ -239,6 +234,7 @@ def valid_fixture(broken_quality_link: bool = False) -> str:
                 ),
                 triple(assignment, validator.RDF_TYPE, iri(validator.ASSIGNMENT_CLASS)),
                 triple(assignment, validator.SIO_IS_ABOUT, iri(fastq)),
+                triple(assignment, validator.SIO_IS_ABOUT, iri(taxon)),
                 triple(
                     assignment,
                     validator.SIO_HAS_ATTRIBUTE,
@@ -297,11 +293,11 @@ def test_complete_streaming_gate_accepts_structurally_valid_fixture(tmp_path):
     assert report["structural_results"]["category_counts"] == {
         "assignments": 7,
         "datasets": 14,
-        "fastq_bearer_subjects": 1,
-        "other_bearer_subjects": 1,
+        "fastq_subjects": 1,
         "processes": 1,
         "protocol_subjects": 1,
         "qualities": 14,
+        "taxon_subjects": 1,
         "values": 14,
     }
     assert report["structural_results"]["violations"]["total"] == 0
@@ -384,3 +380,27 @@ def test_lineage_on_a_measurement_value_is_rejected(tmp_path):
     )
     assert result.returncode != 0
     assert "unexpected_predicate" in json.dumps(report["structural_results"])
+
+
+def test_gate_fails_when_a_taxon_bears_the_abundance(tmp_path):
+    result, report = run_validator(tmp_path, valid_fixture(taxon_as_bearer=True))
+
+    assert result.returncode == 1
+    violations = report["structural_results"]["violations"]["by_code"]
+    assert violations["quality_bearers"] == 14
+
+
+def test_taxon_identifiers_cover_the_three_published_forms():
+    from importlib.util import module_from_spec, spec_from_file_location
+    import sys
+
+    path = Path(__file__).resolve().parents[1] / "scripts/validation/validate_taxonomy_abox_streaming.py"
+    spec = spec_from_file_location("streaming_validator_forms", path)
+    module = module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    kb = "https://rubalkhali.science/kb/"
+    for iri in ("http://purl.obolibrary.org/obo/NCBITaxon_286", kb + "RAK_CTX_0123456789abcdef01234567", kb + "RAK_0010199"):
+        assert module.TAXON_RE.match(iri), iri
+    for iri in (kb + "RAK_0000081", kb + "RAK_7791009", kb + "RAK_TA00000001", kb + "RAK_00101990"):
+        assert not module.TAXON_RE.match(iri), iri

@@ -774,7 +774,7 @@ class ManuscriptConsistencyTest(unittest.TestCase):
             r"24 from Test~5847\s+and 22 from Test~5848",
         )
         self.assertIn("expected result tuples", validation)
-        self.assertIn("KG v3.3.1", self.prose("05_validation.tex"))
+        self.assertIn("KG v3.3.2", self.prose("05_validation.tex"))
 
         query_path = (
             STAGE / "sparql" / "field_xrf_site10.rq"
@@ -1311,13 +1311,13 @@ class ManuscriptConsistencyTest(unittest.TestCase):
         validation = self.prose("05_validation.tex")
         # Historical numerical checks remain above; manuscript claims refer
         # to the current release, whose evidence is tested independently.
-        self.assertIn("KG v3.3.1", validation)
+        self.assertIn("KG v3.3.2", validation)
         records = self.prose("04_data_records.tex").replace(r"\_", "_")
-        self.assertIn("56,570,722 asserted triples in 18 RDF modules", records)
+        self.assertIn("46,149,661 asserted triples in 18 RDF modules", records)
         modules = json.loads((evidence / "input-modules-manifest.json").read_text())
         self.assertEqual(16, len(modules["records"]))
         module_table = self.text("04_data_records.tex")
-        module_table = module_table[module_table.index("RDF modules included in KG v3.3.1"):]
+        module_table = module_table[module_table.index("RDF modules included in KG v3.3.2"):]
         module_table = module_table[:module_table.index("\\end{")]
         self.assertEqual(18, len(re.findall(r"(?m)^.+ & .+\\\\$", module_table)) - 1)
         replay = json.loads((evidence / "source-rebuild-verification.json").read_text())

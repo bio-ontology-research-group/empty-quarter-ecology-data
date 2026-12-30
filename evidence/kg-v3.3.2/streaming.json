@@ -1,0 +1,233 @@
+{
+  "coverage": {
+    "project_structural_invariants": {
+      "complete_when_status_passed": true,
+      "method": "complete source-line scan plus exact per-record checks and order-independent relationship fingerprints",
+      "scope": "every process, taxonomy dataset, abundance quality, abundance value, membership and reciprocal attribute/measurement link emitted by the current generator"
+    },
+    "shex": {
+      "coverage_fraction": 0.0,
+      "reason": "This gate does not load the multi-gigabyte graph and does not claim full ShEx validation.",
+      "status": "not_run"
+    },
+    "turtle_syntax": {
+      "complete_when_status_passed": true,
+      "method": "Raptor streaming Turtle parser",
+      "scope": "entire input file"
+    }
+  },
+  "deterministic_result_fields": [
+    "input.bytes",
+    "input.sha256",
+    "structural_scan.bytes_read",
+    "structural_scan.lines_read",
+    "structural_scan.triples_scanned",
+    "structural_results.category_counts",
+    "structural_results.selected_predicate_counts",
+    "structural_results.relationship_fingerprints",
+    "structural_results.violations",
+    "turtle_parser.triple_count",
+    "status"
+  ],
+  "execution_errors": [],
+  "input": {
+    "bytes": 6656460629,
+    "mtime_ns": 1798619200736457644,
+    "path": "/data/empty-quarter-releases/kg-3.3.2-20261230/inputs/scientific/rubalkhali_taxonomy_abox.ttl",
+    "sha256": "d1d50c9800631ebf266636f820deb085d18057a5bbeb4be1e85a662861ee8779"
+  },
+  "schema_version": "1.0",
+  "status": "failed",
+  "structural_results": {
+    "category_counts": {
+      "assignments": 1488723,
+      "datasets": 17444,
+      "fastq_subjects": 1246,
+      "processes": 1246,
+      "protocol_subjects": 1,
+      "qualities": 2977446,
+      "taxon_subjects": 8061,
+      "values": 2977446
+    },
+    "numeric_summaries": {
+      "absolute": {
+        "count": 1488723,
+        "maximum": 4335201.0,
+        "minimum": 1.0,
+        "sum": 3562666289.0
+      },
+      "relative": {
+        "count": 1488723,
+        "maximum": 1.0,
+        "minimum": 2.3035880226322915e-07,
+        "sum": 8721.999999998061
+      }
+    },
+    "rank_fingerprints_match": {
+      "absolute_class": true,
+      "absolute_domain": true,
+      "absolute_family": true,
+      "absolute_genus": true,
+      "absolute_order": true,
+      "absolute_phylum": true,
+      "absolute_species": true,
+      "relative_class": true,
+      "relative_domain": true,
+      "relative_family": true,
+      "relative_genus": true,
+      "relative_order": true,
+      "relative_phylum": true,
+      "relative_species": true
+    },
+    "relationship_fingerprints": {
+      "bearer_to_quality": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "ea7e3d6a9148bad9782a275b140be62c",
+        "xor_blake2b128": "6a8c502efc521bc7621cd0e51fc60cbe"
+      },
+      "dataset_members": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "e3a462422822e02b9c3a6c3bf2d113ad",
+        "xor_blake2b128": "17a408e79de048de56aa07327172f5b1"
+      },
+      "dataset_subjects": {
+        "count": 17444,
+        "sum_blake2b128_mod_2_128": "99a0aa1252e6f01fdf8e6a0aff47468c",
+        "xor_blake2b128": "2174e39eb203f42ef48f5bcf94f02bd0"
+      },
+      "fastq_subjects": {
+        "count": 1246,
+        "sum_blake2b128_mod_2_128": "cccea870429d06507a5c4b80b20b365c",
+        "xor_blake2b128": "f295c27774082e21ef34bdb16ffc6130"
+      },
+      "process_inputs": {
+        "count": 1246,
+        "sum_blake2b128_mod_2_128": "cccea870429d06507a5c4b80b20b365c",
+        "xor_blake2b128": "f295c27774082e21ef34bdb16ffc6130"
+      },
+      "process_outputs": {
+        "count": 17444,
+        "sum_blake2b128_mod_2_128": "99a0aa1252e6f01fdf8e6a0aff47468c",
+        "xor_blake2b128": "2174e39eb203f42ef48f5bcf94f02bd0"
+      },
+      "quality_to_bearer": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "ea7e3d6a9148bad9782a275b140be62c",
+        "xor_blake2b128": "6a8c502efc521bc7621cd0e51fc60cbe"
+      },
+      "quality_to_value": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "ccc66a7ff4e7f92fad5e701043e70601",
+        "xor_blake2b128": "e70ce1c27c1ccca26d444fafa1acee49"
+      },
+      "value_subjects": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "e3a462422822e02b9c3a6c3bf2d113ad",
+        "xor_blake2b128": "17a408e79de048de56aa07327172f5b1"
+      },
+      "value_to_quality": {
+        "count": 2977446,
+        "sum_blake2b128_mod_2_128": "ccc66a7ff4e7f92fad5e701043e70601",
+        "xor_blake2b128": "e70ce1c27c1ccca26d444fafa1acee49"
+      }
+    },
+    "selected_predicate_counts": {
+      "http://semanticscience.org/resource/SIO_000008": 2977446,
+      "http://semanticscience.org/resource/SIO_000011": 2977446,
+      "http://semanticscience.org/resource/SIO_000059": 2977446,
+      "http://semanticscience.org/resource/SIO_000215": 2977446,
+      "http://semanticscience.org/resource/SIO_000216": 2977446,
+      "http://semanticscience.org/resource/SIO_000229": 17444,
+      "http://semanticscience.org/resource/SIO_000230": 1246,
+      "http://semanticscience.org/resource/SIO_000339": 1246,
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": 17911390,
+      "http://www.w3.org/2000/01/rdf-schema#label": 4484860,
+      "https://rubalkhali.science/kb/RAK_2000020": 1488723,
+      "https://rubalkhali.science/kb/RAK_2000025": 1488723,
+      "https://rubalkhali.science/kb/RAK_2000026": 1488723
+    },
+    "violations": {
+      "by_code": {
+        "assignment_id_not_contiguous": 1,
+        "dataset_id_not_contiguous": 1,
+        "process_id_not_contiguous": 1,
+        "quality_id_not_contiguous": 1,
+        "value_id_not_contiguous": 1
+      },
+      "examples": [
+        {
+          "code": "process_id_not_contiguous",
+          "line": 14195,
+          "message": "expected 290707, encountered 290708",
+          "subject": "https://rubalkhali.science/kb/RAK_P290708"
+        },
+        {
+          "code": "dataset_id_not_contiguous",
+          "line": 1826488,
+          "message": "expected 7749885, encountered 7749899",
+          "subject": "https://rubalkhali.science/kb/RAK_7749899"
+        },
+        {
+          "code": "quality_id_not_contiguous",
+          "line": 13644035,
+          "message": "expected 1761973, encountered 1762729",
+          "subject": "https://rubalkhali.science/kb/RAK_Q01762729"
+        },
+        {
+          "code": "value_id_not_contiguous",
+          "line": 39437585,
+          "message": "expected 1761973, encountered 1762729",
+          "subject": "https://rubalkhali.science/kb/RAK_V01762729"
+        },
+        {
+          "code": "assignment_id_not_contiguous",
+          "line": 39437600,
+          "message": "expected 880987, encountered 881365",
+          "subject": "https://rubalkhali.science/kb/RAK_TA00881365"
+        }
+      ],
+      "examples_truncated": false,
+      "total": 5
+    },
+    "warnings": {
+      "by_code": {},
+      "examples": [],
+      "examples_truncated": false,
+      "total": 0
+    }
+  },
+  "structural_scan": {
+    "bytes_read": 6656460629,
+    "duration_seconds": 355.37,
+    "lines_read": 52218669,
+    "sha256": "d1d50c9800631ebf266636f820deb085d18057a5bbeb4be1e85a662861ee8779",
+    "subject_blocks": 7471637,
+    "triples_scanned": 44747032,
+    "validator_peak_rss_kib": 28776
+  },
+  "total_duration_seconds": 492.204,
+  "turtle_parser": {
+    "command": [
+      "/data/empty-quarter-rebuild-20260912.soesx5/raptor-runtime/usr/bin/rapper",
+      "-i",
+      "turtle",
+      "-c",
+      "/data/empty-quarter-releases/kg-3.3.2-20261230/inputs/scientific/rubalkhali_taxonomy_abox.ttl"
+    ],
+    "diagnostic_lines": [],
+    "diagnostic_lines_truncated": false,
+    "duration_seconds": 136.816,
+    "exit_code": 0,
+    "passed": true,
+    "peak_rss_kib": 15076,
+    "tool": "Raptor rapper",
+    "triple_count": 44747032,
+    "version": "2.0.16"
+  },
+  "validator": {
+    "memory_model": "Constant-size per-subject counters and fixed-size multiset fingerprints; no RDF graph or unbounded identifier set is materialized.",
+    "name": "taxonomy-abox-streaming-structural-validator",
+    "script": "/data/empty-quarter-releases/kg-3.3.2-work-20261230/code/validate_taxonomy_abox_streaming.py",
+    "script_sha256": "bba084178817d7f4fc31a38b91e3d62eb4170c36c47fb289e8fbec802192272a"
+  }
+}

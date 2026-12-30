@@ -47,20 +47,21 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
     rdf:type [rak:RAK_0000078] ;
     rdf:type [pato:0000070] ;           # amount quality
     sio:SIO_000216 @<#AbsoluteAbundanceValueShape> ; # hasMeasurementValue (was 000214 — that's "is concretization of"; SIO-canonical inverse of 215 is 216)
-    sio:SIO_000011 IRI {3} ;            # isAttributeOf -> Assignment, Dataset AND Taxon
+    sio:SIO_000011 IRI /^https:\/\/rubalkhali\.science\/kb\/RAK_TA/ ; # isAttributeOf -> the Assignment alone
 }
 
 <#RelativeAbundanceQualityShape> IRI EXTRA rdf:type {
     rdf:type [rak:RAK_0000072] ;
     rdf:type [pato:0001470] ;           # proportionality quality
     sio:SIO_000216 @<#RelativeAbundanceValueShape> ; # hasMeasurementValue (was 000214 — that's "is concretization of"; SIO-canonical inverse of 215 is 216)
-    sio:SIO_000011 IRI {3} ;            # isAttributeOf -> Assignment, Dataset AND Taxon
+    sio:SIO_000011 IRI /^https:\/\/rubalkhali\.science\/kb\/RAK_TA/ ; # isAttributeOf -> the Assignment alone
 }
 
 <#TaxonomicAssignmentShape> IRI EXTRA rdf:type {
     rdf:type [rak:RAK_0000081] ;
     rdfs:label xsd:string ;
-    sio:SIO_000332 IRI ;                # isAbout -> FASTQ Dataset
+    sio:SIO_000332 IRI /^https:\/\/rubalkhali\.science\/kb\/RAK_779/ ; # isAbout -> FASTQ Dataset
+    sio:SIO_000332 IRI /(NCBITaxon_[0-9]+|kb\/RAK_CTX_[0-9a-f]+|kb\/RAK_001[0-9]{4})$/ ; # isAbout -> Taxon
     rak:RAK_2000025 xsd:string ;        # hasLineageString
     sio:SIO_000008 @<#AbsoluteAbundanceQualityShape> ; # hasAttribute
     sio:SIO_000008 @<#RelativeAbundanceQualityShape> ; # hasAttribute

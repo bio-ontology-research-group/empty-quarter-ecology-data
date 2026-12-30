@@ -1,13 +1,13 @@
 # Rub' al-Khali multimodal dataset and knowledge graph
 
-## KG v3.3.1
+## KG v3.3.2
 
-The asserted KG contains **56,570,722 triples** from eighteen modules and is
-archived at [Zenodo](https://doi.org/10.5281/zenodo.25639436).
-[Release manifest](https://bio2vec.net/data/empty-quarter/kg/3.3.1/manifest.json)
+The asserted KG contains **46,149,661 triples** from eighteen modules and is
+archived at [Zenodo](https://doi.org/10.5281/zenodo.25793294).
+[Release manifest](https://bio2vec.net/data/empty-quarter/kg/3.3.2/manifest.json)
 provides module, asserted-export and rebuild-kit hashes. Project-authored RDF,
 terms and metadata are CC BY 4.0; imported content retains source licences.
-See [release and reproduction guide](docs/KG_V3_3_1_RELEASE.md) and
+See [release and reproduction guide](docs/KG_V3_3_2_RELEASE.md) and
 [modelling patterns](docs/KG_V3_3_0_CORRECTIONS.md).
 
 The companion ecology paper and this manuscript use pH v1.0.1, corrected Site 52

@@ -247,16 +247,17 @@ WHERE {
   ?dsAbs sio:SIO_000059 ?valAbs .
   ?valAbs rak:RAK_2000026 ?count .
   
-  # 3. Get Relative Abundance (linked via the same taxon quality)
+  # 3. The assignment has both abundances and is about the dataset and the taxon
   ?valAbs sio:SIO_000215 ?qualAbs .
-  ?qualAbs sio:SIO_000011 ?taxon .
+  ?assignment a rak:RAK_0000081 ;
+              sio:SIO_000008 ?qualAbs , ?qualRel ;
+              sio:SIO_000332 ?fastq , ?taxon .
   ?taxon rdfs:label ?taxonLabel .
-  
-  # Link to relative abundance using the taxon attribute
-  ?qualRel sio:SIO_000011 ?taxon ;
-           a rak:RAK_0000072 ; # taxon relative abundance quality
-           sio:SIO_000214 ?valRel .
-  ?valRel rak:RAK_2000020 ?relativeAbundance .
+
+  # 4. Get Relative Abundance
+  ?dsRel sio:SIO_000059 ?valRel .
+  ?valRel sio:SIO_000215 ?qualRel ;
+          rak:RAK_2000020 ?relativeAbundance .
 
   FILTER(?taxon != ?fastq)
 }
@@ -273,21 +274,20 @@ WHERE {
   # 1. Identify the FASTQ dataset
   ?fastq rdfs:label "FASTQ dataset for ERR16062320" .
   
-  # 2. Identify the Absolute Abundance Value through its Quality
-  ?qualAbs sio:SIO_000011 ?fastq ;
-           a rak:RAK_0000078 ; # taxon absolute abundance quality
-           sio:SIO_000214 ?valAbs .
-  ?valAbs rak:RAK_2000026 ?count .
-  
-  # 3. Identify the Taxon
-  ?qualAbs sio:SIO_000011 ?taxon .
+  # 2. The taxonomic assignments about this dataset, and their taxa
+  ?assignment a rak:RAK_0000081 ;
+              sio:SIO_000332 ?fastq , ?taxon ;
+              sio:SIO_000008 ?qualAbs , ?qualRel .
   ?taxon rdfs:label ?taxonLabel .
-  
-  # 4. Link to Relative Abundance
-  ?qualRel sio:SIO_000011 ?taxon ;
-           sio:SIO_000011 ?fastq ;
-           a rak:RAK_0000072 ; # taxon relative abundance quality
-           sio:SIO_000214 ?valRel .
+
+  # 3. Read count
+  ?qualAbs a rak:RAK_0000078 ; # taxon absolute abundance quality
+           sio:SIO_000216 ?valAbs .
+  ?valAbs rak:RAK_2000026 ?count .
+
+  # 4. Relative abundance
+  ?qualRel a rak:RAK_0000072 ; # taxon relative abundance quality
+           sio:SIO_000216 ?valRel .
   ?valRel rak:RAK_2000020 ?relativeAbundance .
 
   FILTER(?taxon != ?fastq)

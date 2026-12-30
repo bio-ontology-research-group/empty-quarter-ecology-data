@@ -19,7 +19,7 @@ branch still builds that paper's main article and supplement.
 
 The current Overleaf project is `6a741d888df17653bc201f8a`; the retired project
 `6923feb98c08b3a931f0b384` is not authoritative. The manuscript describes
-KG v3.3.1. Author contributions and final approval remain author-controlled.
+KG v3.3.2. Author contributions and final approval remain author-controlled.
 Review packets retain their dated comparisons; the current unified review
 supersedes earlier two-document submission packages.
 
@@ -63,8 +63,8 @@ ORCIDs follow the ecology paper.
 
 ## Revision of 25 December 2026
 
-The article describes KG v3.3.1 (18 modules, 56,570,722 asserted triples, Zenodo
-10.5281/zenodo.25639436) with the pangenome graph RAK-PR 1.0.1 (85,174 triples). All
+The article describes KG v3.3.2 (18 modules, 46,149,661 asserted triples, Zenodo
+10.5281/zenodo.25793294) with the pangenome graph RAK-PR 1.0.1 (85,174 triples). All
 Turtle listings are triples of the released graph and the SPARQL listings were run on it:
 46 rows for site 10, 46 rows for the genus profile of ERR16061083 and 367 rows for the
 environment-taxon join, the last two recounted from the feature table. The model figure,
