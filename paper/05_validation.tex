@@ -34,7 +34,7 @@ Non-control sample entries & 2,516 & minus 34 control rows \\
 \quad soil samples & 2,268 & \\
 \quad plant samples & 248 & \\
 Soil samples at the 60 primary sites & 2,232 & minus 36 at four Trip~1-only locations \\
-Samples with a DNA extract in the catalogue & 1,647 & 1,615 at primary sites; 1,850 in the laboratory records (Table~\ref{tab:missingness}) \\
+Samples with a DNA extract in the catalogue & 1,647 & 1,615 at primary sites; 1,850 in the laboratory records (Table~\ref{tab:missingness}). 244 samples have an extract only in the laboratory records, 209 of them Trip~5 samples without a PCR product; 9 only in the catalogue \\
 \addlinespace
 \multicolumn{3}{l}{\emph{16S rRNA gene amplicon profiles}} \\
 Profiles in the canonical table & 1,271 & \\
@@ -46,8 +46,8 @@ Profiles from primary sites & 1,227 & minus 10 from Trip~1-only locations \\
 Samples in the deduplicated cohort & 1,186 & one profile per sample \\
 \addlinespace
 \multicolumn{3}{l}{\emph{Metagenomes}} \\
-Sequencing runs & 554 & \\
-Libraries (one sample each) & 551 & three libraries with two runs \\
+Sequencing runs & 554 & one per prepared library \\
+Samples with a library & 551 & three samples with two libraries \\
 Libraries with a primary assembly & 549 & minus \texttt{51Sr1} and \texttt{F5Dr1} \\
 Libraries with mapped reads & 550 & minus \texttt{F5Dr1} \\
 Core-transect libraries & 546 & minus four from sites 62 and 64 \\
@@ -126,6 +126,7 @@ genera, and one Trip~2 DNA standard recovered all seven. The remaining
 standards recovered few or none of the expected genera. In the Trip~5
 metagenomic standard, \emph{Escherichia coli} received 60\% of reads, which
 covered 87.8\% of its genome, and no other bacterial member exceeded 0.06\%.
+This content matches a tube of \emph{E.~coli} in place of the D6300 community.
 The catalogue contains one \emph{E.~coli} representative, assembled from the
 Trip~5 root-adjacent library \texttt{V42PRr2}, and the reads of this
 standard covered 94\% of it. We therefore flag this genome as a probable
@@ -156,8 +157,8 @@ Control & Campaign, assay & Reads & Outcome \\
 \texttt{Positive} (D6322) & Trip~2, 16S & 113,753 & 0 of 7 genera; 3 ASVs \\
 \texttt{FPosCtrl1} (D6300) & Trip~3, 16S & 151,408 & 1 of 8 genera; 0.05\% of reads \\
 \texttt{FPosCtrl2}, \texttt{FPosCtrl3} (D6300) & Trip~3, 16S & 187,278; 375,077 & 8 of 8 genera; more than 99.9\% of reads \\
-Trip~5 standard (D6300) & Trip~5, metagenomic & 4.0 million & \emph{E.~coli} 59.9\% of reads; other bacteria at most 0.06\%; yeasts below 0.001\% of their genomes covered \\
-\texttt{SPositive} (product not recorded) & Trip~4 run, metagenomic & 4.0 million & 0.7\% of reads on standard genomes (\emph{E.~coli}, \emph{Salmonella}); 0.8\% on catalogue genomes \\
+Trip~5 standard (labelled D6300) & Trip~5, metagenomic & 4.0 million & \emph{E.~coli} 59.9\% of reads; other bacteria at most 0.06\%; yeasts below 0.001\% of their genomes covered \\
+\texttt{SPositive} (positive control of the library plate; product not recorded) & Trip~4 run, metagenomic & 4.0 million & 0.7\% of reads on standard genomes (\emph{E.~coli}, \emph{Salmonella}); 0.8\% on catalogue genomes \\
 \texttt{P34} (product not recorded) & NovaSeq~X run 10, metagenomic & 4.0 million & Below 0.02\% of reads on standard bacteria; 11.3\% on catalogue genomes, 9.6\% on one \emph{Prauserella muralis} genome \\
 \addlinespace
 \multicolumn{4}{l}{\emph{Negative controls}} \\

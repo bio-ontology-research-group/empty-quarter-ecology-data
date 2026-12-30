@@ -9,13 +9,11 @@
 \usepackage{mathrsfs}
 \usepackage[title]{appendix}
 \usepackage{xcolor}
-\usepackage[textsize=small]{todonotes}
 \setlength{\marginparwidth}{2cm}
 \newif\ifshowedits
 \showeditsfalse
 \newenvironment{revision}{\ifshowedits\color{blue!65!black}\fi}{}
-% Soil conductivity additions of 11 December 2026, in colour for review; set to \newcommand{\ecnew}[1]{#1} once accepted.
-\newcommand{\ecnew}[1]{{\color{red!75!black}#1}}
+\newcommand{\ecnew}[1]{#1}
 \setlength{\emergencystretch}{2em}
 \usepackage{textcomp}
 \usepackage{manyfoot}
@@ -73,13 +71,12 @@
 \affil[11]{\orgname{Independent Researcher}, \orgaddress{\city{Santiago}, \country{Chile}}}
 
 
-\abstract{Hyperarid sand deserts are poorly represented in global soil datasets. We provide a resource of the soil microbiome of the Rub' al-Khali in Saudi Arabia, constructed from data collected over five sampling campaigns between 2023 and 2025 in which 60 sites were sampled along a 1,043~km transect. Each site is represented by trireplicate samples from three soil compartments. The resource contains 551 metagenomes, 5,438 species-representative metagenome-assembled genomes, and 16S rRNA gene profiles of 1,186 samples. We combine this with measurements of soil pH and electrical conductivity, X-ray fluorescence signals, and field and climate observations. We provide this resource as an RDF knowledge graph that links samples, laboratory processing, controls, community profiles and measurements, preserving the experimental and computational provenance of the resource. Genomes, annotations and abundances are provided in tables keyed by the same sample identifiers. We validate the resource through checks of source reconciliation, control outcomes, technical variation and query consistency.}
+\abstract{Hyperarid sand deserts are poorly represented in global soil datasets. We provide a resource of the soil microbiome of the Rub' al-Khali in Saudi Arabia, constructed from data collected over five sampling campaigns between 2023 and 2025 in which 60 sites were sampled along a 1,043~km transect. Each site is represented by triplicate samples from three soil compartments. The resource contains 551 metagenomes, 5,438 species-representative metagenome-assembled genomes, and 16S rRNA gene profiles of 1,186 samples. We combine this with measurements of soil pH and electrical conductivity, X-ray fluorescence signals, and field and climate observations. We provide this resource as an RDF knowledge graph that links samples, laboratory processing, controls, community profiles and measurements, preserving the experimental and computational provenance of the resource. Genomes, annotations and abundances are provided in tables keyed by the same sample identifiers. We validate the resource through checks of source reconciliation, control outcomes, technical variation and query consistency.}
 
 \keywords{Knowledge graph, Amplicon sequencing, Metagenomics, Metagenome-assembled genomes, Rub' al-Khali, SIO, Semantic web}
 
 \maketitle
 
-% \listoftodos
 
 
 

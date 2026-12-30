@@ -325,7 +325,7 @@ CHECKS: list[tuple[str, str, dict[str, Value]]] = [
       "top": n("n02_read_recruitment", "genome_agreement_550|same_top_genome"),
       "libs": n("n02_read_recruitment", "genome_agreement_550|libraries")}),
     ("Shotgun libraries and runs",
-     rf"(?P<libs>{NUM}) libraries; (?P<runs>{NUM}) runs",
+     rf"(?P<libs>{NUM}) samples; (?P<runs>{NUM}) libraries, one run each",
      {"libs": n("n05_shotgun_runs", "runs|libraries"), "runs": n("n05_shotgun_runs", "runs|runs")}),
     ("Libraries per shotgun flow cell",
      rf"flow cell (?P<fc>[A-Z0-9]{{9}})(?: carried)? (?P<libs>{NUM}) libraries",

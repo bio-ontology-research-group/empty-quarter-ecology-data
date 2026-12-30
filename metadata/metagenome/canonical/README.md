@@ -8,6 +8,11 @@ actual refined dRep representatives and the 551 read-bearing libraries.
   for each library, with its ENA BioSample, experiment, run and primary-assembly
   accessions in study PRJEB125153 (secondary ERP204894). Three libraries carry two
   runs; 51Sr1 and F5Dr1 yielded no contigs and have no assembly accession.
+- `../provenance/shotgun_library_dna_input.tsv`: kit, place of preparation, target
+  input and DNA values of each of the 554 libraries (one ENA run each). The 402
+  libraries of the 1 ng protocol have the recorded input in ng; the other 152 have the
+  DNA concentration of the extract. A negative concentration is a reading below the
+  blank (DNA not detected). Source: laboratory plate files compiled by Marwa Abdelhakim.
 - `ena_genome_accessions.tsv`: the 12,434 refined bins deposited as binned
   metagenomes, their MIMAG tier, and for 5,437 representatives the MAG BioSample,
   analysis, GCA and sequence accessions. `48Dr2__self_SemiBin_25` (contamination

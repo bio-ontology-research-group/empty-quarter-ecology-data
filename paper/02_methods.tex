@@ -103,14 +103,14 @@ We recorded air temperature about 1~m above the ground, atmospheric pressure, an
 
 %%%%%%%%%%%%%%%
 \subsection{DNA extraction and amplicon sequencing}
-Genomic DNA was extracted from 0.9--1.2~g of soil using the
+Genomic DNA was extracted from 0.9--1.2~g of soil, the input that gave the best results among the soil amounts tested; the manufacturer specifies 0.25~g. We used the
 QIAGEN PowerLyzer PowerSoil Kit (catalogue no.\ 12855-50), the QIAGEN
 DNeasy PowerSoil Pro Kit (catalogue no.\ 47014) or, for 96 Trip~3 samples, the
-MO BIO PowerSoil DNA Isolation Kit (catalogue no.\ 12888-100). The extraction kit and method were recorded for samples when available. Frozen soil samples were thawed on ice and processed immediately. Before homogenization, samples were incubated at 65\degree C for 10~min with agitation at 1,200~rpm, then homogenized using a PowerLyzer 24 Homogenizer at 4,000~rpm for one 45-second cycle. The remaining purification steps were performed either
+MO BIO PowerSoil DNA Isolation Kit (catalogue no.\ 12888-100). The extraction kit and method were recorded for samples when available. Frozen soil samples were thawed on ice and processed immediately. Before homogenization, samples were incubated at 65\degree C for 10~min with agitation at 1,200~rpm, then homogenized using a PowerLyzer 24 Homogenizer with settings specific to the extraction kit: one 45-second cycle at 4,000~rpm for the PowerLyzer PowerSoil Kit, or two 30-second cycles at 2,000~rpm, separated by a 30-second rest, for the DNeasy PowerSoil Pro Kit. The remaining purification steps were performed either
 manually or using a QIAcube Connect instrument following the
 manufacturer's protocol. DNA was eluted in 50~\textmu L of the elution
 buffer supplied with each kit, and stored at $-20$\degree C. Extracted DNA was quantified using the Qubit dsDNA High Sensitivity assay, with fluorescence measured using a Varioskan LUX multimode
-plate reader (Thermo Fisher Scientific). Extract concentrations and processing information were recorded per sample.
+plate reader (Thermo Fisher Scientific). Extract concentrations and processing information were recorded per sample. Trip~5 samples whose first extract did not amplify, possibly because of PCR inhibitors, or had been used up by repeated PCR were extracted again from a new aliquot with a smaller or larger soil input; 13 of them have a profile from the new extract.
 
 The V3--V4 region of the bacterial 16S rRNA gene was amplified using
 the Bakt\_341F (\texttt{CCTACGGGNGGCWGCAG}) and Bakt\_785R
@@ -124,7 +124,7 @@ primer, 0.2~mM of each dNTP and 1.25~U of polymerase. PCR conditions
 were 95\degree C for 3~min; 35 cycles of 95\degree C for 10~s, 65\degree C
 for 30~s and 72\degree C for 1~min; and a final extension at 75\degree C for 5~min. PCR products were checked on a 1\% agarose gel for an expected amplicon size of 500~bp. Samples without a visible product were re-amplified with 8~\textmu L and then 12~\textmu L of DNA, with DNA input set by volume because most extracts had low or undetectable concentrations. Samples that failed all three attempts were recorded as failed.
 
-Dual indices and Illumina sequencing adapters were added in a
+First-round PCR products were purified using Agencourt AMPure XP beads (0.8:1 bead to sample volume). Dual indices and Illumina sequencing adapters were then added in a
 second-round PCR using the QIAGEN Multiplex PCR Kit (catalogue no.\
 206143), following the Illumina 16S Metagenomic Sequencing Library
 Preparation protocol \cite{illumina16S} with the following PCR conditions: initial activation at
@@ -132,15 +132,15 @@ Preparation protocol \cite{illumina16S} with the following PCR conditions: initi
 for 30~s and 72\degree C for 30~s; final extension at 72\degree C for
 5~min.
 
-Indexed libraries were purified using Agencourt AMPure XP beads (0.8:1 bead to sample volume), quantified with the Qubit dsDNA High Sensitivity assay, and checked for fragment size on an Agilent 4200 TapeStation (D5000 ScreenTape). Libraries were pooled in equimolar amounts, calculating molarity from concentration and fragment size. Pools were sequenced on an Illumina NovaSeq~6000 with an SP flow cell and a 500-cycle kit ($2 \times 250$~bp paired-end reads). Library preparation was performed in the research laboratory and sequencing at the KAUST Bioscience Core Lab.
+Indexed libraries were purified using Agencourt AMPure XP beads (0.8:1 bead to sample volume), quantified with the Qubit dsDNA High Sensitivity assay, and checked for fragment size on an Agilent 4200 TapeStation (D5000 ScreenTape). Libraries were pooled in equimolar amounts, calculating molarity from concentration and fragment size. Pools were sequenced on an Illumina NovaSeq~6000 with an SP flow cell and a 500-cycle kit ($2 \times 250$~bp paired-end reads). Library preparation was performed in the research laboratory and sequencing at the KAUST Bioscience Core Lab. For 28 Trip~3 samples and one Trip~2 sample, two libraries were prepared and sequenced separately.
 
 \subsection{Control samples}
 
-Controls cover different processing stages following reporting guidance for low-biomass samples \cite{fierer2025controls} (Table~\ref{tab:controls}). To control for contamination introduced during DNA extraction, extraction blanks with nuclease-free water as input were processed in the same way as soil samples. Trips~1--3 used one extraction blank per extraction kit, and Trips~1--2 included shared extraction days, while Trips~4--5 used one blank per extraction day batch. For Trip~4, we sequenced six extraction blanks (SEB, EB1--EB5), which cover six of the nine extraction batches. The blanks cover 95 samples for Trip~4 and 217 for Trip~5.
+Controls cover different processing stages following reporting guidance for low-biomass samples \cite{fierer2025controls} (Table~\ref{tab:controls}). To control for contamination introduced during DNA extraction, extraction blanks containing only the kit beads and extraction buffers were processed in the same way as soil samples. Trips~1--3 used one extraction blank per extraction kit, and Trips~1--2 included shared extraction days; the PowerSoil Pro blank was sequenced. Trips~4--5 used one blank per extraction day batch. For Trip~4, one of the three field replicates was extracted per site and compartment (180 samples), and six extraction blanks (SEB, EB1--EB5) were sequenced, which cover six of the nine extraction batches. The blanks cover 95 samples with a 16S profile for Trip~4 and 217 samples with a 16S profile for Trip~5.
 
-PCR negative controls comprised two types. No-template controls (NTCs) contained PCR reagents and nuclease-free water, and reagent-only controls per amplification plate contained the reagents alone. Reagent-only controls had low or undetectable DNA concentrations and TapeStation profiles of only adapter dimers, so sequencing was limited to the NTCs. We sequenced six NTCs that were prepared with Trip~5 samples. Positive standards assess recovery of expected genera. The Trips 1 and 2 protocol used the ZymoBIOMICS HMW DNA Standard (D6322), which contained purified DNA and was added at the PCR step. D6322 contains seven bacterial genomes (14\% of genomic DNA each) and one yeast (2\%). The Trip~3 protocol used the ZymoBIOMICS Microbial Community Standard (D6300) which contains whole cells and was therefore included from the extraction step. D6300 contains eight
+PCR negative controls comprised two types. No-template controls (NTCs) contained PCR reagents and nuclease-free water, and reagent-only controls per amplification plate contained the reagents alone. Reagent-only controls had low or undetectable DNA concentrations and TapeStation profiles of only adapter dimers, so sequencing was limited to the NTCs. We sequenced one NTC each from Trips~1, 2 and~3 and six NTCs that were prepared with Trip~5 samples. Positive standards assess recovery of expected genera. The Trips 1 and 2 protocol used the ZymoBIOMICS HMW DNA Standard (D6322), which contained purified DNA and was added at the PCR step. D6322 contains seven bacterial genomes (14\% of genomic DNA each) and one yeast (2\%). The Trip~3 protocol used the ZymoBIOMICS Microbial Community Standard (D6300) which contains whole cells and was therefore included from the extraction step. D6300 contains eight
 bacteria (12\% of genomic DNA each) and two yeasts (2\% each). These
-proportions are the manufacturer's values. Four D6322 libraries (two each in Trips~1 and~2) and three D6300 libraries (Trip~3) were amplified and sequenced as 16S controls, and one D6300 library was sequenced with whole genome sequencing.
+proportions are the manufacturer's values. Four D6322 libraries (two each in Trips~1 and~2) and three D6300 libraries (Trip~3) were amplified and sequenced as 16S controls. Three positive controls were sequenced as shotgun libraries: the Trip~5 control labelled D6300, the positive control of the Trip~4 library plate (\texttt{SPositive}) and \texttt{P34}.
 
 \begin{table}[h]
 \centering
@@ -152,11 +152,11 @@ proportions are the manufacturer's values. Four D6322 libraries (two each in Tri
 \toprule
 Trip & Extraction blanks & PCR negative controls & Positive standards \\
 \midrule
-1 & One per kit; PowerSoil Pro blank sequenced & Nuclease-free water & Two D6322 (DNA), assigned from labels \\
-2 & One per kit & NTC-2 & Two D6322 (DNA) \\
-3 & One per kit & PCRCtrl (index 728) & Three D6300 (whole cells) \\
+1 & One per kit; PowerSoil Pro blank sequenced & Nuclease-free water; sequenced & Two D6322 (DNA), assigned from labels \\
+2 & One per kit & NTC-2; sequenced & Two D6322 (DNA) \\
+3 & One per kit & PCRCtrl (index 728); sequenced & Three D6300 (whole cells) \\
 4 & One per batch; 6 of 9 sequenced & Not sequenced; one whole genome NTC & No 16S standard; one whole genome library labelled positive \\
-5 & 18 sequenced; 17 batch-linked & Six NTCs sequenced & D6300, whole genome sequenced \\
+5 & 18 sequenced; 17 batch-linked & Six NTCs sequenced & Labelled D6300, whole genome sequenced \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -165,7 +165,7 @@ Trip & Extraction blanks & PCR negative controls & Positive standards \\
 
 DNA extracted from soil includes DNA from intact cells as well as extracellular DNA and DNA from dead or damaged cells \cite{carini2016relic}. Propidium monoazide (PMA) is a dye that enters only cells with damaged membranes and binds to free DNA, and prevents amplification by PCR when exposed to light. The PMA dataset includes three soil samples collected from campsites during Trip~5. The source material comprised root-adjacent soil from campsite C1, and root-adjacent and surface soil from campsite C2. From each collection tube, three subsamples were suspended in phosphate-buffered saline (PBS, pH~7.4) at a soil-to-buffer ratio of 1:10 (w/v). The three samples from each collection tube are technical replicates of the treatment. Each sample was split into a treated aliquot that included 50~\textmu M PMAxx, and an untreated aliquot, giving nine treated/untreated pairs.
 
-Both aliquots were subjected to the same processing. First, they were kept in the dark for 10~min to allow the dye to enter the cells. They were then exposed to 450~nm light for 35~min at a distance of 15--20~cm from the light source and turned every 15~min to ensure even exposure. Finally, aliquots were stored at $-20$\degree C, and DNA was extracted from 860~\textmu L of each aliquot with the PowerSoil Pro kit.
+Both aliquots were subjected to the same processing. First, they were kept in the dark for 10~min to allow the dye to enter the cells. They were then exposed to 450~nm light for 35~min at a distance of 15--20~cm from the light source and turned every 15~min to ensure even exposure. Finally, aliquots were stored at $-20$\degree C, and DNA was extracted from 860~\textmu L of each aliquot with the PowerSoil Pro kit. The 16S rRNA gene of the 18 aliquots was then sequenced.
 
 \subsection{Soil chemistry and climate observations}\label{methods:xrf}
 Soil elemental composition was measured with an Olympus Vanta handheld
@@ -188,7 +188,7 @@ identifier validity, names, formulae, charge and element/oxide status.
 
 \label{methods:ph}
 Soil pH was measured on archived samples from all five campaigns. Dried
-soil was sieved (<2~mm), and 1~g was mixed with 2.5~mL of 0.01~M CaCl$_2$
+soil was sieved ($<$2~mm), and 1~g was mixed with 2.5~mL of 0.01~M CaCl$_2$
 for 30~min, then left to stand for 30~min before measurement with an
 accumet AB315 meter and a Fisher Scientific electrode (13-620-112),
 calibrated at the start of each session. Of 767 measurements, 55 were
@@ -267,14 +267,28 @@ Gene family and pathway abundances were predicted from the 16S rRNA gene data wi
 
 Shotgun metagenomic sequencing complemented the amplicon profiles with
 genome assemblies and gene annotations from the same sampling campaigns.
-The study comprised 551 libraries from 61 sites: 59 primary transect sites
+The study comprised 551 samples with a shotgun library from 61 sites: 59 primary transect sites
 (all primary sites except site~56) and two Trip~1 named locations at
 sites~62 and~64. Library metadata record campaign, site, soil compartment
-and replicate. Libraries were prepared with the NEBNext Ultra II DNA Library
-Prep Kit or the QIAseq FX DNA Library UDI Kit and sequenced as paired-end
-runs on an Illumina NovaSeq 6000 or NovaSeq X at the KAUST Bioscience Core
-Lab. Because laboratory batches were only partly shared between campaigns, the
-processing record of every library (extraction kit and batch, library kit,
+and replicate.
+
+Samples were selected by the amount of DNA available, generally using the
+same extracts as for 16S rRNA gene sequencing. Libraries were prepared with
+two protocols that differ in DNA input. In the first, 152 libraries of
+Trips~1--3 were prepared in the research laboratory with a target input of
+30~ng for the NEBNext Ultra II DNA Library Prep Kit (81 libraries), with DNA
+fragmented by Covaris shearing, or 10~ng for the QIAseq FX DNA Library UDI
+Kit (71 libraries), which fragments DNA enzymatically. In the second, 402
+libraries from all five campaigns were prepared with the QIAseq FX kit and a
+target input of 1~ng, in 96-sample batches on an automated platform at the
+KAUST Bioscience Core Lab; 58 of them had a recorded input below 0.95~ng.
+Library amplification followed the manufacturers' protocols.
+Each of the 554 libraries was sequenced in one paired-end run on an Illumina
+NovaSeq 6000 or NovaSeq X at the KAUST Bioscience Core Lab. Samples
+\texttt{F2Dr1}, \texttt{F5Sr2} and \texttt{F9PRr2} have one library from each
+protocol; their reads were analysed together, and we count one library per
+sample in the following. Because laboratory batches were only partly shared between campaigns, the
+processing record of every library (extraction kit and batch, library kit, DNA input or extract concentration,
 sequencing run, flow cell and lane) is released with the data.
 
 Reads were quality filtered with fastp v1.0.1 \cite{fastp}, with adapter

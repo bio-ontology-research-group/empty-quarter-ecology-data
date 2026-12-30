@@ -1,0 +1,555 @@
+sample	trip	compartment	run_accession	library_kit	library_preparation	target_input_ng	recorded_input_ng	extract_dna_ng_per_ul	dilution_factor	dna_volume_ul	note
+11Dr3	1	shallow subsurface	ERR17796557	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		5.34			
+11PRr3	1	root-adjacent	ERR17796558	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.287			
+10Dr2	1	shallow subsurface	ERR17796560	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.023475	1	32.5	
+12Dr1	1	shallow subsurface	ERR17796561	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7	0.028256	1	32.5	Recorded input is lower than concentration x volume
+13Dr1	1	shallow subsurface	ERR17796562	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04316	1	23.2	
+12Sr2	1	surface	ERR17796563	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.470107	1	2.1	
+12PRr3	1	root-adjacent	ERR17796564	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.113155	1	8.8	
+13Dr3	1	shallow subsurface	ERR17796565	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.014688	1	32.5	
+14PRr2	1	root-adjacent	ERR17796566	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		7.171			
+14Sr2	1	surface	ERR17796567	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.415			
+14Dr1	1	shallow subsurface	ERR17796568	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6	0.018349	1	32.5	
+13Sr1	1	surface	ERR17796569	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.024638	1	32.5	
+15Dr1	1	shallow subsurface	ERR17796570	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.050569	1	19.8	
+15Sr1	1	surface	ERR17796571	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.17208	1	5.8	
+14Dr3	1	shallow subsurface	ERR17796572	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.31			
+15Dr3	1	shallow subsurface	ERR17796573	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.117764	1	8.5	
+15PRr2	1	root-adjacent	ERR17796574	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.794			
+15PRr3	1	root-adjacent	ERR17796575	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.39736	1	2.5	
+15Sr3	1	surface	ERR17796576	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03423	1	29.2	
+16Dr1	1	shallow subsurface	ERR17796577	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7	0.02056	1	32.5	
+18PRr1	1	root-adjacent	ERR17796578	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07943	1	12.6	
+16Sr1	1	surface	ERR17796579	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04306	1	23.2	
+17PRr2	1	root-adjacent	ERR17796580	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		4.009			
+16PRr2	1	root-adjacent	ERR17796581	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14788	1	6.8	
+18PRr2	1	root-adjacent	ERR17796582	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		9.119			
+19PRr2	1	root-adjacent	ERR17796583	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		4.111			
+19Dr1	1	shallow subsurface	ERR17796584	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.25692	1	3.9	
+19PRr1	1	root-adjacent	ERR17796585	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.21403	1	4.7	
+19Dr3	1	shallow subsurface	ERR17796687	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06244	1	16	
+1Dr2	1	shallow subsurface	ERR17796688	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		5.403			
+16PRr3	1	root-adjacent	ERR17796689	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05143	1	19.4	
+16Dr2	1	shallow subsurface	ERR17796690	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.21403	1	4.7	
+1Sr1	1	surface	ERR17796691	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.072924	1	13.7	
+1Sr3	1	surface	ERR17796692	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.416			
+20Dr1	1	shallow subsurface	ERR17796693	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04188	1	23.9	
+1PRr1	1	root-adjacent	ERR17796694	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		93.008			
+20Sr3	1	surface	ERR17796695	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05546	1	18	
+1PRr2	1	root-adjacent	ERR17796696	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6	0.019168	1	32.5	
+21Sr3	1	surface	ERR17796697	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07586	1	13.2	
+21Dr1	1	shallow subsurface	ERR17796698	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.513539	1	1.9	
+21PRr3	1	root-adjacent	ERR17796701	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.108566	1	9.2	
+22Sr2	1	surface	ERR17796703	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.02174	1	32.5	Recorded input is lower than concentration x volume
+23Dr3	1	shallow subsurface	ERR17796704	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04238	1	23.6	
+23Dr1	1	shallow subsurface	ERR17796706	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03486	1	28.7	
+24Dr2	1	shallow subsurface	ERR17796707	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.124	1	8.1	
+23PRr2	1	root-adjacent	ERR17796709	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.845			
+13Dr2	1	shallow subsurface	ERR17796713	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.081022	1	12.3	
+14Dr2	1	shallow subsurface	ERR17796714	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.053541	1	18.7	
+16Sr3	1	surface	ERR17796715	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.0608	1	16.4	
+20PRr2	1	root-adjacent	ERR17796716	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.0161	1	32.5	
+21PRr2	1	root-adjacent	ERR17796717	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.072831	1	13.7	
+21Sr2	1	surface	ERR17796718	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7	0.02153	1	32.5	
+22PRr1	1	root-adjacent	ERR17796719	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.16588	1	6	
+22PRr3	1	root-adjacent	ERR17796720	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.09087	1	11	
+24Dr1	1	shallow subsurface	ERR17796721	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.02435	1	32.5	
+24PRr2	1	root-adjacent	ERR17796722	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		9.882			
+24Sr2	1	surface	ERR17796723	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08111	1	12.3	
+24Sr3	1	surface	ERR17796724	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.20701	1	4.8	
+25Dr1	1	shallow subsurface	ERR17796725	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03292	1	30.4	
+25Dr3	1	shallow subsurface	ERR17796726	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05811	1	17.2	
+25PRr1	1	root-adjacent	ERR17796727	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.16353	1	6.1	
+25PRr2	1	root-adjacent	ERR17796728	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.72			
+25Sr1	1	surface	ERR17796729	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.02493	1	32.5	
+25Sr2	1	surface	ERR17796730	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04352	1	23	
+25Sr3	1	surface	ERR17796731	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.19658	1	5.1	
+26PRr2	1	root-adjacent	ERR17796732	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04903	1	20.4	
+27Dr1	1	shallow subsurface	ERR17796733	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06114	1	16.4	
+27Dr3	1	shallow subsurface	ERR17796734	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07337	1	13.6	
+27PRr1	1	root-adjacent	ERR17796735	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.289			
+27PRr2	1	root-adjacent	ERR17796736	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.38937	1	2.6	
+27Sr2	1	surface	ERR17796737	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.09204	1	10.9	
+27Sr3	1	surface	ERR17796738	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05294	1	18.9	
+28Dr1	1	shallow subsurface	ERR17796739	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05908	1	16.9	
+28Dr3	1	shallow subsurface	ERR17796740	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.02388	1	32.5	
+28PRr3	1	root-adjacent	ERR17796741	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05096	1	19.6	
+28Sr2	1	surface	ERR17796742	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.01871	1	32.5	
+29Dr1	1	shallow subsurface	ERR17796743	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	0.02838	1	32.5	
+29Dr2	1	shallow subsurface	ERR17796744	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03292	1	30.4	
+29PRr3	1	root-adjacent	ERR17796745	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.10056246	1	9.9	
+29Sr1	1	surface	ERR17796746	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03301	1	30.3	
+2Dr1	1	shallow subsurface	ERR17796747	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		4.962			
+2Dr2	1	shallow subsurface	ERR17796748	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.087784	1	11.4	
+2PRr2	1	root-adjacent	ERR17796749	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		11.189			
+2Sr1	1	surface	ERR17796750	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.262922	1	3.8	
+2Sr3	1	surface	ERR17796751	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.889			
+30Dr2	1	shallow subsurface	ERR17796752	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03876246	1	25.8	
+30PRr1	1	root-adjacent	ERR17796753	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.25216246	1	4	
+30PRr2	1	root-adjacent	ERR17796754	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.90396246	1	1.1	
+30PRr3	1	root-adjacent	ERR17796755	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.635			
+31PRr2	1	root-adjacent	ERR17796756	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.84096246	1	1.2	
+31PRr3	1	root-adjacent	ERR17796757	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.136			
+31Sr3	1	surface	ERR17796758	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.19236246	1	5.2	
+32PRr2	1	root-adjacent	ERR17796759	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.4	0.03046246	1	14.3	
+33PRr1	1	root-adjacent	ERR17796760	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.09976246	1	10	
+33PRr2	1	root-adjacent	ERR17796761	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06066246	1	16.5	
+33PRr3	1	root-adjacent	ERR17796762	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08246246	1	12.1	
+33Sr3	1	surface	ERR17796763	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04946246	1	20.2	
+34Dr1	1	shallow subsurface	ERR17796764	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06576246	1	15.2	
+34Dr2	1	shallow subsurface	ERR17796765	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06386246	1	15.7	
+34Dr3	1	shallow subsurface	ERR17796766	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.027141	1	30.9	
+34PRr1	1	root-adjacent	ERR17796767	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.98			
+34PRr3	1	root-adjacent	ERR17796768	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.69596246	1	1.4	
+34Sr3	1	surface	ERR17796769	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03216246	1	32.5	
+35Dr1	1	shallow subsurface	ERR17796770	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07006246	1	14.3	
+35Dr2	1	shallow subsurface	ERR17796771	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04956246	1	20.2	
+35Dr3	1	shallow subsurface	ERR17796772	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.57096246	1	1.8	
+35PRr2	1	root-adjacent	ERR17796773	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06976246	1	14.3	
+35Sr2	1	surface	ERR17796774	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03386246	1	29.5	
+36Dr1	1	shallow subsurface	ERR17796775	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03166246	1	30.6	
+36Dr3	1	shallow subsurface	ERR17796776	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.13026246	1	7.7	
+36PRr1	1	root-adjacent	ERR17796777	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.153			
+36PRr2	1	root-adjacent	ERR17797048	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03316246	1	30.2	
+36PRr3	1	root-adjacent	ERR17797163	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.09856246	1	10.1	
+36Sr2	1	surface	ERR17797164	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6	0.0306	1	20.1	
+37Dr1	1	shallow subsurface	ERR17797165	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03216246	1	32.5	
+37Dr2	1	shallow subsurface	ERR17797166	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03286246	1	30.4	
+37PRr1	1	root-adjacent	ERR17797167	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.90396246	1	1.1	
+37PRr2	1	root-adjacent	ERR17797168	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.275			
+37PRr3	1	root-adjacent	ERR17797169	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.71696246	1	1.4	
+37Sr3	1	surface	ERR17797170	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06176246	1	16.2	
+38Dr1	1	shallow subsurface	ERR17797171	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14516246	1	6.9	
+38Dr3	1	shallow subsurface	ERR17797172	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03676246	1	27.2	
+38PRr1	1	root-adjacent	ERR17797173	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.80496246	1	1.2	
+38PRr2	1	root-adjacent	ERR17797174	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.301			
+38PRr3	1	root-adjacent	ERR17797175	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.3	1	3.3	
+38Sr1	1	surface	ERR17797176	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05736246	1	17.4	
+39PRr1	1	root-adjacent	ERR17797177	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.20406246	1	4.9	
+39PRr3	1	root-adjacent	ERR17797178	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.291			
+39Sr2	1	surface	ERR17797179	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05016246	1	19.9	
+3Dr2	1	shallow subsurface	ERR17797180	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7	0.021752	1	32.5	
+3PRr1	1	root-adjacent	ERR17797181	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.041609	1	24	
+3PRr3	1	root-adjacent	ERR17797182	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.946			
+40Sr3	1	surface	ERR17797183	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04586246	1	21.8	
+41PRr1	1	root-adjacent	ERR17797184	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.56096246	1	1.8	
+41PRr2	1	root-adjacent	ERR17797185	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		3.95			
+41PRr3	1	root-adjacent	ERR17797186	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.2	1	0.8	
+41Sr3	1	surface	ERR17797187	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	0.07116246	1	12.9	
+42Dr3	1	shallow subsurface	ERR17797188	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04696246	1	21.3	
+42PRr1	1	root-adjacent	ERR17797189	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.1	1	10	
+42PRr2	1	root-adjacent	ERR17797190	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		4.1			
+42Sr2	1	surface	ERR17797191	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.049777	1	20.1	
+43Dr3	1	shallow subsurface	ERR17797192	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.12397	1	8.1	
+43PRr1	1	root-adjacent	ERR17797193	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.78496246	1	1.3	
+43PRr3	1	root-adjacent	ERR17797194	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.257			
+43Sr3	1	surface	ERR17797195	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.34686246	1	2.9	
+44Dr2	1	shallow subsurface	ERR17797196	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.202			
+45PRr2	1	root-adjacent	ERR17797197	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		7.96			
+45Sr1	1	surface	ERR17797198	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.12846246	1	7.8	
+46Dr2	1	shallow subsurface	ERR17797199	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.8	1	1.3	
+46PRr2	1	root-adjacent	ERR17797200	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.28316246	1	3.5	
+46PRr3	1	root-adjacent	ERR17797201	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.273			
+47PRr2	1	root-adjacent	ERR17797202	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.104			
+47PRr3	1	root-adjacent	ERR17797203	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.29526246	1	3.4	
+47Sr1	1	surface	ERR17797204	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04066246	1	24.6	
+48Dr2	1	shallow subsurface	ERR17797205	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.346			
+48PRr1	1	root-adjacent	ERR17797206	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.2	1	5	Also on plate 5, well B6
+48PRr2	1	root-adjacent	ERR17797207	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		16.17			
+48Sr1	1	surface	ERR17797208	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.2	1	0.8	
+48Sr2	1	surface	ERR17797209	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		65.41			
+49Dr1	1	shallow subsurface	ERR17797210	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05076246	1	19.7	
+49Dr2	1	shallow subsurface	ERR17797211	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		3.251			
+49PRr1	1	root-adjacent	ERR17797212	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		6.06			
+4Dr1	1	shallow subsurface	ERR17797213	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.137491	1	7.3	
+4Dr2	1	shallow subsurface	ERR17797214	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		3.764			
+4Dr3	1	shallow subsurface	ERR17797215	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.40205	1	2.5	
+4PRr1	1	root-adjacent	ERR17797216	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		5.151			
+4PRr2	1	root-adjacent	ERR17797217	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.118108	1	8.5	
+4Sr2	1	surface	ERR17797218	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.091833	1	10.9	
+4Sr3	1	surface	ERR17797219	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.31			
+50Dr1	1	shallow subsurface	ERR17797220	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		17.62			
+50PRr2	1	root-adjacent	ERR17797221	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.16			
+50PRr3	1	root-adjacent	ERR17797222	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.04396246	1	1	
+51Dr1	1	shallow subsurface	ERR17797223	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.716			
+51Dr3	1	shallow subsurface	ERR17797224	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.03846246	1	19.8	
+51PRr2	1	root-adjacent	ERR17797225	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.1	1	10	
+51PRr3	1	root-adjacent	ERR17797226	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.80096246	1	1.2	
+51Sr1	1	surface	ERR17797227	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.178			
+53PRr1	1	root-adjacent	ERR17797228	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03456246	1	28.9	
+53PRr2	1	root-adjacent	ERR17797229	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07066246	1	14.2	
+54Dr1	1	shallow subsurface	ERR17797230	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.15706246	1	6.4	
+54PRr2	1	root-adjacent	ERR17797232	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08206246	1	12.2	
+55Dr2	1	shallow subsurface	ERR17797233	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		13.41			
+55Dr3	1	shallow subsurface	ERR17797234	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.4	1	2.5	
+55PRr1	1	root-adjacent	ERR17797235	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.4	1	2.5	
+55PRr3	1	root-adjacent	ERR17797236	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.12846246	1	7.8	
+55Sr1	1	surface	ERR17797237	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.9	1	1.1	
+55Sr3	1	surface	ERR17797238	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		7.51			
+57PRr2	1	root-adjacent	ERR17797239	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.161434	1	6.2	
+58PRr3	1	root-adjacent	ERR17797240	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.259416	1	3.9	Also in well B9 of this plate
+58Sr1	1	surface	ERR17797241	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.072203	1	13.8	
+59PRr1	1	root-adjacent	ERR17797242	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.200312	1	5	
+5Dr2	1	shallow subsurface	ERR17797243	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.609235	1	1.6	
+5PRr3	1	root-adjacent	ERR17797244	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.127154	1	7.9	
+5Sr2	1	surface	ERR17797245	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.298			
+60PRr1	1	root-adjacent	ERR17797246	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.394075	1	2.5	
+62PRr2	1	root-adjacent	ERR17797247	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.177			
+64Dr3	1	shallow subsurface	ERR17797248	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		16.94			
+64PRr2	1	root-adjacent	ERR17797249	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		89.73			
+64Sr2	1	surface	ERR17797250	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.156			
+6Dr1	1	shallow subsurface	ERR17797251	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		2.488			
+6Dr2	1	shallow subsurface	ERR17797252	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.190429	1	5.3	
+6Dr3	1	shallow subsurface	ERR17797253	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.151533	1	6.6	
+6PRr2	1	root-adjacent	ERR17797254	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		3.389			
+7Dr1	1	shallow subsurface	ERR17797255	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6	0.024983	1	32.5	Recorded input is lower than concentration x volume
+7PRr2	1	root-adjacent	ERR17797256	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.741			
+7Sr3	1	surface	ERR17797257	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04863	1	20.6	
+8PRr1	1	root-adjacent	ERR17797258	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.274121	1	3.6	
+8Sr2	1	surface	ERR17797259	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.0143	1	32.5	
+9Dr3	1	shallow subsurface	ERR17797260	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.148			
+9Sr2	1	surface	ERR17797261	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.108			
+F10PRr1	3	root-adjacent	ERR17797262	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.366453561			
+F10PRr2	3	root-adjacent	ERR17797263	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07149093	1	14	
+F10PRr3	3	root-adjacent	ERR17797264	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04108061	1	24.3	
+F10Sr2	3	surface	ERR17797265	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.02459016	1	32.5	
+F10Sr3	3	surface	ERR17797266	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	0.02914929	1	32.5	
+F11Dr3	3	shallow subsurface	ERR17797267	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.11873121	1	8.4	
+F11PRr1	3	root-adjacent	ERR17797268	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	0.02900378	1	32.5	
+F11PRr3	3	root-adjacent	ERR17797269	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03952857	1	25.3	
+F12Dr1	3	shallow subsurface	ERR17797270	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.175			
+F12Dr2	3	shallow subsurface	ERR17797271	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03390242	1	29.5	
+F12Dr3	3	shallow subsurface	ERR17797272	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05640702	1	17.7	
+F12PRr2	3	root-adjacent	ERR17797273	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.27602095	1	3.6	
+F12PRr3	3	root-adjacent	ERR17797274	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.066595631			
+F12Sr1	3	surface	ERR17797275	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5	0.01610243	1	32.5	
+F13Dr1	3	shallow subsurface	ERR17797276	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.156			
+F13Dr2	3	shallow subsurface	ERR17797277	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.11620914	1	8.6	
+F13Dr3	3	shallow subsurface	ERR17797278	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07939664	1	12.6	
+F13PRr1	3	root-adjacent	ERR17797279	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.040667732			
+F13PRr2	3	root-adjacent	ERR17797280	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	1.18396547	1	0.8	
+F13PRr3	3	root-adjacent	ERR17797281	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.90653798	1	1.1	
+F13Sr1	3	surface	ERR17797282	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05286643	1	18.9	
+F13Sr2	3	surface	ERR17797283	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04195363	1	23.8	
+F13Sr3	3	surface	ERR17797284	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08754486	1	11.4	
+F14Dr1	3	shallow subsurface	ERR17797285	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07876613	1	12.7	
+F14PRr2	3	root-adjacent	ERR17797286	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		3.012519979			
+F15Dr3	3	shallow subsurface	ERR17797287	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.12			
+F15Sr2	3	surface	ERR17797288	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.382880483			
+F16Dr2	3	shallow subsurface	ERR17797289	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.927188776			
+F17PRr3	3	root-adjacent	ERR17797290	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.064819748			
+F19PRr1	3	root-adjacent	ERR17797291	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.339863694			
+F1Dr1	3	shallow subsurface	ERR17797292	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.94105588			
+F1Dr2	3	shallow subsurface	ERR17797293	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	2.37568661	10	5	Recorded input differs from concentration x volume
+F1Dr3	3	shallow subsurface	ERR17797294	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	2.7144165	10	3.3	
+F1PRr1	3	root-adjacent	ERR17797295	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.26573191	1	3.8	
+F1PRr2	3	root-adjacent	ERR17797296	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05141178	1	19.5	
+F1PRr3	3	root-adjacent	ERR17797297	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.016704107			
+F1Sr1	3	surface	ERR17797298	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.402539769			
+F1Sr3	3	surface	ERR17797299	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.12546979	1	8	
+F21Dr3	3	shallow subsurface	ERR17797300	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.25			
+F21PRr1	3	root-adjacent	ERR17797301	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.872668479			
+F21Sr2	3	surface	ERR17797302	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.199208878			
+F22PRr2	3	root-adjacent	ERR17797303	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.713672838			
+F23PRr1	3	root-adjacent	ERR17797304	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.951388223			
+F24PRr1	3	root-adjacent	ERR17797305	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.430706585			
+F25Dr2	3	shallow subsurface	ERR17797306	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.139			
+F25PRr3	3	root-adjacent	ERR17797307	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.729612966			
+F25Sr1	3	surface	ERR17797308	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.495058588			
+F26Dr2	3	shallow subsurface	ERR17797309	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.121			
+F26PRr1	3	root-adjacent	ERR17797310	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.418350088			
+F27Dr1	3	shallow subsurface	ERR17797311	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.188			
+F27PRr2	3	root-adjacent	ERR17797312	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		3.77153396			
+F27Sr1	3	surface	ERR17797313	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.418383861			
+F28Dr1	3	shallow subsurface	ERR17797314	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.366810979			
+F28PRr2	3	root-adjacent	ERR17797315	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.772480528			
+F2Dr1	3	shallow subsurface	ERR17797316	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.99702222			
+F2Dr1	3	shallow subsurface	ERR17797317	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.99089332	1	1	
+F2Dr2	3	shallow subsurface	ERR17797318	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.1651248	1	6.1	
+F2Dr3	3	shallow subsurface	ERR17797319	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.21830439	1	4.6	
+F2PRr1	3	root-adjacent	ERR17797320	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	10.5767291	10	0.9	
+F2PRr2	3	root-adjacent	ERR17797321	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	7.71515181	10	1.3	
+F2PRr3	3	root-adjacent	ERR17797322	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		26.54724279			
+F2Sr2	3	surface	ERR17797323	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.572072386			
+F31Dr2	3	shallow subsurface	ERR17797324	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.122			
+F32PRr1	3	root-adjacent	ERR17797325	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.87			
+F33PRr1	3	root-adjacent	ERR17797326	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		10.98			
+F34PRr2	3	root-adjacent	ERR17797327	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.97			
+F35Dr1	3	shallow subsurface	ERR17797328	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.121			
+F35PRr1	3	root-adjacent	ERR17797329	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.89			
+F36Dr3	3	shallow subsurface	ERR17797330	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.171			
+F36PRr2	3	root-adjacent	ERR17797331	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.77			
+F36Sr1	3	surface	ERR17797332	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.161			
+F37Dr2	3	shallow subsurface	ERR17797333	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.45			
+F37PRr2	3	root-adjacent	ERR17797334	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.37			
+F37Sr1	3	surface	ERR17797335	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.01			
+F38Dr3	3	shallow subsurface	ERR17797336	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.111			
+F38PRr1	3	root-adjacent	ERR17797337	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.262			
+F38Sr1	3	surface	ERR17797338	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.107			
+F39PRr2	3	root-adjacent	ERR17797339	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.651			
+F39Sr1	3	surface	ERR17797340	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.165			
+F3PRr1	3	root-adjacent	ERR17797341	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.239			
+F3PRr2	3	root-adjacent	ERR17797342	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08284024	1	12.1	
+F41Dr3	3	shallow subsurface	ERR17797343	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.195			
+F41PRr1	3	root-adjacent	ERR17797344	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		5.484			
+F42PRr2	3	root-adjacent	ERR17797345	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.05			
+F43PRr2	3	root-adjacent	ERR17797346	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.905			
+F45Dr3	3	shallow subsurface	ERR17797347	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.551			
+F45PRr3	3	root-adjacent	ERR17797348	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.656			
+F45Sr3	3	surface	ERR17797349	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.639			
+F46Dr2	3	shallow subsurface	ERR17797350	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		27.365			
+F47Dr3	3	shallow subsurface	ERR17797351	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		1.591			
+F48Dr2	3	shallow subsurface	ERR17797352	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.996			
+F48Sr2	3	surface	ERR17797353	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		3.056			
+F49Dr1	3	shallow subsurface	ERR17797354	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.342			
+F49PRr3	3	root-adjacent	ERR17797355	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.33			
+F4Dr1	3	shallow subsurface	ERR17797356	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		3.421025534			
+F4Dr2	3	shallow subsurface	ERR17797357	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	2.50999127	10	3.3	Recorded input differs from concentration x volume
+F4Dr3	3	shallow subsurface	ERR17797358	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.70583956	1	0.6	
+F4PRr1	3	root-adjacent	ERR17797359	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	3.04932583	10	3.3	
+F4PRr2	3	root-adjacent	ERR17797360	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		5.219234303			
+F4PRr3	3	root-adjacent	ERR17797361	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	4.32103017	10	2.5	
+F4Sr1	3	surface	ERR17797362	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.32452226	1	3.1	
+F4Sr2	3	surface	ERR17797363	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.501843835			
+F4Sr3	3	surface	ERR17797364	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.41667475	1	2.4	
+F51PRr1	3	root-adjacent	ERR17797365	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.37			
+F54PRr2	3	root-adjacent	ERR17797366	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.106			
+F57PRr2	3	root-adjacent	ERR17797367	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.449			
+F58PRr1	3	root-adjacent	ERR17797368	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		22.506			
+F58Sr3	3	surface	ERR17797369	NEBNext Ultra II DNA Library Prep Kit (NEB)	research laboratory	30		0.136			
+F5Dr1	3	shallow subsurface	ERR17797370	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.244585468			
+F5Dr2	3	shallow subsurface	ERR17797371	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	2.05989912	1	0.5	
+F5PRr1	3	root-adjacent	ERR17797372	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.93660879	1	1.1	
+F5PRr2	3	root-adjacent	ERR17797373	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	1.88238432	1	0.5	
+F5PRr3	3	root-adjacent	ERR17797374	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.388621096			
+F5Sr2	3	surface	ERR17797375	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.409696818			
+F5Sr2	3	surface	ERR17797376	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.2517703	1	4	
+F6Dr2	3	shallow subsurface	ERR17797377	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.170133363			
+F6Dr3	3	shallow subsurface	ERR17797378	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.09685712	1	10.3	
+F6PRr1	3	root-adjacent	ERR17797379	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.65336114	1	1.5	
+F6PRr2	3	root-adjacent	ERR17797380	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08410127	1	11.9	
+F6PRr3	3	root-adjacent	ERR17797381	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		4.812177094			
+F7Sr1	3	surface	ERR17797382	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.0704724	1	14.2	
+F8PRr1	3	root-adjacent	ERR17797383	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.2963915	1	3.4	
+F8PRr2	3	root-adjacent	ERR17797384	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.13051702	1	7.7	
+F8PRr3	3	root-adjacent	ERR17797385	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.563126074			
+F9Dr1	3	shallow subsurface	ERR17797386	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03608497	1	27.7	
+F9PRr1	3	root-adjacent	ERR17797387	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.2668057	1	3.7	
+F9PRr2	3	root-adjacent	ERR17797388	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.663470076			
+F9PRr2	3	root-adjacent	ERR17797389	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.0442817	1	1	
+F9PRr3	3	root-adjacent	ERR17797390	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.21248424	1	4.7	
+F9Sr1	3	surface	ERR17797391	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14322437	1	7	
+F9Sr2	3	surface	ERR17797392	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03880105	1	25.8	
+S10Dr1	4	shallow subsurface	ERR17797393	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7912528799999999	0.03296887	1	24	
+S10PRr1	4	root-adjacent	ERR17797394	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.97971788	0.48985894	1	2	
+S10Sr1	4	surface	ERR17797395	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5461563899999999	0.02374593	1	23	
+S11PRr1	4	root-adjacent	ERR17797396	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.000898048	0.07819516	1	12.8	
+S12PRr1	4	root-adjacent	ERR17797397	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5883899100000001	0.02558217	1	23	
+S13PRr1	4	root-adjacent	ERR17797398	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.000470198	0.10994178	1	9.1	
+S14Dr1	4	shallow subsurface	ERR17797399	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9993431469999999	0.05344081	1	18.7	
+S14PRr1	4	root-adjacent	ERR17797400	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.023094904	0.78699608	1	1.3	
+S15Dr1	4	shallow subsurface	ERR17797401	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.000158501	0.05650613	1	17.7	
+S15PRr1	4	root-adjacent	ERR17797402	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.002507792	0.06426332	1	15.6	
+S15Sr1	4	surface	ERR17797403	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7363325199999999	0.03346966	1	22	
+S16Dr1	4	shallow subsurface	ERR17797404	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8031088799999999	0.03346287	1	24	
+S16PRr1	4	root-adjacent	ERR17797405	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6519862	0.03259931	1	20	
+S17Dr1	4	shallow subsurface	ERR17797406	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.75076495	0.02310046	1	32.5	
+S17PRr1	4	root-adjacent	ERR17797407	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.960696099	1.06744011	1	0.9	
+S18PRr1	4	root-adjacent	ERR17797408	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9561912219999998	1.36598746	1	0.7	
+S19PRr1	4	root-adjacent	ERR17797409	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.62870385	0.02733495	1	23	
+S19Sr1	4	surface	ERR17797410	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.999215476	0.05775812	1	17.3	
+S1Dr1	4	shallow subsurface	ERR17797411	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.000817888	0.04035556	1	24.8	
+S1PRr1	4	root-adjacent	ERR17797412	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.003989664	0.31374677	1	3.2	
+S1Sr1	4	surface	ERR17797413	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9991821239999998	0.05742426	1	17.4	
+S20PRr1	4	root-adjacent	ERR17797414	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9997761000000001	0.06665174	1	15	
+S20Sr1	4	surface	ERR17797415	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001068432	0.05500376	1	18.2	
+S21PRr1	4	root-adjacent	ERR17797416	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9714130649999999	0.64760871	1	1.5	
+S22Dr1	4	shallow subsurface	ERR17797417	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.4569084	0.0175734	1	26	
+S22PRr1	4	root-adjacent	ERR17797418	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.02940416	0.03812608	1	27	
+S22Sr1	4	surface	ERR17797419	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5865717	0.01804836	1	32.5	
+S25PRr1	4	root-adjacent	ERR17797420	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.01725388	0.3507772	1	2.9	
+S25Sr1	4	surface	ERR17797421	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.61323405	0.01886874	1	32.5	
+S26Dr1	4	shallow subsurface	ERR17797422	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001923899	0.04227527	1	23.7	
+S26PRr1	4	root-adjacent	ERR17797423	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.003513896	1.11501544	1	0.9	
+S26Sr1	4	surface	ERR17797424	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.55554616	0.02136716	1	26	
+S27PRr1	4	root-adjacent	ERR17797425	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.00263383	0.09114853	1	11	
+S27Sr1	4	surface	ERR17797426	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9982759710000001	0.04321541	1	23.1	
+S28Sr1	4	surface	ERR17797427	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.54447328	0.02094128	1	26	
+S29Sr1	4	surface	ERR17797428	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001923899	0.04227527	1	23.7	
+S2Dr1	4	shallow subsurface	ERR17797429	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001943	0.0667962	1	15	
+S2PRr1	4	root-adjacent	ERR17797430	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	11.0891192	1	0.09017848775581742	
+S2Sr1	4	surface	ERR17797431	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.998354997	0.04822971	1	20.7	
+S30PRr1	4	root-adjacent	ERR17797432	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.04323512	1.04323512	1	1	
+S31PRr1	4	root-adjacent	ERR17797433	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.002520656	1.25315082	1	0.8	
+S32PRr1	4	root-adjacent	ERR17797434	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.019939907	0.48568567	1	2.1	
+S33Dr1	4	shallow subsurface	ERR17797435	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.54274605	0.03618307	1	15	
+S33Sr1	4	surface	ERR17797436	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.003074226	0.07063903	1	14.2	
+S34PRr1	4	root-adjacent	ERR17797437	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.996377592	0.41515733	1	2.4	
+S35PRr1	4	root-adjacent	ERR17797438	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.5926165	0.02370466	1	25	
+S35Sr1	4	surface	ERR17797439	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001727135	0.06908463	1	14.5	
+S36Dr1	4	shallow subsurface	ERR17797440	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.58890327	0.02560449	1	23	
+S36PRr1	4	root-adjacent	ERR17797441	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.991347154	0.52176166	1	1.9	
+S37Sr1	4	surface	ERR17797442	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.000405808	0.04952504	1	20.2	
+S38Dr1	4	shallow subsurface	ERR17797443	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9970854750000001	0.13294473	1	7.5	
+S38PRr1	4	root-adjacent	ERR17797444	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.96994819	0.96994819	1	1	
+S39PRr1	4	root-adjacent	ERR17797445	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.035773312	0.73983808	1	1.4	
+S3Dr1	4	shallow subsurface	ERR17797446	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.998071935	0.05066355	1	19.7	
+S3PRr1	4	root-adjacent	ERR17797447	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.0021075	0.0801686	1	12.5	
+S40Dr1	4	shallow subsurface	ERR17797448	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.968299813	0.74484601	1	1.3	
+S40PRr1	4	root-adjacent	ERR17797449	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	7.80060095	1	0.128195251418418	
+S41PRr1	4	root-adjacent	ERR17797450	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.025725396	0.60336788	1	1.7	
+S42PRr1	4	root-adjacent	ERR17797451	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	4.51623404	1	0.2214234229544048	
+S43PRr1	4	root-adjacent	ERR17797452	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9838083	0.39352332	1	2.5	
+S44PRr1	4	root-adjacent	ERR17797453	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.006489648	0.23406736	1	4.3	
+S46Dr1	4	shallow subsurface	ERR17797454	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.996683904	0.06921416	1	14.4	
+S46PRr1	4	root-adjacent	ERR17797455	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	5.50189983	1	0.1817553992072589	
+S48PRr1	4	root-adjacent	ERR17797456	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9977464479999999	0.07178032	1	13.9	
+S49Dr1	4	shallow subsurface	ERR17797457	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.04214152	0.03721934	1	28	
+S49PRr1	4	root-adjacent	ERR17797458	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	12.384456	1	0.08074638078572043	
+S49Sr1	4	surface	ERR17797459	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.04205527	1.04205527	1	1	
+S4Dr1	4	shallow subsurface	ERR17797460	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001437788	0.04054404	1	24.7	
+S4PRr1	4	root-adjacent	ERR17797461	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.002279792	0.83523316	1	1.2	
+S4Sr1	4	surface	ERR17797462	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.001018964	0.04136442	1	24.2	
+S50PRr1	4	root-adjacent	ERR17797463	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.009974105	0.22443869	1	4.5	
+S52PRr1	4	root-adjacent	ERR17797464	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.007461824	0.15741591	1	6.4	
+S54PRr1	4	root-adjacent	ERR17797465	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.00330314	0.09555268	1	10.5	
+S55PRr1	4	root-adjacent	ERR17797466	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.028946457	0.93540587	1	1.1	
+S55Sr1	4	surface	ERR17797468	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9733765140000001	0.88488774	1	1.1	
+S57PRr1	4	root-adjacent	ERR17797469	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9950215870000001	0.20306563	1	4.9	
+S5Dr1	4	shallow subsurface	ERR17797470	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9991318800000001	0.0469076	1	21.3	
+S5PRr1	4	root-adjacent	ERR17797471	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.550121	0.0211585	1	26	
+S5Sr1	4	surface	ERR17797472	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.59051825	0.02362073	1	25	
+S60PRr1	4	root-adjacent	ERR17797473	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9997237279999999	0.04309154	1	23.2	
+S6PRr1	4	root-adjacent	ERR17797474	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.0106502	0.721893	1	1.4	
+S7PRr1	4	root-adjacent	ERR17797475	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.00348885	0.11668475	1	8.6	
+S8PRr1	4	root-adjacent	ERR17797476	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.99567096	0.12445887	1	8	
+S9Dr1	4	shallow subsurface	ERR17797477	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.68725472	0.02988064	1	23	
+S9PRr1	4	root-adjacent	ERR17797478	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9859694570000002	0.89633587	1	1.1	
+T1Dr1	2	shallow subsurface	ERR17797479	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.905466	1	1.1	
+T1Dr2	2	shallow subsurface	ERR17797480	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.37			
+T1Dr3	2	shallow subsurface	ERR17797481	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.449615	1	2.2	
+T1PRr1	2	root-adjacent	ERR17797482	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	8.659118	10	1.1	
+T1PRr2	2	root-adjacent	ERR17797483	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		11.6			
+T1PRr3	2	root-adjacent	ERR17797484	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	4.189686	10	2.5	
+T2Dr2	2	shallow subsurface	ERR17797485	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.17			
+T2Dr3	2	shallow subsurface	ERR17797486	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.087712	1	11.4	
+T2PRr1	2	root-adjacent	ERR17797487	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	19.20132	20	1	
+T2PRr2	2	root-adjacent	ERR17797488	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		60			
+T2PRr3	2	root-adjacent	ERR17797489	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	48.01422	20	0.4	
+T2Sr1	2	surface	ERR17797490	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.6	0.024469	1	26.4	
+T2Sr2	2	surface	ERR17797491	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.12			
+T4Dr3	2	shallow subsurface	ERR17797492	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14451	1	6.9	
+T4PRr1	2	root-adjacent	ERR17797493	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	1.824503	10	5	
+T4PRr2	2	root-adjacent	ERR17797494	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	3.094597	10	3.3	
+T4PRr3	2	root-adjacent	ERR17797495	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		1.27			
+T4Sr1	2	surface	ERR17797496	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.132459	1	7.5	
+T4Sr3	2	surface	ERR17797498	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.139008	1	7.2	
+T5Dr1	2	shallow subsurface	ERR17797499	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14797148	1	6.8	
+T5Dr3	2	shallow subsurface	ERR17797500	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.73			
+T5PRr1	2	root-adjacent	ERR17797501	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.45364749	1	2.2	
+T5PRr2	2	root-adjacent	ERR17797502	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.57940638	1	1.7	
+T5PRr3	2	root-adjacent	ERR17797503	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.19			
+T5Sr2	2	surface	ERR17797504	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		2.65			
+T6Dr3	2	shallow subsurface	ERR17797505	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		5.84			
+T6PRr1	2	root-adjacent	ERR17797506	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		16.6			
+T6PRr2	2	root-adjacent	ERR17797507	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	1.81531271	1	0.6	
+T6PRr3	2	root-adjacent	ERR17797508	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	15.1578009	10	0.7	
+T7Dr3	2	shallow subsurface	ERR17797509	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.19			
+T7PRr1	2	root-adjacent	ERR17797510	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.19			
+T7PRr2	2	root-adjacent	ERR17797511	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.34378915	1	2.9	
+T7PRr3	2	root-adjacent	ERR17797512	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.19451672	1	0.5	
+T8Dr1	2	shallow subsurface	ERR17797513	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		0.52			
+T8PRr1	2	root-adjacent	ERR17797514	QIAseq FX DNA Library UDI Kit (QIAGEN)	research laboratory	10		3.07			
+T8PRr2	2	root-adjacent	ERR17797515	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	2.60263082	10	3.3	Recorded input differs from concentration x volume
+T8PRr3	2	root-adjacent	ERR17797516	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	6.44622723	10	1.7	
+V10Dr1	5	shallow subsurface	ERR17797517	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.053101	1	18.8	
+V10PRr3	5	root-adjacent	ERR17797518	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.048862	1	20.5	
+V11PRr3	5	root-adjacent	ERR17797519	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.066846355	1	15	
+V11Sr2	5	surface	ERR17797521	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.051436794	1	19.4	
+V12Dr3	5	shallow subsurface	ERR17797522	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.102841	1	9.7	
+V12PRr1	5	root-adjacent	ERR17797523	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.167172	1	6	
+V12Sr1	5	surface	ERR17797524	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.087664	1	11.4	
+V13PRr1	5	root-adjacent	ERR17797525	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.189788	1	5.3	
+V14Dr3	5	shallow subsurface	ERR17797526	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03525314	1	28.4	
+V14PRr1	5	root-adjacent	ERR17797527	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.71677346	1	1.4	
+V14Sr1	5	surface	ERR17797528	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04945148	1	20.2	
+V15Dr1	5	shallow subsurface	ERR17797529	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.052711	1	19	
+V15Dr2	5	shallow subsurface	ERR17797530	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.032905	1	30.4	
+V15Dr3	5	shallow subsurface	ERR17797532	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.055436	1	18	
+V15PRr2	5	root-adjacent	ERR17797533	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.2	5.895146	1	0.2	
+V15Sr1	5	surface	ERR17797534	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07699869	1	13	
+V16Dr3	5	shallow subsurface	ERR17797535	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.083498	1	12	
+V16PRr1	5	root-adjacent	ERR17797536	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.22524392	1	0.8	
+V17Dr1	5	shallow subsurface	ERR17797537	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07256929	1	13.8	
+V17PRr1	5	root-adjacent	ERR17797538	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.66874181	1	0.4	
+V18PRr2	5	root-adjacent	ERR17797539	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	1.34477695	1	0.7	
+V19Dr2	5	shallow subsurface	ERR17797540	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.13688656	1	7.3	
+V19PRr2	5	root-adjacent	ERR17797541	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.39518713	1	2.5	
+V1Dr1	5	shallow subsurface	ERR17797542	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.034089	1	29.3	
+V1PRr1	5	root-adjacent	ERR17797543	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.063816	1	15.7	
+V20PRr1	5	root-adjacent	ERR17797544	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.47705208	1	0.7	
+V21Sr3	5	surface	ERR17797545	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.029407	1	32.5	
+V22PRr2	5	root-adjacent	ERR17797546	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.041718569	1	24	
+V23Dr1	5	shallow subsurface	ERR17797547	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06905005	1	14.5	
+V23PRr1	5	root-adjacent	ERR17797548	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.18354692	1	5.4	
+V24Dr1	5	shallow subsurface	ERR17797549	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07179027	1	13.9	
+V24PRr1	5	root-adjacent	ERR17797550	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.12541931	1	8	
+V25Dr3	5	shallow subsurface	ERR17797551	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	-0.1	-0.00264	1	32.5	DNA not detected (negative reading)
+V25PRr1	5	root-adjacent	ERR17797552	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.30435416	1	3.3	
+V25Sr2	5	surface	ERR17797553	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.232851	1	4.3	
+V26Dr2	5	shallow subsurface	ERR17797554	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03674978	1	27.2	
+V27Dr2	5	shallow subsurface	ERR17797555	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07462128	1	13.4	
+V27PRr2	5	root-adjacent	ERR17797556	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	3.45090058	1	0.3	
+V28Dr3	5	shallow subsurface	ERR17797557	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03391877	1	29.5	
+V28PRr1	5	root-adjacent	ERR17797558	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.26739739	1	3.7	
+V29PRr2	5	root-adjacent	ERR17797559	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03872615	1	25.8	
+V2Dr1	5	shallow subsurface	ERR17797560	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.668452	1	1.5	
+V2PRr1	5	root-adjacent	ERR17797561	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.131092	1	0.5	
+V2Sr2	5	surface	ERR17797562	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07363	1	13.6	
+V30PRr1	5	root-adjacent	ERR17797563	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08306091	1	12	
+V30Sr2	5	surface	ERR17797564	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.066517	1	15	
+V32PRr1	5	root-adjacent	ERR17797565	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03952738	1	25.3	
+V33PRr1	5	root-adjacent	ERR17797566	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.17854625	1	0.5	
+V34Dr2	5	shallow subsurface	ERR17797567	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03790651	1	26.4	
+V34PRr1	5	root-adjacent	ERR17797568	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.72564793	1	1.4	
+V35Dr1	5	shallow subsurface	ERR17797569	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.06342772	1	15.8	
+V35PRr2	5	root-adjacent	ERR17797570	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	5.30240763	1	0.2	
+V36PRr2	5	root-adjacent	ERR17797571	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.7	0.020113	1	32.5	very low DNA concentration
+V37PRr2	5	root-adjacent	ERR17797572	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.341528	1	2.9	
+V38PRr3	5	root-adjacent	ERR17797573	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.11381336	1	8.8	
+V39Dr1	5	shallow subsurface	ERR17797574	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.15293963	1	6.5	
+V39PRr2	5	root-adjacent	ERR17797575	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	11.0334215	1	0.1	
+V39Sr2	5	surface	ERR17797576	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.05582766	1	17.9	
+V3PRr2	5	root-adjacent	ERR17797577	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.97847379	1	1	
+V40PRr2	5	root-adjacent	ERR17797578	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.661464	1	1.5	
+V40Sr3	5	surface	ERR17797579	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	0.024234	1	32.5	
+V42PRr2	5	root-adjacent	ERR17797580	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.03771885	1	26.5	
+V43Dr1	5	shallow subsurface	ERR17797581	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.18418435	1	5.4	
+V43PRr1	5	root-adjacent	ERR17797582	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	1.87956239	1	0.5	
+V44PRr1	5	root-adjacent	ERR17797583	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	3.16312935	1	0.3	
+V45Dr1	5	shallow subsurface	ERR17797584	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04689827	1	21.3	
+V45PRr1	5	root-adjacent	ERR17797585	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.74604164	1	1.3	
+V45Sr3	5	surface	ERR17797586	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.04753203	1	21	
+V47PRr1	5	root-adjacent	ERR17797587	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.14243765	1	7	
+V48Dr1	5	shallow subsurface	ERR17797588	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.3	13.3578739	1	0.1	
+V4Dr1	5	shallow subsurface	ERR17797589	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.189835	1	5.3	
+V4PRr1	5	root-adjacent	ERR17797590	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	3.547269	1	0.3	
+V4Sr1	5	surface	ERR17797591	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.057605	1	17.4	
+V51PRr2	5	root-adjacent	ERR17797592	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.66734972	1	1.5	
+V53PRr2	5	root-adjacent	ERR17797593	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.08962429	1	11.2	
+V54PRr1	5	root-adjacent	ERR17797594	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.19048726	1	0.5	
+V55Dr1	5	shallow subsurface	ERR17797595	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.8	4.0806777	1	0.2	
+V55PRr1	5	root-adjacent	ERR17797596	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	0.9	8.7314229	1	0.1	
+V55Sr2	5	surface	ERR17797597	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	1.74843936	1	0.6	
+V57PRr2	5	root-adjacent	ERR17797598	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.72305977	1	1.4	
+V58PRr1	5	root-adjacent	ERR17797599	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.16385459	1	6.1	
+V5Dr1	5	shallow subsurface	ERR17797600	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.10920032	1	9.2	
+V5PRr1	5	root-adjacent	ERR17797601	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.34913798	1	2.9	
+V5Sr3	5	surface	ERR17797602	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.07992511	1	12.5	
+V60PRr2	5	root-adjacent	ERR17797603	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1.1	2.838989	1	0.4	
+V6Dr1	5	shallow subsurface	ERR17797604	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.085435	1	11.7	
+V6PRr1	5	root-adjacent	ERR17797605	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.831073	1	1.2	
+V6Sr1	5	surface	ERR17797606	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.083017	1	12	
+V7PRr2	5	root-adjacent	ERR17797607	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.084108	1	11.9	
+V8PRr1	5	root-adjacent	ERR17797608	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.260241	1	3.8	
+V9PRr1	5	root-adjacent	ERR17797609	QIAseq FX DNA Library UDI Kit (QIAGEN)	KAUST Bioscience Core Lab	1	1	0.318557	1	3.1	
